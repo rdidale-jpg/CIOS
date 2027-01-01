@@ -1,0 +1,1369 @@
+{
+  "schema": "groe-portfolio-public-review-v1",
+  "policies": [
+    {
+      "sector": "aviation",
+      "subject": "UK Commercial Aviation",
+      "allowed_axes": [
+        [
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "air_passenger_duty_liabilities_declared",
+          "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+          "actual",
+          "GBP"
+        ],
+        [
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "air_passenger_duty_liabilities_declared",
+          "liabilities declared on APD trader returns; published; rounded to nearest million",
+          "actual",
+          "GBP"
+        ],
+        [
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "air_passenger_duty_receipts",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "actual",
+          "GBP"
+        ],
+        [
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "air_passenger_duty_receipts",
+          "cash received into HMRC bank accounts; published; rounded to nearest million",
+          "actual",
+          "GBP"
+        ]
+      ],
+      "max_atoms": 1,
+      "confidence": 100,
+      "valid_until": "2027-01-08T23:59:59Z",
+      "version": "li8-factual-append-only-v2",
+      "lane": "monetary",
+      "max_groups_per_cycle": 1,
+      "proposal_group": "2c5be48859947f2d456b213b45bcd2ccc4a198c8018f2fef50c8306ef2082e7c"
+    }
+  ],
+  "bindings": [
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "cash received into HMRC bank accounts; published; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        25,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            25,
+            1
+          ],
+          "2024 to 2025"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            1
+          ],
+          "Table 1a: APD passengers and receipts post November 2009 by financial year"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 25 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2024-04-01/2025-03-31",
+          "cash received into HMRC bank accounts; published; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "2024 to 2025",
+          "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_liabilities_declared",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "liabilities declared on APD trader returns; published; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        25,
+        20
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            20
+          ],
+          "Liabilities Declared"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            25,
+            1
+          ],
+          "2024 to 2025"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            1
+          ],
+          "Table 1a: APD passengers and receipts post November 2009 by financial year"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 25 col 20; Liabilities Declared",
+      "label": "Liabilities Declared",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_liabilities_declared",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2024-04-01/2025-03-31",
+          "liabilities declared on APD trader returns; published; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Liabilities Declared",
+          "departing from a UK airport",
+          "2024 to 2025",
+          "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        26,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            26,
+            1
+          ],
+          "2025 to 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            1
+          ],
+          "Table 1a: APD passengers and receipts post November 2009 by financial year"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 26 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2025-04-01/2026-03-31",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "2025 to 2026 [provisional]",
+          "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_liabilities_declared",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        26,
+        20
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            20
+          ],
+          "Liabilities Declared"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            26,
+            1
+          ],
+          "2025 to 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            9,
+            1
+          ],
+          "Table 1a: APD passengers and receipts post November 2009 by financial year"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 26 col 20; Liabilities Declared",
+      "label": "Liabilities Declared",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_liabilities_declared",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2025-04-01/2026-03-31",
+          "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Liabilities Declared",
+          "departing from a UK airport",
+          "2025 to 2026 [provisional]",
+          "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2026-04-01/2026-04-30",
+      "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        243,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            243,
+            1
+          ],
+          "April 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 243 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-04-01/2026-04-30",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "April 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_liabilities_declared",
+      "period": "2026-04-01/2026-04-30",
+      "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        243,
+        20
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            20
+          ],
+          "Liabilities Declared"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            243,
+            1
+          ],
+          "April 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 243 col 20; Liabilities Declared",
+      "label": "Liabilities Declared",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_liabilities_declared",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-04-01/2026-04-30",
+          "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Liabilities Declared",
+          "departing from a UK airport",
+          "April 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2026-05-01/2026-05-31",
+      "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        244,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            244,
+            1
+          ],
+          "May 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 244 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-05-01/2026-05-31",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "May 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_liabilities_declared",
+      "period": "2026-05-01/2026-05-31",
+      "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        244,
+        20
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            20
+          ],
+          "Liabilities Declared"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            244,
+            1
+          ],
+          "May 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 244 col 20; Liabilities Declared",
+      "label": "Liabilities Declared",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_liabilities_declared",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-05-01/2026-05-31",
+          "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Liabilities Declared",
+          "departing from a UK airport",
+          "May 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2026-06-01/2026-06-30",
+      "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        245,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            245,
+            1
+          ],
+          "June 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 245 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-06-01/2026-06-30",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "June 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_liabilities_declared",
+      "period": "2026-06-01/2026-06-30",
+      "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        245,
+        20
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            20
+          ],
+          "Liabilities Declared"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            245,
+            1
+          ],
+          "June 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 245 col 20; Liabilities Declared",
+      "label": "Liabilities Declared",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_liabilities_declared",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-06-01/2026-06-30",
+          "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Liabilities Declared",
+          "departing from a UK airport",
+          "June 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    },
+    {
+      "subject": "UK Commercial Aviation",
+      "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+      "field": "air_passenger_duty_receipts",
+      "period": "2026-07-01/2026-07-31",
+      "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+      "unit": "GBP million",
+      "kind": "decimal",
+      "format": "ods",
+      "selector": [
+        "display_integer",
+        "Table_1_(Nov_2009_onwards)",
+        246,
+        21
+      ],
+      "context": [
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "HMRC"
+          ],
+          "HMRC"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            21
+          ],
+          "Total Receipts"
+        ],
+        [
+          [
+            "text_fragment",
+            "Cover_sheet",
+            2,
+            1,
+            "departing from a UK airport"
+          ],
+          "departing from a UK airport"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            246,
+            1
+          ],
+          "July 2026 [provisional]"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            45,
+            1
+          ],
+          "Table 1c: APD passengers and receipts post November 2009 by month"
+        ],
+        [
+          [
+            "text_fragment",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1,
+            "£ millions"
+          ],
+          "£ millions"
+        ],
+        [
+          [
+            "text",
+            "Table_1_(Nov_2009_onwards)",
+            4,
+            1
+          ],
+          "Values for passenger numbers (columns B to S) are in thousands of passengers, liabilities and receipts (columns T and U) are in £ millions. [No Data] indicates that the data for this tax is not applicable or available"
+        ],
+        [
+          [
+            "text",
+            "Cover_sheet",
+            4,
+            1
+          ],
+          "The data tables in this spreadsheet were originally published at 9:30am 28 August 2026"
+        ]
+      ],
+      "sector": "aviation",
+      "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "publisher": "HM Revenue & Customs",
+      "retrieved": "2026-12-31",
+      "locator": "ODS Table_1_(Nov_2009_onwards) row 246 col 21; Total Receipts",
+      "label": "Total Receipts",
+      "review_ref": "r87-independent-original-review-proposal",
+      "published": "2026-08-28",
+      "money_normalization": {
+        "candidate_axes": [
+          "air_passenger_duty_receipts",
+          "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+          "2026-07-01/2026-07-31",
+          "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+          "GBP million"
+        ],
+        "source_axes": [
+          "HMRC",
+          "Total Receipts",
+          "departing from a UK airport",
+          "July 2026 [provisional]",
+          "Table 1c: APD passengers and receipts post November 2009 by month",
+          "£ millions"
+        ],
+        "source_sign": "signed"
+      }
+    }
+  ],
+  "legacy_reviews": []
+}
