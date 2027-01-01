@@ -1,0 +1,2738 @@
+{
+  "run_index": 103,
+  "wave": 7,
+  "slot_local": "2027-01-01T11:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "disposition": "independent researcher/architect/source review candidate ONLY",
+  "group_records": [],
+  "metric_pointers": [],
+  "context_records": [
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-WAN_TERM",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-V3WAN",
+          "location": "Opening body; signed agreement and up to 15-year term"
+        },
+        {
+          "source_id": "R103-V3-S-DCCWANNEW",
+          "location": "Agreement description, 15-year term"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF p41 Table 3.9, 4G WAN row"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-SMETS1_ROLES",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF p76, Table 5.1 SMETS1 main service contracts by cohort"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p133, SMETS1 Communications Services S1_CSP1 row"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P03",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-EXTENSION",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp69,78, customer influence on SMETS1 commercial approach and §5.2.3"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-FOUR_G_COMPONENTS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF p41 Table 3.9 role/provider"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p134, 4G Comms Hubs & Networks Service Providers"
+        },
+        {
+          "source_id": "R103-V3-S-CGI",
+          "location": "Article body on software development/support and LTE WAN"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-DSP2_AWARD",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCFIXED",
+          "location": "2 May award article, partner roles and design/build/test"
+        },
+        {
+          "source_id": "R103-V3-S-V3FIXED",
+          "location": "Article body fixed-link scope and named collaborators"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p134 DSP2 Service Providers table"
+        },
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp82–83 §5.5, DSP2 capability and partner mix"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-LEAD_ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-V3WAN",
+          "location": "Attributed leadership statements"
+        },
+        {
+          "source_id": "R103-V3-S-DCCTRIALNEW",
+          "location": "CTO article and attributed Vodafone infrastructure role"
+        },
+        {
+          "source_id": "R103-V3-S-DCCFIXED",
+          "location": "DCC and supplier spokesperson roles"
+        },
+        {
+          "source_id": "R103-V3-S-V3FIXED",
+          "location": "Attributed Vodafone Business UK and DCC CEO statements"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-TRIAL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCTRIALNEW",
+          "location": "Real-world testing and conditional rollout paragraphs"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2425",
+          "location": "PDF p11, §3.3 4G CH&N outcomes and costs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F15",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-ROLLOUT_TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCC100KNEW",
+          "location": "Article: 25 Oct milestone, installation by E.ON Next, DESNZ authorisation and message success"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13, §3.3 4G programme end RY and submission date milestones"
+        },
+        {
+          "source_id": "R103-V3-S-DCC1M",
+          "location": "11 May headline and opening body"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F10",
+        "R73-V3-F12",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-NORTH_AND_BAU",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13 §3.3 North capability and annual estate metrics"
+        },
+        {
+          "source_id": "R103-V3-S-DCCPROGRAMMES",
+          "location": "PDF p95 (CH&N p8/17), §1.3.1 Operations"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-ALTERNATIVE_ACCESS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFSMGS",
+          "location": "PDF p19 §§3.30–3.32 historic DCC WAN and No WAN"
+        },
+        {
+          "source_id": "R103-V3-S-DCCVWAN",
+          "location": "23 March opening and technology/consent descriptions"
+        },
+        {
+          "source_id": "R103-V3-S-DCCLEGACY",
+          "location": "3 November extensions, regions, network and 4G meter count"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F17",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-DCC2_GOV",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFNEXT",
+          "location": "Decision outcome: formal licence award, term and designated First Transfer Date"
+        },
+        {
+          "source_id": "R103-V3-S-DCCNEWNEW",
+          "location": "2 November not-for-profit transition/core-service announcement"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F19",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M08",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-REGULATED_COST",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF pp41–42 §§3.53–3.56; Tables 3.9–3.10"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF pp31–33 §§2.30–2.35 and Table 2.3; p69 variable costs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-REVENUE_DIRECTION",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVDIR",
+          "location": "PDF pp1–3 Condition 24 directions; Appendix 1 Table 1.1"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF p4 decision executive overview; service family decision pp31–33"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M13",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-OVERAGE_ACCOUNTING",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p17, SMETS1 Overage Charges"
+        },
+        {
+          "source_id": "R103-V3-S-OF24DEC",
+          "location": "PDF pp5,7,16–26 Q1 Overages and Licence 37 undertaking"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p1 consultation deadline; p8 DCC reported costs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-ECON_PARTITION",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF pp31–33,69 service-family scope and variable cost drivers"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF pp133–134 named roles"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13 DCC hub count"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F23",
+        "R73-V3-F25",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-MECHANISM_ANALYSIS",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp69,76–78 and 82–83"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13"
+        },
+        {
+          "source_id": "R103-V3-S-DCCVWAN",
+          "location": "Connectivity alternative article"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-NATIVE_PRESENT",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCC100KNEW",
+          "location": "100,000th connected milestone"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13"
+        },
+        {
+          "source_id": "R103-V3-S-DCC1M",
+          "location": "Published milestone"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF pp133–134 role tables"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F11",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-PERFORMANCE_RIGHTS_HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-PRIOR_REUSE_HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-M01",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-CONTRACT_GAP",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R103-V3-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HOLDCO-ENTITY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOVERVIEW",
+          "location": "Company number/status, incorporation and SIC; last accounts and statement date"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-P01",
+        "R55-CITY-M01",
+        "R55-CITY-M08"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NETWORK-HISTORY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NETLIST",
+          "location": "Unfiltered summary and charge codes 071932190001–071932190009"
+        },
+        {
+          "source_id": "R103-CF-S-NET18",
+          "location": "Charge 071932190007, creation and satisfaction entry"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NETWORK-22",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET22",
+          "location": "Charge 071932190008: Created, Delivered, Status, Persons entitled, Brief description"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NETWORK-25",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "Charge 071932190009: Created, Delivered, Status, Persons entitled, Brief description"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HOLDCO-HISTORY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge list counts; 117226990001–117226990006"
+        },
+        {
+          "source_id": "R103-CF-S-HCO18",
+          "location": "Charge 117226990001, satisfaction row MR04"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HOLDCO-22",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCO22A",
+          "location": "Charge 117226990003: creation/filing/status, person entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-HCO22B",
+          "location": "Charge 117226990004: creation/filing/status, person entitled, description"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HOLDCO-25",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "Charge 117226990006: dates, status, person entitled and description"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25B",
+          "location": "Charge 117226990005: dates, status, person entitled and description"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-CF-DETAILS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-CF22",
+          "location": "Charge 097594650004: Created, Delivered, Status, persons entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-CF25",
+          "location": "Charge 097594650005: Created, Delivered, Status, persons entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-CF18",
+          "location": "Charge 097594650003: creation and MR04 satisfaction"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-GROUP-DETAILS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 087729970011: Created, Delivered, Status, Assets ceased/released and MR05 dated filing"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "Charge 087729970012: Created, Delivered, Status, Assets ceased/released and MR05 dated filing"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NWF-22",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "2 June 2022 dated article, opening three paragraphs; UK Infrastructure Bank further information"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NWF-25",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "14 July 2025 dated article opening paragraphs; original 2022 facility link"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-FINANCE-ADVISER",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "9 June 2022 article, facility, underwriting/core lenders and advisory team paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M03",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-COLLATERAL-SCOPE",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET22",
+          "location": "Charge 071932190008"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "Charge 071932190009"
+        },
+        {
+          "source_id": "R103-CF-S-CF22",
+          "location": "Charge 097594650004"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 087729970011"
+        },
+        {
+          "source_id": "R103-CF-S-HCO22A",
+          "location": "Charge 117226990003"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "Charge 117226990006"
+        },
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Funding context paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HELD-INSTRUMENTS",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "MR01 registration link"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "MR01 registration link"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F26",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-HELD-FINANCE",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Published cornerstone financing announcement"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Published expansion announcement"
+        },
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "Published lender/adviser role distinctions"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F13",
+        "R55-CITY-F17",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P05",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-PRESENT",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge summary"
+        },
+        {
+          "source_id": "R103-CF-S-NETLIST",
+          "location": "Charge summary"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 0011 and MR05"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "Charge 0012 and MR05"
+        },
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "2022 dated public financing disclosure"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Financing and mandate statements"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Existing debt facility expansion"
+        },
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "Financing intermediary role distinctions"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R103-CF-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "MR05 filing date"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "MR01 details"
+        },
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge list and IDs"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Lender expansion article"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-DESIGNATION",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Broadband and telephony universal service conditions"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-INDEX-HTML",
+          "location": "Designation; consumer request and regular reporting"
+        },
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "The broadband USO; eligibility"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-ELIGIBILITY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "The broadband universal service; Am I eligible?; What will it cost?; How long does it take to set up?"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp12–13,18, §§1.35–1.39 and chapter 8"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-KCOM-WAYLEAVE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "What services can I get?; Eligibility; notes 1–5"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "The broadband USO; note 2"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Am I eligible?; 19 June 2026 update"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-NEWS-HTML",
+          "location": "Am I eligible?; 16 March 2023 update"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-06",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-COST-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-FUNDING-HTML",
+          "location": "Statement published 22 May 2020"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp92–97, §§8.1–8.13, 8.16–8.29"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-HTML",
+          "location": "Consultation detail and scope"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-POLICY-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-HTML",
+          "location": "Consultation timeline and description"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "Cover; pp12–13, 23, 92–97"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-ENFORCEMENT",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-ENFORCEMENT-HTML",
+          "location": "Update 29 November 2021 – closed investigation; Update 16 July 2021"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-HTML",
+          "location": "Statement published 11 November 2021"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-NEWS-HTML",
+          "location": "Opening; broadband USO explanation"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-TECH-ALTERNATIVES",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 Overview, Starlink and fixed/fixed-wireless referrals; p3 section 2.2 footnote"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "The broadband universal service; What if I am not eligible?"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2020-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2020-OCTOBER-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2021-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2021-APRIL-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2021-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2021-OCTOBER-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2022-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2022-APRIL-PDF",
+          "location": "PDF pp 4–5; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2022-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2022-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2023-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2023-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2024-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2024-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2025-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2025-SEP",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-SEPTEMBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2026-APR",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-WINDOW-2026-OCT",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-FY-COMPARISON",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-SEPTEMBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-LATEST-PERFORMANCE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 Overview; p3 §§2.1–2.4; p4 §2.5 and definition"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-LATEST-TIMELINESS",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[23]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p4 §2.5 delivered services and elapsed-time buckets; p3 §2.4 30-day response"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-2024-DISCREPANCY",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[24]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF p3 §2.3 Number of Confirmed Orders; total and two rows"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-18",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-ROLE-CROSSWALK",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[25]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Universal service conditions and territories"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Eligibility and other access routes"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp92–97 funding mechanism"
+        },
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "Access, eligibility and wayleave"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-PRESENTATION",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[26]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp2–4 Overview and reported monthly tables"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF p3 §2.3 unresolved category difference"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Eligibility and alternative availability"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-INFERENCE",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[27]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 change in referral route; pp3–4 event-series tables"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp23–25 historical delivery profile and policy review"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-10",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-HELD-LEGAL",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[28]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Consolidated legal attachments link"
+        },
+        {
+          "source_id": "R103-UKTEL-S-FUNDING-HTML",
+          "location": "Main documents and funding annex links"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF p23 §§1.37–1.39 and chapter 8"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-HELD-SCOPE",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[29]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "Hull perimeter and product descriptions"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-INDEX-HTML",
+          "location": "UK excluding Hull designated provider"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R103-UKTEL-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[30]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "id": "R103-V3-C-PERFORMANCE_RIGHTS_HOLD",
+      "strand": "V3",
+      "issue": "Candidate document rights/operation HOLD: web-indexed DCC Annual Service Report RY2024/25 cover calls the document DCC Confidential. Exact URL/digest and page locator are preserved in detailed held metadata only, not atomic index; no performance rating, raw content or metric reproduced. Seek explicit source-owner public release/approved rights and independent identity/period review. Separately review DCC public release and actual supplier SLA attainment, service-credit/performance reports and data handling scope. No substitute performance score.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[17]"
+      }
+    },
+    {
+      "id": "R103-V3-C-PRIOR_REUSE_HOLD",
+      "strand": "V3",
+      "issue": "Fresh cumulative re-screen identified a prior energy retained candidate for the DCC transfer landing URL (R53 exact revision pair carried into R95 and R101). Initial older comparator screen did not expose that exact prior URL; the current captured revision is excluded from newly captured source index, with exact comparison metadata retained. Do not treat old candidate as eligible or repeat its content. Independent novelty/currentness and Source operations remain open.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      }
+    },
+    {
+      "id": "R103-V3-C-CONTRACT_GAP",
+      "strand": "V3",
+      "issue": "No exact current executed legacy/4G/fixed contract instruments, post-merger supplier party and DCC2 novation, Vodafone actual cost/revenue/ARPU or three comparable periods, legal UK accounts, actual current provider-level SLA/credit and complete technology/personnel/role inventories established. Do not infer redacted financial terms from DCC service-family allowances, anonymised overage contracts or published rollout counts. Distinct private or held original access remains prohibited. No non-applicability determination.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[19]"
+      }
+    },
+    {
+      "id": "R103-CF-C-HELD-INSTRUMENTS",
+      "strand": "CITY",
+      "issue": "Underlying Companies House MR01/MR04/MR05 PDFs, signed bank agreements, partial deed of release, schedules, asset lists, guarantees, ranking and actual current exposure not obtained; query-bearing/signed document and prior-held accounts routes not requested, resolved, reconstructed or stripped. Web discovery suggested possible asset detail but not used. Obtain independently authorised clean originals or leave held. Current restructuring/press speculation is not a factual outcome, forecast, buyer intention, lender decision or risk rating.",
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "MR01 registration link"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "MR01 registration link"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "id": "R103-CF-C-HELD-FINANCE",
+      "strand": "CITY",
+      "issue": "Current exact lender draws and maturity, legal borrower/covenant amendment, guarantee releases, pricing, participant amounts, equity contribution, funding headroom, liquidity, cash, latest interim and three annual comparable group/statutory periods not established by this strand. Prior source-owner approval and rights checks remain open. BBVA original returned HTTP 403; no content used and no alternative access attempted. No current named leadership beyond previously held source, new commercial opportunities or forecasts.",
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Published cornerstone financing announcement"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Published expansion announcement"
+        },
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "Published lender/adviser role distinctions"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "id": "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+      "strand": "UKTEL",
+      "issue": "Undated KCOM page displays £57.60/month and states inflation adjustment; Ofcom current guide updated June 2026 displays £59.60/month; Ofcom 2021 explainer updated March 2023 displayed £46.40/month. Treat as dated/non-dated published values, not silently overwrite or assert actual current price. Verify tariff effective dates, VAT basis and current operative condition independently; no inferred CPI calculation or contradiction resolved by guess.",
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "The broadband USO; note 2"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Am I eligible?; 19 June 2026 update"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-NEWS-HTML",
+          "location": "Am I eligible?; 16 March 2023 update"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "id": "R103-UKTEL-C-2024-DISCREPANCY",
+      "strand": "UKTEL",
+      "issue": "April, July and September 2024 presented total confirmed orders 16, 3, 6 while free-build shown 15, 2, 4 and contribution rows 0. Six-month total 29 vs two published subcategories 25 and 0; residual four not attributed to either category. Keep original values and seek correction/explanation; no implied omitted charge, transaction cancellation, or same-period overwrite.",
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF p3 §2.3 Number of Confirmed Orders; total and two rows"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[24]"
+      }
+    },
+    {
+      "id": "R103-UKTEL-C-HELD-LEGAL",
+      "strand": "UKTEL",
+      "issue": "Clean 2019 Ofcom legal/decision PDF endpoints and 2024 FOI endpoint returned redirects to query-bearing revisions; no redirect followed and no original bytes captured. Statutory original pages returned access error. Thus full consolidated legal instruments, exact latest Ofcom conditions, precise current levy/fund status and statutory interpretation remain held. Sources used only as public original summary and historic government report. No legal advice, stale draft adoption or broadened source permission.",
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Consolidated legal attachments link"
+        },
+        {
+          "source_id": "R103-UKTEL-S-FUNDING-HTML",
+          "location": "Main documents and funding annex links"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF p23 §§1.37–1.39 and chapter 8"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[28]"
+      }
+    },
+    {
+      "id": "R103-UKTEL-C-HELD-SCOPE",
+      "strand": "UKTEL",
+      "issue": "No comparable KCOM delivered-request time series or current legal entity-level cost accounts captured. BT national-excluding-Hull role-specific service activity is not aggregated across the whole industry or a third enterprise enrichment claim. No complete network/census or industry monetary denominator, actual funding/contract roles/currentness, owner Source lifecycle approvals, model/served review or certification verified. Raw protected reports not persisted in PR.",
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "Hull perimeter and product descriptions"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-INDEX-HTML",
+          "location": "UK excluding Hull designated provider"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[29]"
+      }
+    }
+  ],
+  "independent_stages": {
+    "source_admission": "open; separate Source-owner original/revision, permitted operations, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; exact existing object IDs and approved material scope",
+    "independent_original_review": "open; independently verify source, claims and novelty including conflicts and metric basis",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native view and experience QA",
+    "certification_review": "open; independent authority, complete material obligations and current proof; no seal"
+  },
+  "deduplication": "Distinct subject/scope/period/basis/unit; one exact original revision per group; URL and SHA indexes checked; independent novelty and conflicts remain open. No historic record/digest transformed."
+}

@@ -1,0 +1,2302 @@
+{
+  "run_index": 103,
+  "wave": 7,
+  "slot_local": "2027-01-01T11:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "current_exact_path_read_ledger": [
+    {
+      "tree": 0,
+      "path": "README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "bytes": 3778,
+      "local": "r103-final/auth/0-README.md",
+      "src": "r102-final/auth/0-README.md"
+    },
+    {
+      "tree": 0,
+      "path": "ARCHITECTURE.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "bytes": 1610,
+      "local": "r103-final/auth/0-ARCHITECTURE.md",
+      "src": "r102-final/auth/0-ARCHITECTURE.md"
+    },
+    {
+      "tree": 0,
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "bytes": 6795,
+      "local": "r103-final/auth/0-architecture__reference-architecture__CIOS-Design-Doctrine.md",
+      "src": "r102-final/auth/0-architecture__reference-architecture__CIOS-Design-Doctrine.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "bytes": 6019,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__README.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "bytes": 19182,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__factual-contract.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__factual-contract.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "bytes": 18993,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__analytical-models.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__analytical-models.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "bytes": 7950,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__industry-schedules.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__industry-schedules.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "bytes": 15255,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__enterprise-intelligence-standard-v2.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__enterprise-intelligence-standard-v2.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "bytes": 13678,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__authority-and-factual-use.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__authority-and-factual-use.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "bytes": 7823,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__presentation-and-quality.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__presentation-and-quality.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "bytes": 13871,
+      "local": "r103-final/auth/0-docs__flora-runtime__groe-p8-tc__Certification-Standard-v0.1.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__groe-p8-tc__Certification-Standard-v0.1.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "bytes": 8094,
+      "local": "r103-final/auth/0-docs__flora-runtime__f3-646__Source-Use-Policy.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__f3-646__Source-Use-Policy.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "bytes": 68675,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__mundara_public_revisions.json",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__mundara_public_revisions.json"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "bytes": 34456,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Calibration-inventories-v0.1.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Calibration-inventories-v0.1.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "bytes": 102114,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Comparative-history-worklist-v0.1.json",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Comparative-history-worklist-v0.1.json"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "bytes": 5535,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Comparative-history-worklist-v0.1.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Comparative-history-worklist-v0.1.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/EasyJet-FY26-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "bytes": 6685,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__EasyJet-FY26-review-20261228.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__EasyJet-FY26-review-20261228.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "bytes": 12381,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Industry-population-calibration-20261228.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Industry-population-calibration-20261228.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "bytes": 65587,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Live-evidence-pointer-snapshot-20261228.json",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Live-evidence-pointer-snapshot-20261228.json"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "bytes": 8224,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Live-evidence-reconciliation-20261228.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Live-evidence-reconciliation-20261228.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "bytes": 12575,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Lloyds-Q326-reuse-review-20261228.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Lloyds-Q326-reuse-review-20261228.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "bytes": 32364,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Nonfinancial-review-worklist-20261228.json",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Nonfinancial-review-worklist-20261228.json"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "bytes": 4548,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__Nonfinancial-review-worklist-20261228.md",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__Nonfinancial-review-worklist-20261228.md"
+    },
+    {
+      "tree": 2,
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "bytes": 74698,
+      "local": "r103-final/auth/2-docs__flora-runtime__groe-p8-tc2__easyjet-fy26-review-worklist-20261228.json",
+      "src": "r102-final/auth/2-docs__flora-runtime__groe-p8-tc2__easyjet-fy26-review-worklist-20261228.json"
+    },
+    {
+      "tree": 3,
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "bytes": 11902,
+      "local": "r103-final/auth/3-docs__flora-runtime__groe-autonomous-factory__atomic-research-handoff__README.md",
+      "src": "r102-final/auth/3-docs__flora-runtime__groe-autonomous-factory__atomic-research-handoff__README.md"
+    },
+    {
+      "tree": 3,
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "bytes": 12818,
+      "local": "r103-final/auth/3-tools__research__groe_atomic_research_handoff.py",
+      "src": "r102-final/auth/3-tools__research__groe_atomic_research_handoff.py"
+    },
+    {
+      "tree": 3,
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "92199c39956067d21ee090a6894f64ca5467631b",
+      "bytes": 11606,
+      "local": "r103-final/auth/3-tools__research__groe_factory_inventory.py",
+      "src": "r102-final/auth/3-tools__research__groe_factory_inventory.py"
+    },
+    {
+      "tree": 3,
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "bytes": 12802,
+      "local": "r103-final/auth/3-cios__applications__flora__memory__structured_facts.py",
+      "src": "r102-final/auth/3-cios__applications__flora__memory__structured_facts.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "bytes": 9121,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p510__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p510__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "bytes": 11562,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p59__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p59__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "bytes": 7353,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p6__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p6__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p6/economic-composition.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "28b885f3c8339f477a1cb8bbf820d77d4247b1a9",
+      "bytes": 8359,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p6__economic-composition.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p6__economic-composition.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "ea6cbd15628c3a3a6898b4ea292f191adc9a68fc",
+      "bytes": 6629,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p6__enterprise-depth.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p6__enterprise-depth.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "629614390b3e58f70b21e25726e77f727e366567",
+      "bytes": 19337,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p72__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p72__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "bytes": 34032,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_public_evidence.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_public_evidence.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "bytes": 9459,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__technology-commercial-intelligence.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__technology-commercial-intelligence.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "bytes": 4288,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p58__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p58__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "bytes": 18341,
+      "local": "r103-final/auth/0-docs__flora-runtime__public-facts-policy__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__public-facts-policy__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/Industry-Twin.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "b37a9be7d9c257b804f837e1b2d459c50ffd435e",
+      "bytes": 1200,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__Industry-Twin.md",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__Industry-Twin.md"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/MANIFEST.yaml",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "cb4bc57e16beed6a6c4a86fc8f07fcf24eb7242e",
+      "bytes": 248,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__MANIFEST.yaml",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__MANIFEST.yaml"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/easyJet-Enterprise-Twin.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "a6b363815ab4296666374acbc799fea33fbd8f70",
+      "bytes": 1393,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__easyJet-Enterprise-Twin.md",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__easyJet-Enterprise-Twin.md"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/Assessment-Overlay.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c4c573067cca24a535dd9002143a83c511ab3205",
+      "bytes": 107107,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__Assessment-Overlay.json",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__Assessment-Overlay.json"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/Living-Map.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f4467ee41f2e41cdfcc99a106ff80dc581e7aac7",
+      "bytes": 8479,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__Living-Map.json",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__Living-Map.json"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/Research-Cycle-v2-Source.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "d2c987652c8334f12d9241a4c69cd4a099abfe7f",
+      "bytes": 1597,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__Research-Cycle-v2-Source.json",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__Research-Cycle-v2-Source.json"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/Understanding-Review.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "bae677bcca2161d7e60c8c676895a82cc19cabb7",
+      "bytes": 44489,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__Understanding-Review.json",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__Understanding-Review.json"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/Visual-Profile.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c8329c1325ca25d41a980b93b6bd705c786c6e18",
+      "bytes": 18812,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__Visual-Profile.json",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__Visual-Profile.json"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-H126.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "03387e2c2cb9c03b971e80fe50eeee720db906a2",
+      "bytes": 227,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-H126.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-H126.txt"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/f3-646/Owner-Decisions.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "31fe2a6a2e05076a8d70f893e206a363e7346d8e",
+      "bytes": 4944,
+      "local": "r103-final/auth/0-docs__flora-runtime__f3-646__Owner-Decisions.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__f3-646__Owner-Decisions.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "bytes": 8755,
+      "local": "r103-final/auth/0-docs__flora-runtime__f3-646__Source-Use-Register.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__f3-646__Source-Use-Register.json"
+    },
+    {
+      "tree": 0,
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "bytes": 17238,
+      "local": "r103-final/auth/0-docs__product__flora-delivery-acceleration__README.md",
+      "src": "r102-final/auth/0-docs__product__flora-delivery-acceleration__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "bytes": 8657,
+      "local": "r103-final/auth/0-docs__product__flora-delivery-acceleration__Human-Understanding-Standard-v1.0.md",
+      "src": "r102-final/auth/0-docs__product__flora-delivery-acceleration__Human-Understanding-Standard-v1.0.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "bytes": 7743,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p61_economics.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p61_economics.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "bytes": 23870,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p61_economic_evidence.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p61_economic_evidence.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "bytes": 44661,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p62_enterprise_plans.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p62_enterprise_plans.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "bytes": 30505,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p6_enterprises.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p6_enterprises.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "bytes": 14615,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p6_taxonomy.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p6_taxonomy.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "bytes": 14902,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p73_depth.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p73_depth.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "bytes": 5369,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p61__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p61__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "bytes": 6102,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p62__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p62__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "bytes": 11197,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p62__banking-aviation-audit.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p62__banking-aviation-audit.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "bytes": 44510,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p72__profile-audit.csv",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p72__profile-audit.csv"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "37fb0ec83165781befd550bc336b3a2494356065",
+      "bytes": 451240,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p70__dot-candidate-source-reconciliation.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p70__dot-candidate-source-reconciliation.json"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "bytes": 8038,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p73__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p73__README.md"
+    },
+    {
+      "tree": 5,
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "blob": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "bytes": 7956,
+      "local": "r103-final/auth/5-docs__flora-runtime__mundara-p73__README.md",
+      "src": "r102-final/auth/5-docs__flora-runtime__mundara-p73__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-AI-SAFETY.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9a7732f4048499bd0d170ad53227556f631299c3",
+      "bytes": 97,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-AI-SAFETY.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-AI-SAFETY.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-AR25.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c5a4a2f4261abde2c20aa79aa784df065d09c636",
+      "bytes": 375,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-AR25.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-AR25.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-CAA25.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3c7038fc1788c9ba52ce45fdc6cf168713acfe93",
+      "bytes": 81,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-CAA25.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-CAA25.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-CHAT26.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "25e073fb079b9922d1080e1cf18c36e4a416c14d",
+      "bytes": 105,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-CHAT26.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-CHAT26.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-HOL26.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "2f2b532c76edcb2f807a6289a93e19ef83d7ee05",
+      "bytes": 94,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-HOL26.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-HOL26.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-IATA26.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3f169eb9218427aed8922928124786158dbd0a73",
+      "bytes": 97,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-IATA26.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-IATA26.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-ICC.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9ce6b3ff95f0adfd23351472c53ba99abab2dd3b",
+      "bytes": 57,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-ICC.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-ICC.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-OFFER26.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "88b6b3b3039ccd3085c67b7423659dfcc890a44d",
+      "bytes": 99,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-OFFER26.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-OFFER26.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-Q326.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "a767dcfee5982a437917dfe2d40d4860d2acaa7a",
+      "bytes": 80,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-Q326.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-Q326.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-RIGHTS.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "7b68ee94165698907c44d0d40c1c4e11e3c7c021",
+      "bytes": 70,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-RIGHTS.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-RIGHTS.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-SAF.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "07e872287ab94deea29c8f0f9b0f2a8d3594021c",
+      "bytes": 116,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-SAF.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-SAF.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-SFP.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "3be82289450c8e5366d7e0d597deeea672259d1c",
+      "bytes": 54,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-SFP.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-SFP.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-WIFI26.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "0778d1c46fc53bdfcb65d176288e0b21a6af83ef",
+      "bytes": 75,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-WIFI26.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-AV-WIFI26.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-V2-EJ-MODEL-20261110.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "8925eccbd3535e5cb72cf5194e7df5643d4d3947",
+      "bytes": 83,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-V2-EJ-MODEL-20261110.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__SRC-V2-EJ-MODEL-20261110.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-ICC.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "d81503cd5fd7b264610bc10794a889cd3b7d5400",
+      "bytes": 176,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-ICC.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-ICC.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-MRO.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c9ef7e3c5cb252d66e3d285f75b4c969f8ba1cd9",
+      "bytes": 139,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-MRO.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-MRO.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-OUTCOMES.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "00edd06230c4d3428fd0301fa5c256b70219b6c8",
+      "bytes": 122,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-OUTCOMES.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-EJ-OUTCOMES.txt"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-UK-SAF.txt",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "c499a0e3f7adfe2ab50ced5840f14e26a8461457",
+      "bytes": 114,
+      "local": "r103-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-UK-SAF.txt",
+      "src": "r102-final/auth/0-enterprise-knowledge__aviation__research-model__source-snapshots__V3-UK-SAF.txt"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "bytes": 24234,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_r2_customers.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_r2_customers.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "bytes": 87964,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_r2_breadth.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_r2_breadth.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "bytes": 130117,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_r2_services.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_r2_services.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "bytes": 139559,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_r2_platforms.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_r2_platforms.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "bytes": 15496,
+      "local": "r103-final/auth/0-docs__architecture__enterprise-twin-production__lloyds-reference.md",
+      "src": "r102-final/auth/0-docs__architecture__enterprise-twin-production__lloyds-reference.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/uk-central-government/Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "bytes": 61753,
+      "local": "r103-final/auth/0-docs__industry-twins__uk-central-government__Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "src": "r102-final/auth/0-docs__industry-twins__uk-central-government__Candidate-UK-Central-Government-Industry-Twin-Handover.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/uk-central-government/UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "1facf2dca9bf573459234b3de77f435460caf953",
+      "bytes": 1514,
+      "local": "r103-final/auth/0-docs__industry-twins__uk-central-government__UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "src": "r102-final/auth/0-docs__industry-twins__uk-central-government__UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md"
+    },
+    {
+      "tree": 0,
+      "path": "knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "37a20dee5ade2422936441541907f459555b58a0",
+      "bytes": 14435,
+      "local": "r103-final/auth/0-knowledge-packs__researcher__missions__UK-Central-Government-Industry-Twin-Mission.md",
+      "src": "r102-final/auth/0-knowledge-packs__researcher__missions__UK-Central-Government-Industry-Twin-Mission.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "bytes": 18718,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p58.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p58.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p59.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "bytes": 6407,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p59.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p59.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_p510.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+      "bytes": 10495,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_p510.py",
+      "src": "r102-final/auth/0-cios__applications__flora__mundara_p510.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "425600963abd775abd95d847b429baf55d472df3",
+      "bytes": 6463,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__source_lifecycle.py",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__source_lifecycle.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "bytes": 13159,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p62__government-energy-audit.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p62__government-energy-audit.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "bytes": 13225,
+      "local": "r103-final/auth/0-docs__flora-runtime__groe-p74-p75__DOT-enrichment.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__groe-p74-p75__DOT-enrichment.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p70/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "72e535e262ef4e120454014b348fcfadee41fad0",
+      "bytes": 15047,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p70__README.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p70__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p70/route-reconciliation.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "e4bcb2bbd637d811b9e2798eb05dff81fc1505ff",
+      "bytes": 150108,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p70__route-reconciliation.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p70__route-reconciliation.json"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "bytes": 95898,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p70__dot-profile-reconciliation.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p70__dot-profile-reconciliation.json"
+    },
+    {
+      "tree": 0,
+      "path": "tests/test_mundara_p6_taxonomy.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "0bb1b9170c34c0d52048abb885c052f63962edab",
+      "bytes": 6354,
+      "local": "r103-final/auth/0-tests__test_mundara_p6_taxonomy.py",
+      "src": "r102-final/auth/0-tests__test_mundara_p6_taxonomy.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "bytes": 23903,
+      "local": "r103-final/auth/0-docs__flora-runtime__mundara-p62__technology-telecom-audit.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__mundara-p62__technology-telecom-audit.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/research-enrich-all-w3-689/dossiers/arm.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "e06cbb048c4e125357c72eaabf5138b67858220d",
+      "bytes": 2689,
+      "local": "r103-final/auth/0-docs__flora-runtime__research-enrich-all-w3-689__dossiers__arm.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__research-enrich-all-w3-689__dossiers__arm.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/research-enrich-all-w3-689/dossiers/microsoft.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "d217334022cbb068a91dc06f1a0244e5b64c54f8",
+      "bytes": 2751,
+      "local": "r103-final/auth/0-docs__flora-runtime__research-enrich-all-w3-689__dossiers__microsoft.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__research-enrich-all-w3-689__dossiers__microsoft.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/technology.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "65c1ce1d0ba2c82904d9108a9fbb800fc32ce18a",
+      "bytes": 6409,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__technology.py",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__technology.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/technology_commercial.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "225e93bd32c30092815a17230b7b7099fc099b66",
+      "bytes": 8629,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__technology_commercial.py",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__technology_commercial.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/technology_alignment.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "7ee68e552b488b053134c811268c8721d7f351f8",
+      "bytes": 3595,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__technology_alignment.py",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__technology_alignment.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/technology_experience.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "2b4159e4adad3c8c81442d41272ad7cad0705bf2",
+      "bytes": 30708,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__technology_experience.py",
+      "src": "r102-final/auth/0-cios__applications__flora__research_intelligence__technology_experience.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/technology-owner-journey/Source-Manifest.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "28978272b0ec25b850915752210e0cf2551d94a5",
+      "bytes": 1584,
+      "local": "r103-final/auth/0-docs__flora-runtime__technology-owner-journey__Source-Manifest.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__technology-owner-journey__Source-Manifest.json"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/technology-visual-foundation/Coverage-and-Reconciliation.json",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "759fbc6e9ce885c4e32723054355680647f2bb4b",
+      "bytes": 98065,
+      "local": "r103-final/auth/0-docs__flora-runtime__technology-visual-foundation__Coverage-and-Reconciliation.json",
+      "src": "r102-final/auth/0-docs__flora-runtime__technology-visual-foundation__Coverage-and-Reconciliation.json"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/groe-autonomous-factory/reviewer-dependency-isolation.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9b9979f111b0c1eae249074889278533c18e4468",
+      "bytes": 2679,
+      "local": "r103-final/auth/0-docs__flora-runtime__groe-autonomous-factory__reviewer-dependency-isolation.md",
+      "src": "r102-final/auth/0-docs__flora-runtime__groe-autonomous-factory__reviewer-dependency-isolation.md"
+    },
+    {
+      "tree": 0,
+      "path": "enterprise-knowledge/telecommunications/README.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "550ae1b7a66dc6a50043623bdaeb154f733fbbb9",
+      "bytes": 1003,
+      "local": "r103-final/auth/0-enterprise-knowledge__telecommunications__README.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/evidence/Telecommunications-Media-Sport-Executive-Research-Commission.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "6f10beed1a71f662df9c17776a68217aec472f1b",
+      "bytes": 16042,
+      "local": "r103-final/auth/0-docs__evidence__Telecommunications-Media-Sport-Executive-Research-Commission.md"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "bytes": 17955,
+      "local": "r103-final/auth/0-cios__applications__flora__mundara_r2_economics.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/source_delivery.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "525d26075d3b46787134cd3c1d4444ae2e207029",
+      "bytes": 14735,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__source_delivery.py"
+    },
+    {
+      "tree": 0,
+      "path": "cios/applications/flora/research_intelligence/standing_source_transition.py",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "119aaf27ae614b8a01b9d80896e712e84420f737",
+      "bytes": 9697,
+      "local": "r103-final/auth/0-cios__applications__flora__research_intelligence__standing_source_transition.py"
+    },
+    {
+      "tree": 0,
+      "path": "docs/flora-runtime/groe-autonomous-factory/renewable-portfolio.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "ffbe946542afa9afe4b454f3c71ecbf1b4df33df",
+      "bytes": 5673,
+      "local": "r103-final/auth/0-docs__flora-runtime__groe-autonomous-factory__renewable-portfolio.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001-end-to-end-semantic-import-reconciliation.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "d268fa2d3fe1ee98bd3aebfc0dfcb0f884fa47aa",
+      "bytes": 21973,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001-end-to-end-semantic-import-reconciliation.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001-executive-field-loss-trace.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "f16126a58958c2a535603126b63523fad4b0a6f5",
+      "bytes": 9147,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001-executive-field-loss-trace.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001-governed-identity-investigation.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "68ce38bdb367f98a2b334ec5dd73a7d30cf24494",
+      "bytes": 7212,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001-governed-identity-investigation.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001-runtime-trace-report.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "78f5531e61758825abef80e99de7a31325a9dc65",
+      "bytes": 11440,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001-runtime-trace-report.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001-semantic-import-reconciliation.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "6ce7c2e625ebff872fb52412e1d06d4b5161a44e",
+      "bytes": 6620,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001-semantic-import-reconciliation.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001_OWNER_ASSESSMENT_BOUNDARY.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "009fe9bc7abc7bcc995bfe2d8e3c20ef80ce1232",
+      "bytes": 6410,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001_OWNER_ASSESSMENT_BOUNDARY.md"
+    },
+    {
+      "tree": 0,
+      "path": "docs/industry-twins/TEL-001_UK-Telecoms-Twin_Wave5-Corrected-Research-Gap-and-Enrichment-Brief.md",
+      "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "blob": "9fe0c8d972a8f6098581f892cd6f1430e4f6b340",
+      "bytes": 16029,
+      "local": "r103-final/auth/0-docs__industry-twins__TEL-001_UK-Telecoms-Twin_Wave5-Corrected-Research-Gap-and-Enrichment-Brief.md"
+    }
+  ],
+  "main_delta_since_R102": {
+    "repository_full_name": "rdidale-jpg/CIOS",
+    "base": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+    "head": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+    "status": "ahead",
+    "ahead_by": 3,
+    "behind_by": 0,
+    "total_commits": 3,
+    "too_large": null,
+    "base_commit": {
+      "sha": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "url": "https://api.github.com/repos/rdidale-jpg/CIOS/commits/8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "html_url": "https://github.com/rdidale-jpg/CIOS/commit/8c9a3f16ef30ab97ad5614e8558b3efd7676edf8"
+    },
+    "merge_base_commit": {
+      "sha": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "url": "https://api.github.com/repos/rdidale-jpg/CIOS/commits/8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "html_url": "https://github.com/rdidale-jpg/CIOS/commit/8c9a3f16ef30ab97ad5614e8558b3efd7676edf8"
+    },
+    "files": [
+      {
+        "filename": ".github/workflows/groe-li7-dispatch.yml",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2,
+        "changes": 4,
+        "previous_filename": null
+      },
+      {
+        "filename": ".github/workflows/mundara-g1-commercial.yml",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 3,
+        "changes": 6,
+        "previous_filename": null
+      },
+      {
+        "filename": "cios/applications/flora/research_intelligence/source_delivery.py",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 1,
+        "changes": 4,
+        "previous_filename": null
+      },
+      {
+        "filename": "cios/applications/flora/research_intelligence/standing_source_transition.py",
+        "status": "added",
+        "additions": 183,
+        "deletions": 0,
+        "changes": 183,
+        "previous_filename": null
+      },
+      {
+        "filename": "docs/flora-runtime/groe-autonomous-factory/renewable-portfolio.md",
+        "status": "added",
+        "additions": 90,
+        "deletions": 0,
+        "changes": 90,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_li8_identity_proof.py",
+        "status": "modified",
+        "additions": 7,
+        "deletions": 3,
+        "changes": 10,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_li9_industry_owner_evolution.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 2,
+        "changes": 7,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_li9_managed_activation_owner_evolution.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 2,
+        "changes": 7,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_li9_renewable_portfolio_owner_evolution.py",
+        "status": "added",
+        "additions": 68,
+        "deletions": 0,
+        "changes": 68,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_li9_reviewer_isolation_owner_evolution.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 2,
+        "changes": 7,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_live_workload_handshake.py",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 1,
+        "changes": 4,
+        "previous_filename": null
+      },
+      {
+        "filename": "tests/test_groe_renewable_portfolio.py",
+        "status": "added",
+        "additions": 266,
+        "deletions": 0,
+        "changes": 266,
+        "previous_filename": null
+      },
+      {
+        "filename": "tools/research/groe_factory_reviewer.py",
+        "status": "modified",
+        "additions": 95,
+        "deletions": 27,
+        "changes": 122,
+        "previous_filename": null
+      },
+      {
+        "filename": "tools/research/groe_factory_series.py",
+        "status": "added",
+        "additions": 160,
+        "deletions": 0,
+        "changes": 160,
+        "previous_filename": null
+      },
+      {
+        "filename": "tools/research/groe_managed_activation_owner_evolution.py",
+        "status": "modified",
+        "additions": 8,
+        "deletions": 1,
+        "changes": 9,
+        "previous_filename": null
+      },
+      {
+        "filename": "tools/research/groe_renewable_portfolio_owner_evolution.py",
+        "status": "added",
+        "additions": 34,
+        "deletions": 0,
+        "changes": 34,
+        "previous_filename": null
+      }
+    ]
+  },
+  "renewable_portfolio_context": "Current main #855 renewable portfolio authority documentation read: renewable policy requires separate Source-owner startup transition with exact current trust/provenance and effective live configuration; fixed-path series and ordinary-fact review require independent mappings and exact originals. Code/validation merge does not activate or grant Source authority. TEL-001 imported candidate assessment boundary preserves independent canonical IT-001, EI-001/EIF-001, EI-004/FP-009 and reinvention owner assessment; supplied candidate is not proof that owner model or live inventory was assessed. Historical P7.2 route snapshot is not current served proof; older Telecommunications/Media/Sport brief does not expand P6 J61 perimeter.",
+  "preflight": {
+    "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+    "head": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+    "pr": {
+      "head": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "ref": "codex/mundara-dot-pilot-20261227",
+      "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "state": "open",
+      "draft": true
+    },
+    "cal": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+    "context": [
+      {
+        "number": 808,
+        "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c",
+        "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+        "state": "closed",
+        "merged": true
+      },
+      {
+        "number": 816,
+        "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7",
+        "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+        "state": "closed",
+        "merged": true
+      },
+      {
+        "number": 817,
+        "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+        "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+        "state": "open",
+        "merged": false
+      }
+    ],
+    "recent": [
+      {
+        "recorded_status": "in_progress",
+        "scheduled_for": "2027-01-01T11:00:00Z",
+        "started_at": "2027-01-01T11:02:05.742802Z",
+        "completed_at": null
+      },
+      {
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-01T10:00:00Z",
+        "started_at": "2027-01-01T10:00:33.418132Z",
+        "completed_at": "2027-01-01T10:16:44.342093Z"
+      },
+      {
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-01T09:00:00Z",
+        "started_at": "2027-01-01T08:58:13.781516Z",
+        "completed_at": "2027-01-01T09:12:54.903326Z"
+      },
+      {
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-01T08:00:00Z",
+        "started_at": "2027-01-01T08:13:51.072810Z",
+        "completed_at": "2027-01-01T08:16:34.578268Z"
+      },
+      {
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-01T07:00:00Z",
+        "started_at": "2027-01-01T07:05:00.750318Z",
+        "completed_at": "2027-01-01T07:17:21.048540Z"
+      }
+    ]
+  },
+  "prior_exact_artifact_read_ledger": [
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-authoring-qa.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "d02bd18206624cbf435233f8a52e6d9bc9303726",
+      "bytes": 22476,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-authoring-qa.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-authoring-qa.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "2ad33f26dd09f4986c647833f32aa80029eeb95f",
+      "bytes": 77676,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-candidate-delta-index.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "a59da9071ef4441c2be66b34baad14aaa4f76cb0",
+      "bytes": 5779,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-atomic-index-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "e80fb29bcf90743defba4c35a73a128ecf70e148",
+      "bytes": 28578,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-handover.md",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "eed5b31c7733d89e347c39f75e7a0ebb9c4daa2e",
+      "bytes": 11362,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-handover.md",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-handover.md"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-mission.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "51da15166facb235090abb4c4b81466fc1f60734",
+      "bytes": 1351,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-mission.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-mission.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-observations.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-requirements-and-field-gap-matrix.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "07b803e9500008881ed943fb8b83b6af06ebb4d2",
+      "bytes": 209500,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-requirements-and-field-gap-matrix.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-requirements-and-field-gap-matrix.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-cityfibre-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "c77a57dcfc82ac05b0b8b373424f396d2b44d139",
+      "bytes": 89041,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-cityfibre-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-cityfibre-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-comparative-history-worklist.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "6d15c777459d5a808cdcf6565cd441d521b8b90f",
+      "bytes": 55695,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-comparative-history-worklist.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-comparative-history-worklist.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-economic-experience-handoff.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "8b924d99dbed76c4b45ecb8bf32f6d04fa9487f2",
+      "bytes": 7916,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-economic-experience-handoff.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-economic-experience-handoff.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-handover.md",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "c0dd330a341f155c34d5798cbb05576f15cfc150",
+      "bytes": 65532,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-handover.md",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-handover.md"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "03838f9cc7c6d3dede872a829f7389d964b6f984",
+      "bytes": 5571,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-atomic-index-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "0b646a6b7321c8859e67c17583a073d0debf8ee8",
+      "bytes": 41249,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-context.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-handover.md",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "84fdc7cb6ae0e2027a5546d72739768a97e4683b",
+      "bytes": 11944,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-handover.md",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-handover.md"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-mission.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "5ac8433f0e54bec1770338e3e5753239dceb1d0b",
+      "bytes": 603,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-mission.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-mission.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-observations.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-requirements-and-field-gap-matrix.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "7317a322959c28d38bfb5cf0f4f6f2e72ad6e003",
+      "bytes": 128225,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-requirements-and-field-gap-matrix.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-requirements-and-field-gap-matrix.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "8fb2b90598b3b1ca1f557056afa935cb2b5a237a",
+      "bytes": 44402,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-industry-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+      "bytes": 991334,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "e938ce598b8735455d0a1d2b333207942fac93d8",
+      "bytes": 1561317,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-retained-inventory.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-run-counts.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "7a6bc7c2efda6e1956962e24cf6daefdcc21bf3b",
+      "bytes": 4477,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-run-counts.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-run-counts.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "6682cadd1a99e0c5d4ee0b670bac00fc3bd8b050",
+      "bytes": 272680,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f4cc8ae5a27c60af7d8d06559c3d7cd88fa0e142",
+      "bytes": 3298,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "334ddf26fd5c21372dba4ba3d5be449550c105fe",
+      "bytes": 38994,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-context.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-handover.md",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "82241b704275629a96861175d5f0adad76b85afe",
+      "bytes": 12114,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-handover.md",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-handover.md"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-mission.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "41aa2f1847f03ef48030f88182b8ff90f1e29c0e",
+      "bytes": 1239,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-mission.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-mission.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-observations.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-requirements-and-field-gap-matrix.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "09214fa6924cd624d245272d034fbbcf24102800",
+      "bytes": 317654,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-requirements-and-field-gap-matrix.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-requirements-and-field-gap-matrix.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "d6619e2cbe8918622d66ddf7ba97f9c078ae8e0b",
+      "bytes": 32848,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-source-manifest.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-vodafonethree-summary.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ee4d27b7d72280cb1a7707878ae7d0420ab9d99c",
+      "bytes": 1034,
+      "local": "r103-final/prior/2027-01-01-run-97-telecommunications-certification-vodafonethree-summary.json",
+      "src": "r97-final/publish/2027-01-01-run-97-telecommunications-certification-vodafonethree-summary.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ff54526e4d47874a2c0a56aa05bc1f73c5fd77f1",
+      "bytes": 210565,
+      "local": "r103-final/prior/README.md",
+      "src": "r102-final/publish/README.md"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "2d6d793790287679c67ac71bfef7e46e6067032a",
+      "bytes": 1270254,
+      "local": "r103-final/prior/wave-register.json",
+      "src": "r102-final/publish/wave-register.json"
+    }
+  ],
+  "incremental_exact_artifact_read_ledger": [
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "4f1489989fd5bd8b409d85d02555bb7dee6d9bb7",
+      "bytes": 329833,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-candidate-delta-index.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-defra-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "301976d942696f07e98e91f88adde95e045a3b69",
+      "bytes": 1177,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-defra-atomic-index-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-defra-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-defra-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "15a3f098ad4596bd414d34254e501ea5d56e4269",
+      "bytes": 45305,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-defra-context.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-defra-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-defra-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "4a2d5d8a4463213d0d14a973503bdd67b0c80081",
+      "bytes": 111870,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-defra-observations.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-defra-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-defra-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "e11e7d3782a8fc6cee5fd4e454e050a2614498aa",
+      "bytes": 10144,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-defra-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-defra-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-hmrc-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "80603fa45dcbc898dc634d576bec5fee7aeaac78",
+      "bytes": 2443,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-hmrc-atomic-index-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-hmrc-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-hmrc-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "9dd44d63c5c1a19e60c1b46044126abf01fea37e",
+      "bytes": 29980,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-hmrc-context.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-hmrc-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-hmrc-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ac78a2be57d92a8089b5e3d7287279da8c001d4d",
+      "bytes": 16745,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-hmrc-observations.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-hmrc-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-hmrc-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "7953cc3b41f22e4c6a7619b3334fba97e09afcc7",
+      "bytes": 37620,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-hmrc-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-hmrc-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "14f6493ca6e5648236a61d0d238341c3e564ee67",
+      "bytes": 814,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-industry-atomic-index-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "e25807ddc8b71054da55f04d87860099fbb2d59a",
+      "bytes": 21712,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-industry-context.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f776f49e4f8f0d7c0fe230d4141825347326dc31",
+      "bytes": 48656,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-industry-observations.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "a8448c245d1aa5b5c58dae20769a0e69ab97317d",
+      "bytes": 31078,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-industry-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "dc5220dbb37708615431e58612327fecb9060ad9",
+      "bytes": 1049049,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-retained-inventory.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "b8b9f59ece31fb1d9690236fedcb0ab183cf192c",
+      "bytes": 75662,
+      "local": "r103-final/compare/2027-01-01-run-100-government-certification-source-manifest.json",
+      "src": "r100-final/publish/2027-01-01-run-100-government-certification-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "89bf7365058abd61077aa9bbec79db6ff2ba7ab3",
+      "bytes": 96603,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-candidate-delta-index.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "1c868adf875ca80578530f8203da9ebd299516c0",
+      "bytes": 1331,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-industry-atomic-index-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f686520301b1b9dc0a456f6698ffe5a856c8d3e6",
+      "bytes": 30577,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-industry-context.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "cf66573a2c27989afa653dd92f7230c55edb132b",
+      "bytes": 15697,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-industry-observations.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "5f38cc90e405c954036652c81b18b6972fb06aad",
+      "bytes": 18572,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-industry-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-national-grid-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "0926de816b74222dad506a6c782df9a4419faa3b",
+      "bytes": 2722,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-national-grid-atomic-index-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-national-grid-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-national-grid-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "da1e23362835726d608fb2bc32c1a475384958d6",
+      "bytes": 24663,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-national-grid-context.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-national-grid-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-national-grid-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ce49fd9b44c5d493b93912135b2b25a0918abeec",
+      "bytes": 3709,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-national-grid-observations.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-national-grid-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-national-grid-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ba2f1afdf70da1340bed9cecd7b94a35aa8b0627",
+      "bytes": 26169,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-national-grid-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-national-grid-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "fa9351070fde11e19d31fac6418df79890113550",
+      "bytes": 694407,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-retained-inventory.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "a43e96948d3b8ab93404875e314b425d7eabfb35",
+      "bytes": 133307,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-sse-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "007f1124369c42ce0c5007d544e8b18421743a65",
+      "bytes": 3961,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-sse-atomic-index-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-sse-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-sse-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "564b3c798e943d0a6409ee58bc45d78b2e04bacf",
+      "bytes": 25466,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-sse-context.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-sse-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-sse-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "52df774d3aad2ca0627ebb7b30944020d42c1f01",
+      "bytes": 3651,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-sse-observations.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-sse-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-101-energy-certification-sse-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "90bec256d2eea8f9d1caee8d00b3dc37a9742497",
+      "bytes": 39168,
+      "local": "r103-final/compare/2027-01-01-run-101-energy-certification-sse-source-manifest.json",
+      "src": "r101-final/publish/2027-01-01-run-101-energy-certification-sse-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "544bba488c5e6656990776230f4afbd780a61b0f",
+      "bytes": 2821,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-arm-atomic-index-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-arm-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "045d077c37f7c4320fd12b83a6da5b244de8417f",
+      "bytes": 29762,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-arm-context.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-arm-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-arm-observations.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-arm-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "3868dd668ebee8d985a512b4320e6fb6195f4bec",
+      "bytes": 35758,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-arm-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-arm-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "2dcd1e99d1e8b83ecd9c52c77ac2858fd5e1462b",
+      "bytes": 100192,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-candidate-delta-index.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "cd01218bad87f3023ac06500b975aaef6e31eeda",
+      "bytes": 3388,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-industry-atomic-index-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "bc8db837993b1fc55c7f7fa9862b0982d7189114",
+      "bytes": 27624,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-industry-context.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "61eb07eb3ada90b8b2fce9cf1b0829245eb2f447",
+      "bytes": 8922,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-industry-observations.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "2bb682415f8ab7d2bced2ac5a917ff87e92b3288",
+      "bytes": 37572,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-industry-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "a12a7b755ef77fa69a1f4f93011fe01b98e56006",
+      "bytes": 4186,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-microsoft-atomic-index-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-microsoft-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "d7dd868da9a3a9d9313b86a08cbd54bd7efe26e1",
+      "bytes": 36896,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-microsoft-context.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-microsoft-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ceb19342dfd08fd715d1f1090cfacfa8b73fa76e",
+      "bytes": 5460,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-microsoft-observations.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-microsoft-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "8b7bf65048a88ed1ec4b56c9f38903bbba7904b8",
+      "bytes": 50859,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-microsoft-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-microsoft-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "63b88b79ca1ec711f61ec95e367c818243b51af1",
+      "bytes": 1451242,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-retained-inventory.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "98a3685ab0ca8f2c7389a7b09b5ff22ee00a945d",
+      "bytes": 163663,
+      "local": "r103-final/compare/2027-01-01-run-102-technology-certification-source-manifest.json",
+      "src": "r102-final/publish/2027-01-01-run-102-technology-certification-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "dcf8ff15d6eaa42c4ca267e90afa6c32053958cc",
+      "bytes": 157869,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-candidate-delta-index.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f610d5505173cca899e2220be3a4bb0b9bc449aa",
+      "bytes": 3615,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-industry-atomic-index-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f7a6ddc6f492e9caaafa1d9c197ff8a707540de8",
+      "bytes": 29346,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-industry-context.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-industry-observations.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ad5f10d3bcbb19eb939c604a808c2c8f8e8bfe3f",
+      "bytes": 28593,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-industry-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-lloyds-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "416d8e4ecb16386a5bba7b3a3fba003359b00d8a",
+      "bytes": 870,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-lloyds-atomic-index-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-lloyds-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-lloyds-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "eb5c857687033a67f09bbcb2a6254b60f1f5c096",
+      "bytes": 25312,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-lloyds-context.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-lloyds-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-lloyds-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "ac69f8c19e0d64628936d9d0e071c5e9cf415f5c",
+      "bytes": 60270,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-lloyds-observations.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-lloyds-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-lloyds-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "5c7b54e8c8e83d431fd8e0cf60e24bc07cfdd64d",
+      "bytes": 14848,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-lloyds-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-lloyds-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-natwest-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "23324c6a28ec902ce4fb26a4df2de13056dbf1ff",
+      "bytes": 2777,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-natwest-atomic-index-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-natwest-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-natwest-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "4836fdaf7ffe6fde2f53f34b5bfb426b0e091121",
+      "bytes": 22576,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-natwest-context.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-natwest-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-natwest-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-natwest-observations.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-natwest-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-natwest-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "93693a7e616312b3fc626ec5620903da0cf7b385",
+      "bytes": 38865,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-natwest-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-natwest-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "645879cddf48eccf100dcd64bb10a72ef533edd0",
+      "bytes": 790883,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-retained-inventory.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "69a70fdd92c9475780d52e260998dda7201d6ab5",
+      "bytes": 117765,
+      "local": "r103-final/compare/2027-01-01-run-98-banking-certification-source-manifest.json",
+      "src": "r98-final/publish/2027-01-01-run-98-banking-certification-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-british-airways-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "62e985a52b0923d94889d5a0894e77354a90790e",
+      "bytes": 2725,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-british-airways-atomic-index-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-british-airways-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-british-airways-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "a23e6895ce2198ab47a076d0b6bc1be910b53373",
+      "bytes": 47935,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-british-airways-context.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-british-airways-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-british-airways-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-british-airways-observations.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-british-airways-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-british-airways-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "7a7abcf329e1de938aafbfe697fd6bdda0f4bc02",
+      "bytes": 31068,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-british-airways-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-british-airways-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-candidate-delta-index.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "1a53ba7c9108f5e3b906f9bbe126c7ac89312226",
+      "bytes": 221079,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-candidate-delta-index.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-candidate-delta-index.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-easyjet-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "59f756552e8111dfca2f2b38a9d110471573863f",
+      "bytes": 1103,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-easyjet-atomic-index-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-easyjet-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-easyjet-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "4917fa439a8a855f5c35f04d5fa5f40083df2e72",
+      "bytes": 33883,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-easyjet-context.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-easyjet-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "6cfaacf841df120dd961d91e1f26e6816e4dbba3",
+      "bytes": 94390,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-easyjet-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-easyjet-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "1bff80d3ec66b2fe507e3582265ec7f460bcc9d9",
+      "bytes": 11519,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-easyjet-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-easyjet-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-industry-atomic-index-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "67c75451f83c083c1ee92ebceae1d67e0f712ad5",
+      "bytes": 2146,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-industry-atomic-index-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-industry-atomic-index-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-industry-context.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "58ca7cda97259b7a9b402b3937ea2e6aa63265db",
+      "bytes": 25207,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-industry-context.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-industry-context.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-industry-observations.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "0d7b06cc30c3105f3a4c6be7e29d1856898b2240",
+      "bytes": 3976,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-industry-observations.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-industry-observations.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-industry-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "c2b8a2283aad55a2ffebc24547d2bad90646214c",
+      "bytes": 38073,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-industry-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-industry-source-manifest.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-retained-inventory.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "f2003efff48dc331d2d8412da98b737fec89b722",
+      "bytes": 664311,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-retained-inventory.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-retained-inventory.json"
+    },
+    {
+      "tree": 1,
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-99-aviation-certification-source-manifest.json",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "blob": "66ada56f79510acc75e80b16c1945933ffaf9706",
+      "bytes": 88397,
+      "local": "r103-final/compare/2027-01-01-run-99-aviation-certification-source-manifest.json",
+      "src": "r99-final/publish/2027-01-01-run-99-aviation-certification-source-manifest.json"
+    }
+  ],
+  "authority_summary": "Accepted ET production contract owner-integrated; subordinate schedules/v2 preserve proposed authority. Exact #829 calibration planning only, no 160-seed denominator. Certification Standard v0.1 requires independent scope, Source and model/served proof. Human Understanding Standard and P6 taxonomy restrictions preserved. Source lifecycle / Source policies; public-access research capture alone not admission."
+}

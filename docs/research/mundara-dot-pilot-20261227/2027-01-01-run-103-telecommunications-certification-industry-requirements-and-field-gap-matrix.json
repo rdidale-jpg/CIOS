@@ -1,0 +1,3846 @@
+{
+  "run_index": 103,
+  "wave": "7 (certification-led six-industry rotation)",
+  "slot_local": "2027-01-01T11:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only. No eligible new sources, canonical evidence, model/served/review acceptance or integration/certification.",
+  "scope": "UK Telecommunications established ecosystem, safety-net service and non-additive role/operating flow; BT plc UK excluding Hull and KCOM Hull as designated-provider cases, not whole-industry or new enterprise profile.",
+  "prior_exact": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+    "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+    "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+    "json_pointer": "$"
+  },
+  "requirements_crosswalk": {
+    "UKTEL": [
+      {
+        "requirement_id": "UKTEL-01",
+        "name": "Geographic/economic perimeter and exclusions",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "requirement_detail": "Geographic/economic perimeter and exclusions",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[0]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-07",
+            "R67-UKTEL-11",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-22",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-05",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C12",
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[0]"
+          },
+          "current": "Confirm approved UK ecosystem perimeter vs adjacent media/sport, Hull designation and UK-ex-Hull; not full coverage."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-02",
+        "name": "Official classifications and overlap",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "requirement_detail": "Official classifications and overlap",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[1]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-07",
+            "R67-UKTEL-11",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R73-UKTEL-03",
+            "R73-UKTEL-22",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-15",
+            "R85-UKTEL-03",
+            "R85-UKTEL-07"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[1]"
+          },
+          "current": "Approve official industry SIC establishment partition; role distinction does not allocate GVA."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-03",
+        "name": "Economic size and contribution",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "requirement_detail": "Economic size and contribution",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[2]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-02",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-22",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-15",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C12"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C06",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-COST-MECHANISM"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[2]"
+          },
+          "current": "Independent actual national output, revenues, costs and net funding; thresholds and activations not GVA."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-04",
+        "name": "Demand and activity time series",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "requirement_detail": "Demand and activity time series",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[3]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-14",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-20",
+            "R79-UKTEL-04",
+            "R79-UKTEL-06",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-04",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [
+            "R73-UKTEL-11",
+            "R73-UKTEL-12",
+            "R91-UKTEL-C12"
+          ],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C07",
+            "R97-UKTEL-C-FIXED-VALUATION"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-2024-DISCREPANCY",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[3]"
+          },
+          "current": "Obtain compatible industry and KCOM USO demand/actual delivered series; reconcile event bases."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-05",
+        "name": "Economic mechanisms by major role",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "requirement_detail": "Economic mechanisms by major role",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[4]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-06",
+            "R73-UKTEL-14",
+            "R73-UKTEL-16",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-22",
+            "R79-UKTEL-06",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C12"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-TECH-ALTERNATIVES"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[4]"
+          },
+          "current": "Verify actual eligible cost, claims/compensation and expense, no theoretical fund assumed."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-06",
+        "name": "Historical comparable periods",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "requirement_detail": "Historical comparable periods",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[5]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-22",
+            "R79-UKTEL-04",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R85-UKTEL-03",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R73-UKTEL-11",
+            "R73-UKTEL-12",
+            "R91-UKTEL-C12",
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C06",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-2024-DISCREPANCY",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[5]"
+          },
+          "current": "Verify latest comparable interim and three annual at industry/perimeter level. BT period sums distinct."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-07",
+        "name": "Material participant population and tier approvals",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "requirement_detail": "Material participant population and tier approvals",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[6]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-05",
+            "R67-UKTEL-07",
+            "R67-UKTEL-11",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R73-UKTEL-13",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-04",
+            "R79-UKTEL-05",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-14",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-KCOM-WAYLEAVE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[6]"
+          },
+          "current": "Complete material role/operator population and binding; BT/KCOM territory only, alternative roles not census."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-08",
+        "name": "Core role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "requirement_detail": "Core role profiles",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[7]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-05",
+            "R67-UKTEL-07",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-17",
+            "R73-UKTEL-21",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C07",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-KCOM-WAYLEAVE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[7]"
+          },
+          "current": "Confirm approved legal provider identities, service responsibility and actual population; no profile shell."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-09",
+        "name": "Enabling and oversight role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "requirement_detail": "Enabling and oversight role profiles",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[8]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-07",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R73-UKTEL-13",
+            "R73-UKTEL-14",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-14",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-POLICY-BOUNDARY",
+          "R103-UKTEL-C-ENFORCEMENT"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-LEGAL",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[8]"
+          },
+          "current": "Confirm government/Ofcom/obligation/control/fund current operative role and governance."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-10",
+        "name": "Competition and structure",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "requirement_detail": "Competition and structure",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[9]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R79-UKTEL-02",
+            "R79-UKTEL-04",
+            "R79-UKTEL-06",
+            "R79-UKTEL-09",
+            "R79-UKTEL-15",
+            "R85-UKTEL-02",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C07",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-MAST-SHARING"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-COST-MECHANISM"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[9]"
+          },
+          "current": "Validate competitive alternatives, geography, affordability and actual market-share denominator."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-11",
+        "name": "Role value chains",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "requirement_detail": "Role value chains",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[10]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R73-UKTEL-01",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-13",
+            "R73-UKTEL-14",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-17",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R73-UKTEL-22",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-2024-DISCREPANCY"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[10]"
+          },
+          "current": "Validate operational cohort journey and actual completion/build conversion without mixing event bases."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-12",
+        "name": "Dependencies and control points",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "requirement_detail": "Dependencies and control points",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[11]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-01",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-13",
+            "R73-UKTEL-17",
+            "R73-UKTEL-21",
+            "R73-UKTEL-22",
+            "R79-UKTEL-01",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-11",
+            "R79-UKTEL-14",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-ENFORCEMENT",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-2024-DISCREPANCY",
+          "R103-UKTEL-C-HELD-LEGAL"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[11]"
+          },
+          "current": "Independent current legal conditions, 2024 exception and delivery data; verify control compliance."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-13",
+        "name": "Customers and demand alternatives",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "requirement_detail": "Customers and demand alternatives",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[12]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R67-UKTEL-12",
+            "R73-UKTEL-13",
+            "R73-UKTEL-14",
+            "R73-UKTEL-16",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R79-UKTEL-02",
+            "R79-UKTEL-06",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-15",
+            "R85-UKTEL-02",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[12]"
+          },
+          "current": "Actual customer scope and alternative access/take-up, dated affordability and demand cohort."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-14",
+        "name": "Suppliers and inter-industry dependencies",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "requirement_detail": "Suppliers and inter-industry dependencies",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[13]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-07",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R73-UKTEL-13",
+            "R73-UKTEL-17",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R79-UKTEL-03",
+            "R79-UKTEL-05",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C12"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-TECH-ALTERNATIVES"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[13]"
+          },
+          "current": "Named actual supplier/contract state or wayleave evidence; no contract from referral."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-15",
+        "name": "Regulatory landscape and dated obligations",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "requirement_detail": "Regulatory landscape and dated obligations",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[14]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-04",
+            "R79-UKTEL-05",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-10",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-14",
+            "R79-UKTEL-15"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C13",
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-POLICY-BOUNDARY",
+          "R103-UKTEL-C-ENFORCEMENT"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-HELD-LEGAL"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[14]"
+          },
+          "current": "Retrieve exact approved consolidated statutory instruments and current outcomes; no stale policy."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-16",
+        "name": "Economic societal environmental forces",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "requirement_detail": "Economic societal environmental forces",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[15]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-04",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-02",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-13",
+            "R73-UKTEL-14",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-18",
+            "R73-UKTEL-22",
+            "R79-UKTEL-06",
+            "R79-UKTEL-11",
+            "R79-UKTEL-14",
+            "R85-UKTEL-01",
+            "R85-UKTEL-03"
+          ],
+          "before_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-POLICY-BOUNDARY",
+          "R103-UKTEL-C-ENFORCEMENT",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS",
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[15]"
+          },
+          "current": "Verify independent force inputs, counterevidence and measured outcomes; no causal score."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-17",
+        "name": "Technology and competitive disruption",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "requirement_detail": "Technology and competitive disruption",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[16]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-03",
+            "R67-UKTEL-04",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-17",
+            "R79-UKTEL-03",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R85-UKTEL-01",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[16]"
+          },
+          "current": "Assess actual fixed/FWA/satellite capabilities and rollout/take-up; no partnership inferred."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-18",
+        "name": "PESTLE, Five Forces, SWOT synthesis",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "requirement_detail": "PESTLE, Five Forces, SWOT synthesis",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[17]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-04",
+            "R67-UKTEL-08",
+            "R73-UKTEL-22",
+            "R79-UKTEL-15",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R97-UKTEL-C-FIXED-VALUATION"
+          ],
+          "before_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-ENFORCEMENT"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-2024-DISCREPANCY"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[17]"
+          },
+          "current": "Integrate independently approved fact/analytical counterevidence, no PESTLE/SWOT score."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-19",
+        "name": "Structural change and programmes",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "requirement_detail": "Structural change and programmes",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[18]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-07",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-02",
+            "R73-UKTEL-18",
+            "R73-UKTEL-20",
+            "R79-UKTEL-05",
+            "R79-UKTEL-08",
+            "R79-UKTEL-10",
+            "R79-UKTEL-14",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-DESIGNATION",
+          "R103-UKTEL-C-POLICY-BOUNDARY",
+          "R103-UKTEL-C-ENFORCEMENT",
+          "R103-UKTEL-C-TECH-ALTERNATIVES",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS",
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-LEGAL"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[18]"
+          },
+          "current": "Current USO review, delivery actuals, data basis break and policy changes; no future fact."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-20",
+        "name": "Disclosed contracts partnerships commercial questions",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "requirement_detail": "Disclosed contracts partnerships commercial questions",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[19]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C02",
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-MAST-SHARING"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-ENFORCEMENT",
+          "R103-UKTEL-C-TECH-ALTERNATIVES"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-HELD-LEGAL",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[19]"
+          },
+          "current": "Verify actual contractual terms/economics and role evidence; no buyer intent or bid."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-21",
+        "name": "Scenarios and decision triggers",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "requirement_detail": "Scenarios and decision triggers",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[20]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-03",
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R79-UKTEL-06",
+            "R79-UKTEL-10",
+            "R79-UKTEL-15",
+            "R85-UKTEL-03"
+          ],
+          "before_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-POLICY-BOUNDARY"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-INFERENCE"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[20]"
+          },
+          "current": "Validate causal or scenario inputs and measured outcomes, not forecast or opportunity."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-22",
+        "name": "Temporal revision and conflicts",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "requirement_detail": "Temporal revision and conflicts",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[21]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-02",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-21",
+            "R73-UKTEL-22",
+            "R79-UKTEL-02",
+            "R79-UKTEL-04",
+            "R79-UKTEL-07",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-14",
+            "R85-UKTEL-01",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R85-UKTEL-07",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R73-UKTEL-11",
+            "R73-UKTEL-12",
+            "R91-UKTEL-C12",
+            "R91-UKTEL-C13",
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09",
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R103-UKTEL-C-ELIGIBILITY",
+          "R103-UKTEL-C-KCOM-WAYLEAVE",
+          "R103-UKTEL-C-COST-MECHANISM",
+          "R103-UKTEL-C-POLICY-BOUNDARY",
+          "R103-UKTEL-C-ENFORCEMENT",
+          "R103-UKTEL-C-LATEST-PERFORMANCE"
+        ],
+        "after_inference_claim_refs": [
+          "R103-UKTEL-C-WINDOW-2020-OCT",
+          "R103-UKTEL-C-WINDOW-2021-APR",
+          "R103-UKTEL-C-WINDOW-2021-OCT",
+          "R103-UKTEL-C-WINDOW-2022-APR",
+          "R103-UKTEL-C-WINDOW-2022-OCT",
+          "R103-UKTEL-C-WINDOW-2023-APR",
+          "R103-UKTEL-C-WINDOW-2023-OCT",
+          "R103-UKTEL-C-WINDOW-2024-APR",
+          "R103-UKTEL-C-WINDOW-2024-OCT",
+          "R103-UKTEL-C-WINDOW-2025-APR",
+          "R103-UKTEL-C-WINDOW-2025-SEP",
+          "R103-UKTEL-C-WINDOW-2026-APR",
+          "R103-UKTEL-C-WINDOW-2026-OCT",
+          "R103-UKTEL-C-FY-COMPARISON",
+          "R103-UKTEL-C-LATEST-TIMELINESS"
+        ],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-2024-DISCREPANCY",
+          "R103-UKTEL-C-HELD-LEGAL",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[21]"
+          },
+          "current": "Resolve three dated tariff figures, 2024 order discrepancy, historical scope/currentness."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-23",
+        "name": "Industry user journey and provenance",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "requirement_detail": "Industry user journey and provenance",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[22]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-02",
+            "R67-UKTEL-03",
+            "R67-UKTEL-04",
+            "R67-UKTEL-05",
+            "R67-UKTEL-06",
+            "R67-UKTEL-07",
+            "R67-UKTEL-08",
+            "R67-UKTEL-09",
+            "R67-UKTEL-10",
+            "R67-UKTEL-11",
+            "R67-UKTEL-12",
+            "R67-UKTEL-13",
+            "R73-UKTEL-01",
+            "R73-UKTEL-02",
+            "R73-UKTEL-03",
+            "R73-UKTEL-04",
+            "R73-UKTEL-05",
+            "R73-UKTEL-06",
+            "R73-UKTEL-07",
+            "R73-UKTEL-08",
+            "R73-UKTEL-09",
+            "R73-UKTEL-10",
+            "R73-UKTEL-13",
+            "R73-UKTEL-14",
+            "R73-UKTEL-15",
+            "R73-UKTEL-16",
+            "R73-UKTEL-17",
+            "R73-UKTEL-18",
+            "R73-UKTEL-19",
+            "R73-UKTEL-20",
+            "R73-UKTEL-21",
+            "R73-UKTEL-22",
+            "R79-UKTEL-01",
+            "R79-UKTEL-02",
+            "R79-UKTEL-03",
+            "R79-UKTEL-04",
+            "R79-UKTEL-05",
+            "R79-UKTEL-06",
+            "R79-UKTEL-07",
+            "R79-UKTEL-08",
+            "R79-UKTEL-09",
+            "R79-UKTEL-10",
+            "R79-UKTEL-11",
+            "R79-UKTEL-12",
+            "R79-UKTEL-13",
+            "R79-UKTEL-14",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10",
+            "R91-UKTEL-ECDP-FY24",
+            "R91-UKTEL-ECDP-CP6",
+            "R91-UKTEL-ECDP-FY25",
+            "R91-UKTEL-ECDP-FY26"
+          ],
+          "before_held_claim_refs": [
+            "R73-UKTEL-11",
+            "R73-UKTEL-12",
+            "R91-UKTEL-C12",
+            "R91-UKTEL-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C01",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R91-UKTEL-C03",
+            "R91-UKTEL-C04",
+            "R91-UKTEL-C05",
+            "R91-UKTEL-C06",
+            "R91-UKTEL-C07",
+            "R91-UKTEL-C08",
+            "R91-UKTEL-C09"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[22]"
+          },
+          "current": "Native Landscape/Inside/Forces evidence, source access & drill-down after review only."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      },
+      {
+        "requirement_id": "UKTEL-24",
+        "name": "Scope and independent release review",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "requirement_detail": "Scope and independent release review",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[23]"
+        },
+        "applicability": "proposed applicable; no independently accepted exclusions",
+        "before_disposition": "prior candidate/held/missing; no independent gate pass",
+        "before": {
+          "before_candidate_claim_refs": [
+            "R67-UKTEL-01",
+            "R67-UKTEL-04",
+            "R67-UKTEL-10",
+            "R67-UKTEL-13",
+            "R79-UKTEL-01",
+            "R79-UKTEL-05",
+            "R79-UKTEL-15",
+            "R85-UKTEL-01",
+            "R85-UKTEL-02",
+            "R85-UKTEL-03",
+            "R85-UKTEL-04",
+            "R85-UKTEL-05",
+            "R85-UKTEL-06",
+            "R85-UKTEL-07",
+            "R85-UKTEL-08",
+            "R85-UKTEL-09",
+            "R85-UKTEL-10"
+          ],
+          "before_held_claim_refs": [
+            "R91-UKTEL-C12",
+            "R91-UKTEL-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R85-UKTEL-11",
+            "R91-UKTEL-C10",
+            "R91-UKTEL-C14"
+          ],
+          "before_revalidation_claim_refs": [],
+          "before_contextual_candidate_refs": [
+            "R97-UKTEL-C-REVISIONS"
+          ],
+          "before_other_context_refs": [
+            "R91-UKTEL-C11",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        },
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+          "R103-UKTEL-C-2024-DISCREPANCY",
+          "R103-UKTEL-C-HELD-LEGAL",
+          "R103-UKTEL-C-HELD-SCOPE"
+        ],
+        "after_other_context_refs": [
+          "R103-UKTEL-C-ROLE-CROSSWALK",
+          "R103-UKTEL-C-PRESENTATION",
+          "R103-UKTEL-C-NEXT"
+        ],
+        "after_disposition": "Contextual candidate only; original prior unresolved obligations retained; no independent stage passed.",
+        "remaining_action": {
+          "prior_exact_pointer": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+            "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+            "json_pointer": "$.requirements_crosswalk.UKTEL[23]"
+          },
+          "current": "Independent Source, binding, model, served and complete material scope/certification review."
+        },
+        "target_native_view": "evidence view",
+        "independent_stages": {
+          "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+          "canonical_binding": "open; independent exact scope and material subjects",
+          "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+          "model_acceptance": "open; independently accepted analysis",
+          "served_coverage": "unchanged/unverified; independent native experience validation",
+          "certification_review": "open; no certificate or readiness claim"
+        }
+      }
+    ]
+  },
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and geography/economic perimeter",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[0]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[1]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[6]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[7]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[8]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[0]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Confirm approved UK ecosystem perimeter vs adjacent media/sport, Hull designation and UK-ex-Hull; not full coverage.; Approve official industry SIC establishment partition; role distinction does not allocate GVA.; Complete material role/operator population and binding; BT/KCOM territory only, alternative roles not census.; Confirm approved legal provider identities, service responsibility and actual population; no profile shell.; Confirm government/Ofcom/obligation/control/fund current operative role and governance.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      }
+    },
+    {
+      "domain": "multi-period economics and activity",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[2]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[3]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[4]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[5]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[21]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-22"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[1]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT",
+        "R103-UKTEL-C-TECH-ALTERNATIVES",
+        "R103-UKTEL-C-LATEST-PERFORMANCE"
+      ],
+      "after_inference_claim_refs": [
+        "R103-UKTEL-C-WINDOW-2020-OCT",
+        "R103-UKTEL-C-WINDOW-2021-APR",
+        "R103-UKTEL-C-WINDOW-2021-OCT",
+        "R103-UKTEL-C-WINDOW-2022-APR",
+        "R103-UKTEL-C-WINDOW-2022-OCT",
+        "R103-UKTEL-C-WINDOW-2023-APR",
+        "R103-UKTEL-C-WINDOW-2023-OCT",
+        "R103-UKTEL-C-WINDOW-2024-APR",
+        "R103-UKTEL-C-WINDOW-2024-OCT",
+        "R103-UKTEL-C-WINDOW-2025-APR",
+        "R103-UKTEL-C-WINDOW-2025-SEP",
+        "R103-UKTEL-C-WINDOW-2026-APR",
+        "R103-UKTEL-C-WINDOW-2026-OCT",
+        "R103-UKTEL-C-FY-COMPARISON",
+        "R103-UKTEL-C-LATEST-TIMELINESS"
+      ],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-2024-DISCREPANCY",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Independent actual national output, revenues, costs and net funding; thresholds and activations not GVA.; Obtain compatible industry and KCOM USO demand/actual delivered series; reconcile event bases.; Verify actual eligible cost, claims/compensation and expense, no theoretical fund assumed.; Verify latest comparable interim and three annual at industry/perimeter level. BT period sums distinct.; Resolve three dated tariff figures, 2024 order discrepancy, historical scope/currentness.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      }
+    },
+    {
+      "domain": "functions, value chain and service flows",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[7]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[8]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[10]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[11]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[12]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[13]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[2]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT",
+        "R103-UKTEL-C-TECH-ALTERNATIVES",
+        "R103-UKTEL-C-LATEST-PERFORMANCE"
+      ],
+      "after_inference_claim_refs": [
+        "R103-UKTEL-C-WINDOW-2020-OCT",
+        "R103-UKTEL-C-WINDOW-2021-APR",
+        "R103-UKTEL-C-WINDOW-2021-OCT",
+        "R103-UKTEL-C-WINDOW-2022-APR",
+        "R103-UKTEL-C-WINDOW-2022-OCT",
+        "R103-UKTEL-C-WINDOW-2023-APR",
+        "R103-UKTEL-C-WINDOW-2023-OCT",
+        "R103-UKTEL-C-WINDOW-2024-APR",
+        "R103-UKTEL-C-WINDOW-2024-OCT",
+        "R103-UKTEL-C-WINDOW-2025-APR",
+        "R103-UKTEL-C-WINDOW-2025-SEP",
+        "R103-UKTEL-C-WINDOW-2026-APR",
+        "R103-UKTEL-C-WINDOW-2026-OCT",
+        "R103-UKTEL-C-FY-COMPARISON",
+        "R103-UKTEL-C-LATEST-TIMELINESS"
+      ],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-2024-DISCREPANCY",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Confirm approved legal provider identities, service responsibility and actual population; no profile shell.; Confirm government/Ofcom/obligation/control/fund current operative role and governance.; Validate operational cohort journey and actual completion/build conversion without mixing event bases.; Independent current legal conditions, 2024 exception and delivery data; verify control compliance.; Actual customer scope and alternative access/take-up, dated affordability and demand cohort.; Named actual supplier/contract state or wayleave evidence; no contract from referral.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      }
+    },
+    {
+      "domain": "leadership, regulation and accountability",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[6]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[8]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[14]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[23]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-15",
+        "UKTEL-24"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[3]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-2024-DISCREPANCY",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Complete material role/operator population and binding; BT/KCOM territory only, alternative roles not census.; Confirm government/Ofcom/obligation/control/fund current operative role and governance.; Retrieve exact approved consolidated statutory instruments and current outcomes; no stale policy.; Independent Source, binding, model, served and complete material scope/certification review.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      }
+    },
+    {
+      "domain": "technology and material dependencies",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[11]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[13]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[16]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[18]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[4]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT",
+        "R103-UKTEL-C-TECH-ALTERNATIVES",
+        "R103-UKTEL-C-LATEST-PERFORMANCE"
+      ],
+      "after_inference_claim_refs": [
+        "R103-UKTEL-C-WINDOW-2020-OCT",
+        "R103-UKTEL-C-WINDOW-2021-APR",
+        "R103-UKTEL-C-WINDOW-2021-OCT",
+        "R103-UKTEL-C-WINDOW-2022-APR",
+        "R103-UKTEL-C-WINDOW-2022-OCT",
+        "R103-UKTEL-C-WINDOW-2023-APR",
+        "R103-UKTEL-C-WINDOW-2023-OCT",
+        "R103-UKTEL-C-WINDOW-2024-APR",
+        "R103-UKTEL-C-WINDOW-2024-OCT",
+        "R103-UKTEL-C-WINDOW-2025-APR",
+        "R103-UKTEL-C-WINDOW-2025-SEP",
+        "R103-UKTEL-C-WINDOW-2026-APR",
+        "R103-UKTEL-C-WINDOW-2026-OCT",
+        "R103-UKTEL-C-FY-COMPARISON",
+        "R103-UKTEL-C-LATEST-TIMELINESS",
+        "R103-UKTEL-C-INFERENCE"
+      ],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-2024-DISCREPANCY",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Independent current legal conditions, 2024 exception and delivery data; verify control compliance.; Named actual supplier/contract state or wayleave evidence; no contract from referral.; Assess actual fixed/FWA/satellite capabilities and rollout/take-up; no partnership inferred.; Current USO review, delivery actuals, data basis break and policy changes; no future fact.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      }
+    },
+    {
+      "domain": "supplier/customer/contract role and lifecycle",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[12]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[13]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[19]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-20"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[5]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY"
+          ],
+          "after_held_claim_refs": [],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-ENFORCEMENT",
+        "R103-UKTEL-C-TECH-ALTERNATIVES",
+        "R103-UKTEL-C-LATEST-PERFORMANCE"
+      ],
+      "after_inference_claim_refs": [
+        "R103-UKTEL-C-WINDOW-2020-OCT",
+        "R103-UKTEL-C-WINDOW-2021-APR",
+        "R103-UKTEL-C-WINDOW-2021-OCT",
+        "R103-UKTEL-C-WINDOW-2022-APR",
+        "R103-UKTEL-C-WINDOW-2022-OCT",
+        "R103-UKTEL-C-WINDOW-2023-APR",
+        "R103-UKTEL-C-WINDOW-2023-OCT",
+        "R103-UKTEL-C-WINDOW-2024-APR",
+        "R103-UKTEL-C-WINDOW-2024-OCT",
+        "R103-UKTEL-C-WINDOW-2025-APR",
+        "R103-UKTEL-C-WINDOW-2025-SEP",
+        "R103-UKTEL-C-WINDOW-2026-APR",
+        "R103-UKTEL-C-WINDOW-2026-OCT",
+        "R103-UKTEL-C-FY-COMPARISON",
+        "R103-UKTEL-C-LATEST-TIMELINESS"
+      ],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Actual customer scope and alternative access/take-up, dated affordability and demand cohort.; Named actual supplier/contract state or wayleave evidence; no contract from referral.; Verify actual contractual terms/economics and role evidence; no buyer intent or bid.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      }
+    },
+    {
+      "domain": "dated strategy, forces, mechanisms and measured outcomes",
+      "prior_exact_requirements": [
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[14]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[15]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[16]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[17]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[18]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[20]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[21]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[22]"
+        },
+        {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3a641a36bfdb81cd9b6adaeabc17035af7a54ba5",
+          "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+          "json_pointer": "$.requirements_crosswalk.UKTEL[23]"
+        }
+      ],
+      "requirement_links": [
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "before": {
+        "prior_field": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+          "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+          "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+          "json_pointer": "$.industry_before_after_fields[6]"
+        },
+        "prior_status": "candidate only, no admitted economic contribution",
+        "prior_research_refs": {
+          "after_candidate_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R97-UKTEL-C-SCOPE",
+            "R97-UKTEL-C-REVISIONS",
+            "R97-UKTEL-C-2017E-1",
+            "R97-UKTEL-C-2017W-1",
+            "R97-UKTEL-C-2023E-1",
+            "R97-UKTEL-C-2023E-2",
+            "R97-UKTEL-C-2023E-3",
+            "R97-UKTEL-C-2023W-1",
+            "R97-UKTEL-C-2026E-1",
+            "R97-UKTEL-C-2026E-2",
+            "R97-UKTEL-C-2026W-1",
+            "R97-UKTEL-C-FIXED-OCCUPATION",
+            "R97-UKTEL-C-FIXED-VALUATION",
+            "R97-UKTEL-C-MAST-SHARING",
+            "R97-UKTEL-C-SCOT-FRAME",
+            "R97-UKTEL-C-SCOT-2023",
+            "R97-UKTEL-C-SCOT-2026",
+            "R97-UKTEL-C-NI-MAST"
+          ],
+          "after_inference_claim_refs": [
+            "R97-UKTEL-C-ROLE-IDENTITY",
+            "R97-UKTEL-C-SCOT-RECONCILE",
+            "R97-UKTEL-C-FORCES"
+          ],
+          "after_held_claim_refs": [
+            "R97-UKTEL-C-NI-PAUSE"
+          ],
+          "after_other_context_refs": [
+            "R97-UKTEL-C-LIST-CENSUS",
+            "R97-UKTEL-C-P6-ECONOMICS",
+            "R97-UKTEL-C-VIEWS",
+            "R97-UKTEL-C-REMAINING"
+          ]
+        }
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R103-UKTEL-C-DESIGNATION",
+        "R103-UKTEL-C-ELIGIBILITY",
+        "R103-UKTEL-C-KCOM-WAYLEAVE",
+        "R103-UKTEL-C-COST-MECHANISM",
+        "R103-UKTEL-C-POLICY-BOUNDARY",
+        "R103-UKTEL-C-ENFORCEMENT",
+        "R103-UKTEL-C-TECH-ALTERNATIVES",
+        "R103-UKTEL-C-LATEST-PERFORMANCE"
+      ],
+      "after_inference_claim_refs": [
+        "R103-UKTEL-C-WINDOW-2020-OCT",
+        "R103-UKTEL-C-WINDOW-2021-APR",
+        "R103-UKTEL-C-WINDOW-2021-OCT",
+        "R103-UKTEL-C-WINDOW-2022-APR",
+        "R103-UKTEL-C-WINDOW-2022-OCT",
+        "R103-UKTEL-C-WINDOW-2023-APR",
+        "R103-UKTEL-C-WINDOW-2023-OCT",
+        "R103-UKTEL-C-WINDOW-2024-APR",
+        "R103-UKTEL-C-WINDOW-2024-OCT",
+        "R103-UKTEL-C-WINDOW-2025-APR",
+        "R103-UKTEL-C-WINDOW-2025-SEP",
+        "R103-UKTEL-C-WINDOW-2026-APR",
+        "R103-UKTEL-C-WINDOW-2026-OCT",
+        "R103-UKTEL-C-FY-COMPARISON",
+        "R103-UKTEL-C-LATEST-TIMELINESS",
+        "R103-UKTEL-C-INFERENCE"
+      ],
+      "after_held_claim_refs": [
+        "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+        "R103-UKTEL-C-2024-DISCREPANCY",
+        "R103-UKTEL-C-HELD-LEGAL",
+        "R103-UKTEL-C-HELD-SCOPE"
+      ],
+      "after_other_context_refs": [
+        "R103-UKTEL-C-ROLE-CROSSWALK",
+        "R103-UKTEL-C-PRESENTATION",
+        "R103-UKTEL-C-NEXT"
+      ],
+      "after": "Context-only; accepted coverage unchanged.",
+      "remaining_action": "Retrieve exact approved consolidated statutory instruments and current outcomes; no stale policy.; Verify independent force inputs, counterevidence and measured outcomes; no causal score.; Assess actual fixed/FWA/satellite capabilities and rollout/take-up; no partnership inferred.; Integrate independently approved fact/analytical counterevidence, no PESTLE/SWOT score.; Current USO review, delivery actuals, data basis break and policy changes; no future fact.; Validate causal or scenario inputs and measured outcomes, not forecast or opportunity.; Resolve three dated tariff figures, 2024 order discrepancy, historical scope/currentness.; Native Landscape/Inside/Forces evidence, source access & drill-down after review only.; Independent Source, binding, model, served and complete material scope/certification review.",
+      "native_screen": "Landscape/Inside/Forces flow and separate event panels; exact original drilldown after review. No GVA, commercial intent or score.",
+      "independent_stages": {
+        "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+        "canonical_binding": "open; independent exact scope and material subjects",
+        "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+        "model_acceptance": "open; independently accepted analysis",
+        "served_coverage": "unchanged/unverified; independent native experience validation",
+        "certification_review": "open; no certificate or readiness claim"
+      },
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+        "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+        "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      }
+    }
+  ],
+  "stages": {
+    "source_admission": "open; rights/purpose/operation/audience/lifecycle",
+    "canonical_binding": "open; independent exact scope and material subjects",
+    "independent_original_review": "open; exact originals/revision/novelty/conflict/currentness",
+    "model_acceptance": "open; independently accepted analysis",
+    "served_coverage": "unchanged/unverified; independent native experience validation",
+    "certification_review": "open; no certificate or readiness claim"
+  },
+  "counts": {
+    "factual_groups": 0,
+    "new_candidate_groups": 0,
+    "revalidation_candidate_groups": 0,
+    "measure_positions": 0,
+    "context_items": 31,
+    "source_pairs": 23,
+    "held_gaps": 4,
+    "other_route_facts": 8,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0,
+    "comparable_halfyear_windows": 13,
+    "monthly_report_positions_screened": 78,
+    "last_period": "2026-04-01/2026-09-30"
+  },
+  "role_census": {
+    "prior_pointer": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "json_pointer": "$.industry_role_census"
+    },
+    "role_additions": [
+      "Designated regional provider",
+      "Ofcom conditions and enforcement",
+      "Government policy",
+      "other qualifying fixed/FWA/satellite providers",
+      "owner/wayleave access roles",
+      "end-user requests/activation",
+      "conditional cost sharing and excess applicant funding"
+    ],
+    "qualification": "Role-only existing entity candidates; no approved legal subjects, exhaustive census or official SIC classification."
+  },
+  "comparative_history": {
+    "prior_pointer": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-97-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "blob": "e7d904a7b5d7bb6e5ee35497a0f32780b2888309",
+      "ref": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+      "json_pointer": "$.comparative_history_worklist"
+    },
+    "13_reporting_windows": [
+      "2020-03-20/2020-09-30",
+      "2020-10-01/2021-03-31",
+      "2021-04-01/2021-09-30",
+      "2021-10-01/2022-03-31",
+      "2022-04-01/2022-09-30",
+      "2022-10-01/2023-03-31",
+      "2023-04-01/2023-09-30",
+      "2023-10-01/2024-03-31",
+      "2024-04-01/2024-09-30",
+      "2024-10-01/2025-03-31",
+      "2025-04-01/2025-09-30",
+      "2025-10-01/2026-03-31",
+      "2026-04-01/2026-09-30"
+    ],
+    "qualification": "BT-only monthly sums contextual; three completed FYs plus current interim research comparison, no industry aggregate or approved metric."
+  }
+}

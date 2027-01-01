@@ -1,0 +1,616 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R103-CF",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R103-CF-C-HOLDCO-ENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-P01",
+        "R55-CITY-M01",
+        "R55-CITY-M08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOVERVIEW",
+          "location": "Company number/status, incorporation and SIC; last accounts and statement date"
+        }
+      ],
+      "text": "Statutory register for CityFibre Holdco Limited (11722699) records active private limited company, incorporated 2018-12-11, SIC 61900 (other telecommunications activities), last accounts made up to 2025-12-31 and last confirmation statement dated 2026-12-23. This is an exact legal subject and reported filing metadata, not proof of standalone operating activity, group legal ownership, audited numbers or wholesale market SIC perimeter. Retain prior exact ownership references and do not expand the canonical enterprise population automatically."
+    },
+    {
+      "id": "R103-CF-C-NETWORK-HISTORY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NETLIST",
+          "location": "Unfiltered summary and charge codes 071932190001–071932190009"
+        },
+        {
+          "source_id": "R103-CF-S-NET18",
+          "location": "Charge 071932190007, creation and satisfaction entry"
+        }
+      ],
+      "text": "CityFibre Networks Limited (07193219) register displayed 9 charges, 2 outstanding and 7 satisfied, zero part satisfied at retrieval. The 2022 and 2025 outstanding records correspond to 0008 and 0009. Historical Lloyds trustee charge 0007 (created 2018-12-18, delivered 2018-12-20) was marked satisfied 2022-08-02. List also identifies historical Santander UK security trustee 0006 (2018-09-26, satisfied 2018-12-19) and Proventus Capital Partners III AB (publ) as trustee 0005 (2016-01-18, satisfied 2018-08-09). These are company-specific registry statuses, not funding totals, creditor counts, repayment evidence, or legal confirmation of released security beyond the listed charge."
+    },
+    {
+      "id": "R103-CF-C-NETWORK-22",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET22",
+          "location": "Charge 071932190008: Created, Delivered, Status, Persons entitled, Brief description"
+        }
+      ],
+      "text": "Individual CityFibre Networks Limited charge 071932190008 created 2022-06-01, delivered 2022-06-06, displayed outstanding. Lloyds Bank PLC is explicitly named in security-agent/trustee capacity for secured creditors. Summary marks fixed and floating security, the latter covering the undertaking, and negative pledge; underlying charge/cross-guarantee terms not accessed. Distinct from group cross-guarantee population in retained R11 and from issuer borrowing carrying amount."
+    },
+    {
+      "id": "R103-CF-C-NETWORK-25",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "Charge 071932190009: Created, Delivered, Status, Persons entitled, Brief description"
+        }
+      ],
+      "text": "Individual Networks charge 071932190009 created 2025-09-12 and delivered 2025-09-16, displayed outstanding; Lloyds Bank PLC and eligible successors/transferees recorded as persons entitled, with fixed/floating security and negative pledge. The 2025 entry does not expressly label Lloyds as trustee in the summary; do not carry forward the 2022 capacity without the instrument. This independently adds dated collateral metadata for a distinct legal entity, not legally settled new lender exposure."
+    },
+    {
+      "id": "R103-CF-C-HOLDCO-HISTORY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge list counts; 117226990001–117226990006"
+        },
+        {
+          "source_id": "R103-CF-S-HCO18",
+          "location": "Charge 117226990001, satisfaction row MR04"
+        }
+      ],
+      "text": "Holdco (11722699) list displayed 6 charges, 4 outstanding, 2 satisfied, zero part satisfied. Charges 0001/0002 were created 2018-12-18, delivered 2018-12-20 and displayed satisfied 2022-08-02. Individual detail 0001 records Lloyds as security agent/trustee in the historical secured-party capacity and fixed/floating/negative pledge flags. Holdco corporate population differs from CFIH group and Networks; no cross-entity aggregation of charge counts into instruments or debt."
+    },
+    {
+      "id": "R103-CF-C-HOLDCO-22",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCO22A",
+          "location": "Charge 117226990003: creation/filing/status, person entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-HCO22B",
+          "location": "Charge 117226990004: creation/filing/status, person entitled, description"
+        }
+      ],
+      "text": "Two separate Holdco records 117226990003/0004 both created 2022-06-01, delivered 2022-06-06, outstanding at retrieval, Lloyds security agent/trustee named. Both summaries explicitly identify fixed charge and negative pledge, but not floating charge: do not infer absence in instruments. Unlike Networks and CFIH, no all-undertaking floating flag is recorded in these summaries. This role/scope separation is candidate evidence, not independently mapped asset collateral or total lender liability."
+    },
+    {
+      "id": "R103-CF-C-HOLDCO-25",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "Charge 117226990006: dates, status, person entitled and description"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25B",
+          "location": "Charge 117226990005: dates, status, person entitled and description"
+        }
+      ],
+      "text": "Holdco 117226990005/0006 both created 2025-09-12, delivered 2025-09-15, displayed outstanding, naming Lloyds Bank PLC with successors/permitted transferees. Both summaries show fixed charge and negative pledge, no stated floating security flag; underlying asset/instrument and creditor capacities await verification. Distinct record IDs and date basis maintained, not four loans or four increments to balance."
+    },
+    {
+      "id": "R103-CF-C-CF-DETAILS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-CF22",
+          "location": "Charge 097594650004: Created, Delivered, Status, persons entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-CF25",
+          "location": "Charge 097594650005: Created, Delivered, Status, persons entitled, description"
+        },
+        {
+          "source_id": "R103-CF-S-CF18",
+          "location": "Charge 097594650003: creation and MR04 satisfaction"
+        }
+      ],
+      "text": "R43 CityFibre Limited (09759465) summary previously observed charge 0004/0005 and Lloyds detail; revalidation context only for those prior positions, with precise individual-register increment. 0004 created 2022-06-01, delivered 2022-06-06, names Lloyds expressly as agent/trustee. 0005 created 2025-09-12, delivered 2025-09-16, names Lloyds with permitted successors/transferees. Both outstanding and identify fixed+floating (whole undertaking) security and negative pledge. Older 0003 created 2018-12-18, delivered 2018-12-20, satisfied 2022-08-02 per MR04 registry entry. Do not infer exact borrower or loan amount; no duplicate R43 accepted claim or new closed fact."
+    },
+    {
+      "id": "R103-CF-C-GROUP-DETAILS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 087729970011: Created, Delivered, Status, Assets ceased/released and MR05 dated filing"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "Charge 087729970012: Created, Delivered, Status, Assets ceased/released and MR05 dated filing"
+        }
+      ],
+      "text": "R43 previously recorded CFIH 08772997 partial-release flags; exact detail now shows 0011 created 2022-06-01/delivered 2022-06-06 and 0012 created 2025-09-12/delivered 2025-09-15. Both outstanding with fixed+floating (whole-undertaking) flag, negative pledge and MR05 partial release entries delivered 2026-08-04; 0011 expressly names Lloyds security agent/trustee and 0012 names Lloyds with permitted transferees. These are distinct registrant/filing dates, not new duplicated prior partial-release fact. The detailed MR05 asset description/deed/effective execution date remains held; do not equate delivered date with asset-transfer or contract date, or infer debt repayment/release of all security."
+    },
+    {
+      "id": "R103-CF-C-NWF-22",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "2 June 2022 dated article, opening three paragraphs; UK Infrastructure Bank further information"
+        }
+      ],
+      "text": "UK Infrastructure Bank announced £200m cornerstone lending in the June 2022 CityFibre financing. Its £4.9bn transaction description separates £3.9bn financing from £1bn uncommitted accordion. Plans referred to 8m homes and 285 towns/cities by 2025; these are dated plans, not achieved deployment. Funding announcement names public lender and purpose, not borrower legal entity, cash paid, balance outstanding or UK GVA. Historical £4.9bn/£3.9bn terms retained without adding to 2025 expansion, and £200m is a reported financing commitment rather than an actual accounting revenue or draw."
+    },
+    {
+      "id": "R103-CF-C-NWF-25",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "14 July 2025 dated article opening paragraphs; original 2022 facility link"
+        }
+      ],
+      "text": "National Wealth Fund independently states it committed to expansion of its existing debt facility within CityFibre’s £2.3bn financing round and cites £500m new equity. This corroborates earlier TEL6-O023 lender/package reporting; it does not quantify the Fund’s own expanded commitment or drawn balance. Preserve transaction purpose (support network investment, including Project Gigabit-facing altnets) as management/lender intent and not achieved premises or commercial opportunity; amount separately unknown."
+    },
+    {
+      "id": "R103-CF-C-FINANCE-ADVISER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M03",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "9 June 2022 article, facility, underwriting/core lenders and advisory team paragraphs"
+        }
+      ],
+      "text": "Latham & Watkins LLP states it served as financing adviser in 2022. Its disclosure distinguishes underwriters NatWest, Société Générale, Crédit Agricole CIB, BBVA, Intesa Sanpaolo, ING and SEB, from core lenders ABN AMRO, Lloyds Bank, M&G Investments and UK Infrastructure Bank joining the funding. The adviser describes legal finance, tax and derivatives advice and £3.9bn committed plus £1bn accordion. Distinct roles, dated transaction only; not current commercial relationships, exact contracts, participant legal names/amounts or paid fees. No reuse of unsolicited personal contact details."
+    },
+    {
+      "id": "R103-CF-C-COLLATERAL-SCOPE",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NET22",
+          "location": "Charge 071932190008"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "Charge 071932190009"
+        },
+        {
+          "source_id": "R103-CF-S-CF22",
+          "location": "Charge 097594650004"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 087729970011"
+        },
+        {
+          "source_id": "R103-CF-S-HCO22A",
+          "location": "Charge 117226990003"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "Charge 117226990006"
+        },
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Funding context paragraphs"
+        }
+      ],
+      "text": "Distinct charge registrations across related legal entities cluster on 2022-06-01 and 2025-09-12 around historical financing transactions; this supports a hypothesis of coordinated collateral package changes, not verified legal cross-guarantee participants or debt changes. Charge status may be duplicated across obligors and says nothing about debt amount/draw/refinancing completion, rank, lender waiver, covenant compliance or current exposure. Use registry events to target original instruments and current lender/accounting information, not compute amounts or risk scores. Follow retained R11 FY25 cross-guarantee and group borrowing carrying value separately."
+    },
+    {
+      "id": "R103-CF-C-HELD-INSTRUMENTS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F26",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "MR05 delivery date and partial-release field"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "MR01 registration link"
+        },
+        {
+          "source_id": "R103-CF-S-HCO25A",
+          "location": "MR01 registration link"
+        }
+      ],
+      "text": "Underlying Companies House MR01/MR04/MR05 PDFs, signed bank agreements, partial deed of release, schedules, asset lists, guarantees, ranking and actual current exposure not obtained; query-bearing/signed document and prior-held accounts routes not requested, resolved, reconstructed or stripped. Web discovery suggested possible asset detail but not used. Obtain independently authorised clean originals or leave held. Current restructuring/press speculation is not a factual outcome, forecast, buyer intention, lender decision or risk rating."
+    },
+    {
+      "id": "R103-CF-C-HELD-FINANCE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F13",
+        "R55-CITY-F17",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P02",
+        "R55-CITY-P05",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Published cornerstone financing announcement"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Published expansion announcement"
+        },
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "Published lender/adviser role distinctions"
+        }
+      ],
+      "text": "Current exact lender draws and maturity, legal borrower/covenant amendment, guarantee releases, pricing, participant amounts, equity contribution, funding headroom, liquidity, cash, latest interim and three annual comparable group/statutory periods not established by this strand. Prior source-owner approval and rights checks remain open. BBVA original returned HTTP 403; no content used and no alternative access attempted. No current named leadership beyond previously held source, new commercial opportunities or forecasts."
+    },
+    {
+      "id": "R103-CF-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge summary"
+        },
+        {
+          "source_id": "R103-CF-S-NETLIST",
+          "location": "Charge summary"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP22",
+          "location": "Charge 0011 and MR05"
+        },
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "Charge 0012 and MR05"
+        },
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "2022 dated public financing disclosure"
+        }
+      ],
+      "text": "Proposed native visual after independent acceptance: Landscape legal-perimeter map with four separate registry subjects and role-coded financing participants; Inside charge-lifecycle timeline distinguishing creation, delivered filing, displayed satisfaction/partial release, and financing announcement. Exact charge-code drill-through and retained group borrowing values on separate units/panels; no colour asserting creditworthiness, exposure, enforceability or full release. Forces may show only actual reported dated mechanism/conditionality with uncertainty; no automatic PESTLE/SWOT score. No rendered change."
+    },
+    {
+      "id": "R103-CF-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-P02",
+        "R55-CITY-P07",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-NWF22",
+          "location": "Financing and mandate statements"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Existing debt facility expansion"
+        },
+        {
+          "source_id": "R103-CF-S-LAW22",
+          "location": "Financing intermediary role distinctions"
+        }
+      ],
+      "text": "Role distinction for P6.1/P6.2: wholesale fibre infrastructure production vs project funding, capital markets underwriting, security administration and legal advice. The financial contract, participant commitment and registered security are not additive telecommunications turnover, spend, GVA or official SIC categories. No inference of realised productivity, premises reached, or cross-industry double counting. No ONS query workbook access or implementation changes."
+    },
+    {
+      "id": "R103-CF-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-CF-S-GROUP25",
+          "location": "MR05 filing date"
+        },
+        {
+          "source_id": "R103-CF-S-NET25",
+          "location": "MR01 details"
+        },
+        {
+          "source_id": "R103-CF-S-HCOLIST",
+          "location": "Charge list and IDs"
+        },
+        {
+          "source_id": "R103-CF-S-NWF25",
+          "location": "Lender expansion article"
+        }
+      ],
+      "text": "Independent reviewer: bind charge record, registrant, secured party/agent, borrower, security and funding role to approved canonical objects; obtain exact underlying instruments and legal asset releases, current liabilities/draws and accounting reconciliations, latest interim and three annual comparable periods, and current management/operating dependencies. Maintain prior R97 public-estate service, R91 Metro, R85 wayleave, R79 channel and R55 quantitative/contract gaps. Source rights/purpose/audience/lifecycle decision, independent truth/novelty review, model, served and certification gates remain open."
+    }
+  ]
+}

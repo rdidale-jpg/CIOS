@@ -1,0 +1,183 @@
+{
+  "run_index": 103,
+  "wave": 7,
+  "slot_local": "2027-01-01T11:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "19b7704ed7bb19ac9783b7028db7c532b6229420",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6 Telecommunications host J61 within J; VodafoneThree and CityFibre existing Tech namespace routes remain cross-sector references (no new canonical route). Adjacent infrastructure, network hardware, IT, construction and energy service roles are distinct, official SIC and operational roles are not interchangeable. Technology overlap not additive; no refresh or new GVA amount.",
+    "role_partitions": [
+      {
+        "role": "Mobile operator; combined group vs legal operator vs service buyer and network dependencies",
+        "scope": "Existing VodafoneThree route; combined operation after June 2025, distinct legal reporting and distribution/service roles; operating/regulatory evidence cannot be attributed to all legal entities or UK GVA.",
+        "guidance": "Group and operating entity roles separate; regulatory obligations and achieved actuals distinct, customer receipts are not UK GVA."
+      },
+      {
+        "role": "Wholesale fixed fibre infrastructure; legal borrowers, security trustee, lenders and customers",
+        "scope": "Existing CityFibre route; infrastructure group, named legal entities and their own security, financing, lender/trustee and wholesale operating roles. Legal charge registration not new borrowing, outstanding balances, group revenue or current contractual performance.",
+        "guidance": "Legal security/charge not debt outstanding or production; preserve exact entity, date, status and role, avoid double count at group consolidation."
+      },
+      {
+        "role": "UK fixed/mobile/wholesale/retail and enabling participant populations",
+        "scope": "UK Telecommunications ecosystem and official J61 host in J, distinct network operators, wholesale networks, retail/MVNO, infrastructure and supporting ecosystem roles; no global/enterprise turnover attributed to UK GVA.",
+        "guidance": "Role census distinct from SIC, regulator scope and official economic contributions; no unsupported additive partition."
+      }
+    ],
+    "additive_candidate_GVA": "none; exact eligible national accounts partitions unresolved; ONS query-bearing workbook hold maintained."
+  },
+  "P6_2": {
+    "HUS": "Candidate visuals only after independent review; exact source, period, scope, reported vs expected and drilldown. Preserve existing watercolour visual identity.",
+    "existing_routes": {
+      "V3": "/mundara/uk/technology/vodafonethree",
+      "CITY": "/mundara/uk/technology/cityfibre",
+      "UKTEL": "/mundara/uk/telecommunications"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "V3",
+        "id": "R103-V3-C-NATIVE_PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-103-telecommunications-certification-vodafonethree-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R103-V3-S-DCC100KNEW",
+            "location": "100,000th connected milestone"
+          },
+          {
+            "source_id": "R103-V3-S-DCCRY2526",
+            "location": "PDF p13"
+          },
+          {
+            "source_id": "R103-V3-S-DCC1M",
+            "location": "Published milestone"
+          },
+          {
+            "source_id": "R103-V3-S-OF25CONS",
+            "location": "PDF pp133–134 role tables"
+          }
+        ],
+        "requirement_ids": [
+          "R73-V3-F04",
+          "R73-V3-F08",
+          "R73-V3-F11",
+          "R73-V3-F19",
+          "R73-V3-F20",
+          "R73-V3-F21",
+          "R73-V3-F24",
+          "R73-V3-F29",
+          "R73-V3-F30",
+          "R73-V3-M02",
+          "R73-V3-M03",
+          "R73-V3-M04",
+          "R73-V3-M13",
+          "R73-V3-M19",
+          "R73-V3-M20",
+          "R73-V3-P03",
+          "R73-V3-P04",
+          "R73-V3-P06",
+          "R73-V3-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "CITY",
+        "id": "R103-CF-C-PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-103-telecommunications-certification-cityfibre-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R103-CF-S-HCOLIST",
+            "location": "Charge summary"
+          },
+          {
+            "source_id": "R103-CF-S-NETLIST",
+            "location": "Charge summary"
+          },
+          {
+            "source_id": "R103-CF-S-GROUP22",
+            "location": "Charge 0011 and MR05"
+          },
+          {
+            "source_id": "R103-CF-S-GROUP25",
+            "location": "Charge 0012 and MR05"
+          },
+          {
+            "source_id": "R103-CF-S-NWF22",
+            "location": "2022 dated public financing disclosure"
+          }
+        ],
+        "requirement_ids": [
+          "R55-CITY-F01",
+          "R55-CITY-F02",
+          "R55-CITY-F06",
+          "R55-CITY-F08",
+          "R55-CITY-F09",
+          "R55-CITY-F19",
+          "R55-CITY-F21",
+          "R55-CITY-F22",
+          "R55-CITY-F30",
+          "R55-CITY-P01",
+          "R55-CITY-P02",
+          "R55-CITY-P07",
+          "R55-CITY-M05",
+          "R55-CITY-M13",
+          "R55-CITY-M19",
+          "R55-CITY-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKTEL",
+        "id": "R103-UKTEL-C-PRESENTATION",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-103-telecommunications-certification-industry-context.json",
+          "json_pointer": "$.context_items[26]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+            "location": "PDF pp2–4 Overview and reported monthly tables"
+          },
+          {
+            "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+            "location": "PDF p3 §2.3 unresolved category difference"
+          },
+          {
+            "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+            "location": "Eligibility and alternative availability"
+          }
+        ],
+        "requirement_ids": [
+          "UKTEL-04",
+          "UKTEL-05",
+          "UKTEL-06",
+          "UKTEL-11",
+          "UKTEL-12",
+          "UKTEL-13",
+          "UKTEL-16",
+          "UKTEL-19",
+          "UKTEL-22",
+          "UKTEL-23",
+          "UKTEL-24"
+        ],
+        "group_ids": []
+      }
+    ],
+    "held_graphics": "No unsupported comparisons, scores, commercial intent or speculative relationship."
+  },
+  "separate_workstreams": "Research handoff only, no P6.1/P6.2 implementation."
+}

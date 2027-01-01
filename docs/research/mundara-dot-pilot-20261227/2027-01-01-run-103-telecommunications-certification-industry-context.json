@@ -1,0 +1,850 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R103-UKTEL-industry-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R103-UKTEL-C-DESIGNATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Broadband and telephony universal service conditions"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-INDEX-HTML",
+          "location": "Designation; consumer request and regular reporting"
+        },
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "The broadband USO; eligibility"
+        }
+      ],
+      "text": "BT plc is designated for broadband USO across the UK except Hull where KCOM has the designated role, with broadband and relevant telephony obligations distinct. A qualifying household or business may request access from the designated operator without being its existing customer. Roles: government statutory design, Ofcom conditions/oversight, BT/KCOM regional assessment/delivery, other qualifying networks, end customer, and public procurement programme. Designated obligations are not exclusive competitive service rights, retail market share, legal identity approval or nationwide industry census. No additional enterprise shell."
+    },
+    {
+      "id": "R103-UKTEL-C-ELIGIBILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "The broadband universal service; Am I eligible?; What will it cost?; How long does it take to set up?"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp12–13,18, §§1.35–1.39 and chapter 8"
+        }
+      ],
+      "text": "2026 regulator guide describes 10 Mbit/s download and 1 Mbit/s upload qualifying speed, affordability £59.60/month, application eligibility excluding locations with existing qualifying options or expected publicly funded service within 12 months. Confirmation within 30 days, survey/quote within 60 days where excess cost applies; most connections within 12 months, some up to 24 months. Industry/USP funds up to the £3,400 reasonable build cost per eligible premise (excluding VAT per 2023 government consultation); consumer may pay excess if proceeding. These are published requirements/guidance and cost thresholds, not reported paid prices or achieved results. No legal advice/current operative instrument asserted."
+    },
+    {
+      "id": "R103-UKTEL-C-KCOM-WAYLEAVE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "What services can I get?; Eligibility; notes 1–5"
+        }
+      ],
+      "text": "KCOM describes Lightstream full fibre, Standard ADSL at exceptions and Flex eligibility packages. Its published typical lead time is 20 days, extended to 30 for some technical cases. In Hull multi-dwelling units, KCOM reports needing building-owner wayleave before fibre installation and describes prioritising requests. The page specifies sync speed rather than throughput, max 50:1 contention, voice-capable latency and at least 100GB monthly capability. No counts of buildings, actual wayleave contracts, delivered services or measured timeliness. This is KCOM-specific provider account, not an independently verified obligation or industry-wide KPI."
+    },
+    {
+      "id": "R103-UKTEL-C-AFFORDABILITY-CONFLICT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-06",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "The broadband USO; note 2"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Am I eligible?; 19 June 2026 update"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-NEWS-HTML",
+          "location": "Am I eligible?; 16 March 2023 update"
+        }
+      ],
+      "text": "Undated KCOM page displays £57.60/month and states inflation adjustment; Ofcom current guide updated June 2026 displays £59.60/month; Ofcom 2021 explainer updated March 2023 displayed £46.40/month. Treat as dated/non-dated published values, not silently overwrite or assert actual current price. Verify tariff effective dates, VAT basis and current operative condition independently; no inferred CPI calculation or contradiction resolved by guess."
+    },
+    {
+      "id": "R103-UKTEL-C-COST-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-FUNDING-HTML",
+          "location": "Statement published 22 May 2020"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp92–97, §§8.1–8.13, 8.16–8.29"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-HTML",
+          "location": "Consultation detail and scope"
+        }
+      ],
+      "text": "Government’s October 2023 consultation describes the sector funding architecture: designated providers bear eligible network costs initially, may seek Ofcom review of efficient net costs after accounting for associated benefits and unfair burden. A sharing fund, if justified, can allocate contributions under regulatory determination; it is not an ordinary government procurement invoice, subsidy or an already-activated levy. The consultation says as of June 2023 no claim had been submitted and therefore no fund established. The Ofcom 22 May 2020 statement identifies funding claim procedures. No claim/compensation/fund status after June 2023 established; no current levy, actual charge or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-POLICY-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-HTML",
+          "location": "Consultation timeline and description"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "Cover; pp12–13, 23, 92–97"
+        }
+      ],
+      "text": "DSIT consultation opened 2 October 2023 and closed 27 November 2023, with affordability, speed, cost thresholds and allocation among issues for consideration. It describes inability to stack separate government scheme funding with USO costs (2023 design), and a historical 70% demand aggregation assumption in clusters, overridden where demonstrable actual demand was higher. This is policy review and historical rule summary, not adoption of a new policy, actual cluster fill rate or current individual eligibility. Current review outputs and legal text remain independent gaps."
+    },
+    {
+      "id": "R103-UKTEL-C-ENFORCEMENT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-ENFORCEMENT-HTML",
+          "location": "Update 29 November 2021 – closed investigation; Update 16 July 2021"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-HTML",
+          "location": "Statement published 11 November 2021"
+        },
+        {
+          "source_id": "R103-UKTEL-S-EXCESS-NEWS-HTML",
+          "location": "Opening; broadband USO explanation"
+        }
+      ],
+      "text": "Ofcom opened a case into BT on 15 October 2020 concerning implementation of its universal service conditions. The regulator records suspension after BT assurances in July 2021; on 29 November 2021 it closed after changes, with no findings on regulatory compliance. Ofcom states that BT applied its revised approach retrospectively to existing quotes/excess payments. Individual excess cost up to £5,000 excluding VAT could be delivered for an eligible customer agreeing to their share; above that level BT could wait for agreement to cover the combined excess shared build cost. This is the dated mechanism and case outcome, not a penalty, quantified loss, present enforcement status or verified compliance across operations."
+    },
+    {
+      "id": "R103-UKTEL-C-TECH-ALTERNATIVES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 Overview, Starlink and fixed/fixed-wireless referrals; p3 section 2.2 footnote"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "The broadband universal service; What if I am not eligible?"
+        }
+      ],
+      "text": "BT’s October 2026 report states that from May 2026 it additionally referred customers to Starlink low-earth-orbit satellite where qualifying fixed or fixed-wireless options were absent. The other-company referrals row now includes that route, introducing a basis change in the reporting series. Satellite, fixed-wireless and other fixed access are end-user alternatives affecting the safety-net demand population, not proof BT has a Starlink supplier contract, purchased capacity, customer transfer, actual satellite take-up or Starlink UK market share."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2020-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2020-OCTOBER-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2020-03-20/2020-09-30): 9,168 helpdesk requests, 512 confirmed orders, 7 delivered broadband services; order breakdown 507 below threshold/free-build orders and 5 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. First month includes 20–31 March 2020, not strictly six months. Launch and delivery lag mean no order/customer conversion. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2021-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2021-APRIL-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2020-10-01/2021-03-31): 7,853 helpdesk requests, 458 confirmed orders, 82 delivered broadband services; order breakdown 440 below threshold/free-build orders and 18 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2021-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2021-OCTOBER-PDF",
+          "location": "PDF pp 7–9; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2021-04-01/2021-09-30): 3,136 helpdesk requests, 318 confirmed orders, 909 delivered broadband services; order breakdown 290 below threshold/free-build orders and 28 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2022-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2022-APRIL-PDF",
+          "location": "PDF pp 4–5; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2021-10-01/2022-03-31): 3,200 helpdesk requests, 170 confirmed orders, 1,118 delivered broadband services; order breakdown 92 below threshold/free-build orders and 78 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2022-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2022-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2022-04-01/2022-09-30): 2,460 helpdesk requests, 200 confirmed orders, 699 delivered broadband services; order breakdown 160 below threshold/free-build orders and 40 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2023-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2022-10-01/2023-03-31): 1,038 helpdesk requests, 49 confirmed orders, 860 delivered broadband services; order breakdown 41 below threshold/free-build orders and 8 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2023-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2023-04-01/2023-09-30): 1,224 helpdesk requests, 12 confirmed orders, 948 delivered broadband services; order breakdown 10 below threshold/free-build orders and 2 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2024-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2023-10-01/2024-03-31): 1,228 helpdesk requests, 25 confirmed orders, 636 delivered broadband services; order breakdown 23 below threshold/free-build orders and 2 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2024-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2024-04-01/2024-09-30): 804 helpdesk requests, 29 confirmed orders, 544 delivered broadband services; order breakdown 25 below threshold/free-build orders and 0 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA. Discrepancy: total orders less categories = 4; no residual reallocation or correction."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2025-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2024-10-01/2025-03-31): 816 helpdesk requests, 34 confirmed orders, 606 delivered broadband services; order breakdown 33 below threshold/free-build orders and 1 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2025-SEP",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-SEPTEMBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2025-04-01/2025-09-30): 781 helpdesk requests, 78 confirmed orders, 632 delivered broadband services; order breakdown 66 below threshold/free-build orders and 12 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2026-APR",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-APRIL-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2025-10-01/2026-03-31): 514 helpdesk requests, 71 confirmed orders, 620 delivered broadband services; order breakdown 69 below threshold/free-build orders and 2 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-WINDOW-2026-OCT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp 3–4; monthly total requests, confirmed orders and category rows, total services delivered; first-row totals not delivery-time buckets"
+        }
+      ],
+      "text": "Calculated sums of the six monthly columns in this BT-only period (2026-04-01/2026-09-30): 419 helpdesk requests, 1 confirmed orders, 436 delivered broadband services; order breakdown 1 below threshold/free-build orders and 0 customer-contribution orders. No new data row: these sums are research arithmetic from the reported columns, not values asserted to be published six-month totals. Request, confirmation and delivery occur on different dates and populations; delivery is not availability or complete build footprint. No UK industry total, current customer total, revenue or GVA."
+    },
+    {
+      "id": "R103-UKTEL-C-FY-COMPARISON",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2023-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2025-SEPTEMBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-APRIL-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp 3–4; requested, confirmed, delivered totals by month"
+        }
+      ],
+      "text": "Calculated fiscal windows by combining nonoverlapping half-years from BT reports (UK excluding Hull): FY2023/24 requests 2,452, confirmed orders 37, delivered activations 1,584; FY2024/25 requests 1,620, confirmed 63, delivered 1,150; FY2025/26 requests 1,295, confirmed 149, delivered 1,252. Latest interim 1 Apr–30 Sep 2026 requests 419, confirmed 1, delivered 436. These are exact arithmetic of printed monthly totals but not separately reported annual facts; service delivery lag and eligibility denominator changes make conversion rates invalid without cohort IDs. Annual FY2024/25 order subcategories unresolved. Do not annualize latest half-year or treat as market totals."
+    },
+    {
+      "id": "R103-UKTEL-C-LATEST-PERFORMANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 Overview; p3 §§2.1–2.4; p4 §2.5 and definition"
+        }
+      ],
+      "text": "BT reported that by end September 2026 it had built USO connections to more than 9,452 premises, and a further 128 builds were in progress. “More than” is lower-bound wording—not exact 9,452. Customer-activated broadband service count in section 2.5 excludes unactivated available services. The new interim confirmed order row contains one May order with zero other months; not zero network availability or absence of pending commitments. No exact industry active connections, coverage, service cohorts or contract volumes beyond this report."
+    },
+    {
+      "id": "R103-UKTEL-C-LATEST-TIMELINESS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p4 §2.5 delivered services and elapsed-time buckets; p3 §2.4 30-day response"
+        }
+      ],
+      "text": "From BT’s printed Apr–Sep 2026 elapsed-time bands the 436 delivered activations reconcile: 16 within 0–6 months, 316 in 6–12 months, 78 in 12–18, 21 in 18–24 and 5 beyond 24 months. Sums only. 39 eligible requests responded within 30 days, zero reported after; rows use response date and exclude ineligible. Do not infer complete compliance, order cohort conversion, the same 39 of 419 contacts, or actual latency, SLA and network uptime. Independent review must confirm boundary overlaps at exact months."
+    },
+    {
+      "id": "R103-UKTEL-C-2024-DISCREPANCY",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-18",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF p3 §2.3 Number of Confirmed Orders; total and two rows"
+        }
+      ],
+      "text": "April, July and September 2024 presented total confirmed orders 16, 3, 6 while free-build shown 15, 2, 4 and contribution rows 0. Six-month total 29 vs two published subcategories 25 and 0; residual four not attributed to either category. Keep original values and seek correction/explanation; no implied omitted charge, transaction cancellation, or same-period overwrite."
+    },
+    {
+      "id": "R103-UKTEL-C-ROLE-CROSSWALK",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Universal service conditions and territories"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Eligibility and other access routes"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp92–97 funding mechanism"
+        },
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "Access, eligibility and wayleave"
+        }
+      ],
+      "text": "Non-additive P6.1 candidate partition: government/Ofcom oversight; designated assessment and access providers; competing fixed, fixed-wireless and satellite providers; land/building access rights holders and network-build contractors (roles only); households/businesses and public procurement programme; conditional sector fund and applicant excess contributions. Current host remains UK Telecommunications, not broader Telecom Media Sport. Roles do not map one-to-one to SIC. Regulatory cost threshold, applicant cost contributions and conditional fund transfers are not independent revenue/output/GVA additions or actual costs. Preserve query-bearing ONS hold. No duplicate economic measure or new profile."
+    },
+    {
+      "id": "R103-UKTEL-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF pp2–4 Overview and reported monthly tables"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-2024-OCTOBER-PDF",
+          "location": "PDF p3 §2.3 unresolved category difference"
+        },
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-GUIDE-HTML",
+          "location": "Eligibility and alternative availability"
+        }
+      ],
+      "text": "After independent acceptance, native Landscape: flow diagram request → eligibility (other provider/Government alternatives) → quote → order → network build → activation, with paths labelled different event bases, not Sankey widths. Separate line panels for six-month totals, not cumulative or cohort conversion. Inside: designated-vs-enabling role and cost-sharing control arrows; show thresholds separately from actual. Forces: dated policy/enforcement and referral basis change annotated, no unsupported causal score or buyer intent. Drill each point into original revision/page; mark 2024 unresolved discrepancy and launch 12-day extension. No view or graphic served now."
+    },
+    {
+      "id": "R103-UKTEL-C-INFERENCE",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-10",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-BT-2026-OCTOBER-PDF",
+          "location": "PDF p2 change in referral route; pp3–4 event-series tables"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF pp23–25 historical delivery profile and policy review"
+        }
+      ],
+      "text": "Hypothesis for independent testing: demand for the safety net may be affected by expanded alternative qualifying connections and shifting eligibility, while activated services can lag earlier orders. Current data are not causal: no matched premise cohorts, affordability/purchase evidence or counterfactual. Do not convert this observation to a scored market Force or an opportunity signal."
+    },
+    {
+      "id": "R103-UKTEL-C-HELD-LEGAL",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-OFCOM-INDUSTRY-HTML",
+          "location": "Consolidated legal attachments link"
+        },
+        {
+          "source_id": "R103-UKTEL-S-FUNDING-HTML",
+          "location": "Main documents and funding annex links"
+        },
+        {
+          "source_id": "R103-UKTEL-S-CONSULT-PDF",
+          "location": "PDF p23 §§1.37–1.39 and chapter 8"
+        }
+      ],
+      "text": "Clean 2019 Ofcom legal/decision PDF endpoints and 2024 FOI endpoint returned redirects to query-bearing revisions; no redirect followed and no original bytes captured. Statutory original pages returned access error. Thus full consolidated legal instruments, exact latest Ofcom conditions, precise current levy/fund status and statutory interpretation remain held. Sources used only as public original summary and historic government report. No legal advice, stale draft adoption or broadened source permission."
+    },
+    {
+      "id": "R103-UKTEL-C-HELD-SCOPE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-UKTEL-S-KCOM-HTML",
+          "location": "Hull perimeter and product descriptions"
+        },
+        {
+          "source_id": "R103-UKTEL-S-BT-INDEX-HTML",
+          "location": "UK excluding Hull designated provider"
+        }
+      ],
+      "text": "No comparable KCOM delivered-request time series or current legal entity-level cost accounts captured. BT national-excluding-Hull role-specific service activity is not aggregated across the whole industry or a third enterprise enrichment claim. No complete network/census or industry monetary denominator, actual funding/contract roles/currentness, owner Source lifecycle approvals, model/served review or certification verified. Raw protected reports not persisted in PR."
+    },
+    {
+      "id": "R103-UKTEL-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [],
+      "text": "Next independent reviewer: resolve current original statutory conditions and tariff dates, legitimate clean revision access, funding/claim status and actual net economic burden; obtain KCOM matched actual operations and national non-overlap denominators, reconcile Oct 2024 order classes and cohort timing, verify build and activation semantics, eligible audience/purpose/rights/withdrawal/currentness, canonical binding, analytical models and native served experience. All stages open; no certification denominator or live integration."
+    }
+  ]
+}
