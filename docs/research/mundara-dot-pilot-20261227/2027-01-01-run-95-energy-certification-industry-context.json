@@ -1,0 +1,674 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "run-95-energy-certification-industry",
+  "group_links": [
+    {
+      "group_id": "R95-UKE-F2023-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-F2024-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-F2025-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-F2026-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-Q2023-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-Q2024-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-Q2025-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-Q2026-GP",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R95-UKE-F2026-VI",
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R95-UKE-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-UKE-F2026-VI"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF pp10–13 paragraphs 2.01–2.09"
+        },
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "Scheme background!A2:A10; Glossary!A7:B7"
+        }
+      ],
+      "text": "Scheme is an installer-mediated capital subsidy operating in England and Wales for domestic and qualifying small non-domestic buildings. DESNZ sets policy/standards and allocates budget; the regulator Ofgem checks eligibility, issues vouchers, verifies redemption and pays installers; property owners consent and validate particulars; the full grant reduces the upfront quote. Eligible installations require MCS-certified technology and installer eligibility. This is a role flow, not an electricity/gas-sale contract."
+    },
+    {
+      "id": "R95-UKE-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-13",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "1.1!A6:G11; M1.1!BD7:BE26 all-technologies rows 8/14/20/26; Notes!A4:B5,A14:B14"
+        }
+      ],
+      "text": "Latest DESNZ release covers cumulative 23 May 2022–30 Nov 2026. It reports 187,655 applications, 147,647 vouchers issued, 108,329 redemption applications and 106,430 redemptions paid. Application duplicates are excluded, some vouchers expire, and payment revocations are excluded. These are time-stamped administrative stages, not one matched cohort or market purchase contracts. November alone: 12,495/7,807/4,992/4,692 respectively, against October 14,286/8,221/4,599/5,138. Annual H/M/R/W counts below use same latest workbook; future revisions remain possible."
+    },
+    {
+      "id": "R95-UKE-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-13",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "A1.1A!H10,W10; H22,W22; H34,W34; H46,W46; columns H/M/R/W. All-tech monthly table M1.1 columns AX:BE."
+        }
+      ],
+      "text": "DESNZ fiscal-year activity: 2022/23 partial from 23 May (applications/issued/redemption applications/paid: 15,768/13,732/10,316/9,952); FY2023/24: 22,111/18,772/13,997/13,829; FY2024/25: 38,412/32,990/25,713/25,201; FY2025/26: 45,880/39,434/31,225/30,996. These four measures are voucher stages in the period; not installations sold or a stage conversion denominator. 2026/27 April–Nov monthly series also available in exact workbook but no published aggregate for the eight-month interval is claimed here."
+    },
+    {
+      "id": "R95-UKE-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-16",
+        "UKE-17"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "1.1!B11:G11; 1.2A!B10:Z21 all-tech Z; 1.3!A6:M14 L-count; 1.5!A9:M11; 1.6!A9:M11; Notes!A10:B13"
+        }
+      ],
+      "text": "For 106,430 cumulative DESNZ redemptions paid through Nov 2026: 104,302 were air-to-water, 1,654 ground-source, 37 shared-ground-loop, 437 biomass, and zero air-to-air. Gas replaced at 58,093 installations; oil 19,948; no prior heating 12,720; direct electric 10,322; LPG 3,434; coal 1,094; other 788; unknown 31. Gas-grid connected properties counted 64,395 vs 42,035 off-grid; rural/urban 51,767/54,663. Wales 5,720; England 100,710 incl South East 20,634 and South West 18,670. These geography and technology categories are alternative partitions of same scheme population, not additive to one another; no actual energy delivered or carbon displaced proven."
+    },
+    {
+      "id": "R95-UKE-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-13",
+        "UKE-16",
+        "UKE-17",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "A1.3A!C19:J19; Q1.1A!T10:T24; Notes!A7:B9,A30:B31; Cover Sheet!A21:A22"
+        }
+      ],
+      "text": "DESNZ observed air-to-water heat pump nominal median installation costs, all capacities: FY22/23 £12,995 (9,585 underlying), FY23/24 £13,340 (13,283), FY24/25 £12,498 (24,645), FY25/26 £13,024 (30,516). Q3 Jul–Sep 2026: £12,826, interquartile £10,717–£15,461; ground-source £34,630, interquartile £22,348–£53,345; biomass £14,146, interquartile £11,778–£16,091; air-to-air and shared-loop no data. Costs self-reported by installer from MCS certificate including system, labour, VAT and nominally grant; interpretation of grant inclusion may differ; outliers and zero costs removed, small cells suppressed. Underlying installation mix and size vary. Do not multiply medians by installation counts to estimate turnover/GVA or aggregate grant flows. Median/quantiles per installation retained here outside closed monetary rows."
+    },
+    {
+      "id": "R95-UKE-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual",
+          "location": "Printed/PDF pp9–10 executive summary; pp30–31 paragraphs 4.1–4.3 and Fig 4.1; fn21"
+        }
+      ],
+      "text": "Ofgem reported 1,789 active registered installer accounts at 31 Mar 2026, vs 1,591 one year earlier. At FY26 end 1,645 had applied, 144 had not. Of 45,880 FY26 applications, top-ten installers accounted for 16,754 (36.5%); top 20 43.8%, top 30 48.9%; 217 installers made a single FY26 application. Cumulative single-application accounts 215 includes suspensions; different cohort. This is concentration of application volumes, not UK installation market share, firms/workers count, identified contract value or proof of named installer customer/supplier links. Current active installer roster and legal group bindings absent."
+    },
+    {
+      "id": "R95-UKE-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual",
+          "location": "Printed/PDF pp10–11 Audit/Compliance; pp35–38 monitoring; para 5.16"
+        },
+        {
+          "source_id": "R95-UKE-S-annual-data",
+          "location": "Fig 5.1!B9:H14"
+        }
+      ],
+      "text": "Ofgem FY26 monitoring: 1,042 applications selected for audit; 656 closed, 611 initially compliant, 45 non-compliant, 386 open. Statistical site sample 416, with 270 closed (266 compliant, 4 non-compliant). Targeted site 553 and desk 71 (plus 2 transfer); targeted sample is not representative. In FY26 876 compliance investigations closed, 367 non-compliant (41.9%); £3,595,500 prevented from incorrect payout, £1,205,000 identified for recovery, not necessarily recovered or cash savings. Reported fraud/error estimate £4.5m with range £1.4m–£7.6m is an estimate, not observed losses; contextual only."
+    },
+    {
+      "id": "R95-UKE-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-17",
+        "UKE-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual",
+          "location": "Printed/PDF pp43–44 paragraphs 6.10–6.14"
+        }
+      ],
+      "text": "Ofgem reports FY26 BUS digital service availability 100%; 99.6% digital transactions, 0.4% manual, 56% automation rate by year-end. Updated eligibility questions, upfront grant deduction workflow, non-EPC application route, cancel/reapply and redemption processing were reported mechanisms. Availability denominator and automation cohort not explicit in that paragraph, so no normalized operational predicate or implied causal effect. Current technology stack, named suppliers, service contracts and actual operational accountability not established."
+    },
+    {
+      "id": "R95-UKE-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-UKE-Q2023-GP",
+        "R95-UKE-Q2024-GP",
+        "R95-UKE-Q2025-GP",
+        "R95-UKE-Q2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-quarter",
+          "location": "Printed/PDF pp3,6 Figure 2 all rows and notes 9–10"
+        }
+      ],
+      "text": "Quarterly Ofgem issue 18 defines Aug–Oct (not Jul–Sep). For Aug–Oct 2023, 2024, 2025, 2026 redemption applications respectively 2,506/6,849/8,247/11,901; grants paid 2,323/7,053/7,967/11,727; latest £93,758,000 vs previous-year £59,707,500. Figure 2 gross payments include grants later revoked/recovered, and prior quarters can change. Cumulative through 31 Oct as of this edition: 103,335 redemption applications, 101,742 grants paid, £728,385,500. Cumulative value is not another period in the annual chart; no YTD fiscal monetary amount or latest November monetary total inferred. Quarterly compared like-for-like by window, not same metric basis as DESNZ revoked-excluded monthly counts."
+    },
+    {
+      "id": "R95-UKE-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-06",
+        "UKE-12",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-quarter",
+          "location": "Printed/PDF p7 Figure 3 and footnotes 11–15"
+        },
+        {
+          "source_id": "R95-UKE-S-monthly",
+          "location": "Statistic/Amount table, Budget spent years 1–4 and Remaining budget year 5, footnote 3"
+        }
+      ],
+      "text": "Ofgem quarterly issue 18 budget Figure 3 reports Year 1-4 allocated £150m, £150m, £280m, £295m and spending £50.009m, £88.3305m, £188.755m, £232.240m, respectively. Year 5 £400m allocation with £337.335m allocated/spent by 31 Oct and £62.665m remaining. Figure 3 note 13 defines spent to include provisional allocations, issued vouchers and paid commitments; note 14 says unspent does not carry and historical amounts may revise. Note 15 records November permission to over-allocate to £520m, distinct from appropriation and cash. Do not use budget as expenditure or direct comparison to annual grants paid. October monthly webpage subsequently reports revised Year 3/4 numbers £188.7475m/£232.2325m and dynamic Year 5 remaining £119.8895m includes 5 Nov over-allocation; held as a version/basis issue."
+    },
+    {
+      "id": "R95-UKE-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-19",
+        "UKE-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF pp1,10–14 paras 2.01–2.13; p74 paras 6.01–6.06"
+        }
+      ],
+      "text": "Current Ofgem guidance v5.2 applies to properly-made applications from 28 Apr 2026; uplift regime effective 21 Jul 2026. DESNZ sets standards and funding, Ofgem undertakes checks; installers must be MCS-certified for relevant technology and submit information, preserve records, support audits; property owner consents and receives upfront grant reduction. MCS sets installation/product standards, certifies and handles complaint/ADR pathways; named approved consumer-code routes HIES, RECC and MCS:2025; redeveloped MCS scheme rollout through 2026/early 2027, stated transition deadline 31 Mar 2027. Ofgem states weekly payment schedule typically within five working days of approval, not measured outcomes. These named institutional roles are not a census of legal suppliers or a procurement contract. Version 4.2 continues for properly-made pre-28-Apr applications; no retrospective uniform process."
+    },
+    {
+      "id": "R95-UKE-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "Notes!A15:B15; Scheme background!A13:A21; Commentary!A5,A8"
+        },
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF p1; ch7 pp76–79"
+        },
+        {
+          "source_id": "R95-UKE-S-quarter",
+          "location": "Printed/PDF p8 Grants paid and note 16"
+        }
+      ],
+      "text": "DESNZ statistics note grant uplifts from 23 Oct 2023 air-to-water £5,000→£7,500 and ground/shared loop £6,000→£7,500. From 21 Jul 2026 eligible off-gas-grid oil/LPG properties may qualify for £9,000 AWHP or GSHP grant. DESNZ scheme background A15 lists current rates of £7,500 AWHP/GSHP, £2,500 AAHP and £5,000 biomass plus eligible £9k uplift. The 8 May 2024 rule change removed outstanding EPC loft/cavity-wall-insulation recommendations as a precondition; 29 May 2025 permitted development changes eased specified heat pump siting and size restrictions, and 28 Apr 2026 changes expanded eligibility, relaxed valid-EPC requirements and mandated upfront discount and MCS as sole certification scheme. DESNZ commentary through Nov says 15,104 applications for £9k grant out of 52,155 applications July–Nov and 5,428 paid redemptions for £9k out of 19,275 paid redemptions in same time window (29%/28% rounded). Ofgem quarterly notes air-source series reclassified as air-to-water after 28 Apr extension to air-to-air and exhaust-air. Rule changes coincide with demand dynamics; not causal uplift estimate or full market demand."
+    },
+    {
+      "id": "R95-UKE-C13",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP",
+        "R95-UKE-Q2023-GP",
+        "R95-UKE-Q2024-GP",
+        "R95-UKE-Q2025-GP",
+        "R95-UKE-Q2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-16",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF pp10–14 role responsibilities"
+        },
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "Scheme background!A2:A10; 1.1!A1:G11; A1.3A!A1:J19"
+        }
+      ],
+      "text": "P6.1 candidate partition: distinguish core D35 utility supply/network economic activities; adjacent C equipment manufacture, F heating/building installation, G distribution and service trade where applicable, M technical services/certification and public-policy/administrative oversight outside additive D/E. Map exact establishment principal activities and units independently before official SIC allocation, not roles as SIC. BUS funding is a transfer supporting installation expense and grant payment not gross output, enterprise revenue or UK GVA; installed heat pump count and heater fuel displaced are not electricity throughput, engineering headcount or emissions savings. England/Wales excludes Scotland and Northern Ireland. No aggregate UK input/output, profits, GVA, net subsidy or duplicate counting across government/technology/utility twins."
+    },
+    {
+      "id": "R95-UKE-C14",
+      "kind": "exception",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP",
+        "R95-UKE-Q2023-GP",
+        "R95-UKE-Q2024-GP",
+        "R95-UKE-Q2025-GP",
+        "R95-UKE-Q2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-monthly",
+          "location": "Period introduction, Statistic/Amount table and footnotes 1–3"
+        },
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "1.1!G8:G11; M1.1!BE8,BE26; A1.1A!W22,W34,W46; Notes!A5:B5"
+        },
+        {
+          "source_id": "R95-UKE-S-quarter",
+          "location": "Printed/PDF p6 Fig 2 and note 10"
+        },
+        {
+          "source_id": "R95-UKE-S-annual-data",
+          "location": "Fig 2.1!F11:F13"
+        }
+      ],
+      "text": "Temporal/basis conflict: Ofgem monthly page updated 8 Dec labels 23 May 2022–31 Oct 2026, yet gives 187,655 applications and 106,430 vouchers redeemed identical to DESNZ through 30 Nov (DESNZ Nov-only 12,495/4,692). Monthly page says 119,201 vouchers issued (excludes revoked/withdrawn/expired) and 107,411 redemption requests (excludes revoked/rejected/withdrawn), vs DESNZ 147,647 issued/108,329 requests. Monthly £765,781,500 grants paid vs quarterly Oct cumulative £728,385,500 gross (latter says includes later revocation/recovery). No monthly cumulative atomic monetary or counts accepted: date/revision and basis must be independently reconciled with publisher; preserve both exact locators. Annual dataset gross reported count FY24–26 13,835/25,207/31,104 vs later DESNZ 13,829/25,201/30,996. DESNZ Note 2 excludes revoked payments; differences plausible revision/exclusions but not resolved by assertion. Do not silently replace rows or infer missing month by subtraction."
+    },
+    {
+      "id": "R95-UKE-C15",
+      "kind": "analysis",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP",
+        "R95-UKE-Q2023-GP",
+        "R95-UKE-Q2024-GP",
+        "R95-UKE-Q2025-GP",
+        "R95-UKE-Q2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual",
+          "location": "Printed/PDF p30 paras 4.1–4.3"
+        },
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "1.1!G8:G11; Q1.1A!T10:T18"
+        },
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF p11 para 2.03; p12 para 2.04"
+        }
+      ],
+      "text": "Interpretation for review: the scheme is a documented policy-linked capital-cost mechanism with conditional stage payments and a heavily air-to-water cohort, an installer-led channel with meaningful top-ten application concentration, and a nontrivial small-installer tail. Application and paid flows indicate reported deployment activity through this scheme only. This supports testing constraint/competition and affordability mechanisms; does not prove installer market power, future market penetration, buyer intent, demand causality, carbon savings or a PESTLE/SWOT score."
+    },
+    {
+      "id": "R95-UKE-C16",
+      "kind": "presentation",
+      "group_ids": [
+        "R95-UKE-F2023-GP",
+        "R95-UKE-F2024-GP",
+        "R95-UKE-F2025-GP",
+        "R95-UKE-F2026-GP",
+        "R95-UKE-Q2023-GP",
+        "R95-UKE-Q2024-GP",
+        "R95-UKE-Q2025-GP",
+        "R95-UKE-Q2026-GP"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual-data",
+          "location": "Executive Summary-Grants paid!C22:F23"
+        },
+        {
+          "source_id": "R95-UKE-S-quarter",
+          "location": "Printed/PDF p6 Fig 2"
+        },
+        {
+          "source_id": "R95-UKE-S-annual",
+          "location": "Printed/PDF pp30–31 Fig 4.1"
+        },
+        {
+          "source_id": "R95-UKE-S-guidance",
+          "location": "Printed/PDF pp10–14 and p74"
+        }
+      ],
+      "text": "Proposed Landscape evidence card (not built): two separate aligned panels, annual nominal grants paid FY24–26 with partial FY23 hatched, and Aug–Oct 2023–26 gross payments. Never stack annual and quarterly, and label fiscal/quarter boundaries. Inside view: unweighted role/process flow owner→installer→Ofgem eligibility/voucher→installation and MCS validation→redemption→payment; use stage-specific date labels and explain grant reduces quote, not turnover. Forces: timeline of dated 2023/26 rule amendments, no score or causal claim. A separate installer activity concentration dot/bar annotation can show documented application percentile by top-k and scheme-only denominator, no named company attribution. For uncertain monthly scope show evidence conflict alert and drill-through both original revisions. No GVA, Sankey of cash-to-GVA or heat/emissions outcome graphic until validated denominator and model."
+    },
+    {
+      "id": "R95-UKE-C17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-03",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-14",
+        "UKE-18",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [],
+      "text": "Outstanding industry certification work: independent current Source rights/operation/purpose/audience and lifecycle; bind existing UKE and exact CANON role and population approvals without adding enterprise shells; legal installer/asset/manufacturer/supplier register and scope/establishment classification, measure named customers/contract state/accountability; exact latest fiscal interim net/gross grant-revision reconciliation; wider UK heat installation non-BUS market and competitive denominator; distribution network demand/actual load and measured carbon savings, economic valuation chain GVA/non-additive mapping, and independent native model/served/reviewer proof. Query-bearing ONS workbook remains wholly held, no re-fetch/eligibility change. No independent admission, model or served coverage action. Industry schedule and calibration target only, not definitive atomic denominator."
+    },
+    {
+      "id": "R95-UKE-C18",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-14",
+        "UKE-15",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [],
+      "text": "Next bounded action: independently reconcile calendar and revision differences using publisher correspondence and current clean annual/quarterly updates; source owner determines candidate eligibility and use audience, with monthly mutable revision held until clarified. Obtain a non-query current MCS/approved installer population and official non-BUS deployment series only after dedup/hold checks, tie to actual legal establishments and independent sector denominators. Obtain qualifying study separating capital subsidy, value added, imported equipment and labour; separately seek measured technology/load performance. No assumption of future commercial opportunity; no P6.1/P6.2 changes."
+    },
+    {
+      "id": "R95-UKE-C19",
+      "kind": "exception",
+      "group_ids": [
+        "R95-UKE-F2025-GP"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-UKE-S-annual25",
+          "location": "Printed/PDF p19 para 3.1; p8 executive summary"
+        },
+        {
+          "source_id": "R95-UKE-S-annual-data",
+          "location": "Executive Summary-Grants paid!E22:E24; Fig 2.1!F12"
+        },
+        {
+          "source_id": "R95-UKE-S-bus-data",
+          "location": "A1.1A!W34; Notes!A5:B5"
+        }
+      ],
+      "text": "Same-period FY2024/25 exact revision conflict: Ofgem annual 31 July 2025 p19 para 3.1 reports £189,737,500 grants paid supporting 25,331 systems; cumulative scheme to 31 Mar 2025 £328,232,000 and 49,136 systems. The July 2026 annual dataset Executive Summary-Grants paid!E23/E24 instead reports FY25 £188,807,500 and cumulative £327,189,500, respectively. Later annual dataset Fig 2.1!F12 count 25,207 and DESNZ November annual 25,201. Annual amount difference £930,000 (explicit arithmetic comparison only), cumulative difference £1,042,500; no assumption that the latest value corrects the earlier one, or that difference equals a recovery. Hold FY25 amount for independent reconciliation, distinguish exact historical source revision, revalidation_candidate not new append. No duplicated earlier value closed row, no claim of eligibility. Ask Ofgem for revision/exclusion/payment adjustments and source-owner determination."
+    }
+  ]
+}

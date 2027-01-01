@@ -1,0 +1,189 @@
+{
+  "run_index": 95,
+  "wave": 7,
+  "slot_local": "2027-01-01T03:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6 economic-composition D/E rounded UK 2024 3.1% context; selected hosts exclude extraction and construction; not full ecosystem estimate, not refreshed in this run; retained presentation extract fingerprint not original digest. SIC 2007 as reported; no retrospective new SIC.",
+    "role_partitions": [
+      {
+        "role": "Electricity interconnector owner/operator, bilateral partner & regulator",
+        "scope": "Existing National Grid route; separate National Grid group, NGET and regulated UK licensees, Elia group partner, Nemo Link JV operator and partner proportional equity method; full JV vs shareholder share and calendar vs March year end not additive.",
+        "guidance": "D energy network transmission service candidate; separate cross-border operator, equity share, cash distributions, cap/floor regulator settlement and actual service volume. Not add group/partner/JV; separate adjacent C equipment/F construction/M professional hosts."
+      },
+      {
+        "role": "Offshore renewable generation and third-party offshore transmission / consented development",
+        "scope": "Existing SSE route; separate SSE group/renewables, Greater Gabbard operational JV, third-party offshore transmission owner, and separately consented North Falls development; whole project vs equity share not additive.",
+        "guidance": "D generation and transmission distinct operations, EIB finance K, marine/engineering/construction F/C/M as applicable; no official entity SIC without evidence. Consented capacity not operating, transfer consideration not GVA."
+      },
+      {
+        "role": "Low-carbon heating equipment, accredited installer, grant administrator, building owner",
+        "scope": "UK Energy & Utilities distinct industry schedule; BUS England and Wales grant/service mechanism, not UK-wide heat-pump stock, grant budget not GVA; retain D/E host vs adjacent B/C/F/G/J/M roles and explicit boundary.",
+        "guidance": "Heat pump manufacturing C, installation F, supply/retail G and scheme administration O possible official hosts independently confirmed; adjacent demand not all D/E. Grant payments not output/GVA, costs not value added, England+Wales not UK. Separate counts: application/issuance/redemption/payment and time windows."
+      }
+    ],
+    "additive_candidate_GVA": "none; held for approved geographic/economic classification and exact eligible National Accounts measure; do not allocate group revenue, grants, JV earnings or engineering contract numbers as GVA. ONS query-bearing workbook hold unchanged."
+  },
+  "P6_2": {
+    "HUS": "Render only after independent authorised source, object, model and served review. Clear scope/period/basis labels, separate candidate and missing; provide evidence drilldowns; do not overwrite reference watercolour or create shell.",
+    "existing_routes": {
+      "NG": "/mundara/uk/energy/national-grid",
+      "SSE": "/mundara/uk/energy/sse",
+      "UKE": "/mundara/uk/energy"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "NG",
+        "id": "R95-NG-C-VISUAL",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-95-energy-certification-national-grid-context.json",
+          "json_pointer": "$.context_items[6]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R77-NG-F02",
+          "R77-NG-F05",
+          "R77-NG-F06",
+          "R77-NG-F08",
+          "R77-NG-F10",
+          "R77-NG-F21",
+          "R77-NG-F24",
+          "R77-NG-M02",
+          "R77-NG-M05",
+          "R77-NG-M20",
+          "R77-NG-P02",
+          "R77-NG-P03",
+          "R77-NG-P07"
+        ],
+        "group_ids": [
+          "R95-NG-G-JV23-PL",
+          "R95-NG-G-JV24-PL",
+          "R95-NG-G-JV25-PL",
+          "R95-NG-G-ELIA23",
+          "R95-NG-G-ELIA24",
+          "R95-NG-G-ELIA25",
+          "R95-NG-G-ELIA26H"
+        ]
+      },
+      {
+        "strand": "SSE",
+        "id": "R95-SSE-C-P62",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-95-energy-certification-sse-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R95-SSE-S-NF-SSE",
+            "location": "Operating asset and conditional development distinction"
+          },
+          {
+            "source_id": "R95-SSE-S-GG-PSC",
+            "location": "Registered control bands"
+          },
+          {
+            "source_id": "R95-SSE-S-NF-PSC",
+            "location": "Direct Holdco control"
+          },
+          {
+            "source_id": "R95-SSE-S-OFTO-COST",
+            "location": "Table 1 assessed external transfer"
+          },
+          {
+            "source_id": "R95-SSE-S-GG-RWE-MAINT",
+            "location": "Historic turbine maintenance award"
+          }
+        ],
+        "requirement_ids": [
+          "R77-SSE-F01",
+          "R77-SSE-F02",
+          "R77-SSE-F04",
+          "R77-SSE-F08",
+          "R77-SSE-F09",
+          "R77-SSE-F19",
+          "R77-SSE-F20",
+          "R77-SSE-F24",
+          "R77-SSE-M01",
+          "R77-SSE-M02",
+          "R77-SSE-M03",
+          "R77-SSE-M04",
+          "R77-SSE-M19",
+          "R77-SSE-M20",
+          "R77-SSE-P03",
+          "R77-SSE-P05",
+          "R77-SSE-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKE",
+        "id": "R95-UKE-C16",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-95-energy-certification-industry-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R95-UKE-S-annual-data",
+            "location": "Executive Summary-Grants paid!C22:F23"
+          },
+          {
+            "source_id": "R95-UKE-S-quarter",
+            "location": "Printed/PDF p6 Fig 2"
+          },
+          {
+            "source_id": "R95-UKE-S-annual",
+            "location": "Printed/PDF pp30–31 Fig 4.1"
+          },
+          {
+            "source_id": "R95-UKE-S-guidance",
+            "location": "Printed/PDF pp10–14 and p74"
+          }
+        ],
+        "requirement_ids": [
+          "UKE-01",
+          "UKE-02",
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06",
+          "UKE-09",
+          "UKE-10",
+          "UKE-11",
+          "UKE-12",
+          "UKE-13",
+          "UKE-15",
+          "UKE-16",
+          "UKE-17",
+          "UKE-19",
+          "UKE-22",
+          "UKE-23"
+        ],
+        "group_ids": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2025-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP"
+        ]
+      }
+    ],
+    "held_graphics": "No graph of missing/conflicting values, unsourced causal claims, unbound contract status or uncomparable scopes. Do not automatically render/serve.",
+    "candidate_explanation": "Different organisations can operate a shared asset, fund it, hold it on balance sheet or govern its service. Each view needs separate scope and measurement basis."
+  },
+  "separate_workstreams": "Informational handoff only, no implementation or change to P6.1/P6.2, PRs #808/#816 or #817."
+}

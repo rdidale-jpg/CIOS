@@ -1,0 +1,645 @@
+{
+  "run_index": 95,
+  "wave": 7,
+  "slot_local": "2027-01-01T03:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "linter_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "exact_linter_git_blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+  "inventory_git_blob": "92199c39956067d21ee090a6894f64ca5467631b",
+  "structured_predicates_git_blob": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+  "validation_reports": [
+    {
+      "candidate_factual_groups": 14,
+      "candidate_lanes": {
+        "monetary": 13,
+        "structured": 1
+      },
+      "candidate_measure_positions": 61,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "context": 1,
+        "exception": 1,
+        "fact_requiring_other_route": 3,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 4,
+      "linked_context_items": 10,
+      "mission_id": "R95-NG",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F09",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F29",
+        "R77-NG-F30",
+        "R77-NG-F31",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M09",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R77-NG-F07",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-M07",
+        "R77-NG-M08",
+        "R77-NG-M10",
+        "R77-NG-M11",
+        "R77-NG-M12",
+        "R77-NG-M15",
+        "R77-NG-M16",
+        "R77-NG-M17",
+        "R77-NG-M18",
+        "R77-NG-M19"
+      ],
+      "production_authority": false,
+      "sector": "energy",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 6,
+      "candidate_lanes": {
+        "monetary": 1,
+        "structured": 5
+      },
+      "candidate_measure_positions": 10,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "exception": 4,
+        "fact_requiring_other_route": 12,
+        "industry_aggregation": 1,
+        "presentation": 1
+      },
+      "exact_candidate_source_pairs": 29,
+      "linked_context_items": 20,
+      "mission_id": "R95-SSE",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F28",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M18",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "energy",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 9,
+      "candidate_lanes": {
+        "monetary": 9
+      },
+      "candidate_measure_positions": 9,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 3,
+        "fact_requiring_other_route": 12,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 7,
+      "linked_context_items": 19,
+      "mission_id": "run-95-energy-certification-industry",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "energy",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    }
+  ],
+  "raw_capture_sha256_rechecked": 40,
+  "unique_group_context_ids": 78,
+  "unique_source_aliases": 40,
+  "unique_source_pairs": 40,
+  "prior_comparator_pointer_sets": {
+    "pairs": 1050,
+    "recent-cross": 436,
+    "recent-hold": 476,
+    "energy-hold": 6203,
+    "cross": 1692,
+    "energy-cross": 1206,
+    "holds": 6660
+  },
+  "no_raw_documents_persisted": true,
+  "review_gate": "Shape only; never independent factual, source, novelty, model, served or certification review. Scope and predicate choices are candidate research.",
+  "authority_ledger": [
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "verified": true,
+      "chars": 1586
+    },
+    {
+      "path": "README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "verified": true,
+      "chars": 3778
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "verified": true,
+      "chars": 6791
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "verified": true,
+      "chars": 6016
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "verified": true,
+      "chars": 15154
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "verified": true,
+      "chars": 19182
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "verified": true,
+      "chars": 18847
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "verified": true,
+      "chars": 7944
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "verified": true,
+      "chars": 13601
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "verified": true,
+      "chars": 7819
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "verified": true,
+      "chars": 9387
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "verified": true,
+      "chars": 15477
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "verified": true,
+      "chars": 13859
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "verified": true,
+      "chars": 8092
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "verified": true,
+      "chars": 8749
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "425600963abd775abd95d847b429baf55d472df3",
+      "verified": true,
+      "chars": 6463
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "verified": true,
+      "chars": 4285
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "verified": true,
+      "chars": 11488
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "verified": true,
+      "chars": 9117
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "verified": true,
+      "chars": 7351
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/economic-composition.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "28b885f3c8339f477a1cb8bbf820d77d4247b1a9",
+      "verified": true,
+      "chars": 8355
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ea6cbd15628c3a3a6898b4ea292f191adc9a68fc",
+      "verified": true,
+      "chars": 6627
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "verified": true,
+      "chars": 5357
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "verified": true,
+      "chars": 6100
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "verified": true,
+      "chars": 13024
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "verified": true,
+      "chars": 19315
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "verified": true,
+      "chars": 44399
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "verified": true,
+      "chars": 13213
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "verified": true,
+      "chars": 18698
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "verified": true,
+      "chars": 6406
+    },
+    {
+      "path": "cios/applications/flora/mundara_p510.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+      "verified": true,
+      "chars": 10494
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "verified": true,
+      "chars": 23832
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "verified": true,
+      "chars": 44600
+    },
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "verified": true,
+      "chars": 33838
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "verified": true,
+      "chars": 450894
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "verified": true,
+      "chars": 34436
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "verified": true,
+      "chars": 12373
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "verified": true,
+      "chars": 5531
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "verified": true,
+      "chars": 102108
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "verified": true,
+      "chars": 4545
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "verified": true,
+      "chars": 32362
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "verified": true,
+      "chars": 8204
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "verified": true,
+      "chars": 65392
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "verified": true,
+      "chars": 11896
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "verified": true,
+      "chars": 12818
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "verified": true,
+      "chars": 11606
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "verified": true,
+      "chars": 12802
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 87861
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 129805
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/README.md",
+      "sha": "72e535e262ef4e120454014b348fcfadee41fad0",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 15026
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 139451
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/route-reconciliation.json",
+      "sha": "e4bcb2bbd637d811b9e2798eb05dff81fc1505ff",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 150107
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "size": 95896
+    }
+  ],
+  "context_prs": [
+    {
+      "number": 808,
+      "state": "merged",
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c"
+    },
+    {
+      "number": 816,
+      "state": "merged",
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7"
+    },
+    {
+      "number": 817,
+      "state": "open draft planning only",
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7"
+    },
+    {
+      "number": 829,
+      "state": "proposed planning only",
+      "head": "04b4a1768890c6d960af77c7a19c9c919ec271ce"
+    }
+  ]
+}
