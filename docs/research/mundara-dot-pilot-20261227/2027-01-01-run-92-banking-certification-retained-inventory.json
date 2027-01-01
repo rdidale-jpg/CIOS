@@ -1,0 +1,3044 @@
+{
+  "schema": "R92-banking-retained-pointer-inventory",
+  "run_index": 92,
+  "exact_parent": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "counts": {
+    "exact_retained_url_digest_pairs": 905,
+    "static_current_pair_status": 27,
+    "retained_group_positions": 646,
+    "cross_sector_trace_positions": 1762,
+    "typed_metric_positions": 4126,
+    "capture_hold_no_repeat_pointer_positions": 6687,
+    "prior_R86_reported_hold_count": 6425,
+    "materialized_pre_R87_hold_count": 6195,
+    "unreconciled_historical_count_difference": 230,
+    "current_public_baseline_static_source_bindings": 18,
+    "proposed_LBG_comparative_axes": 82,
+    "exact_PFI_bindings": 34,
+    "sample_unmatched_axes": 48
+  },
+  "qualification": "Exact immutable repository pointers are inventory and duplicate-screening, not independently rehashed original evidence, deduplicated claim equivalence, actual admission or a certification denominator. Prior hold count mismatch is retained as unresolved; neither count proves missing or withdrawn sources. 27 current-pinned lifecycle pairs, 878 not listed; static keys are limited existing projection, not new claimed eligibility. 4 old candidate pointers explicitly reused, plus 34 exact retained PFI axes; no new eligibility. Important exact R52 source hold discovered on DBT FY26 URL; no business intelligence from it, metadata pointers only.",
+  "exact_read_ledger": [
+    {
+      "path": "README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "chars": 3778,
+      "treeSize": 3778
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "chars": 1586,
+      "treeSize": 1610
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "chars": 6791,
+      "treeSize": 6795
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "chars": 6016,
+      "treeSize": 6019
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "chars": 19182,
+      "treeSize": 19182
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "chars": 18847,
+      "treeSize": 18993
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "chars": 7944,
+      "treeSize": 7950
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "chars": 15154,
+      "treeSize": 15255
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "chars": 13601,
+      "treeSize": 13678
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "chars": 15477,
+      "treeSize": 15496
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "chars": 7819,
+      "treeSize": 7823
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "chars": 13859,
+      "treeSize": 13871
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "chars": 8092,
+      "treeSize": 8094
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "chars": 68675,
+      "treeSize": 68675
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "chars": 34436,
+      "treeSize": 34456
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "chars": 5531,
+      "treeSize": 5535
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "chars": 12373,
+      "treeSize": 12381
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "chars": 12567,
+      "treeSize": 12575
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "chars": 11896,
+      "treeSize": 11902
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "chars": 12818,
+      "treeSize": 12818
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "chars": 11606,
+      "treeSize": 11606
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "chars": 12802,
+      "treeSize": 12802
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "584606962ff3de28e1126398d1588c21247ff3c9",
+      "chars": 196683,
+      "treeSize": 197627
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "c2f694b62f95d9ca9a9e074936320126d62b8f2e",
+      "chars": 858567,
+      "treeSize": 858583
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-requirements-and-field-gap-matrix.json",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "3737d830511e2707f9877c5efb786c5ad358f1e4",
+      "chars": 929196,
+      "treeSize": 929340
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-retained-inventory.json",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "83fff73fbd18592fa89d53d2a92e15e797e6f0f9",
+      "chars": 420965,
+      "treeSize": 420967
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-source-manifest.json",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "e431df105f5aabf428fb58a535ad82f0fa3c03db",
+      "chars": 180147,
+      "treeSize": 180156
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-handover.md",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "39d3a20d9f3462e394c6c3c64078eca4809c42d6",
+      "chars": 36419,
+      "treeSize": 36703
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-deduplicated-delta.json",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "tree": 1,
+      "sha": "9dba92accca1248cd5bd062aa6610ac888c870f6",
+      "chars": 220679,
+      "treeSize": 221043
+    }
+  ],
+  "additional_P6_reads": [
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "chars": 23832
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "chars": 7736
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "chars": 44600
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "chars": 2914
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "chars": 30467
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "chars": 14608
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "chars": 14893
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/managed-activation-configuration.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f6651a6d5909fa7420447282efad3fe11ccea9da",
+      "chars": 5918
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "chars": 450894
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "chars": 17183
+    },
+    {
+      "path": "tests/test_mundara_p61_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3500e00cfcc3326a8cce963731d1dcf48f1ec844",
+      "chars": 7949
+    },
+    {
+      "path": "tests/test_mundara_p6_enterprises.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "90bb6a5bafbacee474bf44913634e964f6bee200",
+      "chars": 9283
+    },
+    {
+      "path": "tests/test_mundara_p6_taxonomy.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "0bb1b9170c34c0d52048abb885c052f63962edab",
+      "chars": 6354
+    }
+  ],
+  "exact_baseline_reads": [
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 33838
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 18330
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/lloyds-q3-disposition.md",
+      "sha": "4f5e4b2a720dd0465f1aa8624639195604a83036",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 14330
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-ANNUAL.txt",
+      "sha": "8fba75dc65269bebf564b1c2d115e43cfff0b997",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 51
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+      "sha": "a16f35b83722c1ad6dda5aba3e26af5a74770e22",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 52892
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PR-LBG-AR25.txt",
+      "sha": "e933eedc1bff82368002f42fdc4613cc93ddf579",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "chars": 147
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "chars": 102108
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "chars": 32362
+    }
+  ],
+  "retained_file_read_ledger": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-deduplicated-delta.json",
+      "sha": "756ba6292f2e20067752d4bbf904bf23071a4759",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 732936,
+      "keys": [
+        "scope",
+        "group_counts",
+        "groups",
+        "typed_metric_pointers",
+        "within_slot_exact_duplicate_metric_links",
+        "potential_measure_equivalence_conflict_clusters",
+        "totals",
+        "remaining_action"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json",
+      "sha": "1bcaae24b25194ee0f58d0f12d80fce16d081b2b",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 897952,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 231
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json",
+      "sha": "cdfad5b1f43567f8365d7290b4de956482df1d72",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 898123,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 233
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json",
+      "sha": "859ae8321b23686f0954d472b6fe3a69980cd6b8",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 668961,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 190
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R26-typed-metric-pointer-index-01.json",
+      "sha": "b3974d5ff083606d4bc1d2f973d36f4ccb77c2d4",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 748629,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 916
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R32-typed-metric-pointer-index-01.json",
+      "sha": "55d7fbcf31cf8d7b90b9258367cc377dbf466520",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 557550,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 505
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R38-typed-metric-pointer-index-01.json",
+      "sha": "af980f6c895bd55a945e4f8fb77209ff1d7dbd90",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 630848,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 507
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R50-typed-metric-pointer-index-01.json",
+      "sha": "9fdb701992d9917b83309031940062d66248784d",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 316320,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 292
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run32-requirement-pointers-01.json",
+      "sha": "290930c4130d820763038597a80921f59a663cb0",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 347726,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 252
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run38-requirement-pointers-01.json",
+      "sha": "6b1bea8ccf4a570119466e75429fb4594c0efd98",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 372220,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 252
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run44-requirement-pointers-01.json",
+      "sha": "8c4b4628445b84cbc5762483e06fc6ca0eff5e38",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 459619,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 252
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run50-requirement-pointers-01.json",
+      "sha": "39fab55a5bc39b0a833953814e441527042f477a",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 592997,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 252
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-group-index-01.json",
+      "sha": "b98ad1173d256f4901fc2cdb42ff0ecaee37efec",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 781249,
+      "keys": [
+        "schema",
+        "member",
+        "part",
+        "total_parts",
+        "records"
+      ],
+      "n": 385
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-source-manifest.json",
+      "sha": "a26b472eeef0f95eebd61397167e17ff810d59d1",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 140394,
+      "keys": [
+        "scope",
+        "counts",
+        "exact_revision_pairs",
+        "held_source_aliases",
+        "explicit_strand_hold_cases",
+        "unmatched_group_refs",
+        "missing_exact_revision_or_locator_refs",
+        "capture_attempts",
+        "failed_capture_holds",
+        "held_before_request",
+        "held_discovery",
+        "redirect_only",
+        "discovery_only",
+        "retained_capture_matches",
+        "retained_local_rehash_no_http",
+        "retained_locator_not_refetched",
+        "query_bearing_ons_workbook"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-deduplicated-delta.json",
+      "sha": "f1361cbd4145a830092b9bbe8086c03625d522c4",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 682006,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "scope",
+        "group_counts",
+        "original_group_dispositions",
+        "by_strand",
+        "new_candidate_group_refs",
+        "held_group_refs",
+        "inference_only_group_refs",
+        "revalidation_only_group_refs",
+        "groups",
+        "typed_candidate_pointer_counts",
+        "typed_metric_pointer_index",
+        "held_whole_group_rule",
+        "reuse_disposition",
+        "integration_gate"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-retained-inventory.json",
+      "sha": "0320d3f414dd31573f43229a353693d3bc8630fd",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 692994,
+      "keys": [
+        "schema",
+        "run_index",
+        "wave",
+        "industry",
+        "scheduled_slot",
+        "retrieval_date",
+        "main",
+        "exact_parent",
+        "calibration_context_only",
+        "authority",
+        "scope",
+        "counts",
+        "tree_verification_refs",
+        "historic_path_ledger",
+        "R62_download_hash_ledger",
+        "R56_inventory_member_assembly",
+        "prior_banking_files_exact_parent_tree",
+        "exact_revision_pairs",
+        "held_source_locator_pointer_sets",
+        "prior_group_index_pointer_sets",
+        "prior_typed_metric_pointer_sets",
+        "prior_requirement_pointers_sets",
+        "prior_requirements_field_gap_exact_refs",
+        "main_retained_pointer_sets",
+        "main_current_read_and_change",
+        "intervening_R50_55_and_R57_61_cross_sector",
+        "source_use_controls",
+        "qualification"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-source-manifest.json",
+      "sha": "32835bcd26fa194a96a167cc39530b75fab9a074",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 288763,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "source_manifest_counts",
+        "exact_source_revisions",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "explicit_holds_by_strand",
+        "lifecycle_and_governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-deduplicated-delta.json",
+      "sha": "c3c4b3d1d6103463cf8575bc53a63eeddaf4af15",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 421010,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "scope",
+        "group_counts",
+        "original_group_dispositions",
+        "by_strand",
+        "new_candidate_group_refs",
+        "held_group_refs",
+        "inference_only_group_refs",
+        "revalidation_only_group_refs",
+        "groups",
+        "typed_candidate_pointer_counts",
+        "typed_metric_pointer_index",
+        "held_whole_group_rule",
+        "reuse_disposition",
+        "integration_gate"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-retained-inventory.json",
+      "sha": "fd92d60542fbccf21e03e5dc44f87bcf8648a657",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 1105611,
+      "keys": [
+        "schema",
+        "run_index",
+        "wave",
+        "industry",
+        "scheduled_slot",
+        "retrieval_date",
+        "main",
+        "exact_parent",
+        "calibration_context_only",
+        "authority",
+        "scope",
+        "counts",
+        "tree_verification_refs",
+        "historic_path_ledger",
+        "R68_download_hash_ledger",
+        "R56_inventory_member_assembly",
+        "prior_banking_files_exact_parent_tree",
+        "exact_revision_pairs",
+        "held_source_locator_pointer_sets",
+        "prior_group_index_pointer_sets",
+        "prior_typed_metric_pointer_sets",
+        "prior_requirement_pointers_sets",
+        "prior_requirements_field_gap_exact_refs",
+        "main_retained_pointer_sets",
+        "main_current_read_and_change",
+        "R62_increment_exact_refs",
+        "intervening_R50_55_and_R57_61_cross_sector",
+        "intervening_R63_67_cross_sector",
+        "source_use_controls",
+        "qualification"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-source-manifest.json",
+      "sha": "f301cff7b3fc4101d6d24c5038efbad599e249cb",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 236331,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "source_manifest_counts",
+        "exact_source_revisions",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "explicit_holds_by_strand",
+        "lifecycle_and_governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-74-banking-certification-deduplicated-delta.json",
+      "sha": "c8168038758c7954dca262f1ffc8ec34f3cd1a7d",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 298836,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "research_start_main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "scope",
+        "group_counts",
+        "original_group_dispositions",
+        "by_strand",
+        "new_candidate_group_refs",
+        "held_group_refs",
+        "inference_only_group_refs",
+        "revalidation_only_group_refs",
+        "groups",
+        "typed_candidate_pointer_counts",
+        "typed_metric_pointer_index",
+        "held_whole_group_rule",
+        "reuse_disposition",
+        "integration_gate"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-74-banking-certification-retained-inventory.json",
+      "sha": "901ce19b5979f77d2fcd547d23d427046b377a46",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 1822384,
+      "keys": [
+        "schema",
+        "run_index",
+        "wave",
+        "industry",
+        "scheduled_slot",
+        "retrieval_date",
+        "main",
+        "exact_parent",
+        "calibration_context_only",
+        "authority",
+        "scope",
+        "counts",
+        "tree_verification_refs",
+        "historic_path_ledger",
+        "R74_download_hash_ledger",
+        "R68_nonmutable_download_hash_ledger_current_match",
+        "R68_nonmutable_download_hash_ledger_changed",
+        "R56_inventory_member_assembly",
+        "R56_exact_shard_pointer_verifications",
+        "prior_banking_files_exact_parent_tree",
+        "exact_revision_pairs",
+        "exact_revision_pairs_status",
+        "held_source_locator_pointer_sets",
+        "prior_group_index_pointer_sets",
+        "prior_typed_metric_pointer_sets",
+        "prior_requirement_pointers_sets",
+        "prior_requirements_field_gap_exact_refs",
+        "R68_increment_exact_refs",
+        "main_retained_pointer_sets",
+        "main_current_read_and_change",
+        "intervening_cross_sector_full_through_R73",
+        "source_use_controls",
+        "qualification",
+        "local_screening_indexes_sha256"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-74-banking-certification-source-manifest.json",
+      "sha": "24619a1cffc7460a63744841cac2551e7062c7a8",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 267009,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "research_start_main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "source_manifest_counts",
+        "exact_source_revisions",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "explicit_holds_by_strand",
+        "lifecycle_and_governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-80-banking-certification-deduplicated-delta.json",
+      "sha": "6a49e37da4326d4537feabc0547d4df552073009",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 379472,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "scope",
+        "group_counts",
+        "research_change_types",
+        "by_strand",
+        "new_candidate_group_refs",
+        "held_group_refs",
+        "inference_only_group_refs",
+        "revalidation_only_group_refs",
+        "groups",
+        "typed_metric_pointer_index",
+        "exact_prior_group_repeat_matches",
+        "duplicate_measurement_aliases",
+        "exact_prior_measurement_matches",
+        "independent_stages"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-80-banking-certification-retained-inventory.json",
+      "sha": "dae3e0a56da4dfd4bb8ec1f5e707eb4213abdce4",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 576925,
+      "keys": [
+        "schema",
+        "run_index",
+        "wave",
+        "industry",
+        "main",
+        "exact_parent",
+        "scope",
+        "counts",
+        "inherited_exact_inventory",
+        "R74_incremental_exact_pairs",
+        "R75_79_cross_sector_revision_comparators",
+        "latest_capture_hold_control_pointers",
+        "R74_group_pointer_index",
+        "R74_metric_pointer_index",
+        "R74_requirement_trace_index",
+        "incremental_exact_read_ledger",
+        "local_screening_indexes_sha256",
+        "authority",
+        "current_main_existing_public_baseline_reuse",
+        "mutable_cumulative_register_advanced"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-80-banking-certification-source-manifest.json",
+      "sha": "6ac95865911ee04fe967b1341a0186ecf08e8aad",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 126975,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "source_manifest_counts",
+        "exact_source_revisions",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "explicit_holds_by_strand",
+        "lifecycle_and_governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-deduplicated-delta.json",
+      "sha": "9dba92accca1248cd5bd062aa6610ac888c870f6",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 221043,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "scope",
+        "group_counts",
+        "research_change_types",
+        "by_strand",
+        "new_candidate_group_refs",
+        "held_group_refs",
+        "inference_only_group_refs",
+        "revalidation_only_group_refs",
+        "groups",
+        "typed_metric_pointer_index",
+        "exact_prior_group_repeat_matches",
+        "duplicate_measurement_aliases",
+        "exact_prior_measurement_matches",
+        "independent_stages"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-source-manifest.json",
+      "sha": "e431df105f5aabf428fb58a535ad82f0fa3c03db",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 180156,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "source_manifest_counts",
+        "exact_source_revisions",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "explicit_holds_by_strand",
+        "lifecycle_and_governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+      "sha": "b761e21148e82ef229e17acd6b83fe7a164207af",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 53503,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "sources",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "held_and_missing_worklist",
+        "source_manifest_counts",
+        "governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-source-manifest.json",
+      "sha": "42421897443bccc81c4d48f53ecea0f53042d472",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 102773,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "sources",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "held_and_missing_worklist",
+        "source_manifest_counts",
+        "governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-source-manifest.json",
+      "sha": "e2813830455d7260123e767dd2515b02ffe5f0ae",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 211664,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "sources",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "held_and_missing_worklist",
+        "source_manifest_counts",
+        "governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-source-manifest.json",
+      "sha": "858925c12eb7add958e05acdba38e192fdb71efd",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 247465,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "sources",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "held_and_missing_worklist",
+        "source_manifest_counts",
+        "governance"
+      ],
+      "n": null
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-source-manifest.json",
+      "sha": "2c974c002fda35289b305b7cbc1cafb6181890e9",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "size": 230236,
+      "keys": [
+        "run_index",
+        "wave",
+        "slot_local",
+        "retrieval_date",
+        "main",
+        "exact_expected_parent",
+        "proposed_calibration_only",
+        "authority",
+        "sources",
+        "deduplicated_exact_revision_pairs",
+        "capture_attempts",
+        "capture_disposition_counts",
+        "held_and_missing_worklist",
+        "source_manifest_counts",
+        "governance"
+      ],
+      "n": null
+    }
+  ],
+  "capture_manifest_read_ledger": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-75-aviation-certification-source-manifest.json",
+      "sha": "4ad6dbdccf6c9ca9032979cd3362e36703d9a116",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 87,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-76-government-certification-source-manifest.json",
+      "sha": "e7af43ad1b951ba784f170dcce86cc27b566f51a",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 70,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-77-energy-certification-source-manifest.json",
+      "sha": "58a4d3f70dcb41ddd30110bda0710725aaf8818c",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 116,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-source-manifest.json",
+      "sha": "a21881f903e348bc28af9784455132d5edb568d7",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 98,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-79-telecommunications-certification-source-manifest.json",
+      "sha": "3723a3c8efa9f5cf424bcaf60e04a5aa5722e20c",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 77,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-81-aviation-certification-source-manifest.json",
+      "sha": "ba7029f5c2f0e9c66af8c6f7ee4835e69d4533ab",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 32,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-82-government-certification-source-manifest.json",
+      "sha": "895a4258a8bec9fb21525a6a842113e01d99a499",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 43,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-83-energy-certification-source-manifest.json",
+      "sha": "1111285e6a0abd8ed504ab36cfbd16b47e76ae33",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 119,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-source-manifest.json",
+      "sha": "28946e9fe57c2c5e19ac9760ed30deaa4fdc9e69",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 55,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-85-telecommunications-certification-source-manifest.json",
+      "sha": "6511747aebe5b0df2c7db2697b63e1c57901fa9f",
+      "ref": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "attempts": 46,
+      "holdKeys": [
+        "explicit_holds_by_strand"
+      ]
+    }
+  ],
+  "hold_set_read_ledger": [
+    {
+      "file": "2026-12-30-run-49-telecommunications-certification-source-manifest.json",
+      "sha": "3bdca9efcf3a229294fe4b8f42758ebca44cec03",
+      "expected": 111,
+      "resolved": 111
+    },
+    {
+      "file": "2026-12-30-run-50-banking-certification-source-manifest.json",
+      "sha": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "expected": 101,
+      "resolved": 101
+    },
+    {
+      "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+      "sha": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+      "expected": 501,
+      "resolved": 501
+    },
+    {
+      "file": "2026-12-30-run-51-aviation-certification-source-manifest.json",
+      "sha": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "expected": 133,
+      "resolved": 133
+    },
+    {
+      "file": "2026-12-30-run-52-government-certification-retained-incomplete-source-locators-01.json",
+      "sha": "68483714f7c4e88ba7d6b38b825b9a453e641f94",
+      "expected": 323,
+      "resolved": 323
+    },
+    {
+      "file": "2026-12-30-run-52-government-certification-retained-inventory.json",
+      "sha": "2c6a074f2179172f3959de7346405a7782a3a938",
+      "expected": 272,
+      "resolved": 272
+    },
+    {
+      "file": "2026-12-30-run-52-government-certification-source-manifest.json",
+      "sha": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "expected": 72,
+      "resolved": 72
+    },
+    {
+      "file": "2026-12-30-run-53-energy-certification-retained-inventory.json",
+      "sha": "3bc523e0f4f7222de79acf373e39425bb5f8c2e0",
+      "expected": 453,
+      "resolved": 453
+    },
+    {
+      "file": "2026-12-30-run-53-energy-certification-source-manifest.json",
+      "sha": "9dfcdb21b69fad0bf161a0a99142ec9fda0da7e0",
+      "expected": 112,
+      "resolved": 112
+    },
+    {
+      "file": "2026-12-30-run-54-technology-certification-retained-inventory.json",
+      "sha": "47eebc6004772e58cd2bd66cb9bfc6a82d0adaf6",
+      "expected": 546,
+      "resolved": 546
+    },
+    {
+      "file": "2026-12-30-run-54-technology-certification-source-manifest.json",
+      "sha": "677a82441dd1831180f41c38efd63cd8e9068eed",
+      "expected": 83,
+      "resolved": 83
+    },
+    {
+      "file": "2026-12-30-run-55-telecommunications-certification-retained-inventory.json",
+      "sha": "c480405338103170428e0e096d88084f49fc7f50",
+      "expected": 694,
+      "resolved": 694
+    },
+    {
+      "file": "2026-12-30-run-55-telecommunications-certification-source-manifest.json",
+      "sha": "2a01d4fb1b6b77d02373cd76fbe3f4bc8d6e5725",
+      "expected": 91,
+      "resolved": 91
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-inventory.json",
+      "sha": "33632d9bb3f22ec7d31ae16c6033e0ca79afc727",
+      "expected": 517,
+      "resolved": 517
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-source-manifest.json",
+      "sha": "a26b472eeef0f95eebd61397167e17ff810d59d1",
+      "expected": 148,
+      "resolved": 148
+    },
+    {
+      "file": "2026-12-30-run-57-aviation-certification-source-manifest.json",
+      "sha": "3e24e1a480a2a35cb81de4443bf625df3cb59413",
+      "expected": 112,
+      "resolved": 112
+    },
+    {
+      "file": "2026-12-30-run-58-government-certification-source-manifest.json",
+      "sha": "577164eb72d1f0447fdb3843abd9e0ba877b7d5b",
+      "expected": 41,
+      "resolved": 41
+    },
+    {
+      "file": "2026-12-30-run-59-energy-certification-source-manifest.json",
+      "sha": "97c8c83944cc660d0984b9564bc99d8b4a929082",
+      "expected": 57,
+      "resolved": 57
+    },
+    {
+      "file": "2026-12-30-run-60-technology-certification-source-manifest.json",
+      "sha": "32080c66a2dd42355616af51f12183845372cbdd",
+      "expected": 80,
+      "resolved": 80
+    },
+    {
+      "file": "2026-12-30-run-61-telecommunications-certification-source-manifest.json",
+      "sha": "d4c6896560f2cbe614efccbcfaa3a3325b4447b0",
+      "expected": 71,
+      "resolved": 71
+    },
+    {
+      "file": "2026-12-30-run-62-banking-certification-source-manifest.json",
+      "sha": "32835bcd26fa194a96a167cc39530b75fab9a074",
+      "expected": 36,
+      "resolved": 36
+    },
+    {
+      "file": "2026-12-30-run-63-aviation-certification-source-manifest.json",
+      "sha": "37718c3a4b6c2d6597cf9b102b99d0cae41802c8",
+      "expected": 47,
+      "resolved": 47
+    },
+    {
+      "file": "2026-12-30-run-64-government-certification-source-manifest.json",
+      "sha": "e37001e20271550884c477102075ace2e59b5ad2",
+      "expected": 36,
+      "resolved": 36
+    },
+    {
+      "file": "2026-12-30-run-65-energy-certification-source-manifest.json",
+      "sha": "bf2c77702cb0ab43e055aed3e70fdebe0ba07fea",
+      "expected": 63,
+      "resolved": 63
+    },
+    {
+      "file": "2026-12-30-run-66-technology-certification-source-manifest.json",
+      "sha": "7c8cbaf2fd285fc8791f2561185d64fad8ec5daf",
+      "expected": 78,
+      "resolved": 78
+    },
+    {
+      "file": "2026-12-30-run-67-telecommunications-certification-source-manifest.json",
+      "sha": "76f23382c5cb752c63e4beac7f18808fdd7b3b9c",
+      "expected": 72,
+      "resolved": 72
+    },
+    {
+      "file": "2026-12-31-run-68-banking-certification-source-manifest.json",
+      "sha": "f301cff7b3fc4101d6d24c5038efbad599e249cb",
+      "expected": 75,
+      "resolved": 75
+    },
+    {
+      "file": "2026-12-31-run-69-aviation-certification-source-manifest.json",
+      "sha": "d5e532e8b2cb7a93799e2f3e2ea29403a408673c",
+      "expected": 25,
+      "resolved": 25
+    },
+    {
+      "file": "2026-12-31-run-70-government-certification-source-manifest.json",
+      "sha": "27658ff3685cec130a7a423d534af2408f70e298",
+      "expected": 19,
+      "resolved": 19
+    },
+    {
+      "file": "2026-12-31-run-71-energy-certification-source-manifest.json",
+      "sha": "8012b787e3998946706b18bfa83084006100d053",
+      "expected": 46,
+      "resolved": 46
+    },
+    {
+      "file": "2026-12-31-run-72-technology-certification-source-manifest.json",
+      "sha": "1f6f9dd8720d3c790a4808d1bcf61e5dca8ef374",
+      "expected": 89,
+      "resolved": 89
+    },
+    {
+      "file": "2026-12-31-run-73-telecommunications-certification-source-manifest.json",
+      "sha": "f46e69bb90af67b42a5138e84e777efed2781351",
+      "expected": 115,
+      "resolved": 115
+    },
+    {
+      "file": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "expected": 3,
+      "resolved": 3
+    }
+  ],
+  "typed_metric_pointer_sets": [
+    {
+      "file": "2026-12-30-run-56-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-deduplicated-delta.json",
+      "sha": "756ba6292f2e20067752d4bbf904bf23071a4759",
+      "bytes": 732936,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 398,
+      "member_index_sets": {
+        "$.typed_metric_pointers": [
+          [
+            0,
+            397
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 398,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-inventory.json",
+      "sha": "33632d9bb3f22ec7d31ae16c6033e0ca79afc727",
+      "bytes": 2557016,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 240,
+      "member_index_sets": {
+        "$.prior_R44_typed_metric_pointer_index": [
+          [
+            0,
+            239
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 240,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-R26-typed-metric-pointer-index-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R26-typed-metric-pointer-index-01.json",
+      "sha": "b3974d5ff083606d4bc1d2f973d36f4ccb77c2d4",
+      "bytes": 748629,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 916,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            915
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 916,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-R32-typed-metric-pointer-index-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R32-typed-metric-pointer-index-01.json",
+      "sha": "55d7fbcf31cf8d7b90b9258367cc377dbf466520",
+      "bytes": 557550,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 505,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            504
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 505,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-R38-typed-metric-pointer-index-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R38-typed-metric-pointer-index-01.json",
+      "sha": "af980f6c895bd55a945e4f8fb77209ff1d7dbd90",
+      "bytes": 630848,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 507,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            506
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 507,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-R50-typed-metric-pointer-index-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-R50-typed-metric-pointer-index-01.json",
+      "sha": "9fdb701992d9917b83309031940062d66248784d",
+      "bytes": 316320,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 292,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            291
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 292,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-30-run-62-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-deduplicated-delta.json",
+      "sha": "f1361cbd4145a830092b9bbe8086c03625d522c4",
+      "bytes": 682006,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 426,
+      "member_index_sets": {
+        "$.typed_metric_pointer_index": [
+          [
+            0,
+            425
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 426,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-31-run-68-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-deduplicated-delta.json",
+      "sha": "c3c4b3d1d6103463cf8575bc53a63eeddaf4af15",
+      "bytes": 421010,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 276,
+      "member_index_sets": {
+        "$.typed_metric_pointer_index": [
+          [
+            0,
+            275
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 276,
+      "latest_tree_same": true,
+      "qualification": "Immutable positional pointers, not certification denominator and not value recapture"
+    },
+    {
+      "file": "2026-12-31-run-74-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-74-banking-certification-deduplicated-delta.json",
+      "sha": "c8168038758c7954dca262f1ffc8ec34f3cd1a7d",
+      "count": 153,
+      "member_index_sets": {
+        "$.typed_metric_pointer_index": [
+          [
+            0,
+            152
+          ]
+        ]
+      },
+      "index_ranges_inclusive": true,
+      "latest_tree_same": true
+    },
+    {
+      "file": "2026-12-31-run-80-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-80-banking-certification-deduplicated-delta.json",
+      "sha": "6a49e37da4326d4537feabc0547d4df552073009",
+      "count": 284,
+      "member_index_sets": {
+        "$.typed_metric_pointer_index": [
+          [
+            0,
+            283
+          ]
+        ]
+      },
+      "index_ranges_inclusive": true,
+      "latest_tree_same": true
+    },
+    {
+      "file": "2026-12-31-run-86-banking-certification-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-deduplicated-delta.json",
+      "sha": "9dba92accca1248cd5bd062aa6610ac888c870f6",
+      "count": 129,
+      "member_index_sets": {
+        "$.typed_metric_pointer_index": [
+          [
+            0,
+            128
+          ]
+        ]
+      },
+      "index_ranges_inclusive": true,
+      "latest_tree_same": true
+    }
+  ],
+  "prior_requirement_pointer_sets": [
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-Run32-requirement-pointers-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run32-requirement-pointers-01.json",
+      "sha": "290930c4130d820763038597a80921f59a663cb0",
+      "bytes": 347726,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 252,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            251
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 252
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-Run38-requirement-pointers-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run38-requirement-pointers-01.json",
+      "sha": "6b1bea8ccf4a570119466e75429fb4594c0efd98",
+      "bytes": 372220,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 252,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            251
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 252
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-Run44-requirement-pointers-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run44-requirement-pointers-01.json",
+      "sha": "8c4b4628445b84cbc5762483e06fc6ca0eff5e38",
+      "bytes": 459619,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 252,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            251
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 252
+    },
+    {
+      "file": "2026-12-30-run-56-banking-certification-retained-prior-Run50-requirement-pointers-01.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-prior-Run50-requirement-pointers-01.json",
+      "sha": "39fab55a5bc39b0a833953814e441527042f477a",
+      "bytes": 592997,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 252,
+      "member_index_sets": {
+        "$.records": [
+          [
+            0,
+            251
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 252
+    },
+    {
+      "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+      "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+      "bytes": 926859,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 165,
+      "member_index_sets": {
+        "$.assurance_worklist.LBG": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.assurance_worklist.NWG": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.assurance_worklist.UKB": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.requirements_crosswalk.LBG.assurance_gates": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.requirements_crosswalk.LBG.native_source_worklist": [
+          [
+            0,
+            57
+          ]
+        ],
+        "$.requirements_crosswalk.NWG.assurance_gates": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.requirements_crosswalk.NWG.native_source_worklist": [
+          [
+            0,
+            57
+          ]
+        ],
+        "$.requirements_crosswalk.UKB": [
+          [
+            0,
+            23
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 165
+    },
+    {
+      "file": "2026-12-31-run-68-banking-certification-requirements-and-field-gap-matrix.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-requirements-and-field-gap-matrix.json",
+      "sha": "55cb2ada2f0fd8524a71f20d5398f6436c6ca9e3",
+      "bytes": 884744,
+      "ref": "7c6f1053270eede208f67fbfac8400222203a71e",
+      "count": 155,
+      "member_index_sets": {
+        "$.assurance_worklist.LBG": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.assurance_worklist.NWG": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.assurance_worklist.UKB": [
+          [
+            0,
+            4
+          ]
+        ],
+        "$.requirements_crosswalk.LBG.native_source_worklist": [
+          [
+            0,
+            57
+          ]
+        ],
+        "$.requirements_crosswalk.NWG.native_source_worklist": [
+          [
+            0,
+            57
+          ]
+        ],
+        "$.requirements_crosswalk.UKB": [
+          [
+            0,
+            23
+          ]
+        ]
+      },
+      "other_member_pointers": [],
+      "index_ranges_inclusive": true,
+      "distinct_member_count": 155
+    }
+  ],
+  "older_requirement_trace_qualified": {
+    "R32": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-retained-prior-Run32-requirement-pointers-01.json",
+          "member": "$.records",
+          "count": 252,
+          "sha": "290930c4130d820763038597a80921f59a663cb0",
+          "bytes": 347726,
+          "verified": true
+        }
+      ]
+    },
+    "R38": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-retained-prior-Run38-requirement-pointers-01.json",
+          "member": "$.records",
+          "count": 252,
+          "sha": "6b1bea8ccf4a570119466e75429fb4594c0efd98",
+          "bytes": 372220,
+          "verified": true
+        }
+      ]
+    },
+    "R44": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-retained-prior-Run44-requirement-pointers-01.json",
+          "member": "$.records",
+          "count": 252,
+          "sha": "8c4b4628445b84cbc5762483e06fc6ca0eff5e38",
+          "bytes": 459619,
+          "verified": true
+        }
+      ]
+    },
+    "R50": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-retained-prior-Run50-requirement-pointers-01.json",
+          "member": "$.records",
+          "count": 252,
+          "sha": "39fab55a5bc39b0a833953814e441527042f477a",
+          "bytes": 592997,
+          "verified": true
+        }
+      ]
+    },
+    "R26": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-retained-inventory.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-inventory.json",
+          "sha": "33632d9bb3f22ec7d31ae16c6033e0ca79afc727",
+          "bytes": 2557016,
+          "ref": "827d6cd0dba8ba21cdeacd8269c6553c29758712",
+          "member": "$.prior_Run26_requirement_pointers",
+          "count": 252
+        }
+      ]
+    },
+    "R56_increment": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-56-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d4c41963a73251afc027c260b57a661bb09f0edb",
+          "bytes": 885639,
+          "ref": "827d6cd0dba8ba21cdeacd8269c6553c29758712",
+          "member": "$.requirements_crosswalk",
+          "count": 252
+        }
+      ],
+      "native_source_worklists": {
+        "LBG": 58,
+        "NWG": 58,
+        "UKB": 24
+      },
+      "factual_families_and_analytical_indices": "31+20 x 2 plus native source worklists and 24 industry rows; source/review assurance stages kept distinct. R56 reported requirement trace structure (not independent atomic denominator)."
+    },
+    "R62_increment": {
+      "count": 252,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.LBG.native_source_worklist",
+          "count": 58
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.LBG.assurance_gates",
+          "count": 5
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.LBG.factual_family_index",
+          "count": 31
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.LBG.analytical_model_index",
+          "count": 20
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.NWG.native_source_worklist",
+          "count": 58
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.NWG.assurance_gates",
+          "count": 5
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.NWG.factual_family_index",
+          "count": 31
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.NWG.analytical_model_index",
+          "count": 20
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.requirements_crosswalk.UKB",
+          "count": 24
+        }
+      ],
+      "native_source_worklists": {
+        "LBG": 58,
+        "NWG": 58,
+        "UKB": 24
+      },
+      "qualification": "252 trace representations including factual/analytical index entries, native worklists and enterprise assurance pointers, not atomic denominator. 15 top-level assurance pointers separately preserved below; 10 duplicate enterprise assurance representations."
+    },
+    "R62_assurance_additional_representation": {
+      "count": 15,
+      "pointer_sets": [
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.assurance_worklist.LBG",
+          "count": 5
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.assurance_worklist.NWG",
+          "count": 5
+        },
+        {
+          "file": "2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-requirements-and-field-gap-matrix.json",
+          "sha": "d95891fbddaeea9c7f15328cd7386b4991fe91fc",
+          "bytes": 926859,
+          "ref": "2cf00df72a007b7d347c962d1d28431759c15667",
+          "member": "$.assurance_worklist.UKB",
+          "count": 5
+        }
+      ],
+      "qualification": "Five industry assurance rows and ten duplicate enterprise assurance references, no independent gate pass."
+    }
+  },
+  "R80_requirement_pointer_index": [
+    {
+      "requirement_id": "R74-LBG-F01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[0]"
+    },
+    {
+      "requirement_id": "R74-LBG-F02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[1]"
+    },
+    {
+      "requirement_id": "R74-LBG-F03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[2]"
+    },
+    {
+      "requirement_id": "R74-LBG-F04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[3]"
+    },
+    {
+      "requirement_id": "R74-LBG-F05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[4]"
+    },
+    {
+      "requirement_id": "R74-LBG-F06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[5]"
+    },
+    {
+      "requirement_id": "R74-LBG-F07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[6]"
+    },
+    {
+      "requirement_id": "R74-LBG-F08",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[7]"
+    },
+    {
+      "requirement_id": "R74-LBG-F09",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[8]"
+    },
+    {
+      "requirement_id": "R74-LBG-F10",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[9]"
+    },
+    {
+      "requirement_id": "R74-LBG-F11",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[10]"
+    },
+    {
+      "requirement_id": "R74-LBG-F12",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[11]"
+    },
+    {
+      "requirement_id": "R74-LBG-F13",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[12]"
+    },
+    {
+      "requirement_id": "R74-LBG-F14",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[13]"
+    },
+    {
+      "requirement_id": "R74-LBG-F15",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[14]"
+    },
+    {
+      "requirement_id": "R74-LBG-F16",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[15]"
+    },
+    {
+      "requirement_id": "R74-LBG-F17",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[16]"
+    },
+    {
+      "requirement_id": "R74-LBG-F18",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[17]"
+    },
+    {
+      "requirement_id": "R74-LBG-F19",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[18]"
+    },
+    {
+      "requirement_id": "R74-LBG-F20",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[19]"
+    },
+    {
+      "requirement_id": "R74-LBG-F21",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[20]"
+    },
+    {
+      "requirement_id": "R74-LBG-F22",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[21]"
+    },
+    {
+      "requirement_id": "R74-LBG-F23",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[22]"
+    },
+    {
+      "requirement_id": "R74-LBG-F24",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[23]"
+    },
+    {
+      "requirement_id": "R74-LBG-F25",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[24]"
+    },
+    {
+      "requirement_id": "R74-LBG-F26",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[25]"
+    },
+    {
+      "requirement_id": "R74-LBG-F27",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[26]"
+    },
+    {
+      "requirement_id": "R74-LBG-F28",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[27]"
+    },
+    {
+      "requirement_id": "R74-LBG-F29",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[28]"
+    },
+    {
+      "requirement_id": "R74-LBG-F30",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[29]"
+    },
+    {
+      "requirement_id": "R74-LBG-F31",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[30]"
+    },
+    {
+      "requirement_id": "R74-LBG-M01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[31]"
+    },
+    {
+      "requirement_id": "R74-LBG-M02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[32]"
+    },
+    {
+      "requirement_id": "R74-LBG-M03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[33]"
+    },
+    {
+      "requirement_id": "R74-LBG-M04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[34]"
+    },
+    {
+      "requirement_id": "R74-LBG-M05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[35]"
+    },
+    {
+      "requirement_id": "R74-LBG-M06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[36]"
+    },
+    {
+      "requirement_id": "R74-LBG-M07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[37]"
+    },
+    {
+      "requirement_id": "R74-LBG-M08",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[38]"
+    },
+    {
+      "requirement_id": "R74-LBG-M09",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[39]"
+    },
+    {
+      "requirement_id": "R74-LBG-M10",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[40]"
+    },
+    {
+      "requirement_id": "R74-LBG-M11",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[41]"
+    },
+    {
+      "requirement_id": "R74-LBG-M12",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[42]"
+    },
+    {
+      "requirement_id": "R74-LBG-M13",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[43]"
+    },
+    {
+      "requirement_id": "R74-LBG-M14",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[44]"
+    },
+    {
+      "requirement_id": "R74-LBG-M15",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[45]"
+    },
+    {
+      "requirement_id": "R74-LBG-M16",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[46]"
+    },
+    {
+      "requirement_id": "R74-LBG-M17",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[47]"
+    },
+    {
+      "requirement_id": "R74-LBG-M18",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[48]"
+    },
+    {
+      "requirement_id": "R74-LBG-M19",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[49]"
+    },
+    {
+      "requirement_id": "R74-LBG-M20",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[50]"
+    },
+    {
+      "requirement_id": "R74-LBG-P01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[51]"
+    },
+    {
+      "requirement_id": "R74-LBG-P02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[52]"
+    },
+    {
+      "requirement_id": "R74-LBG-P03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[53]"
+    },
+    {
+      "requirement_id": "R74-LBG-P04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[54]"
+    },
+    {
+      "requirement_id": "R74-LBG-P05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[55]"
+    },
+    {
+      "requirement_id": "R74-LBG-P06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[56]"
+    },
+    {
+      "requirement_id": "R74-LBG-P07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.LBG.native_source_worklist[57]"
+    },
+    {
+      "requirement_id": "R74-NWG-F01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[0]"
+    },
+    {
+      "requirement_id": "R74-NWG-F02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[1]"
+    },
+    {
+      "requirement_id": "R74-NWG-F03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[2]"
+    },
+    {
+      "requirement_id": "R74-NWG-F04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[3]"
+    },
+    {
+      "requirement_id": "R74-NWG-F05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[4]"
+    },
+    {
+      "requirement_id": "R74-NWG-F06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[5]"
+    },
+    {
+      "requirement_id": "R74-NWG-F07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[6]"
+    },
+    {
+      "requirement_id": "R74-NWG-F08",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[7]"
+    },
+    {
+      "requirement_id": "R74-NWG-F09",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[8]"
+    },
+    {
+      "requirement_id": "R74-NWG-F10",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[9]"
+    },
+    {
+      "requirement_id": "R74-NWG-F11",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[10]"
+    },
+    {
+      "requirement_id": "R74-NWG-F12",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[11]"
+    },
+    {
+      "requirement_id": "R74-NWG-F13",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[12]"
+    },
+    {
+      "requirement_id": "R74-NWG-F14",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[13]"
+    },
+    {
+      "requirement_id": "R74-NWG-F15",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[14]"
+    },
+    {
+      "requirement_id": "R74-NWG-F16",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[15]"
+    },
+    {
+      "requirement_id": "R74-NWG-F17",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[16]"
+    },
+    {
+      "requirement_id": "R74-NWG-F18",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[17]"
+    },
+    {
+      "requirement_id": "R74-NWG-F19",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[18]"
+    },
+    {
+      "requirement_id": "R74-NWG-F20",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[19]"
+    },
+    {
+      "requirement_id": "R74-NWG-F21",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[20]"
+    },
+    {
+      "requirement_id": "R74-NWG-F22",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[21]"
+    },
+    {
+      "requirement_id": "R74-NWG-F23",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[22]"
+    },
+    {
+      "requirement_id": "R74-NWG-F24",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[23]"
+    },
+    {
+      "requirement_id": "R74-NWG-F25",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[24]"
+    },
+    {
+      "requirement_id": "R74-NWG-F26",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[25]"
+    },
+    {
+      "requirement_id": "R74-NWG-F27",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[26]"
+    },
+    {
+      "requirement_id": "R74-NWG-F28",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[27]"
+    },
+    {
+      "requirement_id": "R74-NWG-F29",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[28]"
+    },
+    {
+      "requirement_id": "R74-NWG-F30",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[29]"
+    },
+    {
+      "requirement_id": "R74-NWG-F31",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[30]"
+    },
+    {
+      "requirement_id": "R74-NWG-M01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[31]"
+    },
+    {
+      "requirement_id": "R74-NWG-M02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[32]"
+    },
+    {
+      "requirement_id": "R74-NWG-M03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[33]"
+    },
+    {
+      "requirement_id": "R74-NWG-M04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[34]"
+    },
+    {
+      "requirement_id": "R74-NWG-M05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[35]"
+    },
+    {
+      "requirement_id": "R74-NWG-M06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[36]"
+    },
+    {
+      "requirement_id": "R74-NWG-M07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[37]"
+    },
+    {
+      "requirement_id": "R74-NWG-M08",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[38]"
+    },
+    {
+      "requirement_id": "R74-NWG-M09",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[39]"
+    },
+    {
+      "requirement_id": "R74-NWG-M10",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[40]"
+    },
+    {
+      "requirement_id": "R74-NWG-M11",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[41]"
+    },
+    {
+      "requirement_id": "R74-NWG-M12",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[42]"
+    },
+    {
+      "requirement_id": "R74-NWG-M13",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[43]"
+    },
+    {
+      "requirement_id": "R74-NWG-M14",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[44]"
+    },
+    {
+      "requirement_id": "R74-NWG-M15",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[45]"
+    },
+    {
+      "requirement_id": "R74-NWG-M16",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[46]"
+    },
+    {
+      "requirement_id": "R74-NWG-M17",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[47]"
+    },
+    {
+      "requirement_id": "R74-NWG-M18",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[48]"
+    },
+    {
+      "requirement_id": "R74-NWG-M19",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[49]"
+    },
+    {
+      "requirement_id": "R74-NWG-M20",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[50]"
+    },
+    {
+      "requirement_id": "R74-NWG-P01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[51]"
+    },
+    {
+      "requirement_id": "R74-NWG-P02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[52]"
+    },
+    {
+      "requirement_id": "R74-NWG-P03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[53]"
+    },
+    {
+      "requirement_id": "R74-NWG-P04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[54]"
+    },
+    {
+      "requirement_id": "R74-NWG-P05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[55]"
+    },
+    {
+      "requirement_id": "R74-NWG-P06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[56]"
+    },
+    {
+      "requirement_id": "R74-NWG-P07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.NWG.native_source_worklist[57]"
+    },
+    {
+      "requirement_id": "UKB-01",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[0]"
+    },
+    {
+      "requirement_id": "UKB-02",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[1]"
+    },
+    {
+      "requirement_id": "UKB-03",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[2]"
+    },
+    {
+      "requirement_id": "UKB-04",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[3]"
+    },
+    {
+      "requirement_id": "UKB-05",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[4]"
+    },
+    {
+      "requirement_id": "UKB-06",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[5]"
+    },
+    {
+      "requirement_id": "UKB-07",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[6]"
+    },
+    {
+      "requirement_id": "UKB-08",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[7]"
+    },
+    {
+      "requirement_id": "UKB-09",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[8]"
+    },
+    {
+      "requirement_id": "UKB-10",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[9]"
+    },
+    {
+      "requirement_id": "UKB-11",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[10]"
+    },
+    {
+      "requirement_id": "UKB-12",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[11]"
+    },
+    {
+      "requirement_id": "UKB-13",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[12]"
+    },
+    {
+      "requirement_id": "UKB-14",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[13]"
+    },
+    {
+      "requirement_id": "UKB-15",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[14]"
+    },
+    {
+      "requirement_id": "UKB-16",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[15]"
+    },
+    {
+      "requirement_id": "UKB-17",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[16]"
+    },
+    {
+      "requirement_id": "UKB-18",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[17]"
+    },
+    {
+      "requirement_id": "UKB-19",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[18]"
+    },
+    {
+      "requirement_id": "UKB-20",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[19]"
+    },
+    {
+      "requirement_id": "UKB-21",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[20]"
+    },
+    {
+      "requirement_id": "UKB-22",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[21]"
+    },
+    {
+      "requirement_id": "UKB-23",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[22]"
+    },
+    {
+      "requirement_id": "UKB-24",
+      "record_ref": "2026-12-31-run-80-banking-certification-requirements-and-field-gap-matrix.json#$.requirements_crosswalk.UKB[23]"
+    }
+  ],
+  "current_main_existing_public_baseline_reuse": [
+    {
+      "retained_source_pair_ref": "BANK-RP-8f8111188f27e855251386",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[173]",
+      "original_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-strengthens-partnership-aviva-uk-enhance-life-pensions-customer-experience",
+      "original_sha256": "4178e624433fc373fbd3255024e96ecc91fa1b8e5c2b4ebc852198300c6a743b",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-service-tcs-aviva",
+      "main_observation_ids": [
+        "r2-service-tcs-aviva-aviva",
+        "r2-service-tcs-aviva-bancs"
+      ],
+      "main_publisher": "Tata Consultancy Services",
+      "main_declared_document_period_or_date": "Announcement dated 18 December 2025",
+      "main_retained_retrieval": "2026-12-14T22:24:02Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_services.py",
+      "main_git_blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-a2cb7df4d1b47b7aa637ab",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[48]",
+      "original_url": "https://www.deloitte.com/uk/en/about/story/impact/driving-ai-powered-integration-rolls-royce.html",
+      "original_sha256": "ea3b41ed1e39759a4fbaab78648df2ad1bf0a213d72b8cfa213e3425cec36ea7",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-service-deloitte-rolls",
+      "main_observation_ids": [
+        "r2-service-deloitte-rolls-airr"
+      ],
+      "main_publisher": "Deloitte UK",
+      "main_declared_document_period_or_date": "Case study inspected December 2026",
+      "main_retained_retrieval": "2026-12-14T22:24:02Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_services.py",
+      "main_git_blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-b61133c7d160d1ed9ca8c3",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[116]",
+      "original_url": "https://www.nttdata.com/en-gb/insights/case-studies/british-airways-improves-continuity-planning",
+      "original_sha256": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-service-ntt-british-airways",
+      "main_observation_ids": [
+        "r2-service-ntt-british-airways"
+      ],
+      "main_publisher": "NTT DATA",
+      "main_declared_document_period_or_date": "Case study inspected December 2026",
+      "main_retained_retrieval": "2026-12-14T22:30:22Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_services.py",
+      "main_git_blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-1748eac2eb144aea7f04f0",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[42]",
+      "original_url": "https://www.cognizant.com/us/en/case-studies/tyl-by-natwest-scales-innovative-payment-solutions",
+      "original_sha256": "a03725048d9e798dc457a0ae439adcea3fcfec50b8d962841a1240009a87765b",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-service-cognizant-natwest-tyl",
+      "main_observation_ids": [
+        "r2-service-cognizant-natwest-tyl"
+      ],
+      "main_publisher": "Cognizant",
+      "main_declared_document_period_or_date": "Case study inspected December 2026",
+      "main_retained_retrieval": "2026-12-14T22:30:23Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_services.py",
+      "main_git_blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-97bbef6305c967ad76288f",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[232]",
+      "original_url": "https://www.lloydsbankinggroup.com/insights/reimagining-the-future-how-ai-is-transforming-lloyds-banking-group.html",
+      "original_sha256": "f6f477288f219153fc544bca898ee707c3ffc47fdd1e56590a7f41b7efe6d6e2",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-customer-lloyds-platforms",
+      "main_observation_ids": [
+        "r2-customer-lloyds-platforms"
+      ],
+      "main_publisher": "Lloyds Banking Group",
+      "main_declared_document_period_or_date": "July 2025 customer explanation",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_r2_customers.py",
+      "main_git_blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-bdd11c518134884f0ba896",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json#$.records[118]",
+      "original_url": "https://ukstories.microsoft.com/features/easyjets-new-ai-powered-customer-service-platform-takes-flight/",
+      "original_sha256": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-customer-easyjet-contact",
+      "main_observation_ids": [
+        "r2-customer-easyjet-contact"
+      ],
+      "main_publisher": "Microsoft",
+      "main_declared_document_period_or_date": "October 2026 supplier case",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_r2_customers.py",
+      "main_git_blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-041099b1bf31f9bd349b7f",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[86]",
+      "original_url": "https://www.natwestgroup.com/news-and-insights/latest-stories/ai-and-data/2025/mar/accelerating-our-ai-transformation-in-banking-with-openai.html",
+      "original_sha256": "fa491bbf6d61683393b692f6507c3e9566a1ad150193a2684e1c08d1e67dfb66",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-customer-natwest-openai",
+      "main_observation_ids": [
+        "r2-customer-natwest-openai"
+      ],
+      "main_publisher": "NatWest Group",
+      "main_declared_document_period_or_date": "March 2025 customer announcement",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_r2_customers.py",
+      "main_git_blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-20bf7789f8b576d8e2733b",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json#$.records[138]",
+      "original_url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "original_sha256": "ce8027da7dc92d741b7fb8b35a61bdbd1e37134490651ade8ffdfa06e7b69459",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-customer-barclays-claude",
+      "main_observation_ids": [
+        "r2-customer-barclays-claude"
+      ],
+      "main_publisher": "Anthropic",
+      "main_declared_document_period_or_date": "October 2026 supplier case",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_r2_customers.py",
+      "main_git_blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-e4573bda09f6cb76d2a26c",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[144]",
+      "original_url": "https://www.salesforce.com/news/stories/heathrow-airport-customer/",
+      "original_sha256": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-salesforce-heathrow",
+      "main_observation_ids": [
+        "r2-platform-salesforce-heathrow-heathrow"
+      ],
+      "main_publisher": "Salesforce",
+      "main_declared_document_period_or_date": "August 2023 customer case",
+      "main_retained_retrieval": "2026-12-14T22:23:50Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-944f8a62d1700e9cb3d2af",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[167]",
+      "original_url": "https://www.snowflake.com/en/customers/all-customers/case-study/aviva/",
+      "original_sha256": "18d94dbd6c89235d0ac779102cf1df81059c81280bee2b7035304a986e7460e9",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-snowflake-aviva",
+      "main_observation_ids": [
+        "r2-platform-snowflake-aviva-aviva",
+        "r2-platform-snowflake-aviva-constraints"
+      ],
+      "main_publisher": "Snowflake",
+      "main_declared_document_period_or_date": "Undated case inspected",
+      "main_retained_retrieval": "2026-12-14T22:23:48Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-5ee9a3f4ff742b770371e4",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[47]",
+      "original_url": "https://www.databricks.com/customers/rolls-royce",
+      "original_sha256": "f78365602a4c6c201f019cae361db4bef4984efcab45f67f4d6655d389ff742c",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-databricks-rr",
+      "main_observation_ids": [
+        "r2-platform-databricks-rr-rolls-royce"
+      ],
+      "main_publisher": "Databricks",
+      "main_declared_document_period_or_date": "Undated customer case inspected",
+      "main_retained_retrieval": "2026-12-14T22:23:48Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-9854bce8d83612d46d13ab",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[46]",
+      "original_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
+      "original_sha256": "bb66ba7c6204e5cc41a9fc2547b96c6ef211c8928a7e3541f86e05d534ba75f3",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-databricks-genie-fs",
+      "main_observation_ids": [
+        "r2-platform-databricks-genie-fs-credit",
+        "r2-platform-databricks-genie-fs-treasury",
+        "r2-platform-databricks-genie-fs-aml",
+        "r2-platform-databricks-genie-fs-underwriting",
+        "r2-platform-databricks-genie-fs-investment",
+        "r2-platform-databricks-genie-fs-aon",
+        "r2-platform-databricks-genie-fs-indices",
+        "r2-platform-databricks-genie-fs-standard",
+        "r2-platform-databricks-genie-fs-lseg"
+      ],
+      "main_publisher": "Databricks",
+      "main_declared_document_period_or_date": "December 2026 product and customer announcement",
+      "main_retained_retrieval": "2026-12-14T22:31:56Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-56f65c0da52d818663a52e",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[164]",
+      "original_url": "https://www.servicenow.com/customers/natwest.html",
+      "original_sha256": "4b785a105f12426d04f4f00de81963af8ba03ed6178f7863dce0457523545cf4",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-snow-natwest",
+      "main_observation_ids": [
+        "r2-platform-snow-natwest-case"
+      ],
+      "main_publisher": "ServiceNow",
+      "main_declared_document_period_or_date": "Undated historical case with 2020 goal",
+      "main_retained_retrieval": "2026-12-14T22:36:50Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-7edd085f525ebdc96df029",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-03.json#$.records[121]",
+      "original_url": "https://www.oracle.com/uk/customers/heathrow/",
+      "original_sha256": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-platform-oracle-heathrow",
+      "main_observation_ids": [
+        "r2-platform-oracle-heathrow-case"
+      ],
+      "main_publisher": "Oracle",
+      "main_declared_document_period_or_date": "Undated customer case inspected",
+      "main_retained_retrieval": "2026-12-14T22:36:50Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "main_git_blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-4b0f31bf6d0fbc0091fa62",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json#$.records[88]",
+      "original_url": "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-rolls-royce-riverlane-and-university-edinburgh-sign",
+      "original_sha256": "b85f089a11f1a76a1acfc66755735a05eb040bc76163a9cfae5a3311b840e527",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-breadth-riverlane",
+      "main_observation_ids": [
+        "r2-breadth-riverlane"
+      ],
+      "main_publisher": "Quantinuum",
+      "main_declared_document_period_or_date": "Publication dated 2026-07-14",
+      "main_retained_retrieval": "2026-12-14T22:26:24Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_breadth.py",
+      "main_git_blob": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-4b0f31bf6d0fbc0091fa62",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json#$.records[88]",
+      "original_url": "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-rolls-royce-riverlane-and-university-edinburgh-sign",
+      "original_sha256": "b85f089a11f1a76a1acfc66755735a05eb040bc76163a9cfae5a3311b840e527",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "r2-breadth-quantinuum",
+      "main_observation_ids": [
+        "r2-breadth-quantinuum"
+      ],
+      "main_publisher": "Quantinuum",
+      "main_declared_document_period_or_date": "Publication dated 2026-07-14",
+      "main_retained_retrieval": "2026-12-14T22:26:24Z",
+      "main_repository_path": "cios/applications/flora/mundara_r2_breadth.py",
+      "main_git_blob": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-33a4057a25dcacf24346f2",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-01.json#$.records[110]",
+      "original_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "original_sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "easyjet-h126",
+      "main_observation_ids": [
+        "easyjet-h126-units",
+        "easyjet-h126-customer",
+        "easyjet-h126-liquidity",
+        "easyjet-h126-fleet"
+      ],
+      "main_publisher": "easyJet plc",
+      "main_declared_document_period_or_date": "Six months ended 31 March 2026",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_public_evidence.py",
+      "main_git_blob": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    },
+    {
+      "retained_source_pair_ref": "BANK-RP-4407994abe573ab8940643",
+      "retained_pointer": "2026-12-30-run-56-banking-certification-retained-exact-revision-pairs-02.json#$.records[216]",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "original_sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "main_bundled_lifecycle": "current",
+      "main_source_key": "lloyds-q326",
+      "main_observation_ids": [
+        "lloyds-q326-income",
+        "lloyds-q326-curve",
+        "lloyds-q326-capital"
+      ],
+      "main_publisher": "Lloyds Banking Group plc",
+      "main_declared_document_period_or_date": "Nine months ended 30 September 2026",
+      "main_retained_retrieval": null,
+      "main_repository_path": "cios/applications/flora/mundara_public_evidence.py",
+      "main_git_blob": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "main_ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2",
+      "operation_scope": "Existing bounded public factual projection pointer only; no current live actor, audience or Source-owner decision inferred. Do not transfer claims to a different subject/role, or count as new evidence.",
+      "current_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_current_blob_match": true
+    }
+  ],
+  "comparative_axis_file": "2027-01-01-run-92-banking-certification-lloyds-comparative-reuse.json",
+  "exact_pointer_shards": [
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-revision-pairs-01.json",
+      "count": 600
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-revision-pairs-02.json",
+      "count": 305
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+      "count": 800
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-02.json",
+      "count": 800
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-03.json",
+      "count": 162
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-group-pointers-01.json",
+      "count": 646
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-01.json",
+      "count": 1200
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-02.json",
+      "count": 1200
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-03.json",
+      "count": 1200
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-04.json",
+      "count": 1200
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-05.json",
+      "count": 1200
+    },
+    {
+      "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-06.json",
+      "count": 687
+    }
+  ],
+  "no_repeat": "Preserve all historical exact refs; original access/rights holds not silently retried. 17 newly discovered original locators compared to retained pairs/hold locator index; no actual content digest so novelty unresolved.",
+  "exact_historical_MoG_hold": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-retained-inventory.json",
+    "blob": "2c6a074f2179172f3959de7346405a7782a3a938",
+    "positions": "$.held_source_locators[7..14]",
+    "reason": "Explicit historical held source/identity/owner restriction; metadata only; no use expansion."
+  },
+  "hold_count_qualification": "6687 materialized source/capture/hold pointer positions, not unique actual holds. 6425 reported prior vs 6195 materialized pre-R87, unexplained difference 230 preserved. Do not infer withdrawal status, and do not re-open prior held source."
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R92-UKB-gap-closure",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R92-UKB-C01",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Provenance aliases R92-UKB-SLAW (detailed manifest; original-byte HOLD, no qualifying atomic source_refs). Historical source reported law for legal review: contract terms from 31 December 2018, chiefly England/Wales and NI law; qualified restrictions on assignment and verification/value/enforcement information ineffective with specified large enterprise/SPV supplier exemptions and excluded contracts including financial services. Distinguish supplier/payee, debtor/payer, assignee. Current consolidated application and specific contract legal perimeter held; not legal advice."
+    },
+    {
+      "id": "R92-UKB-C02",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Provenance aliases R92-UKB-SDBT24, R92-UKB-SDBT25 (detailed manifest; original-byte HOLD). Reported stocks at 31 March 2024/25, DBT Core Department & Agencies GGS/former RLS3: approved outstanding facilities 7.5/14.4 thousand (as-reported rounded), outstanding approved facility value GBP m 1164/2018, guaranteed amount 815/1413, estimated lifetime ECL liability 162/205. 2024 facility table RLS3; 2024 ECL separately reported subsequent comparator from FY25; original FY24 combined phases 1–3 GBP510m (348+162). All facility types, not IF/ABL-only, revenue, new flows or GVA. FY26 third period discovery in Note16 is held metadata-only after exact R52 lifecycle reconciliation; no substantive figures from that period carried; interim likewise missing."
+    },
+    {
+      "id": "R92-UKB-C03",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-14",
+        "UKB-15",
+        "UKB-17",
+        "UKB-20",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "R92-UKB-SDBT26: original web-readable source discovery matched eight R52 historical MoG/identity/owner restriction pointers, exact reported prior digest a6ff1425f619b274bf2a3d83c9ba48f6d09ded04f02165a4cff0962980744eb5 and prior restrictions metadata-only, do not repoint. Note16 pp216–218 and p138 are candidate locators for independent owner review of guarantee administration and model mechanisms. Suppress 2026 period metrics and mechanisms; no substantive reliance or current-byte SHA inferred. Seek an independently permitted alternative original without bypassing the historical hold."
+    },
+    {
+      "id": "R92-UKB-C04",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-16",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Provenance aliases R92-UKB-SHMT (detailed manifest; original-byte HOLD, no qualifying atomic source_refs). Reported policy/forecast (not actual): July 2026 allocations began, October maximum loan term six→ten years and turnover cap GBP45m→54m; projected incremental supported lending GBP m 1000 FY26/27, 1500 FY27/28, 2000 each FY28/29 and FY29/30, total 6500. Take-up/default/recovery uncertain; guarantees recognised at entry, fees accrue. No IF/ABL split, demand or GVA."
+    },
+    {
+      "id": "R92-UKB-C05",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-08",
+        "UKB-11",
+        "UKB-13",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Provenance aliases R92-UKB-SGuide (detailed manifest; original-byte HOLD, no qualifying atomic source_refs). Reported June 2026 guidance: product coverage term loan/overdraft/asset finance/invoice finance/asset-based lending. UK trading criteria >50% trading-derived turnover; June GBP45m cap historical relative to October HMT policy; then max GBP2m group/viability. Obtain applicable later operational scheme terms before current-rule claims."
+    },
+    {
+      "id": "R92-UKB-C06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-08",
+        "UKB-13",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Rights/access HOLD: UK Finance Business Finance Review Q3 2026 (10 Dec) https://www.ukfinance.org.uk/data-and-research/data/business-finance-review has download agreement limiting redistribution; https://www.ukfinance.org.uk/terms-use §§1–2 commercial restrictions. BBB https://www.british-business-bank.co.uk/terms-and-conditions §§5.2,5.5 and Small Business Finance Markets 2025/26 §2.10 pp151–156 cites UK Finance. Discovery only; no restricted market metrics carried forward."
+    },
+    {
+      "id": "R92-UKB-C07",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "Inference/partition recommendation: separate receivables assignee and debt servicing from finance provider; show public guarantee intermediary separately. Receivables, approved facility stock, guarantee stock, ECL and forecasts are overlapping/non-additive concepts and none is UK GVA. Keep SIC section K economic host distinct from operational role; official SIC output/intermediate consumption and geography/residual reconciliation required. ONS query-bearing workbook held. No numerical P6.1 partition or aggregate from enterprise accounts. FY26 source found held on exact historical locator; no substantive values/mechanisms from it adopted."
+    },
+    {
+      "id": "R92-UKB-C08",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [],
+      "text": "If independently eligible: separate as-at small multiples for approved count, facility stock and guaranteed stock, ECL with disaggregation bridge from FY24 combined to FY25 comparator. Only two period leads now; suppress third period because FY26 source is historical MoG hold; latest interim missing. Role flow supplier→assignee→debtor, public guarantor→lender overlay following independent eligible mechanism confirmation; separate October projection dashed timeline. Drill into Note16. No actual/forecast mix or IF/ABL-specific assumption."
+    }
+  ]
+}
