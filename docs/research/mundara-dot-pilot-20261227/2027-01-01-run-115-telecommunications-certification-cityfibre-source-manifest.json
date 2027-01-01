@@ -1,0 +1,2468 @@
+{
+  "run_index": 115,
+  "mission_id": "R115-CF",
+  "retrieval_date": "2027-01-01",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "6b3d16198a6da868aefe9294e7a31defcade6c82",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "owner_authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "scope": "Existing CityFibre UK wholesale infrastructure profile /mundara/uk/technology/cityfibre and retained binding candidate only. This bounded increment is named buyer-side Coventry City Council published individual expenditure entries to CityFibre Ltd (Council supplier ID 414980; not company registration number), distinct contract-register supplier Cityfibre Holdings Limited and separately Leicestershire Lot 11 local programme milestone and conditional social value. Do not treat buyer payments as seller revenue, total spend, VAT treatment, network operating metric, recognised accounts, consolidated UK actuals or GVA; no widening group or legal identity.",
+  "sources": [
+    {
+      "source_id": "R115-CF-S-REGOCT",
+      "url": "https://www.coventry.gov.uk/downloads/file/47574/contracts-register-october-2026-csv-",
+      "sha256": "17bc00aad761c74ec3e87a444cc5667575be6c9fbc570d83aaf9a99085453b24",
+      "byte_length": 923142,
+      "raw_filename": "REGOCT.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Contracts Register — October 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "October 2026 quarterly listing, header or landing list label; HTTP Last-Modified metadata not exact publication date",
+      "reporting_period": "October 2026 register snapshot, contract date fields as displayed",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; Cityfibre Holdings Limited supplier as displayed, legal party independently unbound",
+      "original_locator": "CSV logical header row 4; row 14 CONTRACT - 00014433; row 1184 COV - 26659",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Quarterly official buyer register; projected value fields not actual and dates may be ambiguous across revisions, separate supplier name not company registration number. No awarded amount, lifecycle activity or legal instrument inferred.",
+      "http_last_modified": "Tue, 13 Oct 2026 15:55:42 GMT",
+      "secondary_sha256": "17bc00aad761c74ec3e87a444cc5667575be6c9fbc570d83aaf9a99085453b24",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "logical_row_1_based": 14,
+          "header_row_1_based": 4,
+          "fields": {
+            "Contract Reference": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Contract Reference",
+              "display_value": "CONTRACT - 00014433"
+            },
+            "Contract Title": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Contract Title",
+              "display_value": "COV - Network Lease Agreement"
+            },
+            "Contract Description": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Contract Description",
+              "display_value": "Fibre network connections lease for Council premises"
+            },
+            "Projected Value": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Projected Value",
+              "display_value": "£563,950"
+            },
+            "Start Date": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Start Date",
+              "display_value": "03/06/2014"
+            },
+            "Expiry Date": {
+              "column_1_based": 15,
+              "column": "O",
+              "header_display": "Expiry Date",
+              "display_value": "03/06/2045"
+            },
+            "Supplier": {
+              "column_1_based": 16,
+              "column": "P",
+              "header_display": "Supplier",
+              "display_value": "Cityfibre Holdings Limited"
+            },
+            "Contract Type": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Contract Type",
+              "display_value": "Contract"
+            },
+            "Which Regulation Applies?": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Which Regulation Applies?",
+              "display_value": "Public Contracts Regulations 2015 (PCR2015)"
+            },
+            "Which Process Was Followed?": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Which Process Was Followed?",
+              "display_value": "Open (PCR2015)"
+            }
+          },
+          "original_display_unit": "GBP, projected value displayed with £ and integer pounds; no actual spend",
+          "limitations": "Buyer register projected value and date/name fields; not awarded exact value, performance, annual spend, supplier revenue or proof of actual legal party. No normalization to actual."
+        },
+        {
+          "logical_row_1_based": 1184,
+          "header_row_1_based": 4,
+          "fields": {
+            "Contract Reference": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Contract Reference",
+              "display_value": "COV - 26659"
+            },
+            "Contract Title": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Contract Title",
+              "display_value": "COV - 850101685 CityFibre"
+            },
+            "Contract Description": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Contract Description",
+              "display_value": "New dark fibre network connection for Coombe Abbey to connect it to the council's IT network"
+            },
+            "Projected Value": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Projected Value",
+              "display_value": "£25,082"
+            },
+            "Start Date": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Start Date",
+              "display_value": "01/07/2026"
+            },
+            "Expiry Date": {
+              "column_1_based": 15,
+              "column": "O",
+              "header_display": "Expiry Date",
+              "display_value": "01/05/2031"
+            },
+            "Supplier": {
+              "column_1_based": 16,
+              "column": "P",
+              "header_display": "Supplier",
+              "display_value": "Cityfibre Holdings Limited"
+            },
+            "Contract Type": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Contract Type",
+              "display_value": "Exception"
+            },
+            "Which Regulation Applies?": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Which Regulation Applies?",
+              "display_value": "Contract Procedure Rules (CPRs)"
+            },
+            "Which Process Was Followed?": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Which Process Was Followed?",
+              "display_value": "Exception (CPRs)"
+            }
+          },
+          "original_display_unit": "GBP, projected value displayed with £ and integer pounds; no actual spend",
+          "limitations": "Buyer register projected value and date/name fields; not awarded exact value, performance, annual spend, supplier revenue or proof of actual legal party. No normalization to actual."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-REGJUL",
+      "url": "https://www.coventry.gov.uk/downloads/file/47237/contracts-register-july-2026-csv-",
+      "sha256": "40eba4b990e6a774d51304193c84ea7d1aeefbfa1bae129ed3472b9c100351fa",
+      "byte_length": 900653,
+      "raw_filename": "REGJUL.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Contracts Register — July 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "July 2026 quarterly listing, header or landing list label; HTTP Last-Modified metadata not exact publication date",
+      "reporting_period": "July 2026 register snapshot, contract date fields as displayed",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; Cityfibre Holdings Limited supplier as displayed, legal party independently unbound",
+      "original_locator": "CSV logical header row 4; row 762 CONTRACT - 00014433",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Quarterly official buyer register; projected value fields not actual and dates may be ambiguous across revisions, separate supplier name not company registration number. No awarded amount, lifecycle activity or legal instrument inferred.",
+      "http_last_modified": "Mon, 13 Jul 2026 14:07:40 GMT",
+      "secondary_sha256": "40eba4b990e6a774d51304193c84ea7d1aeefbfa1bae129ed3472b9c100351fa",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "logical_row_1_based": 762,
+          "header_row_1_based": 4,
+          "fields": {
+            "Contract Reference": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Contract Reference",
+              "display_value": "CONTRACT - 00014433"
+            },
+            "Contract Title": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Contract Title",
+              "display_value": "COV - Network Lease Agreement"
+            },
+            "Contract Description": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Contract Description",
+              "display_value": "Fibre network connections lease for Council premises"
+            },
+            "Projected Value": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Projected Value",
+              "display_value": "£563,950"
+            },
+            "Start Date": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Start Date",
+              "display_value": "03/06/2014"
+            },
+            "Expiry Date": {
+              "column_1_based": 15,
+              "column": "O",
+              "header_display": "Expiry Date",
+              "display_value": "03/06/2045"
+            },
+            "Supplier": {
+              "column_1_based": 16,
+              "column": "P",
+              "header_display": "Supplier",
+              "display_value": "Cityfibre Holdings Limited"
+            },
+            "Contract Type": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Contract Type",
+              "display_value": "Contract"
+            },
+            "Which Regulation Applies?": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Which Regulation Applies?",
+              "display_value": "Public Contracts Regulations 2015 (PCR2015)"
+            },
+            "Which Process Was Followed?": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Which Process Was Followed?",
+              "display_value": "Open (PCR2015)"
+            }
+          },
+          "original_display_unit": "GBP, projected value displayed with £ and integer pounds; no actual spend",
+          "limitations": "Buyer register projected value and date/name fields; not awarded exact value, performance, annual spend, supplier revenue or proof of actual legal party. No normalization to actual."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-REGAPR",
+      "url": "https://www.coventry.gov.uk/downloads/file/46883/contracts-register-april-2026-csv-",
+      "sha256": "8f144899d3c49cdff663924d51a9c61cf481696b1d30bae4c8fa69398b85d7bb",
+      "byte_length": 884399,
+      "raw_filename": "REGAPR.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Contracts Register — April 2026 CSV",
+      "document_date": "2026-04-01",
+      "document_date_basis": "April 2026 quarterly listing, header or landing list label; HTTP Last-Modified metadata not exact publication date; header states 01 April 2026",
+      "reporting_period": "April 2026 register snapshot, contract date fields as displayed",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; Cityfibre Holdings Limited supplier as displayed, legal party independently unbound",
+      "original_locator": "CSV logical header row 5; row 796 CONTRACT - 00014433",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Quarterly official buyer register; projected value fields not actual and dates may be ambiguous across revisions, separate supplier name not company registration number. No awarded amount, lifecycle activity or legal instrument inferred.",
+      "http_last_modified": "Tue, 21 Apr 2026 08:11:40 GMT",
+      "secondary_sha256": "8f144899d3c49cdff663924d51a9c61cf481696b1d30bae4c8fa69398b85d7bb",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "logical_row_1_based": 796,
+          "header_row_1_based": 5,
+          "fields": {
+            "Contract Reference": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Contract Reference",
+              "display_value": "CONTRACT - 00014433"
+            },
+            "Contract Title": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Contract Title",
+              "display_value": "COV - Network Lease Agreement"
+            },
+            "Contract Description": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Contract Description",
+              "display_value": "Fibre network connections lease for Council premises"
+            },
+            "Projected Value": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Projected Value",
+              "display_value": "£563,950"
+            },
+            "Start Date": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Start Date",
+              "display_value": "03/06/2014"
+            },
+            "Expiry Date": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Expiry Date",
+              "display_value": "03/06/2045"
+            },
+            "Supplier": {
+              "column_1_based": 15,
+              "column": "O",
+              "header_display": "Supplier",
+              "display_value": "Cityfibre Holdings Limited"
+            },
+            "Contract Type": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Contract Type",
+              "display_value": "Contract"
+            },
+            "Which Regulation Applies?": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Which Regulation Applies?",
+              "display_value": "Public Contracts Regulations 2015 (PCR2015)"
+            },
+            "Which Process Was Followed?": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Which Process Was Followed?",
+              "display_value": "Open (PCR2015)"
+            }
+          },
+          "original_display_unit": "GBP, projected value displayed with £ and integer pounds; no actual spend",
+          "limitations": "Buyer register projected value and date/name fields; not awarded exact value, performance, annual spend, supplier revenue or proof of actual legal party. No normalization to actual."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-REGJAN",
+      "url": "https://www.coventry.gov.uk/downloads/file/46396/contracts-register-january-2026-csv-",
+      "sha256": "f816933e13bdf25e5bcfa4f517dbf1f0d7bac251aa409e21366b0fc11dea3476",
+      "byte_length": 889655,
+      "raw_filename": "REGJAN.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Contracts Register — January 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "January 2026 quarterly listing, header or landing list label; HTTP Last-Modified metadata not exact publication date",
+      "reporting_period": "January 2026 register snapshot, contract date fields as displayed",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; Cityfibre Holdings Limited supplier as displayed, legal party independently unbound",
+      "original_locator": "CSV logical header row 5; row 736 CONTRACT - 00014433",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Quarterly official buyer register; projected value fields not actual and dates may be ambiguous across revisions, separate supplier name not company registration number. No awarded amount, lifecycle activity or legal instrument inferred.",
+      "http_last_modified": "Mon, 19 Jan 2026 12:04:35 GMT",
+      "secondary_sha256": "f816933e13bdf25e5bcfa4f517dbf1f0d7bac251aa409e21366b0fc11dea3476",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "logical_row_1_based": 736,
+          "header_row_1_based": 5,
+          "fields": {
+            "Contract Reference": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Contract Reference",
+              "display_value": "CONTRACT - 00014433"
+            },
+            "Contract Title": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Contract Title",
+              "display_value": "COV - Network Lease Agreement"
+            },
+            "Contract Description": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Contract Description",
+              "display_value": "Fibre network connections lease for Council premises"
+            },
+            "Projected Value": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Projected Value",
+              "display_value": "£563,950"
+            },
+            "Start Date": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Start Date",
+              "display_value": "06/03/2014"
+            },
+            "Expiry Date": {
+              "column_1_based": 15,
+              "column": "O",
+              "header_display": "Expiry Date",
+              "display_value": "06/03/2045"
+            },
+            "Supplier": {
+              "column_1_based": 16,
+              "column": "P",
+              "header_display": "Supplier",
+              "display_value": "Cityfibre Holdings Limited"
+            },
+            "Contract Type": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Contract Type",
+              "display_value": "Contract"
+            },
+            "Which Regulation Applies?": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Which Regulation Applies?",
+              "display_value": "Public Contracts Regulations 2015 (PCR2015)"
+            },
+            "Which Process Was Followed?": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Which Process Was Followed?",
+              "display_value": "Open (PCR2015)"
+            }
+          },
+          "original_display_unit": "GBP, projected value displayed with £ and integer pounds; no actual spend",
+          "limitations": "Buyer register projected value and date/name fields; not awarded exact value, performance, annual spend, supplier revenue or proof of actual legal party. No normalization to actual."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYNOV",
+      "url": "https://www.coventry.gov.uk/downloads/file/47768/spend-over-500-november-2026",
+      "sha256": "fa5d7bcc201c9a5603ed2c6bcf7a85f32e618e25c1b9202f6f4aecfcff25e314",
+      "byte_length": 2706684,
+      "raw_filename": "PAYNOV.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — November 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list November 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-11-01/2026-11-30 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 2308 transaction 3993910; row 2309 transaction 3993929; row 2310 transaction 3993903; row 2311 transaction 3993763",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Wed, 02 Dec 2026 15:27:57 GMT",
+      "secondary_sha256": "fa5d7bcc201c9a5603ed2c6bcf7a85f32e618e25c1b9202f6f4aecfcff25e314",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3993910",
+          "logical_row_1_based": 2308,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "261517"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "ICT Consultancy"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11267"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Network Services"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R4534"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Computing - Infrastructure"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3993910"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202608"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "29/05/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "30,000.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.03",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-05-29",
+          "period_label": "202608",
+          "period_of_published_csv": "2026-11-01/2026-11-30",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        },
+        {
+          "group_id": "R115-CF-G-3993929",
+          "logical_row_1_based": 2309,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "261517"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "ICT Consultancy"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11267"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Network Services"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R4534"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Computing - Infrastructure"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3993929"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202608"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "29/05/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "140,700.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.1407",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-05-29",
+          "period_label": "202608",
+          "period_of_published_csv": "2026-11-01/2026-11-30",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        },
+        {
+          "group_id": "R115-CF-G-3993903",
+          "logical_row_1_based": 2310,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "261517"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "ICT Consultancy"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11267"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Network Services"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R4534"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Computing - Infrastructure"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3993903"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202608"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "29/05/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "10,267.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.010267",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-05-29",
+          "period_label": "202608",
+          "period_of_published_csv": "2026-11-01/2026-11-30",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        },
+        {
+          "group_id": "R115-CF-G-3993763",
+          "logical_row_1_based": 2311,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "371010"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "Street Lighting"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11323"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Data Centre Services"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R2100"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Energy - Electricity"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3993763"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202608"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "31/03/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "36,000.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.036",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-03-31",
+          "period_label": "202608",
+          "period_of_published_csv": "2026-11-01/2026-11-30",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYOCT",
+      "url": "https://www.coventry.gov.uk/downloads/file/47688/spend-over-500-october-2026",
+      "sha256": "2729dab6a631f79edb9b76535eca116e30775131b93866722e89336190b77152",
+      "byte_length": 2625297,
+      "raw_filename": "PAYOCT.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — October 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list October 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-10-01/2026-10-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; all logical data rows searched for named CityFibre / matching contract code; no exact name match, not zero exposure",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Tue, 17 Nov 2026 14:37:36 GMT",
+      "secondary_sha256": "2729dab6a631f79edb9b76535eca116e30775131b93866722e89336190b77152",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYSEP",
+      "url": "https://www.coventry.gov.uk/downloads/file/47475/spend-over-500-september-2026",
+      "sha256": "c0f83464cfd6074066139a0159c44c6a86170da685fc3f3ee950469907802301",
+      "byte_length": 2637959,
+      "raw_filename": "PAYSEP.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — September 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list September 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-09-01/2026-09-30 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; all logical data rows searched for named CityFibre / matching contract code; no exact name match, not zero exposure",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Fri, 02 Oct 2026 09:09:00 GMT",
+      "secondary_sha256": "c0f83464cfd6074066139a0159c44c6a86170da685fc3f3ee950469907802301",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYAUG",
+      "url": "https://www.coventry.gov.uk/downloads/file/47473/spend-over-500-august-2026",
+      "sha256": "1e412b5da34cfd2ab7b2b5d266b2aec4ce1987b5ef4da259b8a4b93cf9eb38d5",
+      "byte_length": 2603621,
+      "raw_filename": "PAYAUG.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — August 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list August 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-08-01/2026-08-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; all logical data rows searched for named CityFibre / matching contract code; no exact name match, not zero exposure",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Fri, 02 Oct 2026 09:31:57 GMT",
+      "secondary_sha256": "1e412b5da34cfd2ab7b2b5d266b2aec4ce1987b5ef4da259b8a4b93cf9eb38d5",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYJUL",
+      "url": "https://www.coventry.gov.uk/downloads/file/47335/spend-over-500-july-2026",
+      "sha256": "23b7d9ea1f92c8c8467cdbdfd69d0460c3d66f8c3aeac9d9be5b31e5917c6050",
+      "byte_length": 2380548,
+      "raw_filename": "PAYJUL.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — July 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list July 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-07-01/2026-07-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 2053 transaction 3968582",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Thu, 13 Aug 2026 15:03:27 GMT",
+      "secondary_sha256": "23b7d9ea1f92c8c8467cdbdfd69d0460c3d66f8c3aeac9d9be5b31e5917c6050",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3968582",
+          "logical_row_1_based": 2053,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "231810"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "Highways Surveys"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Economic Growth"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "10869"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "Air Quality Early Measures"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "C1005"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Surveyors Fees"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3968582"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202604"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "30/06/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "2,528.57"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.00252857",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-06-30",
+          "period_label": "202604",
+          "period_of_published_csv": "2026-07-01/2026-07-31",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYJUN",
+      "url": "https://www.coventry.gov.uk/downloads/file/47271/spend-over-500-june-2026",
+      "sha256": "3a20046ec0b842c02d60a29f75dbdea30928fa5a1f696dbecf2ce45e1d3a1808",
+      "byte_length": 3001431,
+      "raw_filename": "PAYJUN.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — June 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list June 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-06-01/2026-06-30 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; all logical data rows searched for named CityFibre / matching contract code; no exact name match, not zero exposure",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Fri, 24 Jul 2026 09:05:28 GMT",
+      "secondary_sha256": "3a20046ec0b842c02d60a29f75dbdea30928fa5a1f696dbecf2ce45e1d3a1808",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYMAY",
+      "url": "https://www.coventry.gov.uk/downloads/file/47146/spend-over-500-may-2026",
+      "sha256": "4173da68dabb539c1c081435b9ede473fb53cf5b37bfcdc602ab675b5038c42f",
+      "byte_length": 2131147,
+      "raw_filename": "PAYMAY.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — May 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list May 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-05-01/2026-05-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; all logical data rows searched for named CityFibre / matching contract code; no exact name match, not zero exposure",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Tue, 30 Jun 2026 08:17:14 GMT",
+      "secondary_sha256": "4173da68dabb539c1c081435b9ede473fb53cf5b37bfcdc602ab675b5038c42f",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYAPR",
+      "url": "https://www.coventry.gov.uk/downloads/file/47144/spend-over-500-april-2026",
+      "sha256": "181208323e3b6ddabc62a669e2ae9dca7a964cb581c547982ccc2724002c39f5",
+      "byte_length": 3916040,
+      "raw_filename": "PAYAPR.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — April 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list April 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-04-01/2026-04-30 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 3586 transaction 3945509",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Mon, 29 Jun 2026 21:10:11 GMT",
+      "secondary_sha256": "181208323e3b6ddabc62a669e2ae9dca7a964cb581c547982ccc2724002c39f5",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3945509",
+          "logical_row_1_based": 3586,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "261517"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "ICT Consultancy"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11188"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Schools and Academies SLA"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R4534"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Computing - Infrastructure"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3945509"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202601"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "31/03/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "4,895.04"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.00489504",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-03-31",
+          "period_label": "202601",
+          "period_of_published_csv": "2026-04-01/2026-04-30",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYMAR",
+      "url": "https://www.coventry.gov.uk/downloads/file/46893/spend-over-500-march-2026",
+      "sha256": "bcd60d7a405bd7ba983573b67194346527562a6378192b2e702ca42cc502a046",
+      "byte_length": 2804684,
+      "raw_filename": "PAYMAR.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — March 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list March 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-03-01/2026-03-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 2266 transaction 3936457; row 2267 transaction 3936430",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Tue, 28 Apr 2026 11:54:17 GMT",
+      "secondary_sha256": "bcd60d7a405bd7ba983573b67194346527562a6378192b2e702ca42cc502a046",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3936457",
+          "logical_row_1_based": 2266,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "391200"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "Engineering"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Regeneration and Economy Development"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11646"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "Urban Traffic Control"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "C1106"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Engineering Works"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3936457"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202512"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "27/02/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "1,700.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.0017",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-02-27",
+          "period_label": "202512",
+          "period_of_published_csv": "2026-03-01/2026-03-31",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        },
+        {
+          "group_id": "R115-CF-G-3936430",
+          "logical_row_1_based": 2267,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "391450"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "Highways Guard Rails & Signs"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Regeneration and Economy Development"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11646"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "Urban Traffic Control"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R2076"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Highways Work"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3936430"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202512"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "27/02/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "1,170.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.00117",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-02-27",
+          "period_label": "202512",
+          "period_of_published_csv": "2026-03-01/2026-03-31",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYFEB",
+      "url": "https://www.coventry.gov.uk/downloads/file/46675/spend-over-500-february-2026",
+      "sha256": "5a462234dd57e87d4117e521f117acedec5b2d24992f87757514be3323747d7e",
+      "byte_length": 2500735,
+      "raw_filename": "PAYFEB.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — February 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list February 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-02-01/2026-02-28 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 1760 transaction 3928604",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Mon, 23 Mar 2026 08:41:02 GMT",
+      "secondary_sha256": "5a462234dd57e87d4117e521f117acedec5b2d24992f87757514be3323747d7e",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3928604",
+          "logical_row_1_based": 1760,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "371000"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "Electricity"
+            },
+            "Supplier": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre",
+              "display_value": "11323"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Data Centre Services"
+            },
+            "Account Code": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code",
+              "display_value": "R2100"
+            },
+            "Account Code(T)": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Account Code(T)",
+              "display_value": "Energy - Electricity"
+            },
+            "Transaction No": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Transaction No",
+              "display_value": "3928604"
+            },
+            "Period": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Period",
+              "display_value": "202511"
+            },
+            "Transaction Date": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Transaction Date",
+              "display_value": "30/01/2026"
+            },
+            "Amount": {
+              "column_1_based": 14,
+              "column": "N",
+              "header_display": "Amount",
+              "display_value": "30,000.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.03",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-01-30",
+          "period_label": "202511",
+          "period_of_published_csv": "2026-02-01/2026-02-28",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-PAYJAN",
+      "url": "https://www.coventry.gov.uk/downloads/file/46444/spend-over-500-january-2026",
+      "sha256": "b1d955debee3c460e90878a51547ded27d87bca8841af0716edd0568f68b895e",
+      "byte_length": 2375717,
+      "raw_filename": "PAYJAN.csv",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500 — January 2026 CSV",
+      "document_date": null,
+      "document_date_basis": "File list January 2026 reporting label; HTTP Last-Modified metadata not necessarily publication date; transaction dates and Period shown separately",
+      "reporting_period": "2026-01-01/2026-01-31 (published file month; not an inferred accounting or settlement period)",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK local authority buyer Coventry City Council; named CityFibre Ltd individual supplier transaction reporting",
+      "original_locator": "CSV logical header row 1; row 2031 transaction 3925883",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Local authority spend-over-500 reporting threshold, dates and codes as published. Legal supplier company number absent; no exact contract, receipt, service proof, VAT basis, whole month/annual total or seller income inference. No-match reports do not imply zero expenditure.",
+      "http_last_modified": "Thu, 12 Feb 2026 15:01:02 GMT",
+      "secondary_sha256": "b1d955debee3c460e90878a51547ded27d87bca8841af0716edd0568f68b895e",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": "cp1252",
+      "selectors": [
+        {
+          "group_id": "R115-CF-G-3925883",
+          "logical_row_1_based": 2031,
+          "header_row_1_based": 1,
+          "fields": {
+            "Proclass": {
+              "column_1_based": 1,
+              "column": "A",
+              "header_display": "Proclass",
+              "display_value": "261517"
+            },
+            "Proclass(T)": {
+              "column_1_based": 2,
+              "column": "B",
+              "header_display": "Proclass(T)",
+              "display_value": "ICT Consultancy"
+            },
+            "Supplier": {
+              "column_1_based": 3,
+              "column": "C",
+              "header_display": "Supplier",
+              "display_value": "414980"
+            },
+            "Supplier(T)": {
+              "column_1_based": 4,
+              "column": "D",
+              "header_display": "Supplier(T) ",
+              "display_value": "CityFibre Ltd"
+            },
+            "Directorate(T)": {
+              "column_1_based": 5,
+              "column": "E",
+              "header_display": "Directorate(T)",
+              "display_value": "Division: Digital Services"
+            },
+            "Cost Centre": {
+              "column_1_based": 6,
+              "column": "F",
+              "header_display": "Cost Centre",
+              "display_value": "11267"
+            },
+            "Cost Centre(T)": {
+              "column_1_based": 7,
+              "column": "G",
+              "header_display": "Cost Centre(T)",
+              "display_value": "ICT Network Services"
+            },
+            "Account Code": {
+              "column_1_based": 8,
+              "column": "H",
+              "header_display": "Account Code",
+              "display_value": "R4534"
+            },
+            "Account Code(T)": {
+              "column_1_based": 9,
+              "column": "I",
+              "header_display": "Account Code(T)",
+              "display_value": "Computing - Infrastructure"
+            },
+            "Transaction No": {
+              "column_1_based": 10,
+              "column": "J",
+              "header_display": "Transaction No",
+              "display_value": "3925883"
+            },
+            "Period": {
+              "column_1_based": 11,
+              "column": "K",
+              "header_display": "Period",
+              "display_value": "202510"
+            },
+            "Transaction Date": {
+              "column_1_based": 12,
+              "column": "L",
+              "header_display": "Transaction Date",
+              "display_value": "22/01/2026"
+            },
+            "Amount": {
+              "column_1_based": 13,
+              "column": "M",
+              "header_display": "Amount",
+              "display_value": "24,924.00"
+            }
+          },
+          "currency": "GBP, local Council Spending over £500 publisher index and transparency page",
+          "original_display_unit": "GBP (amount column in pounds with decimal pence; no currency sign in CSV)",
+          "normalized_unit": "GBP million",
+          "normalized_decimal": "0.024924",
+          "normalization": "remove thousands comma, decimal exact / 1000000; no rounding",
+          "transaction_date_iso": "2026-01-22",
+          "period_label": "202510",
+          "period_of_published_csv": "2026-01-01/2026-01-31",
+          "scope": "Council buyer named supplier as published; transaction code, date, reported period with no settlement date claimed",
+          "limitations": "The reporting month is the file label; Transaction Date and Period retained verbatim separately. Not invoice/settlement date/actual delivered, seller turnover, whole contract or full annual spend; VAT treatment unstated."
+        }
+      ],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-COVREG",
+      "url": "https://www.coventry.gov.uk/downloads/download/1362/contracts_register",
+      "sha256": "d8029355276f0cce9ec9e91272fea8d204298f34ca00bcb9d13aec5fb9130573",
+      "byte_length": 115818,
+      "raw_filename": "COVREG.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Contracts Register",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Listing of quarterly registers; October 2026 through historical snapshots; capture as of retrieval",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "listing, heading and 2026 January, April, July and October CSV link labels",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Listing establishes current contracts register and clean original links only; not signed contract, dates or supplier legal verification.",
+      "http_last_modified": null,
+      "secondary_sha256": "d8029355276f0cce9ec9e91272fea8d204298f34ca00bcb9d13aec5fb9130573",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-COVSPEND",
+      "url": "https://www.coventry.gov.uk/downloads/download/818/spending_over_500",
+      "sha256": "6fb94e5389a89df18adf2043d5364b6c1c8a294eef41666461402bbaecb231a9",
+      "byte_length": 213328,
+      "raw_filename": "COVSPEND.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Spending over £500",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Page lists monthly reporting files through November 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "heading; publication description; individual 2026 January–November CSV links",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Index is not transaction amount or date evidence; use exact individual CSV revisions.",
+      "http_last_modified": null,
+      "secondary_sha256": "6fb94e5389a89df18adf2043d5364b6c1c8a294eef41666461402bbaecb231a9",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-COVOGL",
+      "url": "https://www.coventry.gov.uk/information-governance/open-data",
+      "sha256": "1bf9166f4b882912bb7979ccfaf91c4487f6b5c62e119959ded647e7c2c3ffb8",
+      "byte_length": 42650,
+      "raw_filename": "COVOGL.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Open data",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Rights statement at retrieval; metadata modified 2016-10-24, not new licence effective date",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "About our open data; Who can use this data?; Transparency category",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Publisher describes its procurement/contracts/expenditure datasets as openly reusable subject to Open Government Licence; does not grant CIOS specific operation.",
+      "http_last_modified": null,
+      "secondary_sha256": "1bf9166f4b882912bb7979ccfaf91c4487f6b5c62e119959ded647e7c2c3ffb8",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-COVTRANS",
+      "url": "https://www.coventry.gov.uk/budgets-spending/transparency",
+      "sha256": "7a084d480148ce29a68e984db257cf7baa0d88cdc21a0b40f809df872d91b377",
+      "byte_length": 39185,
+      "raw_filename": "COVTRANS.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Transparency: All purchase spending",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Transparency description current retrieval; metadata modified 2011-01-11, not release date",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "Spend over £500; reports format; Contracts Register",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Publisher describes payments over £500 and reporting schema; no evidence of seller receipt, invoice, VAT or transaction settlement date.",
+      "http_last_modified": null,
+      "secondary_sha256": "7a084d480148ce29a68e984db257cf7baa0d88cdc21a0b40f809df872d91b377",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-OGLDETAIL",
+      "url": "https://www.coventry.gov.uk/information-governance/open-data/2",
+      "sha256": "d9c74cf7e597140f15f30a415e18f8a75650f96ad9a0ab28b3e88993bbaaefb6",
+      "byte_length": 41503,
+      "raw_filename": "OGLDETAIL.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Open data: Who can use this data?",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Licence terms live at retrieval",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "Using our information; Terms and Conditions and guidance for use; things you are free to do; attribution and exclusions; OGL v1.0 reference/link",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Explicit open data licence terms for council information. Separate third-party rights; required attribution and no official endorsement; independent source-operation decision still necessary.",
+      "http_last_modified": null,
+      "secondary_sha256": "d9c74cf7e597140f15f30a415e18f8a75650f96ad9a0ab28b3e88993bbaaefb6",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-TRANSRIGHTS",
+      "url": "https://www.coventry.gov.uk/budgets-spending/transparency/2",
+      "sha256": "b6c624d0a960d9aabf584754d24afcca4d87d3273a1edca47ced0f4772682b52",
+      "byte_length": 38152,
+      "raw_filename": "TRANSRIGHTS.html",
+      "publisher": "Coventry City Council",
+      "document_title": "Transparency: How can I use this data?",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Rights text live at retrieval",
+      "retrieval_date": "2027-01-01",
+      "scope": "Coventry City Council transparency and licensing; not enterprise-specific actuals",
+      "original_locator": "How can I use this data?",
+      "status": "candidate_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Coventry City Council open data page and Who can use this data? page expressly license public reuse and commercial exploitation subject to attribution (Council names Open Government Licence v1.0); transparency data-specific rights page refers to data.gov.uk terms. Exact rights pages in R115-CF sources. No inferred v3 licence, no third-party content, personal information or endorsement. CIOS operation, rights, source-owner decisions, purpose/audience, lifecycle and CSV selector adapter still independently reviewable.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Council states spend data freely usable under terms of data.gov.uk; specific local open data licensing terms also captured separately. No inferred version or redistributor rights.",
+      "http_last_modified": null,
+      "secondary_sha256": "b6c624d0a960d9aabf584754d24afcca4d87d3273a1edca47ced0f4772682b52",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-LEICPROJ",
+      "url": "https://www.leicestershire.gov.uk/leisure-and-community/digital-leicestershire/project-gigabit",
+      "sha256": "be05a27625c65d4d0ffa55617ccc78aab2108df160e54438131ae741ec317292",
+      "byte_length": 105263,
+      "raw_filename": "LEICPROJ.html",
+      "publisher": "Leicestershire County Council",
+      "document_title": "Project Gigabit",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Lot 11 dated milestones through June 2026; future to 2029; page HTTP Last-Modified 2026-12-30, not published date",
+      "retrieval_date": "2027-01-01",
+      "scope": "Leicestershire County Council local programme, Lot 11 or social-value partner announcement; no group-wide attribution",
+      "original_locator": "Coverage in Leicestershire; Project timelines, Dec 2024 build and June 2026 first connected premises; neighbouring lots",
+      "status": "research_context_rights_hold_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Leicestershire County Council copyright page expressly permits free non-commercial research, personal study and internal distribution, attribution required. Commercial or other reuse requires request; third-party content separate. HOLD for commercial/integration/published use; no OGL or enterprise-source admission inferred. Only factual paraphrase and minimal numbers for internal research candidate visibility; no graphics, quotes or raw bytes reproduced.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "No count of live connections, precise connection acceptance dates or outcomes. Prior BDUK revised target and award not re-encoded.",
+      "http_last_modified": "Wed, 30 Dec 2026 17:51:10 GMT",
+      "secondary_sha256": "be05a27625c65d4d0ffa55617ccc78aab2108df160e54438131ae741ec317292",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-LEICLOVE",
+      "url": "https://www.leicestershire.gov.uk/news/broadband-project-to-bolster-digital-wellbeing-support-for-youngsters",
+      "sha256": "48592538b0ddaf03e9d3c6154599da58293376549b1a53f05ba7e71aa5bf9ca5",
+      "byte_length": 115813,
+      "raw_filename": "LEICLOVE.html",
+      "publisher": "Leicestershire County Council",
+      "document_title": "Broadband project to bolster digital wellbeing support for youngsters",
+      "document_date": "2026-12-02",
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Dated announcement 2 Dec 2026; publication says November launch (past relative to article), timing unclear",
+      "retrieval_date": "2027-01-01",
+      "scope": "Leicestershire County Council local programme, Lot 11 or social-value partner announcement; no group-wide attribution",
+      "original_locator": "Publication date; paragraph on selection and grant; paragraphs describing proposed workshops and reach",
+      "status": "research_context_rights_hold_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Leicestershire County Council copyright page expressly permits free non-commercial research, personal study and internal distribution, attribution required. Commercial or other reuse requires request; third-party content separate. HOLD for commercial/integration/published use; no OGL or enterprise-source admission inferred. Only factual paraphrase and minimal numbers for internal research candidate visibility; no graphics, quotes or raw bytes reproduced.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Grant amount context ambiguous as award or fund and no actual payment; projected beneficiary range and delivery schedule are not actual outcomes; no customer contracts or actual measured uptake.",
+      "http_last_modified": "Fri, 01 Jan 2027 11:13:42 GMT",
+      "secondary_sha256": "48592538b0ddaf03e9d3c6154599da58293376549b1a53f05ba7e71aa5bf9ca5",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    },
+    {
+      "source_id": "R115-CF-S-LEICCOPY",
+      "url": "https://www.leicestershire.gov.uk/copyright",
+      "sha256": "7684bf81b6f3c256a24b4cb514b45d36e8da0cf1274110efdbea8fbd817ea973",
+      "byte_length": 100571,
+      "raw_filename": "LEICCOPY.html",
+      "publisher": "Leicestershire County Council",
+      "document_title": "Copyright",
+      "document_date": null,
+      "document_date_basis": "Exact live HTML original at retrieval; visible document date only where stated; HTTP Last-Modified if supplied is transport metadata",
+      "reporting_period": "Website copyright terms at retrieval, HTTP Last-Modified 2026-12-30",
+      "retrieval_date": "2027-01-01",
+      "scope": "Leicestershire County Council local programme, Lot 11 or social-value partner announcement; no group-wide attribution",
+      "original_locator": "Allowed reuse purposes; requests and attribution; third-party rights",
+      "status": "research_context_rights_hold_not_admitted",
+      "operation": "Direct public GET 200 clean URL twice; identical original bytes, no redirect followed; local verification only, CSV selector adapter/product operation not independently verified.",
+      "rights": "Leicestershire County Council copyright page expressly permits free non-commercial research, personal study and internal distribution, attribution required. Commercial or other reuse requires request; third-party content separate. HOLD for commercial/integration/published use; no OGL or enterprise-source admission inferred. Only factual paraphrase and minimal numbers for internal research candidate visibility; no graphics, quotes or raw bytes reproduced.",
+      "lifecycle": "Exact current URL/digest comparator no matches. Original entitled purpose/audience, lifecycle/withdrawal, revision, scope, independent Source decision and canonical identity remain open; no expiry inferred.",
+      "limitations": "Non-commercial research/internal distribution permission not broad portfolio commercial grant. Separate approval for other use.",
+      "http_last_modified": "Wed, 30 Dec 2026 14:08:02 GMT",
+      "secondary_sha256": "7684bf81b6f3c256a24b4cb514b45d36e8da0cf1274110efdbea8fbd817ea973",
+      "secondary_http": "200",
+      "raw_original_sha256_reverified": true,
+      "encoding": null,
+      "selectors": [],
+      "canonical_binding": "CityFibre existing research subject route only, Council supplier number is internal ID, not legal registration number; independent entity and reporting-scope binding required."
+    }
+  ],
+  "capture_attempts": [
+    {
+      "alias": "REGOCT",
+      "url": "https://www.coventry.gov.uk/downloads/file/47574/contracts-register-october-2026-csv-",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 923142,
+      "sha256": "17bc00aad761c74ec3e87a444cc5667575be6c9fbc570d83aaf9a99085453b24",
+      "rows": 2307,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "17bc00aad761c74ec3e87a444cc5667575be6c9fbc570d83aaf9a99085453b24",
+      "secondary_byte_length": 923142,
+      "http_last_modified": "Tue, 13 Oct 2026 15:55:42 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-REGOCT",
+      "matching_rows_count": 2
+    },
+    {
+      "alias": "REGJUL",
+      "url": "https://www.coventry.gov.uk/downloads/file/47237/contracts-register-july-2026-csv-",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 900653,
+      "sha256": "40eba4b990e6a774d51304193c84ea7d1aeefbfa1bae129ed3472b9c100351fa",
+      "rows": 1556,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "40eba4b990e6a774d51304193c84ea7d1aeefbfa1bae129ed3472b9c100351fa",
+      "secondary_byte_length": 900653,
+      "http_last_modified": "Mon, 13 Jul 2026 14:07:40 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-REGJUL",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "REGAPR",
+      "url": "https://www.coventry.gov.uk/downloads/file/46883/contracts-register-april-2026-csv-",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 884399,
+      "sha256": "8f144899d3c49cdff663924d51a9c61cf481696b1d30bae4c8fa69398b85d7bb",
+      "rows": 2433,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "8f144899d3c49cdff663924d51a9c61cf481696b1d30bae4c8fa69398b85d7bb",
+      "secondary_byte_length": 884399,
+      "http_last_modified": "Tue, 21 Apr 2026 08:11:40 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-REGAPR",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "REGJAN",
+      "url": "https://www.coventry.gov.uk/downloads/file/46396/contracts-register-january-2026-csv-",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 889655,
+      "sha256": "f816933e13bdf25e5bcfa4f517dbf1f0d7bac251aa409e21366b0fc11dea3476",
+      "rows": 3908,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "f816933e13bdf25e5bcfa4f517dbf1f0d7bac251aa409e21366b0fc11dea3476",
+      "secondary_byte_length": 889655,
+      "http_last_modified": "Mon, 19 Jan 2026 12:04:35 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-REGJAN",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "PAYNOV",
+      "url": "https://www.coventry.gov.uk/downloads/file/47768/spend-over-500-november-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2706684,
+      "sha256": "fa5d7bcc201c9a5603ed2c6bcf7a85f32e618e25c1b9202f6f4aecfcff25e314",
+      "rows": 14321,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "fa5d7bcc201c9a5603ed2c6bcf7a85f32e618e25c1b9202f6f4aecfcff25e314",
+      "secondary_byte_length": 2706684,
+      "http_last_modified": "Wed, 02 Dec 2026 15:27:57 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYNOV",
+      "matching_rows_count": 4
+    },
+    {
+      "alias": "PAYOCT",
+      "url": "https://www.coventry.gov.uk/downloads/file/47688/spend-over-500-october-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2625297,
+      "sha256": "2729dab6a631f79edb9b76535eca116e30775131b93866722e89336190b77152",
+      "rows": 14060,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "2729dab6a631f79edb9b76535eca116e30775131b93866722e89336190b77152",
+      "secondary_byte_length": 2625297,
+      "http_last_modified": "Tue, 17 Nov 2026 14:37:36 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYOCT",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "PAYSEP",
+      "url": "https://www.coventry.gov.uk/downloads/file/47475/spend-over-500-september-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2637959,
+      "sha256": "c0f83464cfd6074066139a0159c44c6a86170da685fc3f3ee950469907802301",
+      "rows": 14139,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "c0f83464cfd6074066139a0159c44c6a86170da685fc3f3ee950469907802301",
+      "secondary_byte_length": 2637959,
+      "http_last_modified": "Fri, 02 Oct 2026 09:09:00 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYSEP",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "PAYAUG",
+      "url": "https://www.coventry.gov.uk/downloads/file/47473/spend-over-500-august-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2603621,
+      "sha256": "1e412b5da34cfd2ab7b2b5d266b2aec4ce1987b5ef4da259b8a4b93cf9eb38d5",
+      "rows": 13801,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "1e412b5da34cfd2ab7b2b5d266b2aec4ce1987b5ef4da259b8a4b93cf9eb38d5",
+      "secondary_byte_length": 2603621,
+      "http_last_modified": "Fri, 02 Oct 2026 09:31:57 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYAUG",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "PAYJUL",
+      "url": "https://www.coventry.gov.uk/downloads/file/47335/spend-over-500-july-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2380548,
+      "sha256": "23b7d9ea1f92c8c8467cdbdfd69d0460c3d66f8c3aeac9d9be5b31e5917c6050",
+      "rows": 12691,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "23b7d9ea1f92c8c8467cdbdfd69d0460c3d66f8c3aeac9d9be5b31e5917c6050",
+      "secondary_byte_length": 2380548,
+      "http_last_modified": "Thu, 13 Aug 2026 15:03:27 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYJUL",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "PAYJUN",
+      "url": "https://www.coventry.gov.uk/downloads/file/47271/spend-over-500-june-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 3001431,
+      "sha256": "3a20046ec0b842c02d60a29f75dbdea30928fa5a1f696dbecf2ce45e1d3a1808",
+      "rows": 15901,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "3a20046ec0b842c02d60a29f75dbdea30928fa5a1f696dbecf2ce45e1d3a1808",
+      "secondary_byte_length": 3001431,
+      "http_last_modified": "Fri, 24 Jul 2026 09:05:28 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYJUN",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "PAYMAY",
+      "url": "https://www.coventry.gov.uk/downloads/file/47146/spend-over-500-may-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2131147,
+      "sha256": "4173da68dabb539c1c081435b9ede473fb53cf5b37bfcdc602ab675b5038c42f",
+      "rows": 11298,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "4173da68dabb539c1c081435b9ede473fb53cf5b37bfcdc602ab675b5038c42f",
+      "secondary_byte_length": 2131147,
+      "http_last_modified": "Tue, 30 Jun 2026 08:17:14 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYMAY",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "PAYAPR",
+      "url": "https://www.coventry.gov.uk/downloads/file/47144/spend-over-500-april-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 3916040,
+      "sha256": "181208323e3b6ddabc62a669e2ae9dca7a964cb581c547982ccc2724002c39f5",
+      "rows": 20931,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "181208323e3b6ddabc62a669e2ae9dca7a964cb581c547982ccc2724002c39f5",
+      "secondary_byte_length": 3916040,
+      "http_last_modified": "Mon, 29 Jun 2026 21:10:11 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYAPR",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "PAYMAR",
+      "url": "https://www.coventry.gov.uk/downloads/file/46893/spend-over-500-march-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2804684,
+      "sha256": "bcd60d7a405bd7ba983573b67194346527562a6378192b2e702ca42cc502a046",
+      "rows": 14684,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "bcd60d7a405bd7ba983573b67194346527562a6378192b2e702ca42cc502a046",
+      "secondary_byte_length": 2804684,
+      "http_last_modified": "Tue, 28 Apr 2026 11:54:17 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYMAR",
+      "matching_rows_count": 2
+    },
+    {
+      "alias": "PAYFEB",
+      "url": "https://www.coventry.gov.uk/downloads/file/46675/spend-over-500-february-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2500735,
+      "sha256": "5a462234dd57e87d4117e521f117acedec5b2d24992f87757514be3323747d7e",
+      "rows": 12960,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "5a462234dd57e87d4117e521f117acedec5b2d24992f87757514be3323747d7e",
+      "secondary_byte_length": 2500735,
+      "http_last_modified": "Mon, 23 Mar 2026 08:41:02 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYFEB",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "PAYJAN",
+      "url": "https://www.coventry.gov.uk/downloads/file/46444/spend-over-500-january-2026",
+      "format": "csv",
+      "http": "200",
+      "byte_length": 2375717,
+      "sha256": "b1d955debee3c460e90878a51547ded27d87bca8841af0716edd0568f68b895e",
+      "rows": 12495,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "b1d955debee3c460e90878a51547ded27d87bca8841af0716edd0568f68b895e",
+      "secondary_byte_length": 2375717,
+      "http_last_modified": "Thu, 12 Feb 2026 15:01:02 GMT",
+      "encoding": "cp1252",
+      "status": "captured",
+      "source_id": "R115-CF-S-PAYJAN",
+      "matching_rows_count": 1
+    },
+    {
+      "alias": "OGLTERMS",
+      "url": "https://www.coventry.gov.uk/info/145/websites_and_social_media/650/open_data/2",
+      "format": "html",
+      "http": "301",
+      "byte_length": 386,
+      "sha256": "c299b9043adffe094e0de4ee7de9bd7422a22661ae2312a23df152fcc20faf55",
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "status": "held_access",
+      "source_id": "R115-CF-S-OGLTERMS",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "COVREG",
+      "url": "https://www.coventry.gov.uk/downloads/download/1362/contracts_register",
+      "format": "html",
+      "http": "200",
+      "sha256": "d8029355276f0cce9ec9e91272fea8d204298f34ca00bcb9d13aec5fb9130573",
+      "byte_length": 115818,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "d8029355276f0cce9ec9e91272fea8d204298f34ca00bcb9d13aec5fb9130573",
+      "secondary_byte_length": 115818,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-COVREG",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "COVSPEND",
+      "url": "https://www.coventry.gov.uk/downloads/download/818/spending_over_500",
+      "format": "html",
+      "http": "200",
+      "sha256": "6fb94e5389a89df18adf2043d5364b6c1c8a294eef41666461402bbaecb231a9",
+      "byte_length": 213328,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "6fb94e5389a89df18adf2043d5364b6c1c8a294eef41666461402bbaecb231a9",
+      "secondary_byte_length": 213328,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-COVSPEND",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "COVOGL",
+      "url": "https://www.coventry.gov.uk/information-governance/open-data",
+      "format": "html",
+      "http": "200",
+      "sha256": "1bf9166f4b882912bb7979ccfaf91c4487f6b5c62e119959ded647e7c2c3ffb8",
+      "byte_length": 42650,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "1bf9166f4b882912bb7979ccfaf91c4487f6b5c62e119959ded647e7c2c3ffb8",
+      "secondary_byte_length": 42650,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-COVOGL",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "COVTRANS",
+      "url": "https://www.coventry.gov.uk/budgets-spending/transparency",
+      "format": "html",
+      "http": "200",
+      "sha256": "7a084d480148ce29a68e984db257cf7baa0d88cdc21a0b40f809df872d91b377",
+      "byte_length": 39185,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "7a084d480148ce29a68e984db257cf7baa0d88cdc21a0b40f809df872d91b377",
+      "secondary_byte_length": 39185,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-COVTRANS",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "OGLDETAIL",
+      "url": "https://www.coventry.gov.uk/information-governance/open-data/2",
+      "format": "html",
+      "http": "200",
+      "sha256": "d9c74cf7e597140f15f30a415e18f8a75650f96ad9a0ab28b3e88993bbaaefb6",
+      "byte_length": 41503,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "d9c74cf7e597140f15f30a415e18f8a75650f96ad9a0ab28b3e88993bbaaefb6",
+      "secondary_byte_length": 41503,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-OGLDETAIL",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "TRANSRIGHTS",
+      "url": "https://www.coventry.gov.uk/budgets-spending/transparency/2",
+      "format": "html",
+      "http": "200",
+      "sha256": "b6c624d0a960d9aabf584754d24afcca4d87d3273a1edca47ced0f4772682b52",
+      "byte_length": 38152,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "b6c624d0a960d9aabf584754d24afcca4d87d3273a1edca47ced0f4772682b52",
+      "secondary_byte_length": 38152,
+      "http_last_modified": null,
+      "status": "captured",
+      "source_id": "R115-CF-S-TRANSRIGHTS",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "LEICPROJ",
+      "url": "https://www.leicestershire.gov.uk/leisure-and-community/digital-leicestershire/project-gigabit",
+      "format": "html",
+      "http": "200",
+      "sha256": "be05a27625c65d4d0ffa55617ccc78aab2108df160e54438131ae741ec317292",
+      "byte_length": 105263,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "be05a27625c65d4d0ffa55617ccc78aab2108df160e54438131ae741ec317292",
+      "secondary_byte_length": 105263,
+      "http_last_modified": "Wed, 30 Dec 2026 17:51:10 GMT",
+      "status": "captured",
+      "source_id": "R115-CF-S-LEICPROJ",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "LEICLOVE",
+      "url": "https://www.leicestershire.gov.uk/news/broadband-project-to-bolster-digital-wellbeing-support-for-youngsters",
+      "format": "html",
+      "http": "200",
+      "sha256": "48592538b0ddaf03e9d3c6154599da58293376549b1a53f05ba7e71aa5bf9ca5",
+      "byte_length": 115813,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "48592538b0ddaf03e9d3c6154599da58293376549b1a53f05ba7e71aa5bf9ca5",
+      "secondary_byte_length": 115813,
+      "http_last_modified": "Fri, 01 Jan 2027 11:13:42 GMT",
+      "status": "captured",
+      "source_id": "R115-CF-S-LEICLOVE",
+      "matching_rows_count": 0
+    },
+    {
+      "alias": "LEICCOPY",
+      "url": "https://www.leicestershire.gov.uk/copyright",
+      "format": "html",
+      "http": "200",
+      "sha256": "7684bf81b6f3c256a24b4cb514b45d36e8da0cf1274110efdbea8fbd817ea973",
+      "byte_length": 100571,
+      "prior_matches": [],
+      "prior_match_positions": 0,
+      "secondary_http": "200",
+      "secondary_sha256": "7684bf81b6f3c256a24b4cb514b45d36e8da0cf1274110efdbea8fbd817ea973",
+      "secondary_byte_length": 100571,
+      "http_last_modified": "Wed, 30 Dec 2026 14:08:02 GMT",
+      "status": "captured",
+      "source_id": "R115-CF-S-LEICCOPY",
+      "matching_rows_count": 0
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/061329-2026",
+      "status": "held_access",
+      "http": "403",
+      "reason": "Exact official HTML not accessed; no aggregator used as evidence."
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/061329-2026/PDF",
+      "status": "held_access",
+      "http": "403",
+      "reason": "Public PDF route blocked; no signed document or other source bytes."
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on/digital-inclusion-action-plan-one-year-on",
+      "status": "held_prior_exact_pair_not_requested",
+      "reason": "Exact prior R55 source URL comparison; prior fund facts not duplicated."
+    }
+  ],
+  "comparison": {
+    "comparator_position_counts": {
+      "pairs": 1141,
+      "cross": 33293,
+      "holds": 37134
+    },
+    "new_exact_url_matches": 0,
+    "new_exact_digest_matches": 0,
+    "historical_artifacts_screened": 64,
+    "historical_transaction_and_contract_identifier_and_buyer_name_matches": 0,
+    "screened_identifiers": [
+      "3993910",
+      "3993929",
+      "3993903",
+      "3993763",
+      "3968582",
+      "3945509",
+      "3936457",
+      "3936430",
+      "3928604",
+      "3925883",
+      "00014433",
+      "26659",
+      "Love4Life",
+      "Coventry City Council"
+    ],
+    "specific_retained_candidate_positions": {
+      "R103-CF-C-HOLDCO-ENTITY": "Historic Holdco registry identity retained candidate; not re-fetched nor treated as Council contract party proof.",
+      "R109-CF-C-REGISTER": "Code registrants kept separate; no new Code powers or enterprise legal perimeter.",
+      "R97-CF-C-PROCUREMENT-HOLD": "Prior general procurement signed original holds carry forward; current Coventry official council disclosures are distinct.",
+      "R109-CF-C-BDUK-QUALIFIED": "Prior BDUK qualification is not customer contract/award. Current council spend and Leicestershire service/social value scope are distinct.",
+      "R31 (Community Fund)": "Older CFIH issuer pledge and estimated beneficiary programme facts not re-encoded; new named local beneficiary and dated local programme announcement distinct, restricted reuse."
+    },
+    "eligible_retained_reuse": 0,
+    "novelty_independent_review": "Exact source and identifier screen is not semantic or canonical novelty proof. No actual accepted reuse inferred; stand-alone prior identity and BDUK/issuer scope retained. Independent review of facts, values, period, basis, lifecycle, rights and exact party open."
+  },
+  "raw_documents_persisted": false,
+  "raw_originals_local_verification_only": "r115-cf/raw primary and second clean original bytes for local SHA verification, not part of published handoff"
+}

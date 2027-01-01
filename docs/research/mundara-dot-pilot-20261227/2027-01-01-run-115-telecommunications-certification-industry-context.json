@@ -1,0 +1,865 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R115-UKTEL-industry-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R115-UKTEL-C-MATCHED-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Data matching and match rates, 2024 methodology change and Definitions"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance / Coverage / File formats and conventions"
+        },
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CATALOGUE",
+          "location": "Geographic levels, variables, time period and file link"
+        }
+      ],
+      "text": "DfE/DWP May 2026 release links apprenticeship administrative programme events to individual employer enterprise through LEO and IDBR, in England workplace geography, not enterprise group/geography of consolidated annual reports. The reworked series is compatible within this release only; previous methodology used enterprise groups and VAT/PAYE links, now PAYE only. If earnings from several employers, highest-earnings IDBR match may be unrelated to apprenticeship. 98% of all 2023/24 starts matched (333,820 of 339,580 displayed national all-sector counts); some employers change size/sector between tax years and can be counted in both groups, but once in total enterprise figures. Exact national telecom subset row is SIC 61; not all UK telecom workers or every enabling partner."
+    },
+    {
+      "id": "R115-UKTEL-C-SIC61-SERIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Rows 1709961, 1241380, 792617, 384961, 1910; columns number_of_starts and number_of_achievements; all Total filters"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "File formats and conventions: whole numbers rounded to nearest 10"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Definitions: starts and achievements separate events, employer match and revisions"
+        }
+      ],
+      "text": "England matched individual employers under Telecommunications (SIC 61) published five academic-period starts/achievements series (both programme events, disclosure-rounded nearest 10, actual published values not unrounded counts): 201920: 2650.0, 3020.0 [row 1709961]; 202021: 3050.0, 2960.0 [row 1241380]; 202122: 3730.0, 1940.0 [row 792617]; 202223: 2240.0, 3030.0 [row 384961]; 202324: 1800.0, 2390.0 [row 1910]. Years run August to July; no ratio of achievements/starts as cohort completion or labour retention. No 2024/25 or 2025/26 same employer-SIC release located; latest May 2026 explicit next release May 2027. Not an annual financial indicator, employee headcount, unique jobs, wage bill or GVA."
+    },
+    {
+      "id": "R115-UKTEL-C-SIZE-LARGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Published national J61, all other filters Total, employer_size=Large (250+ employees); logical rows 1947, 384998, 792653, 1241417, 1709998"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Data matching and match rates / Definitions / Industry characteristics"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance rounding and suppression"
+        }
+      ],
+      "text": "England telecom matched enterprise size stratum Large (250+ employees) starts/achievements actual published disclosure-rounded academic-year counts: 201920: 2340.0, 2820.0 [row 1709998]; 202021: 2630.0, 2800.0 [row 1241417]; 202122: 3280.0, 1760.0 [row 792653]; 202223: 1840.0, 2830.0 [row 384998]; 202324: 1400.0, 2150.0 [row 1947]. Sizes apply to individual IDBR enterprise, not ultimate group or role tier; no jobs/headcount share or conversion rate. Compare only the same vintage; groups may not reconcile due rounding or classification movement."
+    },
+    {
+      "id": "R115-UKTEL-C-SIZE-MEDIUM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Published national J61, all other filters Total, employer_size=Medium (50-249 employees); logical rows 1983, 385035, 792690, 1241452, 1710033"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Data matching and match rates / Definitions / Industry characteristics"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance rounding and suppression"
+        }
+      ],
+      "text": "England telecom matched enterprise size stratum Medium (50-249 employees) starts/achievements actual published disclosure-rounded academic-year counts: 201920: 110.0, 70.0 [row 1710033]; 202021: 160.0, 70.0 [row 1241452]; 202122: 190.0, 70.0 [row 792690]; 202223: 210.0, 90.0 [row 385035]; 202324: 210.0, 120.0 [row 1983]. Sizes apply to individual IDBR enterprise, not ultimate group or role tier; no jobs/headcount share or conversion rate. Compare only the same vintage; groups may not reconcile due rounding or classification movement."
+    },
+    {
+      "id": "R115-UKTEL-C-SIZE-SMALL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Published national J61, all other filters Total, employer_size=Small (0-49 employees); logical rows 2020, 385073, 792727, 1241490, 1710071"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Data matching and match rates / Definitions / Industry characteristics"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance rounding and suppression"
+        }
+      ],
+      "text": "England telecom matched enterprise size stratum Small (0-49 employees) starts/achievements actual published disclosure-rounded academic-year counts: 201920: 190.0, 120.0 [row 1710071]; 202021: 260.0, 90.0 [row 1241490]; 202122: 260.0, 110.0 [row 792727]; 202223: 200.0, 100.0 [row 385073]; 202324: 200.0, 120.0 [row 2020]. Sizes apply to individual IDBR enterprise, not ultimate group or role tier; no jobs/headcount share or conversion rate. Compare only the same vintage; groups may not reconcile due rounding or classification movement."
+    },
+    {
+      "id": "R115-UKTEL-C-LEVY-SUPPORTED",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "National J61, employer_size/imd/standard Total and ASA levy=Supported by ASA levy funds; rows 20961, 404282, 812216, 1260951, 1729624"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Background and key policy changes / Funding / Apprenticeship Service / Transfers"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance rounding convention"
+        }
+      ],
+      "text": "Reported England SIC 61 programme events for funding classification Supported by ASA levy funds (starts, achievements): 201920: 2410.0, 2760.0 [row 1729624]; 202021: 2690.0, 2830.0 [row 1260951]; 202122: 3290.0, 1780.0 [row 812216]; 202223: 1880.0, 2790.0 [row 404282]; 202324: 1440.0, 2190.0 [row 20961]. This is training funding classification, not employer levy paid or government cash expenditure, wage cost, total training spend, unique people or legal liability. Distinct starts/achievements populations."
+    },
+    {
+      "id": "R115-UKTEL-C-LEVY-OTHER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "National J61, employer_size/imd/standard Total and ASA levy=Other; rows 12152, 395265, 802987, 1251722, 1720323"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Background and key policy changes / Funding / Apprenticeship Service / Transfers"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance rounding convention"
+        }
+      ],
+      "text": "Reported England SIC 61 programme events for funding classification Other (starts, achievements): 201920: 240.0, 260.0 [row 1720323]; 202021: 370.0, 130.0 [row 1251722]; 202122: 440.0, 160.0 [row 802987]; 202223: 350.0, 240.0 [row 395265]; 202324: 370.0, 200.0 [row 12152]. This is training funding classification, not employer levy paid or government cash expenditure, wage cost, total training spend, unique people or legal liability. Distinct starts/achievements populations."
+    },
+    {
+      "id": "R115-UKTEL-C-SUBSECTOR-OTHER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "SIC 61, five_digit_sector=Other telecommunications activities; all size/levy/IMD/standard Total; rows 1911, 384962, 792618, 1241381, 1709962"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance convention; detailed SIC table"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Industry characteristics and matching definitions"
+        }
+      ],
+      "text": "Reported Other telecommunications activities individual-enterprise role-relevant SIC subcategory, England national, starts/achievements, rounded: 201920: 2140.0, 2860.0 [row 1709962]; 202021: 2290.0, 2750.0 [row 1241381]; 202122: 3090.0, 1680.0 [row 792618]; 202223: 1790.0, 2670.0 [row 384962]; 202324: 1270.0, 1340.0 [row 1911]. These are actual employer SIC categories, neither an actual operator count nor an exclusive functional value chain; cross-industry construction, technology and education employers not included."
+    },
+    {
+      "id": "R115-UKTEL-C-SUBSECTOR-SATELLITE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "SIC 61, five_digit_sector=Satellite telecommunications activities; all size/levy/IMD/standard Total; rows 1912, 384963, 792619, 1241382, 1709963"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance convention; detailed SIC table"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Industry characteristics and matching definitions"
+        }
+      ],
+      "text": "Reported Satellite telecommunications activities individual-enterprise role-relevant SIC subcategory, England national, starts/achievements, rounded: 201920: 90.0, 30.0 [row 1709963]; 202021: 40.0, 20.0 [row 1241382]; 202122: 140.0, 20.0 [row 792619]; 202223: 70.0, 60.0 [row 384963]; 202324: 80.0, 30.0 [row 1912]. These are actual employer SIC categories, neither an actual operator count nor an exclusive functional value chain; cross-industry construction, technology and education employers not included."
+    },
+    {
+      "id": "R115-UKTEL-C-SUBSECTOR-WIRED",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "SIC 61, five_digit_sector=Wired telecommunications activities; all size/levy/IMD/standard Total; rows 1913, 384964, 792620, 1241383, 1709964"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance convention; detailed SIC table"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Industry characteristics and matching definitions"
+        }
+      ],
+      "text": "Reported Wired telecommunications activities individual-enterprise role-relevant SIC subcategory, England national, starts/achievements, rounded: 201920: 50.0, 50.0 [row 1709964]; 202021: 110.0, 40.0 [row 1241383]; 202122: 130.0, 50.0 [row 792620]; 202223: 120.0, 70.0 [row 384964]; 202324: 130.0, 70.0 [row 1913]. These are actual employer SIC categories, neither an actual operator count nor an exclusive functional value chain; cross-industry construction, technology and education employers not included."
+    },
+    {
+      "id": "R115-UKTEL-C-SUBSECTOR-WIRELESS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "SIC 61, five_digit_sector=Wireless telecommunications activities; all size/levy/IMD/standard Total; rows 1914, 384965, 792621, 1241384, 1709965"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Data guidance convention; detailed SIC table"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Industry characteristics and matching definitions"
+        }
+      ],
+      "text": "Reported Wireless telecommunications activities individual-enterprise role-relevant SIC subcategory, England national, starts/achievements, rounded: 201920: 370.0, 90.0 [row 1709965]; 202021: 610.0, 160.0 [row 1241384]; 202122: 370.0, 190.0 [row 792621]; 202223: 260.0, 230.0 [row 384965]; 202324: 330.0, 960.0 [row 1914]. These are actual employer SIC categories, neither an actual operator count nor an exclusive functional value chain; cross-industry construction, technology and education employers not included."
+    },
+    {
+      "id": "R115-UKTEL-C-OCC-ST0485",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Total age and detailed level, national England, exact standard Network Cable Installer (ST0485); six annual rows 4039, 10635, 17322, 23938, 30381, 36975"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Dataset details and footnotes; capture 1 exact raw digest, drift hold"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Dataset details and footnotes; capture 2 exact raw digest, drift hold"
+        }
+      ],
+      "text": "DfE/DWP December 2026 publication reports Network Cable Installer (ST0485) across all employer sectors in England, starts/achievements/enrolments as displayed: 202021: 150, low, 200 [row 23938]; 202122: 180, 20, 360 [row 30381]; 202223: 170, 110, 400 [row 36975]; 202324: 220, 150, 430 [row 4039]; 202425: 140, 140, 360 [row 10635]; 202526: 190, 120, 370 [row 17322]. Academic periods August–July, distinct programme events; tens and low disclosure symbols, not exact unrounded counts or unique employees. Enrolment is a programme participation measure, not active employee headcount. Do not construct cohort success, labour supply gaps, employer SIC 61 counts, or causality. Stable CSV original but companion catalogue exact revision unstable and source rights/route independently unresolved."
+    },
+    {
+      "id": "R115-UKTEL-C-OCC-ST0127",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Total age and detailed level, national England, exact standard Network Engineer (ST0127); six annual rows 4040, 10636, 17323, 23939, 30382, 36976"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Dataset details and footnotes; capture 1 exact raw digest, drift hold"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Dataset details and footnotes; capture 2 exact raw digest, drift hold"
+        }
+      ],
+      "text": "DfE/DWP December 2026 publication reports Network Engineer (ST0127) across all employer sectors in England, starts/achievements/enrolments as displayed: 202021: 820, 240, 1740 [row 23939]; 202122: 910, 200, 2090 [row 30382]; 202223: 920, 170, 2440 [row 36976]; 202324: 870, 380, 2440 [row 4040]; 202425: 970, 470, 2310 [row 10636]; 202526: 810, 510, 1950 [row 17323]. Academic periods August–July, distinct programme events; tens and low disclosure symbols, not exact unrounded counts or unique employees. Enrolment is a programme participation measure, not active employee headcount. Do not construct cohort success, labour supply gaps, employer SIC 61 counts, or causality. Stable CSV original but companion catalogue exact revision unstable and source rights/route independently unresolved."
+    },
+    {
+      "id": "R115-UKTEL-C-OCC-ST0757",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Total age and detailed level, national England, exact standard Radio Network Technician (ST0757); six annual rows 4145, 10742, 17427, 24032, 30481, 37081"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Dataset details and footnotes; capture 1 exact raw digest, drift hold"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Dataset details and footnotes; capture 2 exact raw digest, drift hold"
+        }
+      ],
+      "text": "DfE/DWP December 2026 publication reports Radio Network Technician (ST0757) across all employer sectors in England, starts/achievements/enrolments as displayed: 202021: 40, low, 40 [row 24032]; 202122: 70, low, 110 [row 30481]; 202223: 40, low, 150 [row 37081]; 202324: 90, 20, 210 [row 4145]; 202425: 230, 60, 360 [row 10742]; 202526: 190, 50, 430 [row 17427]. Academic periods August–July, distinct programme events; tens and low disclosure symbols, not exact unrounded counts or unique employees. Enrolment is a programme participation measure, not active employee headcount. Do not construct cohort success, labour supply gaps, employer SIC 61 counts, or causality. Stable CSV original but companion catalogue exact revision unstable and source rights/route independently unresolved."
+    },
+    {
+      "id": "R115-UKTEL-C-OCC-ST0832",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Total age and detailed level, national England, exact standard Telecoms Field Operative (ST0832); six annual rows 4244, 10849, 17540, 24130, 30577, 37178"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Dataset details and footnotes; capture 1 exact raw digest, drift hold"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Dataset details and footnotes; capture 2 exact raw digest, drift hold"
+        }
+      ],
+      "text": "DfE/DWP December 2026 publication reports Telecoms Field Operative (ST0832) across all employer sectors in England, starts/achievements/enrolments as displayed: 202021: 1910, low, 1920 [row 24130]; 202122: 3200, 870, 5000 [row 30577]; 202223: 690, 2040, 3920 [row 37178]; 202324: 240, 1410, 1330 [row 4244]; 202425: 150, 110, 290 [row 10849]; 202526: 120, 90, 240 [row 17540]. Academic periods August–July, distinct programme events; tens and low disclosure symbols, not exact unrounded counts or unique employees. Enrolment is a programme participation measure, not active employee headcount. Do not construct cohort success, labour supply gaps, employer SIC 61 counts, or causality. Stable CSV original but companion catalogue exact revision unstable and source rights/route independently unresolved."
+    },
+    {
+      "id": "R115-UKTEL-C-OCC-ST0616",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Total age and detailed level, national England, exact standard Wireless Communications Rigger (ST0616); six annual rows 4289, 10891, 17579, 24175, 30625, 37226"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Dataset details and footnotes; capture 1 exact raw digest, drift hold"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Dataset details and footnotes; capture 2 exact raw digest, drift hold"
+        }
+      ],
+      "text": "DfE/DWP December 2026 publication reports Wireless Communications Rigger (ST0616) across all employer sectors in England, starts/achievements/enrolments as displayed: 202021: 30, low, 40 [row 24175]; 202122: 30, 10, 70 [row 30625]; 202223: 20, 10, 50 [row 37226]; 202324: 10, 10, 20 [row 4289]; 202425: 10, 10, 10 [row 10891]; 202526: low, low, 10 [row 17579]. Academic periods August–July, distinct programme events; tens and low disclosure symbols, not exact unrounded counts or unique employees. Enrolment is a programme participation measure, not active employee headcount. Do not construct cohort success, labour supply gaps, employer SIC 61 counts, or causality. Stable CSV original but companion catalogue exact revision unstable and source rights/route independently unresolved."
+    },
+    {
+      "id": "R115-UKTEL-C-CROSS-SECTOR-ROLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "Rows 56345, 56361,56391,56533,56553,56561,56591,56615,56623,81382,81398,81426 and detailed selected title/sector rows"
+        },
+        {
+          "source_id": "R115-UKTEL-S-AIM-CATALOGUE",
+          "location": "2019–24 release data set scope, 2023/24 title dataset, variable sector"
+        },
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "Coverage and data conventions"
+        }
+      ],
+      "text": "Separate 2023/24 England standard-title dataset distinguishes workplace employer SIC section from occupation: Network Cable Installer 220 starts nationally, including 50 Construction and 50 Information & Communication; Network Engineer 870 national, 150 J Information & Communication, 30 manufacturing, 10 construction, 30 professional/scientific/technical, 20 admin/support. Telecoms Field Operative 240 national, 160 J Information & Communication and 30 construction; 1,410 achievements nationally versus 1,370 J. Rounded and suppressed cells are not zeros; section J includes multiple SIC industries, not J61-only. Distinct title scope, no subcontractor, legal customer or supplier identity. Source title dataset suppresses Wireless Communications Rigger totals c while later standard code series shows 10 starts and 10 achievements (both differently disclosed). Independent comparison rather than contradiction or correction; no forced reconciliation."
+    },
+    {
+      "id": "R115-UKTEL-C-BDUK-ROLE-EVIDENCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-BDUK",
+          "location": "Opening paragraphs, Notes to editors and About Quickline"
+        }
+      ],
+      "text": "25 Sep 2026 BDUK/DCMS announcement describes England jobs and apprenticeships from Project Gigabit suppliers with contractual social value reporting commitments. Role range includes fibre engineers, technicians, network planners, project managers, finance/operations and customer support. Named Quickline Training and Innovation Centre in Hull documents a training delivery interface and workplace-based training example; no named learner details retained. BDUK receives incremental monthly supplier reports, checks quality and uses approved reports in reported total. More than 3,000 roles is a lower bound and mixed jobs/apprenticeships; 460 in East Midlands and Yorkshire and the Humber is similarly mixed and reporting cutoff not bounded. Neither is labour-market-wide or unique additional permanent jobs, telecom-only apprenticeships, an independently audited total or economic output."
+    },
+    {
+      "id": "R115-UKTEL-C-ECOSYSTEM-MECHANISM",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "2023/24 selected standard title rows across employer sectors"
+        },
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "Funding and apprenticeship service; Industry characteristics"
+        },
+        {
+          "source_id": "R115-UKTEL-S-BDUK",
+          "location": "Contractual reporting and skills delivery roles; Notes to editors"
+        }
+      ],
+      "text": "P6.1 non-additive proposed role partition: telecom proprietor/operator, network field deployment and contractor, radio/satellite engineering and equipment, IT/network configuration/support, training and assessment provider, public funder and programme assurance, construction and other demand-sector employers. Occupation may occur in many official SIC sectors; IDBR own enterprise classification not operational role or third-party ecosystem contribution. Apprenticeship levy-funded training is a financing/skills mechanism, not a supplier revenue estimate, wage bill, GVA or transfer to sum with operator revenue. No current canonical classification or named full census approved."
+    },
+    {
+      "id": "R115-UKTEL-C-DISTINCT-PIPELINE-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "National total SIC 61 series and enterprise-size/funding/subcategory rows"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Selected code series; Telecoms Field Operative six annual rows"
+        },
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "Title and industry-section selected 2023/24 rows"
+        }
+      ],
+      "text": "Within the exact 2026 employer-SIC publication, starts declined from displayed 3,730 in academic 2021/22 to 1,800 in 2023/24 while achievements on a different cohort basis peaked later at 3,030 in 2022/23, then 2,390. Field Operative standard starts peaked at 3,200 in 2021/22 and fell to 120 in 2025/26; achievements peaked later at 2,040 in 2022/23. A testable hypothesis is network rollout phase changes and/or standard transition may affect apprentice starts and timing, but this evidence cannot attribute causality or talent shortages: workforce age, replacement demand, hiring, retention, subcontracted labour and standard revisions require separate original evidence."
+    },
+    {
+      "id": "R115-UKTEL-C-HOLD-ROUNDING-AND-PREDICATE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-GUIDANCE",
+          "location": "File formats and conventions"
+        },
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Displayed number_of_starts and number_of_achievements as .0 lexical values"
+        },
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "Rounded values and c/z symbols in detailed rows"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Tens and low symbols in standard-level series"
+        }
+      ],
+      "text": "No closed factual groups authored. Finite pinned structured-fact vocabulary does not define these apprenticeship programme-event predicates; employee headcount, FTE, contracts or funded projects would be false equivalents. Official counts are disclosure-rounded or symbolic, not exact underlying integers. Preserve all actual displayed values and full row/column/period/filters in contextual handoff with independent route, novelty, rights and lifecycle review. No unsupported eligible fact manufactured."
+    },
+    {
+      "id": "R115-UKTEL-C-HOLD-REVISION",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+          "location": "Exact original raw HTML capture 1; catalogue metadata and licence footer"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+          "location": "Exact original raw HTML capture 2; catalogue metadata and licence footer"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Stable CSV exact original pairs"
+        }
+      ],
+      "text": "December 2026 catalogue HTML returned two distinct SHA-256 revisions despite equal normalized visible main text; preserve both independently and do not treat text equality as raw equality or grant authority. CSV bytes itself matched two retrievals. May 2026 release landing page separately returned two different hashes with same main text and is excluded; exact stable method and Data guidance replace it. Independent current revision/rights and adapter support held. The prior ONS query-bearing workbook is not touched."
+    },
+    {
+      "id": "R115-UKTEL-C-HOLD-COMPARABILITY",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-METHOD",
+          "location": "2024 methodology change; match rates and definitions"
+        },
+        {
+          "source_id": "R115-UKTEL-S-BDUK",
+          "location": "Notes to editors, roles and supplier reporting"
+        },
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "Sect J and suppressed values"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "Different standard and all-employers axis"
+        }
+      ],
+      "text": "No 2024/25–2025/26 same-vintage SIC61 employer series or latest annual financial/quarterly comparable economics; no latest interim of the same measure yet verified. Do not stitch newer all-sector occupation data onto dated SIC61 employer series; no UK geography expansion. Employer-size/subsector and funding cells may not sum due to rounding/classification; achievement flow not cohort success. BDUK cumulative mixed roles start/end cutoff, distinct apprenticeship subset and employer-level records not exposed. No actual current labour gap, employment, salary, workforce productivity, unique learners, costs or regional share inferred."
+    },
+    {
+      "id": "R115-UKTEL-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R115-UKTEL-S-SECTOR-CSV",
+          "location": "Matched employer SIC row selectors"
+        },
+        {
+          "source_id": "R115-UKTEL-S-LATEST-CSV",
+          "location": "All employer selected occupational series"
+        },
+        {
+          "source_id": "R115-UKTEL-S-AIM-CSV",
+          "location": "Cross-sector title breakdown"
+        },
+        {
+          "source_id": "R115-UKTEL-S-BDUK",
+          "location": "Contractual-social-value scope"
+        }
+      ],
+      "text": "After independent review, show separate Landscape panels for England SIC 61 training event series and all-employer standard pathways; no stitched trend or double-counting. Label years as August–July, rounded values, achieved/started events independently; avoid completion-rate visual. Inside role diagram: training provider/assessment → apprentice/employer capability → network build and service with dotted evidential scope; named BDUK/Quickline interface as programme/training context only, no buyer/supplier money flow. Forces: dated funding policy and lifecycle hypothesis as analysis, not measured skill shortage. Evidence drilldown to row/column/source hash, geography/classification/funding and vintage caveats. No served view or native graphic created."
+    },
+    {
+      "id": "R115-UKTEL-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [],
+      "text": "Retain R109 programme/ONE/FRANC cohort and R103 USO research gaps unchanged. Next reviewer should verify bounded current assessment, exact same-vintage 2024/25 SIC61 matched employer file or May 2027 scheduled statistical release; latest interim where genuinely available; employment/retention, vacancy and qualification-holder counts by distinct occupation and location, Standard lifecycle changes, actual contractor/field-work delivery, training provider and sponsor programme evidence; BDUK social-value aggregate underlying reports and timing, exact economic contribution/role mapping, independently approved candidate sources and context route. No inferred commercial intent or promotion."
+    }
+  ]
+}
