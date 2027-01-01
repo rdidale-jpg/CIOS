@@ -1,0 +1,157 @@
+{
+  "run_index": 110,
+  "wave": 7,
+  "slot_local": "2027-01-01T18:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "research_start_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "publication_main_verified": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "UK SIC Section K statistical perimeter distinct from banking and wider financial-service roles. HMRC Table 1A Bank Levy and Bank Surcharge aggregate UK cash receipts, gross of company tax credits; 6 annual groups, 12 printed integer positions, not contributed output or GVA. Do not add to firm income or map to all finance/insurance. Government as tax recipient is a cross-sector role, not a second additive contribution. No enterprise-specific allocation.",
+    "linked_industry_matrix": "2027-01-01-run-110-banking-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "LBG": "Existing BK-ENT-001 Lloyds Banking Group reference route. Group, bank legal entities and separately incorporated insurance subsidiaries, brands, distribution and reinsurance roles; subsidiary accounts must not be attributed to consolidated group, bank or UK GVA.",
+      "NWG": "Existing BK-ENT-002 NatWest Group route. Group, regulated entities, legal subsidiaries and distinct financial service, technology, investment and contractual counterparty roles. Preserve legal and reporting layers.",
+      "UKB": "Existing UK Banking and wider Financial Services industry route. Official SIC Section K economic host distinct from operating roles, geographic and statistical scope; bank, insurer, investment, finance, credit, intermediary and enabling populations with overlaps and exclusions."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "LBG": "Lloyds Banking Group",
+      "NWG": "NatWest Group",
+      "UKB": "UK Banking and wider Financial Services"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "LBG",
+        "id": "R110-LBG-C09",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed native explanatory presentation after independent review only: Landscape nested LBG→Bank of Scotland legal entity→Halifax trading division, with separate group compliance function and regulator-publication evidence drill-down. Inside three clearly dated service/control maps (ATM reference data migration; PCA account-closure information; historical compliance controls), each showing evidenced regulator finding and company-reported action separately, without unsupported live controls or supplier nodes. Forces use an evidence-linked regulatory event timeline; OFSI monetary detail can show 4+20 payments, gross £77,383.39 and non-additive split, with exact narrower debit dates and separate £160,000 imposed penalty event. No line chart of annual loss, regulatory score, sector-wide harm estimate, current compliance dashboard or unverified remediation completion.",
+        "record": {
+          "artifact": "2027-01-01-run-110-banking-certification-lloyds-context.json",
+          "json_pointer": "$.context_items[8]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R74-LBG-F01",
+          "R74-LBG-F02",
+          "R74-LBG-F08",
+          "R74-LBG-F10",
+          "R74-LBG-F11",
+          "R74-LBG-F12",
+          "R74-LBG-F14",
+          "R74-LBG-F17",
+          "R74-LBG-F21",
+          "R74-LBG-F22",
+          "R74-LBG-F24",
+          "R74-LBG-F30",
+          "R74-LBG-M02",
+          "R74-LBG-M03",
+          "R74-LBG-M13",
+          "R74-LBG-M19",
+          "R74-LBG-M20",
+          "R74-LBG-P01",
+          "R74-LBG-P04",
+          "R74-LBG-P06"
+        ],
+        "group_ids": [
+          "R110-LBG-2023-BOS-OFSI-gross-credit",
+          "R110-LBG-2023-BOS-OFSI-debit"
+        ]
+      },
+      {
+        "strand": "NWG",
+        "id": "R110-NWG-C07",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Conditional Landscape ownership-history chart with 2022-03-31, 2023-03-31 and 2024-03-31 independently reviewed stated comparator points, later 2025-03-31 approximate marker separately styled and 2025-05-30 final exit historical event. Show exact percent denominator, original paragraph/hash drill-down and shareholder perimeter, do not smooth/interpolate. Separate conditional Inside diagram NatWest group brand → government scheme fee flows / Reclaim Fund dormant-account transfer with unknown volume and legal entity. No chart implying NatWest financial performance or causal trust recovery.",
+        "record": {
+          "artifact": "2027-01-01-run-110-banking-certification-natwest-context.json",
+          "json_pointer": "$.context_items[6]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R110-NWG-S-HMT23",
+            "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+          },
+          {
+            "source_id": "R110-NWG-S-HMT24",
+            "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+          },
+          {
+            "source_id": "R110-NWG-S-HMT25",
+            "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+          },
+          {
+            "source_id": "R110-NWG-S-EXIT25",
+            "location": "Published page, first substantive body paragraph; GOV.UK footer OGL"
+          },
+          {
+            "source_id": "R110-NWG-S-UKGI26",
+            "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+          }
+        ],
+        "requirement_ids": [
+          "R74-NWG-F01",
+          "R74-NWG-F02",
+          "R74-NWG-F06",
+          "R74-NWG-F07",
+          "R74-NWG-F21",
+          "R74-NWG-F24",
+          "R74-NWG-F29",
+          "R74-NWG-P01",
+          "R74-NWG-P02",
+          "R74-NWG-M01",
+          "R74-NWG-M05",
+          "R74-NWG-M20"
+        ],
+        "group_ids": [
+          "R110-NWG-G2022",
+          "R110-NWG-G2023",
+          "R110-NWG-G2024"
+        ]
+      },
+      {
+        "strand": "UKB",
+        "id": "R110-UKB-C-VISUAL",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Landscape/evidence view: a grouped bar series with two independently labelled receipt categories, all six HMRC financial-year dates, GBP million y-axis and hover/drilldown to the exact cell, published precision and revision. Subtitle UK cash receipts by tax type (not bank earnings or GVA). No stacked group finance graphic or unsupported trend attribution.",
+        "record": {
+          "artifact": "2027-01-01-run-110-banking-certification-industry-context.json",
+          "json_pointer": "$.context_items[5]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R110-UKB-S-HMRC-CT-ODS",
+            "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+          }
+        ],
+        "requirement_ids": [
+          "UKB-03",
+          "UKB-05",
+          "UKB-06",
+          "UKB-16",
+          "UKB-23"
+        ],
+        "group_ids": [
+          "R110-UKB-FY2021-BANK-TAX",
+          "R110-UKB-FY2022-BANK-TAX",
+          "R110-UKB-FY2023-BANK-TAX",
+          "R110-UKB-FY2024-BANK-TAX",
+          "R110-UKB-FY2025-BANK-TAX",
+          "R110-UKB-FY2026-BANK-TAX"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-01-run-110-banking-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; Human Understanding Standard, precise original drilldown, scope and period distinction; no unsupported scores, ranking, commercial intent or firm allocation."
+  },
+  "handoff_only": true
+}

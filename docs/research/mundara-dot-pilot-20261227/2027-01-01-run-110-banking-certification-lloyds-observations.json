@@ -1,0 +1,56 @@
+{
+  "records": [
+    {
+      "id": "R110-LBG-2023-BOS-OFSI-gross-credit",
+      "enterprise": "Lloyds Banking Group",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "sanctions_breach_transaction_value",
+          "scope": "Bank of Scotland plc (Lloyds Banking Group subsidiary), OFSI one designated-person personal current account case",
+          "period": "2023-02-08/2023-02-24",
+          "basis": "OFSI final case assessment: gross value of all 24 payments to and from the single account; original GBP, not bank revenue or loss",
+          "unit": "GBP million",
+          "value": "0.07738339"
+        },
+        {
+          "metric": "sanctions_breach_credited_value",
+          "scope": "Bank of Scotland plc (Lloyds Banking Group subsidiary), OFSI one designated-person personal current account case",
+          "period": "2023-02-08/2023-02-24",
+          "basis": "OFSI final case assessment: gross value of 4 payments credited to the single account; original GBP; component of breach total, not bank revenue or loss",
+          "unit": "GBP million",
+          "value": "0.076"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 Summary paragraph 3: 24 payments, £77,383.39 total; four credits £76,000.00; explicit 8–24 Feb 2023. PDF p6 paragraph 26 total confirmed."
+        }
+      ]
+    },
+    {
+      "id": "R110-LBG-2023-BOS-OFSI-debit",
+      "enterprise": "Lloyds Banking Group",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "sanctions_breach_debited_value",
+          "scope": "Bank of Scotland plc (Lloyds Banking Group subsidiary), OFSI one designated-person personal current account case",
+          "period": "2023-02-13/2023-02-23",
+          "basis": "OFSI final case assessment: gross value of 20 payments debited from the single account; original GBP; component of breach total, not bank revenue or loss",
+          "unit": "GBP million",
+          "value": "0.00138339"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 Summary paragraph 3: 20 debited payments, £1,383.39, between 13 and 23 February 2023."
+        }
+      ]
+    }
+  ]
+}

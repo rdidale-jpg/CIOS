@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "id": "R110-NWG-G2022",
+      "enterprise": "NatWest Group",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "ownership_stake",
+          "scope": "HM Treasury holding in NatWest Group plc ordinary share capital",
+          "period": "2022-03-31",
+          "basis": "Reported dated HM Treasury comparative holder percentage at source displayed precision; denominator: NatWest Group plc ordinary share capital",
+          "unit": "percent",
+          "value": "48.0"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments > Current year; paragraph starting As a result of [these] sales; 2022-03-31 comparative, raw 48.0%, 5,109 million shares. XPath /html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[1009]"
+        }
+      ]
+    },
+    {
+      "id": "R110-NWG-G2023",
+      "enterprise": "NatWest Group",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "ownership_stake",
+          "scope": "HM Treasury holding in NatWest Group plc ordinary share capital",
+          "period": "2023-03-31",
+          "basis": "Reported dated HM Treasury comparative holder percentage at source displayed precision; denominator: NatWest Group plc ordinary share capital",
+          "unit": "percent",
+          "value": "41.5"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments > Current year; paragraph starting As a result of [these] sales; 2023-03-31 comparative, raw 41.5%, 3,983m shares. XPath /html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[870]"
+        }
+      ]
+    },
+    {
+      "id": "R110-NWG-G2024",
+      "enterprise": "NatWest Group",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "ownership_stake",
+          "scope": "HM Treasury holding in NatWest Group plc ordinary share capital",
+          "period": "2024-03-31",
+          "basis": "Reported dated HM Treasury comparative holder percentage at source displayed precision; denominator: NatWest Group plc ordinary share capital",
+          "unit": "percent",
+          "value": "29.3"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments > Group; paragraph starting As a result of [these] sales; 2024-03-31 comparative, raw 29.3%, 2,556m shares. XPath /html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[831]"
+        }
+      ]
+    }
+  ]
+}

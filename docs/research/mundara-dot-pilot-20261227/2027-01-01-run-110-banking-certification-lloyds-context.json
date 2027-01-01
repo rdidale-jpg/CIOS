@@ -1,0 +1,429 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R110-LBG-regulatory-conduct-and-controls",
+  "group_links": [
+    {
+      "group_id": "R110-LBG-2023-BOS-OFSI-gross-credit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ]
+    },
+    {
+      "group_id": "R110-LBG-2023-BOS-OFSI-debit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R110-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-M01",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 paras1–5; p2 Background paras10–14"
+        }
+      ],
+      "text": "OFSI says Bank of Scotland plc is the legally responsible entity and wholly owned by Lloyds Banking Group. Halifax is its trading division; sanctions compliance is managed/directed by LBG at group level. Historical case responsibility and group service function established separately. This is neither a second legal bank nor proof of all LBG compliance accountability or current permission status. OFSI expressly treats delegated compliance functions as relevant when assessing the entity directly responsible. Retain distinct legal company, brand, parent and compliance-role nodes; exact canonical IDs/current ownership and regulated permission remain independent work."
+    },
+    {
+      "id": "R110-LBG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F14",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S01",
+          "location": "PDF p1 The breach (Article 12.1, 7 Dec 2023–12 Jan 2024); p2 Lloyds actions and CMA assessment"
+        }
+      ],
+      "text": "CMA identified 363 ATM locations missing from the Open Banking API data from 7 Dec 2023 to 12 Jan 2024 as LBG trialled a migration to a new internal ATM-data system. Regulator account attributes the issue to insufficient safeguards during the pilot. Lloyds told CMA it added a temporary manual data-feed step, clarified controls, added an ATM-volume check and committed to review change-risk assessment. In the July 2024 letter CMA did not take further formal enforcement action on this breach, while maintaining monitoring. 363 is an omitted-location population, not total ATM estate, not closed sites and not an outage count. No system vendor, named outsourcing party, measured service availability or current control attestation."
+    },
+    {
+      "id": "R110-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F13",
+        "R74-LBG-F17",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S02",
+          "location": "PDF pp1–2 The breach, Lloyds actions, CMA assessment; published 8 Apr 2025"
+        }
+      ],
+      "text": "CMA found that about 360,000 former PCA holders did not receive directions for accessing their transaction histories between Apr 2018 and Oct 2024; particular procedure defect affected customers closing zero-balance accounts. LBG identified and reported the breach on 21 Oct 2024. In Apr 2025 LBG told CMA the closing statement now included access instructions, a closure-count/statement-count reconciliation would be used, it would contact affected customers from the final two years, and a broader risk management change was underway. Do not make the approximate number an exact customer count; source month precision and remediation intentions preserved. CMA decided against additional enforcement at that point and retained future monitoring. No verified receipt/completion outcome or complete affected populations for the remediation period."
+    },
+    {
+      "id": "R110-LBG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 paras1–9, p2 paras10–14, p6 paras25–26"
+        }
+      ],
+      "text": "OFSI reported on 26 Jan 2026 that it had imposed a final £160,000 (GBP) civil monetary penalty on Bank of Scotland plc on 10 Nov 2025 for breaches of regulations 11 and 12 of the Russia (Sanctions) (EU Exit) Regulations 2019. Reported 24 payments total £77,383.39 gross; £76,000.00 in four credits and £1,383.39 in 20 debits; dates and transactional scope remain distinct in the linked groups. Company notified potential breach on 10 Mar and formally disclosed 16 Mar 2023. Initial 28 Aug 2025 notice proposed £175,000; representations 2 Oct; actual final £160,000 after full 50% voluntary disclosure discount, £320,000 undiscounted hypothetical and £1m permitted statutory maximum. LBG did not request ministerial review on behalf of BoS. Only imposed penalty is actual monetary sanction, not paid cash/cost provision; exact single event date not a qualifying monetary reporting interval in pinned linter. All proposed/hypothetical/maximum amounts are context only. Actual payment counts lack a supported payment-count predicate and cannot be renamed incidents or customer count."
+    },
+    {
+      "id": "R110-LBG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF pp3–4 paras16–20; pp4–6 paras21–24,28–30"
+        }
+      ],
+      "text": "OFSI concluded that shortcomings in automated screening, internal data enrichment, manual review/escalation and sanctions training contributed to the historical case. It distinguished automated checks from human review and noted a separate commercial screening-list input to a different compliance process, but named no external supplier or contract. The regulator assessed the case serious, but not most serious, weighing timely voluntary disclosure and cooperation against compliance-control failings. OFSI recommends risk-based information enrichment, clear escalation, and regular training review; no proof these actions have since been implemented or are effective. No specific evasion technique, personal identity or operational bypass logic retained. Preserve regulator interpretation as attributed historical finding, not current enterprise deficiency or buyer intent."
+    },
+    {
+      "id": "R110-LBG-C06",
+      "kind": "analysis",
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F17",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M06",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S01",
+          "location": "PDF pp1–2 breach and remediation"
+        },
+        {
+          "source_id": "R110-LBG-S02",
+          "location": "PDF pp1–2 breach and remediation"
+        },
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF pp2–6 case responsibility, assessment and compliance notes"
+        }
+      ],
+      "text": "Analytical candidate: three distinct regulator-evidenced mechanisms support control-lifecycle questions—reference-data migration plus data reconciliation; account-closure journey plus customer communications and completeness reconciliation; sanctions screening plus accountable escalation/training. The relationship between control design and service/regulatory outcome is a research hypothesis grounded in findings, not a material pressure score, new causal model, supplier opportunity, cost-saving estimate, or current risk rating. Independently obtain control ownership, operating evidence and current denominators (API record/ATM inventory; PCA closures/statements; screening/escalation completeness) rather than scale historical case counts into portfolio failure rates."
+    },
+    {
+      "id": "R110-LBG-C07",
+      "kind": "exception",
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M09",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 paras3,7; p6 para26"
+        }
+      ],
+      "text": "Financial-scope hold: £77,383.39 is gross payment transaction value within one account-specific case; credits £76,000 and debits £1,383.39 reconcile gross, but are already components and must not be added to total. Not BoS deposits, costs, revenue, losses or consolidated exposure; no year-end figure or comparable annual denominator. £160,000 penalty is an imposed legal amount on one date (not qualifying closed monetary period under pinned authoring contract, no payment evidence); no substitute annual date, maximum or proposed number. Monetary predicates are researcher candidate meanings requiring exact independent catalogue binding, not already mapped protected axes. Historical amounts alone do not establish a readiness or sector metric."
+    },
+    {
+      "id": "R110-LBG-C08",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F12",
+        "R74-LBG-F14",
+        "R74-LBG-F17",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S01",
+          "location": "PDF p1 ATM omission count; p2 dated Lloyds remedial account"
+        },
+        {
+          "source_id": "R110-LBG-S02",
+          "location": "PDF p1 approximate affected-PCA population; p2 future remediation"
+        }
+      ],
+      "text": "Do not misclassify the 363 omitted ATM references as operational_sites, unavailable machines, actual outages or group installed base; no suitable closed predicate in pinned structured vocabulary. Approx. 360,000 former account holders lacks exact count and complete day-bounded period; do not round into actual customer_count or treat commitments as observed post-remediation outcomes. Need current owner-approved evidence and exact independently measured control-outcome denominator, scope and date."
+    },
+    {
+      "id": "R110-LBG-C09",
+      "kind": "presentation",
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F14",
+        "R74-LBG-F17",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Proposed native explanatory presentation after independent review only: Landscape nested LBG→Bank of Scotland legal entity→Halifax trading division, with separate group compliance function and regulator-publication evidence drill-down. Inside three clearly dated service/control maps (ATM reference data migration; PCA account-closure information; historical compliance controls), each showing evidenced regulator finding and company-reported action separately, without unsupported live controls or supplier nodes. Forces use an evidence-linked regulatory event timeline; OFSI monetary detail can show 4+20 payments, gross £77,383.39 and non-additive split, with exact narrower debit dates and separate £160,000 imposed penalty event. No line chart of annual loss, regulatory score, sector-wide harm estimate, current compliance dashboard or unverified remediation completion."
+    },
+    {
+      "id": "R110-LBG-C10",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F08",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S01",
+          "location": "PDF p1 Open Banking obligation and service choice context"
+        },
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p2 paras10–11 group-level compliance and bank legal responsibility"
+        }
+      ],
+      "text": "Industry contribution/role candidate: distinguish regulated deposit-taker legal identity, customer-facing brand/channel, shared compliance controls, public supervisory/regulatory functions, and independent ecosystem service/data providers (role only where unnamed). Open Banking read-only product/reference data API is a material interoperability role, not a separate firm or official SIC category. The three cases provide no UK production-unit output or intermediate consumption; never sum customer payment flows or imposed monetary penalty into UK GVA, bank revenue or a financial-services partition. ONS query-bearing workbook remains held; preserve P6.1/2 independence."
+    },
+    {
+      "id": "R110-LBG-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [],
+      "text": "Retained/currentness HOLD: R104 58-row matrix, all insurance scope and MBNA predecessor gaps remain linked and unchanged. R92 FCA 2026 H1 sortable-table URL retained SHA 7e873af24ab451feea270566fabfcd0a8d5af2c9ac0539b8ce1ca93f4211df86 and R62 held prior revision; no repeat or refetch. FCA current firm-specific download only XLSX, unsupported; no alternate format invented. Bank of England general website terms permit limited internal/personal non-commercial use outside specifically reusable categories; avoid current stress report as unverified open reuse and projections not actual. No new issuer documents. Current independent assessment unavailable; source rights/standing operation, legal binding, model, served and certification acceptance remain separate. No reopening Section 5 issuer deep-link, inherited Source holds, query-bearing ONS workbook or TPC-004."
+    },
+    {
+      "id": "R110-LBG-C12",
+      "kind": "recommendation",
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M04",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Next action: independently rehash three official originals, review exact OGL landing/terms and accepted standing open government operation; verify case-specific entity and protected metric identity before any append/review offer. Confirm historical dates/event basis and no semantic collision. Obtain current control ownership, regulator remediation evidence and complete denominator/time series for customer and compliance service outcomes; separately pursue latest applicable interim and three comparable annual legal-entity economics, inherited MBNA/LBGI basis breaks and named supplier/customer contract roles. Independent current certification/readback only can move this subject to change-led maintenance. No integration, grant or production action."
+    }
+  ]
+}

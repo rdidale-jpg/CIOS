@@ -1,0 +1,209 @@
+{
+  "run_index": 110,
+  "mission_id": "R110-NWG-gap-closure",
+  "slot_local": "2027-01-01T18:00:00+00:00",
+  "current_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "expected_parent": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+  "authoring_contract": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "sources": [
+    {
+      "source_id": "R110-NWG-S-HMT23",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2022-to-2023/hm-treasury-annual-report-and-accounts-2022-to-2023",
+      "sha256": "b10da1b02b4d6a60ab1a1f7f16c0cefc6cbab8aeefa6d8062d721cee08f91823",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury annual report and accounts 2022 to 2023 (accessible HTML)",
+      "document_date": "2023-07-20",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2022-04-01/2023-03-31 HMT; comparatives 2021-04-01/2022-03-31; investee calendar-year data separately",
+      "scope": "HMT official shareholder position in NatWest Group plc ordinary share capital; FReM shareholder reporting; named wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 2509187,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; ownership and related-party facts derived from official shareholder disclosure; financial investee table factual context only, no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Shareholding at 31 March 2023 described as approximate; qualifying actual comparable denominator in the prior-year paragraph is as displayed. Government values are not issuer financials. Investee calendar-year profit basis before/after tax and consolidated perimeter not specified by table.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2022",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[1009]",
+        "heading": "Current year",
+        "exact_displayed_numeric": "48.0%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "5,109 million",
+        "observation_date": "2022-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      }
+    },
+    {
+      "source_id": "R110-NWG-S-HMT24",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2023-to-2024/hm-treasury-annual-report-and-accounts-2023-to-2024",
+      "sha256": "01cf184720ae54b287bde32b943a309c6c4db6563fd3ffc13b877301a3ea4e06",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury annual report and accounts 2023 to 2024 (accessible HTML)",
+      "document_date": "2024-08-12",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2023-04-01/2024-03-31 HMT; comparatives 2022-04-01/2023-03-31; investee calendar-year data separately",
+      "scope": "HMT official shareholder position in NatWest Group plc ordinary share capital; FReM shareholder reporting; wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 1822523,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; ownership and related-party facts derived from official shareholder disclosure; financial investee table factual context only; no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Shareholding at 31 March 2024 described as approximate; prior comparative at 31 March 2023 stated without approximation. Source published rounded precision; no recalculation.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2023",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[870]",
+        "heading": "Current year",
+        "exact_displayed_numeric": "41.5%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "3,983m",
+        "observation_date": "2023-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      }
+    },
+    {
+      "source_id": "R110-NWG-S-HMT25",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2024-to-2025/annual-report-and-accounts-of-hm-treasury-year-to-the-31-march-2025-accessible",
+      "sha256": "dd1de723b635e4740a124fc024b09a2f525ca7574deb07191349b3b530a331b2",
+      "publisher": "HM Treasury",
+      "title": "Annual Report and Accounts of HM Treasury - Year to the 31 March 2025 (Accessible HTML)",
+      "document_date": "2025-07-21",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2024-04-01/2025-03-31; 2023-04-01/2024-03-31 HMT comparative; subsequent event 2025-05-30 separately",
+      "scope": "Official HMT shareholder position in NatWest Group plc ordinary shares and wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 2030326,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; factual paraphrase only of official HMT holder reporting and related-party roles; no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "2025-03-31 3.6% is explicitly approximate even though it is a displayed amount. 2024-03-31 29.3% is the stated prior-year comparative. No invented greater precision. 2025-05-30 exit differs from FY reporting period.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2024",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[831]",
+        "heading": "Group",
+        "exact_displayed_numeric": "29.3%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "2,556m",
+        "observation_date": "2024-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      }
+    },
+    {
+      "source_id": "R110-NWG-S-EXIT25",
+      "url": "https://www.gov.uk/government/news/government-completes-exit-from-natwest--2",
+      "sha256": "8c7fc91f4c3cc57e8b1f0bd92e19c5cbfe3ce229938a7790ba5a0e113068bae3",
+      "publisher": "HM Treasury",
+      "title": "Government completes exit from NatWest (official news release)",
+      "document_date": "2025-05-30",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "Event 2025-05-30; not annual accounting period",
+      "scope": "Government divestment of NatWest Group holding",
+      "locators": "Published page, first substantive body paragraph; GOV.UK footer OGL",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 77258,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "GOV.UK footer OGL v3.0 except where otherwise stated; use official government announcement factual paraphrase only, exclude quotations and personal views.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Corroborates existing full-private-ownership milestone in current NatWest Twin; no closed duplicate observation, no assurance of subsequent government transactions or customer trust.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      }
+    },
+    {
+      "source_id": "R110-NWG-S-UKGI26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e091b6a73e62ba102999f/UKGI_ARA_2025-26.pdf",
+      "sha256": "c0e3e1b8b3aed2e4b3b3285c2ae02de7e9d4259effa15f6923164cc0eb114de2",
+      "publisher": "UK Government Investments Limited",
+      "title": "UK Government Investments Limited Annual Report and Accounts 2025–26 (CP 1631)",
+      "document_date": "2026-07",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2025-04-01/2026-03-31; retrospective 2008–2009 recapitalisation and 2025-05-30 exit",
+      "scope": "UKGI delivery of HMT shareholder mandate; financial realisation by government, not NatWest operating performance",
+      "locators": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 8723445,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "Crown copyright 2026, explicit OGL v3.0 except otherwise stated at PDF p.3; use official facts only, not chart artwork, quotes or third-party content.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Cover month July 2026 not an invented day. UKGI retrospective government receipts; aggregate across crisis-to-exit programme, rounded reported scale, not NatWest period income or UK GVA.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      }
+    }
+  ],
+  "source_screen": {
+    "screen_position_counts_not_unique_claims": {
+      "r104-screen/pairs.jsonl": 931,
+      "r104-screen/cross.jsonl": 30703,
+      "r104-screen/holds.jsonl": 36460,
+      "r109-screen/pairs.jsonl": 1115,
+      "r109-screen/cross.jsonl": 32843,
+      "r109-screen/holds.jsonl": 37003
+    },
+    "literal_url_and_digest_matches_for_indexed_sources": 0,
+    "stable_capture_count": 5,
+    "novelty": "Exact pairs/newly captured comparator evidence only; no assertion of actual novelty or eligibility. Historic exit already on current Twin."
+  },
+  "blocked_metadata": [
+    {
+      "source_id": "R110-NWG-S-HMT25",
+      "status": "HOLD_APPROXIMATE_PERCENTAGE",
+      "reason": "2025-03-31 3.6% reported as approximate; R110-NWG-C02, C10"
+    },
+    {
+      "source_id": "R110-NWG-S-HMT23",
+      "status": "HOLD_EXACT_INVESTEE_MONETARY_BASIS",
+      "reason": "Financial assets stock and reported profit scope/definition require independent binding and correct period schema; R110-NWG-C03"
+    },
+    {
+      "source_id": "R110-NWG-S-HMT24",
+      "status": "HOLD_EXACT_INVESTEE_MONETARY_BASIS",
+      "reason": "Same investee table limitations; R110-NWG-C03"
+    }
+  ],
+  "governance": "Owner 1 Jan 2027 direction on open statistical/regulatory sources and portfolio standing policy issue #841 comment 8284644052 is nominated review context, not a Source grant by researcher. Exact clean URL and OGL verified for HMT original ownership facts; supporting source rights/lifecycle independent. No Source admission or raw document publication; ONS query-bearing workbook hold and older NWTDS exceptions preserved."
+}

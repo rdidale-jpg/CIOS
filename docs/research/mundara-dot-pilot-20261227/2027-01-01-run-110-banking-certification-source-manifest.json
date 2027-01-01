@@ -1,0 +1,1392 @@
+{
+  "run_index": 110,
+  "wave": 7,
+  "slot_local": "2027-01-01T18:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "research_start_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "publication_main_verified": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R110-LBG-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/66a0f82f49b9c0597fdb03fd/Lloyds_breach_part_2_draft_public_letter.pdf",
+      "sha256": "ae317fcd8b297945ffebdabac9b30e5f323f7cfff454c35603b1bfa6657040f3",
+      "publisher": "Competition and Markets Authority",
+      "title": "Lloyds Banking Group plc’s breach of Part 2 of the Retail Banking Market Investigation Order 2017",
+      "document_date": "2024-07-25",
+      "document_date_basis": "Printed date on regulator letter",
+      "reporting_period": "2023-12-07/2024-01-12",
+      "scope": "Lloyds Banking Group plc; GB and Northern Ireland Open Banking product and ATM reference data obligation; specific omitted-ATM incident",
+      "retrieval_date": "2027-01-01",
+      "locators": [
+        "PDF p1 The breach (Article 12.1, 7 Dec 2023–12 Jan 2024); p2 Lloyds actions and CMA assessment",
+        "PDF pp1–2 breach and remediation",
+        "PDF p1 ATM omission count; p2 dated Lloyds remedial account",
+        "PDF p1 Open Banking obligation and service choice context"
+      ],
+      "raw_original_filename": "raw/cma-2024.pdf",
+      "bytes": 120396,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "ae317fcd8b297945ffebdabac9b30e5f323f7cfff454c35603b1bfa6657040f3"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/cma-letter-to-lloyds-about-breaching-part-2-of-the-retail-banking-order",
+      "rights": "Official GOV.UK publisher landing page (direct HTTP 200) links this exact attachment and states OGL v3.0 applies except stated exceptions; no third-party copyright credit identified in regulator original. Official GOV.UK terms verify default Crown copyright/OGL; OGL v3 official text read via web retrieval, raw licence page returned 403. Licence permits commercial/non-commercial re-use subject to attribution and exceptions, not endorsement; use only original agency factual findings, no personal data, no protected narrative/logo or raw document redistribution. Independent Source-owner purpose, scope, status, rights/operation and withdrawal remain to verify.",
+      "licence_evidence": {
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Use of Information and Exemptions",
+        "licence_retrieval": "Web reading succeeded; direct raw nationalarchives licence page returned 403; official landing and terms direct reads 200."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct public exact original official regulatory facts, proposed standing public/open-source review route only; no grant, publication or raw original persistence to PR",
+      "lifecycle": "Exact bytes captured twice in this run; no prior same URL/hash identified in checked inventories, no live Source record or withdrawal/currentness readback verified; revalidate before any downstream use; no invented expiry.",
+      "limitations": "Not a new ATM estate census or a current compliance assessment; source says 363 locations omitted during a pilot, not that assets were closed or unavailable. No quantitative service outcome thereafter.",
+      "disposition": "New exact original candidate for independent Source, novelty and semantic review; not established eligible or admitted.",
+      "retained_revision_screen": {
+        "r104-screen/pairs": [],
+        "r104-screen/cross": [],
+        "r104-screen/holds": [],
+        "r109-screen/pairs": [],
+        "r109-screen/cross": [],
+        "r109-screen/holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching case terms/axis or exact revision in checked local current Banking historical artifact set and prior no-repeat inventories; independent actual novelty still open; scope/period/basis/user-serving readback not available."
+      },
+      "strand": "LBG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-LBG-S02",
+      "url": "https://assets.publishing.service.gov.uk/media/67eeb5e7e9c76fa33048c78f/letter_lloyds_banking_group.pdf",
+      "sha256": "20b33a713e04b789c4fb49dfedf421b13c370edfcf3e925ed5d27e5f0851aeb2",
+      "publisher": "Competition and Markets Authority",
+      "title": "Lloyds Banking Group’s breach of Part 5 of the Retail Banking Market Investigation Order 2017",
+      "document_date": "2025-04-08",
+      "document_date_basis": "Printed date on regulator letter",
+      "reporting_period": "April 2018–October 2024 (month precision; notification 2024-10-21)",
+      "scope": "Lloyds Banking Group; personal current account closure at zero balance, historical failure of information delivery",
+      "retrieval_date": "2027-01-01",
+      "locators": [
+        "PDF pp1–2 The breach, Lloyds actions, CMA assessment; published 8 Apr 2025",
+        "PDF pp1–2 breach and remediation",
+        "PDF p1 approximate affected-PCA population; p2 future remediation"
+      ],
+      "raw_original_filename": "raw/cma-2025.pdf",
+      "bytes": 122628,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "20b33a713e04b789c4fb49dfedf421b13c370edfcf3e925ed5d27e5f0851aeb2"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/cma-letter-to-lloyds-about-breaching-part-5-of-the-retail-banking-order",
+      "rights": "Official GOV.UK publisher landing page (direct HTTP 200) links this exact attachment and states OGL v3.0 applies except stated exceptions; no third-party copyright credit identified in regulator original. Official GOV.UK terms verify default Crown copyright/OGL; OGL v3 official text read via web retrieval, raw licence page returned 403. Licence permits commercial/non-commercial re-use subject to attribution and exceptions, not endorsement; use only original agency factual findings, no personal data, no protected narrative/logo or raw document redistribution. Independent Source-owner purpose, scope, status, rights/operation and withdrawal remain to verify.",
+      "licence_evidence": {
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Use of Information and Exemptions",
+        "licence_retrieval": "Web reading succeeded; direct raw nationalarchives licence page returned 403; official landing and terms direct reads 200."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct public exact original official regulatory facts, proposed standing public/open-source review route only; no grant, publication or raw original persistence to PR",
+      "lifecycle": "Exact bytes captured twice in this run; no prior same URL/hash identified in checked inventories, no live Source record or withdrawal/currentness readback verified; revalidate before any downstream use; no invented expiry.",
+      "limitations": "Approximate affected-customer count; no exact day boundary or ultimate remediation population/completion verified; group brands and separate legal-company attribution not inferred.",
+      "disposition": "New exact original candidate for independent Source, novelty and semantic review; not established eligible or admitted.",
+      "retained_revision_screen": {
+        "r104-screen/pairs": [],
+        "r104-screen/cross": [],
+        "r104-screen/holds": [],
+        "r109-screen/pairs": [],
+        "r109-screen/cross": [],
+        "r109-screen/holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching case terms/axis or exact revision in checked local current Banking historical artifact set and prior no-repeat inventories; independent actual novelty still open; scope/period/basis/user-serving readback not available."
+      },
+      "strand": "LBG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-LBG-S03",
+      "url": "https://assets.publishing.service.gov.uk/media/697741f167ae94b3280137ee/Penalty_Publication_Notice_LBG_2026.pdf",
+      "sha256": "6e205bf1bc08f993dd826c0ce47312be38259e5cfd073144347228ab28ab5f43",
+      "publisher": "Office of Financial Sanctions Implementation, HM Treasury",
+      "title": "Imposition of Monetary Penalty – Bank of Scotland PLC",
+      "document_date": "2026-01-26",
+      "document_date_basis": "GOV.UK official publication date; penalty imposed separately 2025-11-10",
+      "reporting_period": "2023-02-08/2023-02-24 (payments); 2025-11-10 penalty date; publication 2026-01-26",
+      "scope": "Bank of Scotland plc, wholly owned subsidiary of Lloyds Banking Group, one historical sanctioned-person PCA case; Halifax trading division; group compliance remit",
+      "retrieval_date": "2027-01-01",
+      "locators": [
+        "PDF p1 Summary paragraph 3: 24 payments, £77,383.39 total; four credits £76,000.00; explicit 8–24 Feb 2023. PDF p6 paragraph 26 total confirmed.",
+        "PDF p1 Summary paragraph 3: 20 debited payments, £1,383.39, between 13 and 23 February 2023.",
+        "PDF p1 paras1–5; p2 Background paras10–14",
+        "PDF p1 paras1–9, p2 paras10–14, p6 paras25–26",
+        "PDF pp3–4 paras16–20; pp4–6 paras21–24,28–30",
+        "PDF pp2–6 case responsibility, assessment and compliance notes",
+        "PDF p1 paras3,7; p6 para26",
+        "PDF p2 paras10–11 group-level compliance and bank legal responsibility"
+      ],
+      "raw_original_filename": "raw/ofsi-2026.pdf",
+      "bytes": 106693,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "6e205bf1bc08f993dd826c0ce47312be38259e5cfd073144347228ab28ab5f43"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/imposition-of-monetary-penalty-bank-of-scotland-plc",
+      "rights": "Official GOV.UK publisher landing page (direct HTTP 200) links this exact attachment and states OGL v3.0 applies except stated exceptions; no third-party copyright credit identified in regulator original. Official GOV.UK terms verify default Crown copyright/OGL; OGL v3 official text read via web retrieval, raw licence page returned 403. Licence permits commercial/non-commercial re-use subject to attribution and exceptions, not endorsement; use only original agency factual findings, no personal data, no protected narrative/logo or raw document redistribution. Independent Source-owner purpose, scope, status, rights/operation and withdrawal remain to verify.",
+      "licence_evidence": {
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Use of Information and Exemptions",
+        "licence_retrieval": "Web reading succeeded; direct raw nationalarchives licence page returned 403; official landing and terms direct reads 200."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct public exact original official regulatory facts, proposed standing public/open-source review route only; no grant, publication or raw original persistence to PR",
+      "lifecycle": "Exact bytes captured twice in this run; no prior same URL/hash identified in checked inventories, no live Source record or withdrawal/currentness readback verified; revalidate before any downstream use; no invented expiry.",
+      "limitations": "Civil administrative penalty decision, not conviction, financial statements, customer balance, income, UK GVA, loss or all-enterprise conduct volume; amounts relate only to one regulator-assessed case. No current control effectiveness, payment of penalty or identified external supplier confirmed.",
+      "disposition": "New exact original candidate for independent Source, novelty and semantic review; not established eligible or admitted.",
+      "exact_whole_fact_selectors": [
+        {
+          "group_id": "R110-LBG-2023-BOS-OFSI-gross-credit",
+          "metric": "sanctions_breach_transaction_value",
+          "page": 1,
+          "paragraph": 3,
+          "source_context": "24 payments to/from the Account, from 8 February to 24 February 2023",
+          "displayed_value": "£77,383.39",
+          "raw_numeric": "77383.39",
+          "source_unit": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000000",
+          "candidate_value": "0.07738339",
+          "reporting_period": "2023-02-08/2023-02-24",
+          "corroboration": "PDF p6 para26 total breach value explicitly £77,383.39"
+        },
+        {
+          "group_id": "R110-LBG-2023-BOS-OFSI-gross-credit",
+          "metric": "sanctions_breach_credited_value",
+          "page": 1,
+          "paragraph": 3,
+          "source_context": "four payments credited to the Account between 8 February and 24 February 2023",
+          "displayed_value": "£76,000.00",
+          "raw_numeric": "76000.00",
+          "source_unit": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000000",
+          "candidate_value": "0.076",
+          "reporting_period": "2023-02-08/2023-02-24"
+        },
+        {
+          "group_id": "R110-LBG-2023-BOS-OFSI-debit",
+          "metric": "sanctions_breach_debited_value",
+          "page": 1,
+          "paragraph": 3,
+          "source_context": "20 payments debited from the Account between 13 February and 23 February 2023",
+          "displayed_value": "£1,383.39",
+          "raw_numeric": "1383.39",
+          "source_unit": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000000",
+          "candidate_value": "0.00138339",
+          "reporting_period": "2023-02-13/2023-02-23"
+        }
+      ],
+      "retained_revision_screen": {
+        "r104-screen/pairs": [],
+        "r104-screen/cross": [],
+        "r104-screen/holds": [],
+        "r109-screen/pairs": [],
+        "r109-screen/cross": [],
+        "r109-screen/holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching case terms/axis or exact revision in checked local current Banking historical artifact set and prior no-repeat inventories; independent actual novelty still open; scope/period/basis/user-serving readback not available."
+      },
+      "strand": "LBG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-NWG-S-HMT23",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2022-to-2023/hm-treasury-annual-report-and-accounts-2022-to-2023",
+      "sha256": "b10da1b02b4d6a60ab1a1f7f16c0cefc6cbab8aeefa6d8062d721cee08f91823",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury annual report and accounts 2022 to 2023 (accessible HTML)",
+      "document_date": "2023-07-20",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2022-04-01/2023-03-31 HMT; comparatives 2021-04-01/2022-03-31; investee calendar-year data separately",
+      "scope": "HMT official shareholder position in NatWest Group plc ordinary share capital; FReM shareholder reporting; named wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 2509187,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; ownership and related-party facts derived from official shareholder disclosure; financial investee table factual context only, no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Shareholding at 31 March 2023 described as approximate; qualifying actual comparable denominator in the prior-year paragraph is as displayed. Government values are not issuer financials. Investee calendar-year profit basis before/after tax and consolidated perimeter not specified by table.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2022",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[1009]",
+        "heading": "Current year",
+        "exact_displayed_numeric": "48.0%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "5,109 million",
+        "observation_date": "2022-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      },
+      "strand": "NWG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-NWG-S-HMT24",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2023-to-2024/hm-treasury-annual-report-and-accounts-2023-to-2024",
+      "sha256": "01cf184720ae54b287bde32b943a309c6c4db6563fd3ffc13b877301a3ea4e06",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury annual report and accounts 2023 to 2024 (accessible HTML)",
+      "document_date": "2024-08-12",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2023-04-01/2024-03-31 HMT; comparatives 2022-04-01/2023-03-31; investee calendar-year data separately",
+      "scope": "HMT official shareholder position in NatWest Group plc ordinary share capital; FReM shareholder reporting; wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 1822523,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; ownership and related-party facts derived from official shareholder disclosure; financial investee table factual context only; no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Shareholding at 31 March 2024 described as approximate; prior comparative at 31 March 2023 stated without approximation. Source published rounded precision; no recalculation.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2023",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[870]",
+        "heading": "Current year",
+        "exact_displayed_numeric": "41.5%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "3,983m",
+        "observation_date": "2023-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      },
+      "strand": "NWG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-NWG-S-HMT25",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2024-to-2025/annual-report-and-accounts-of-hm-treasury-year-to-the-31-march-2025-accessible",
+      "sha256": "dd1de723b635e4740a124fc024b09a2f525ca7574deb07191349b3b530a331b2",
+      "publisher": "HM Treasury",
+      "title": "Annual Report and Accounts of HM Treasury - Year to the 31 March 2025 (Accessible HTML)",
+      "document_date": "2025-07-21",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2024-04-01/2025-03-31; 2023-04-01/2024-03-31 HMT comparative; subsequent event 2025-05-30 separately",
+      "scope": "Official HMT shareholder position in NatWest Group plc ordinary shares and wider related-party arms-length roles",
+      "locators": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 2030326,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "HMT annual report explicitly OGL v3.0 except otherwise stated; factual paraphrase only of official HMT holder reporting and related-party roles; no third-party materials, document copies or permitted operation asserted.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "2025-03-31 3.6% is explicitly approximate even though it is a displayed amount. 2024-03-31 29.3% is the stated prior-year comparative. No invented greater precision. 2025-05-30 exit differs from FY reporting period.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "qualifying_exact_original_selector": {
+        "group_id": "R110-NWG-G2024",
+        "metric": "ownership_stake",
+        "xpath": "/html/body/div[2]/main/div[2]/div[1]/div[3]/div/div/div/p[831]",
+        "heading": "Group",
+        "exact_displayed_numeric": "29.3%",
+        "original_unit": "percent sign; percentage of ordinary share capital",
+        "reported_comparator_holding_share_count_display": "2,556m",
+        "observation_date": "2024-03-31",
+        "as_stated_basis": "Prior-year comparative percentage in original paragraph unqualified; report decimal precision only, no reconstruction from rounded share count. Same paragraph describes later period as approximate."
+      },
+      "strand": "NWG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-NWG-S-EXIT25",
+      "url": "https://www.gov.uk/government/news/government-completes-exit-from-natwest--2",
+      "sha256": "8c7fc91f4c3cc57e8b1f0bd92e19c5cbfe3ce229938a7790ba5a0e113068bae3",
+      "publisher": "HM Treasury",
+      "title": "Government completes exit from NatWest (official news release)",
+      "document_date": "2025-05-30",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "Event 2025-05-30; not annual accounting period",
+      "scope": "Government divestment of NatWest Group holding",
+      "locators": "Published page, first substantive body paragraph; GOV.UK footer OGL",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 77258,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "GOV.UK footer OGL v3.0 except where otherwise stated; use official government announcement factual paraphrase only, exclude quotations and personal views.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Corroborates existing full-private-ownership milestone in current NatWest Twin; no closed duplicate observation, no assurance of subsequent government transactions or customer trust.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "strand": "NWG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-NWG-S-UKGI26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e091b6a73e62ba102999f/UKGI_ARA_2025-26.pdf",
+      "sha256": "c0e3e1b8b3aed2e4b3b3285c2ae02de7e9d4259effa15f6923164cc0eb114de2",
+      "publisher": "UK Government Investments Limited",
+      "title": "UK Government Investments Limited Annual Report and Accounts 2025–26 (CP 1631)",
+      "document_date": "2026-07",
+      "document_date_basis": "Original accessible publication displayed date (GOV.UK public-updated-at metadata) or PDF cover month; UKGI Performance Report approval 2026-07-02 separately, not publication date.",
+      "reporting_period": "2025-04-01/2026-03-31; retrospective 2008–2009 recapitalisation and 2025-05-30 exit",
+      "scope": "UKGI delivery of HMT shareholder mandate; financial realisation by government, not NatWest operating performance",
+      "locators": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Two exact direct HTTP 200 original captures unchanged URL, matching SHA-256; no query or fragment; original bytes parsed locally.",
+      "bytes": 8723445,
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Open official factual research candidates for independent review under owner direction; no effective LINK, STORE, EXTRACT, eligible use or publication asserted",
+      "rights_assessment": "Crown copyright 2026, explicit OGL v3.0 except otherwise stated at PDF p.3; use official facts only, not chart artwork, quotes or third-party content.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Candidate only; independent exact standing category, owner, purpose, audience, operation, lifecycle, withdrawal, currentness and identity review pending; historical original not evidence of current state",
+      "limitations": "Cover month July 2026 not an invented day. UKGI retrospective government receipts; aggregate across crisis-to-exit programme, rounded reported scale, not NatWest period income or UK GVA.",
+      "prior_screen": {
+        "literal_url_matches": 0,
+        "sha256_matches": 0,
+        "no_query_or_fragment": true,
+        "semantic_novelty": "R104 and R109 retained screens exact pair/no-repeat; actual novelty and prior-approved use still independent."
+      },
+      "strand": "NWG",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-UKB-S-HMRC-CT-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "Corporation Tax statistics data tables 2026",
+      "document_date": "2026-09-24",
+      "retrieval_date": "2027-01-01",
+      "reporting_period": "2020-04-01/2026-03-31 (six fiscal-year groups)",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "exact_locator": "Table_1A, A3, A5:G5, A9:G10",
+      "format": "ODS",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original acquisition and bounded factual candidate extraction/rights and research review only; no approved live operation asserted",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+        "notice_locator": "Publication footer; original ODS explicitly linked in Documents section",
+        "exception_check": "No third-party exception identified for these cells; independent Source owner verification remains open"
+      },
+      "lifecycle": "Exact original double fetched same digest; ODS additionally matches 1 January preflight; current independent owner lifecycle and withdrawal status unverified, no expiry asserted",
+      "limitations": "Aggregate by tax type; displayed integer precision only; no payer identity, no liability, no GVA; no hidden decimal extraction.",
+      "selectors": [
+        {
+          "group_id": "R110-UKB-FY2021-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "B9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "B5",
+          "period_header": "2020-21",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "2,343",
+          "candidate_value": "2343",
+          "underlying_ods_numeric_lexeme": "2343.1565795699998",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2021-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "B10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "B5",
+          "period_header": "2020-21",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,409",
+          "candidate_value": "1409",
+          "underlying_ods_numeric_lexeme": "1408.8285621100001",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2022-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "C9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "C5",
+          "period_header": "2021-22",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,469",
+          "candidate_value": "1469",
+          "underlying_ods_numeric_lexeme": "1468.68861965",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2022-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "C10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "C5",
+          "period_header": "2021-22",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "2,335",
+          "candidate_value": "2335",
+          "underlying_ods_numeric_lexeme": "2334.8775281200005",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2023-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "D9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "D5",
+          "period_header": "2022-23",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,332",
+          "candidate_value": "1332",
+          "underlying_ods_numeric_lexeme": "1332.4719247600001",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2023-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "D10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "D5",
+          "period_header": "2022-23",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "2,580",
+          "candidate_value": "2580",
+          "underlying_ods_numeric_lexeme": "2579.6492661700004",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2024-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "E9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "E5",
+          "period_header": "2023-24",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,428",
+          "candidate_value": "1428",
+          "underlying_ods_numeric_lexeme": "1428.3512918900001",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2024-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "E10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "E5",
+          "period_header": "2023-24",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,446",
+          "candidate_value": "1446",
+          "underlying_ods_numeric_lexeme": "1445.8782803900001",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2025-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "F9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "F5",
+          "period_header": "2024-25",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,320",
+          "candidate_value": "1320",
+          "underlying_ods_numeric_lexeme": "1319.9803717499999",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2025-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "F10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "F5",
+          "period_header": "2024-25",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "974",
+          "candidate_value": "974",
+          "underlying_ods_numeric_lexeme": "973.87256536999996",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2026-BANK-TAX",
+          "metric": "bank_levy_receipts",
+          "sheet": "Table_1A",
+          "cell": "G9",
+          "row_label_cell": "A9",
+          "row_label": "Bank Levy (BL)",
+          "period_header_cell": "G5",
+          "period_header": "2025-26",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,442",
+          "candidate_value": "1442",
+          "underlying_ods_numeric_lexeme": "1442.3415620000001",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        },
+        {
+          "group_id": "R110-UKB-FY2026-BANK-TAX",
+          "metric": "bank_surcharge_receipts",
+          "sheet": "Table_1A",
+          "cell": "G10",
+          "row_label_cell": "A10",
+          "row_label": "Bank Surcharge (BS)",
+          "period_header_cell": "G5",
+          "period_header": "2025-26",
+          "unit_cell": "A3",
+          "displayed_unit": "Amounts in £ millions",
+          "displayed_integer": "1,170",
+          "candidate_value": "1170",
+          "underlying_ods_numeric_lexeme": "1170.0336617499997",
+          "basis_note": "Published displayed precision; do not substitute hidden cell precision."
+        }
+      ],
+      "raw_capture_bytes": 71415,
+      "double_fetch_match": true,
+      "strand": "UKB",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026/background-and-guidance-to-interpreting-corporation-tax-statistics-2026",
+      "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "Background and guidance to interpreting Corporation Tax statistics 2026",
+      "document_date": "2026-09-24",
+      "retrieval_date": "2027-01-01",
+      "reporting_period": "2026 statistical publication context",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "exact_locator": "Guidance on specific tables, Table 1A",
+      "format": "HTML",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original acquisition and bounded factual candidate extraction/rights and research review only; no approved live operation asserted",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+        "notice_locator": "Publication footer; original ODS explicitly linked in Documents section",
+        "exception_check": "No third-party exception identified for these cells; independent Source owner verification remains open"
+      },
+      "lifecycle": "Exact original double fetched same digest; ODS additionally matches 1 January preflight; current independent owner lifecycle and withdrawal status unverified, no expiry asserted",
+      "limitations": "Methodological context only; no factual group relies on HTML source.",
+      "selectors": [],
+      "raw_capture_bytes": 183373,
+      "double_fetch_match": true,
+      "strand": "UKB",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+      "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "Corporation Tax Statistics 2026",
+      "document_date": "2026-09-24",
+      "retrieval_date": "2027-01-01",
+      "reporting_period": "2026 statistical publication context",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "exact_locator": "Document list exact ODS and footer Open Government Licence v3.0",
+      "format": "HTML",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original acquisition and bounded factual candidate extraction/rights and research review only; no approved live operation asserted",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+        "notice_locator": "Publication footer; original ODS explicitly linked in Documents section",
+        "exception_check": "No third-party exception identified for these cells; independent Source owner verification remains open"
+      },
+      "lifecycle": "Exact original double fetched same digest; ODS additionally matches 1 January preflight; current independent owner lifecycle and withdrawal status unverified, no expiry asserted",
+      "limitations": "Document identity and licensing context only; no factual group relies on HTML source.",
+      "selectors": [],
+      "raw_capture_bytes": 73290,
+      "double_fetch_match": true,
+      "strand": "UKB",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/66a0f82f49b9c0597fdb03fd/Lloyds_breach_part_2_draft_public_letter.pdf",
+      "sha256": "ae317fcd8b297945ffebdabac9b30e5f323f7cfff454c35603b1bfa6657040f3",
+      "source_ids": [
+        "R110-LBG-S01"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/67eeb5e7e9c76fa33048c78f/letter_lloyds_banking_group.pdf",
+      "sha256": "20b33a713e04b789c4fb49dfedf421b13c370edfcf3e925ed5d27e5f0851aeb2",
+      "source_ids": [
+        "R110-LBG-S02"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/697741f167ae94b3280137ee/Penalty_Publication_Notice_LBG_2026.pdf",
+      "sha256": "6e205bf1bc08f993dd826c0ce47312be38259e5cfd073144347228ab28ab5f43",
+      "source_ids": [
+        "R110-LBG-S03"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2022-to-2023/hm-treasury-annual-report-and-accounts-2022-to-2023",
+      "sha256": "b10da1b02b4d6a60ab1a1f7f16c0cefc6cbab8aeefa6d8062d721cee08f91823",
+      "source_ids": [
+        "R110-NWG-S-HMT23"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2023-to-2024/hm-treasury-annual-report-and-accounts-2023-to-2024",
+      "sha256": "01cf184720ae54b287bde32b943a309c6c4db6563fd3ffc13b877301a3ea4e06",
+      "source_ids": [
+        "R110-NWG-S-HMT24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2024-to-2025/annual-report-and-accounts-of-hm-treasury-year-to-the-31-march-2025-accessible",
+      "sha256": "dd1de723b635e4740a124fc024b09a2f525ca7574deb07191349b3b530a331b2",
+      "source_ids": [
+        "R110-NWG-S-HMT25"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/government-completes-exit-from-natwest--2",
+      "sha256": "8c7fc91f4c3cc57e8b1f0bd92e19c5cbfe3ce229938a7790ba5a0e113068bae3",
+      "source_ids": [
+        "R110-NWG-S-EXIT25"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e091b6a73e62ba102999f/UKGI_ARA_2025-26.pdf",
+      "sha256": "c0e3e1b8b3aed2e4b3b3285c2ae02de7e9d4259effa15f6923164cc0eb114de2",
+      "source_ids": [
+        "R110-NWG-S-UKGI26"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "source_ids": [
+        "R110-UKB-S-HMRC-CT-ODS"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026/background-and-guidance-to-interpreting-corporation-tax-statistics-2026",
+      "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9",
+      "source_ids": [
+        "R110-UKB-S-HMRC-CT-GUIDANCE"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+      "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae",
+      "source_ids": [
+        "R110-UKB-S-HMRC-CT-LANDING"
+      ],
+      "status": "candidate_not_admitted"
+    }
+  ],
+  "source_screen": [
+    {
+      "strand": "LBG",
+      "source_id": "R110-LBG-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/66a0f82f49b9c0597fdb03fd/Lloyds_breach_part_2_draft_public_letter.pdf",
+      "sha256": "ae317fcd8b297945ffebdabac9b30e5f323f7cfff454c35603b1bfa6657040f3",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "R110-LBG-S02",
+      "url": "https://assets.publishing.service.gov.uk/media/67eeb5e7e9c76fa33048c78f/letter_lloyds_banking_group.pdf",
+      "sha256": "20b33a713e04b789c4fb49dfedf421b13c370edfcf3e925ed5d27e5f0851aeb2",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "R110-LBG-S03",
+      "url": "https://assets.publishing.service.gov.uk/media/697741f167ae94b3280137ee/Penalty_Publication_Notice_LBG_2026.pdf",
+      "sha256": "6e205bf1bc08f993dd826c0ce47312be38259e5cfd073144347228ab28ab5f43",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R110-NWG-S-HMT23",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2022-to-2023/hm-treasury-annual-report-and-accounts-2022-to-2023",
+      "sha256": "b10da1b02b4d6a60ab1a1f7f16c0cefc6cbab8aeefa6d8062d721cee08f91823",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R110-NWG-S-HMT24",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2023-to-2024/hm-treasury-annual-report-and-accounts-2023-to-2024",
+      "sha256": "01cf184720ae54b287bde32b943a309c6c4db6563fd3ffc13b877301a3ea4e06",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R110-NWG-S-HMT25",
+      "url": "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2024-to-2025/annual-report-and-accounts-of-hm-treasury-year-to-the-31-march-2025-accessible",
+      "sha256": "dd1de723b635e4740a124fc024b09a2f525ca7574deb07191349b3b530a331b2",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R110-NWG-S-EXIT25",
+      "url": "https://www.gov.uk/government/news/government-completes-exit-from-natwest--2",
+      "sha256": "8c7fc91f4c3cc57e8b1f0bd92e19c5cbfe3ce229938a7790ba5a0e113068bae3",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R110-NWG-S-UKGI26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e091b6a73e62ba102999f/UKGI_ARA_2025-26.pdf",
+      "sha256": "c0e3e1b8b3aed2e4b3b3285c2ae02de7e9d4259effa15f6923164cc0eb114de2",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKB",
+      "source_id": "R110-UKB-S-HMRC-CT-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKB",
+      "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026/background-and-guidance-to-interpreting-corporation-tax-statistics-2026",
+      "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKB",
+      "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+      "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "capture": {
+        "source_id": "R110-LBG-S01",
+        "url": "https://assets.publishing.service.gov.uk/media/66a0f82f49b9c0597fdb03fd/Lloyds_breach_part_2_draft_public_letter.pdf",
+        "sha256": "ae317fcd8b297945ffebdabac9b30e5f323f7cfff454c35603b1bfa6657040f3",
+        "http_status": 200,
+        "repeat_http_status": 200,
+        "same_bytes": true,
+        "status": "candidate_not_admitted",
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "capture": {
+        "source_id": "R110-LBG-S02",
+        "url": "https://assets.publishing.service.gov.uk/media/67eeb5e7e9c76fa33048c78f/letter_lloyds_banking_group.pdf",
+        "sha256": "20b33a713e04b789c4fb49dfedf421b13c370edfcf3e925ed5d27e5f0851aeb2",
+        "http_status": 200,
+        "repeat_http_status": 200,
+        "same_bytes": true,
+        "status": "candidate_not_admitted",
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "capture": {
+        "source_id": "R110-LBG-S03",
+        "url": "https://assets.publishing.service.gov.uk/media/697741f167ae94b3280137ee/Penalty_Publication_Notice_LBG_2026.pdf",
+        "sha256": "6e205bf1bc08f993dd826c0ce47312be38259e5cfd073144347228ab28ab5f43",
+        "http_status": 200,
+        "repeat_http_status": 200,
+        "same_bytes": true,
+        "status": "candidate_not_admitted",
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H01",
+        "status": "held_metric_binding",
+        "context": "R110-LBG-C07",
+        "issue": "Case gross payment values are not balance-sheet flows; proposed monetary predicates need independent protected scope/meaning and novelty binding."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H02",
+        "status": "held_period_predicate",
+        "context": "R110-LBG-C04",
+        "issue": "Final imposed £160,000 penalty single-day event, proposed/hypothetical amounts, 24/4/20 counts cannot become unsupported closed metrics; legal status/payment evidence separate."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H03",
+        "status": "held_predicate",
+        "context": "R110-LBG-C08",
+        "issue": "CMA exact 363 omitted ATM references not eligible operating-site KPI; no supported omission predicate or current denominator."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H04",
+        "status": "held_precision",
+        "context": "R110-LBG-C08",
+        "issue": "Approximately 360,000 former account holders, month-level boundary; no exact customer_count or remediation outcome."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H05",
+        "status": "held_currentness",
+        "context": "R110-LBG-C02",
+        "issue": "Technology remediation control design described; obtain current independent implementation/control effectiveness evidence and data owners."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H06",
+        "status": "held_currentness",
+        "context": "R110-LBG-C03",
+        "issue": "PCA closure remediation intention and changed information delivery, actual updated coverage and denominator unknown."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H07",
+        "status": "held_dependencies",
+        "context": "R110-LBG-C05",
+        "issue": "No named application, vendor, supplier contract or present training/control performance; no procurement intent."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H08",
+        "status": "held_prior_research",
+        "context": "R110-LBG-C11",
+        "issue": "Retain R104/R98 previous contradictions and legal scope, FCA table previous source/hold and R62 H1 LBGI no-repeat. No reactivation of issuer or XLSX source."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H09",
+        "status": "held_comparable_history",
+        "context": "R110-LBG-C12",
+        "issue": "No new comparable annual/interim legal-company economics; latest applicable interim/three annual period requirement remains open where not independently satisfied."
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R110-LBG-H10",
+        "status": "held_authority",
+        "context": "R110-LBG-C11",
+        "issue": "No independent assessment, exact eligibility/Source operation and lifecycle, model, served or certification readback; ONS query workbook and all other Source controls unchanged."
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "capture": {
+        "source_id": "R110-NWG-S-HMT25",
+        "status": "HOLD_APPROXIMATE_PERCENTAGE",
+        "reason": "2025-03-31 3.6% reported as approximate; R110-NWG-C02, C10"
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "capture": {
+        "source_id": "R110-NWG-S-HMT23",
+        "status": "HOLD_EXACT_INVESTEE_MONETARY_BASIS",
+        "reason": "Financial assets stock and reported profit scope/definition require independent binding and correct period schema; R110-NWG-C03"
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "capture": {
+        "source_id": "R110-NWG-S-HMT24",
+        "status": "HOLD_EXACT_INVESTEE_MONETARY_BASIS",
+        "reason": "Same investee table limitations; R110-NWG-C03"
+      }
+    }
+  ],
+  "held_and_missing_worklist": [
+    {
+      "strand": "LBG",
+      "id": "R110-LBG-C07",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Financial-scope hold: £77,383.39 is gross payment transaction value within one account-specific case; credits £76,000 and debits £1,383.39 reconcile gross, but are already components and must not be added to total. Not BoS deposits, costs, revenue, losses or consolidated exposure; no year-end figure or comparable annual denominator. £160,000 penalty is an imposed legal amount on one date (not qualifying closed monetary period under pinned authoring contract, no payment evidence); no substitute annual date, maximum or proposed number. Monetary predicates are researcher candidate meanings requiring exact independent catalogue binding, not already mapped protected axes. Historical amounts alone do not establish a readiness or sector metric.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S03",
+          "location": "PDF p1 paras3,7; p6 para26"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M09",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ],
+      "group_ids": [
+        "R110-LBG-2023-BOS-OFSI-gross-credit",
+        "R110-LBG-2023-BOS-OFSI-debit"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R110-LBG-C08",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Do not misclassify the 363 omitted ATM references as operational_sites, unavailable machines, actual outages or group installed base; no suitable closed predicate in pinned structured vocabulary. Approx. 360,000 former account holders lacks exact count and complete day-bounded period; do not round into actual customer_count or treat commitments as observed post-remediation outcomes. Need current owner-approved evidence and exact independently measured control-outcome denominator, scope and date.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-LBG-S01",
+          "location": "PDF p1 ATM omission count; p2 dated Lloyds remedial account"
+        },
+        {
+          "source_id": "R110-LBG-S02",
+          "location": "PDF p1 approximate affected-PCA population; p2 future remediation"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F12",
+        "R74-LBG-F14",
+        "R74-LBG-F17",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R110-LBG-C11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Retained/currentness HOLD: R104 58-row matrix, all insurance scope and MBNA predecessor gaps remain linked and unchanged. R92 FCA 2026 H1 sortable-table URL retained SHA 7e873af24ab451feea270566fabfcd0a8d5af2c9ac0539b8ce1ca93f4211df86 and R62 held prior revision; no repeat or refetch. FCA current firm-specific download only XLSX, unsupported; no alternate format invented. Bank of England general website terms permit limited internal/personal non-commercial use outside specifically reusable categories; avoid current stress report as unverified open reuse and projections not actual. No new issuer documents. Current independent assessment unavailable; source rights/standing operation, legal binding, model, served and certification acceptance remain separate. No reopening Section 5 issuer deep-link, inherited Source holds, query-bearing ONS workbook or TPC-004.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R110-NWG-C10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Held/limited: 2025-03-31 percentage explicitly approximate; no invented exact digit. Actual investee table profit and stock basis/perimeter incomplete and monetary point schema unsupported; do not relabel. May 2025 zero ownership and historic recapitalisation already described in current main, contextual corroboration only. Government financial receipts do not establish bank economics or relevant current independent assessment. Strict no-repeat and ONS workbook hold retained. Current source governance approval and certification readback unavailable; no Source eligibility or canonical novelty established.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-EXIT25",
+          "location": "Published page, first substantive body paragraph; GOV.UK footer OGL"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ]
+    },
+    {
+      "strand": "UKB",
+      "id": "R110-UKB-C-INTERIM",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Latest applicable comparable interim/latest monthly fiscal receipts for these distinct tax types and a consistently reconciled historical receipt series beyond this six-year original remain to be independently checked; do not combine liability periods, aggregate receipts or interim year-to-date with full-year figures.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ]
+    },
+    {
+      "strand": "UKB",
+      "id": "R110-UKB-C-ECONOMIC-BOUNDARY",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "UK output, intermediate consumption, compensation, official SIC partition and scope/role census still missing as independently accepted atoms; tax cash receipts do not close those obligations. Query-bearing ONS workbook remains held.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-10"
+      ],
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ]
+    },
+    {
+      "strand": "UKB",
+      "id": "R110-UKB-C-PAYER-DETAIL",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Specific taxpayer-entity attribution, bank-specific tax payments, actual operating/customer/supplier/contract flows and technology dependencies remain missing on this source; no entity allocation or inferred supplier contract.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-19",
+        "UKB-20"
+      ],
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ]
+    },
+    {
+      "strand": "UKB",
+      "id": "R110-UKB-C-REVIEW",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Independent current Source/identity/novelty review, accepted force analysis, served readback and certification assessment are not exposed. Standing policy commissioning is separate under issue #841. Source withdrawal/currentness, primary evidence and exact whole-fact group qualification still require reviewer action.",
+      "record": {
+        "artifact": "2027-01-01-run-110-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+          "location": "Published 24 September 2026; Documents, data tables ODS; footer Open Government Licence v3.0"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ]
+    }
+  ],
+  "strand_artifacts": {
+    "LBG": "2027-01-01-run-110-banking-certification-lloyds-source-manifest.json",
+    "NWG": "2027-01-01-run-110-banking-certification-natwest-source-manifest.json",
+    "UKB": "2027-01-01-run-110-banking-certification-industry-source-manifest.json"
+  },
+  "cross_capture_revision_holds": {},
+  "governance": {
+    "all": "candidate/not admitted; source-specific OGL/factual licence evidence is not actual Source decision; independent review of effective owner authority, exact purpose/audience, existing scope and originality/currentness",
+    "ONS": "existing query-bearing workbook remains held, not accessed/replayed",
+    "TPC-004": "independent live inventory/two-cycle integration gate remains open",
+    "issue_841": "Owner comment 8284644052 (1 January) verified separately author rdidale-jpg: standing portfolio Source commissioning approval; not research Dot direct authority or evidence installed/live readback."
+  }
+}
