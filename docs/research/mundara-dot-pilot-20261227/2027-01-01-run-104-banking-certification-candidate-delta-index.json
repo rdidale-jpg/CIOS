@@ -1,0 +1,5095 @@
+{
+  "run_index": 104,
+  "wave": 7,
+  "slot_local": "2027-01-01T12:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "disposition": "independent researcher/architect/source review candidate ONLY",
+  "group_records": [
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2022-flow",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Statement of comprehensive income, printed/PDF p21, FY22 comparative column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "metrics": 17
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2022-balance",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Balance sheet, printed/PDF p22, FY22 comparative column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02"
+      ],
+      "metrics": 12
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2022-cash",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Statement of cash flows, printed/PDF p23, FY22 comparative column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-F08",
+        "R74-LBG-M20"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2022-claims",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 5 (FY23) / 4 (FY24–25), insurance service expense components, printed/PDF p41, FY22 comparative column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02",
+        "R74-LBG-F04",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2022-capital",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 22(d), regulatory capital (expressly unaudited), printed/PDF p66, FY22 comparative column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2023-flow",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Statement of comprehensive income, printed/PDF p21, FY23 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "metrics": 17
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2023-balance",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Balance sheet, printed/PDF p22, FY23 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02"
+      ],
+      "metrics": 12
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2023-cash",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Statement of cash flows, printed/PDF p23, FY23 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-F08",
+        "R74-LBG-M20"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2023-claims",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 5 (FY23) / 4 (FY24–25), insurance service expense components, printed/PDF p41, FY23 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02",
+        "R74-LBG-F04",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2023-capital",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 22(d), regulatory capital (expressly unaudited), printed/PDF p66, FY23 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2024-flow",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Statement of comprehensive income, printed/PDF p23, FY24 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "metrics": 17
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2024-balance",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Balance sheet, printed/PDF p24, FY24 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02"
+      ],
+      "metrics": 13
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2024-cash",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Statement of cash flows, printed/PDF p25, FY24 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-F08",
+        "R74-LBG-M20"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2024-claims",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 5 (FY23) / 4 (FY24–25), insurance service expense components, printed/PDF p40, FY24 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02",
+        "R74-LBG-F04",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2024-capital",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 22(d), regulatory capital (expressly unaudited), printed/PDF p66, FY24 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2025-flow",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Statement of comprehensive income, printed/PDF p21, FY25 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "metrics": 17
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2025-balance",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Balance sheet, printed/PDF p22, FY25 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02"
+      ],
+      "metrics": 12
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2025-cash",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Statement of cash flows, printed/PDF p23, FY25 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-F08",
+        "R74-LBG-M20"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2025-claims",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 5 (FY23) / 4 (FY24–25), insurance service expense components, printed/PDF p38, FY25 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03",
+        "R74-LBG-P02",
+        "R74-LBG-F04",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-2025-capital",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 22(d), regulatory capital (expressly unaudited), printed/PDF p63, FY25 current column"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-F24",
+        "R74-LBG-M13"
+      ],
+      "metrics": 3
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "insurance_revenue",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "519.716"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "insurance_service_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-547.892"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "insurance_service_result_before_reinsurance",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-28.176"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "allocation_of_reinsurance_premiums",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-31.176"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[4]"
+      },
+      "metric": "reinsurance_claims_recoverable_or_payable",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-2.436"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[5]"
+      },
+      "metric": "net_expenses_from_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-33.612"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[6]"
+      },
+      "metric": "insurance_service_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-61.788"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[7]"
+      },
+      "metric": "investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "8.365"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[8]"
+      },
+      "metric": "net_fair_value_gains_or_losses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-2.013"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[9]"
+      },
+      "metric": "total_investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "6.352"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[10]"
+      },
+      "metric": "net_finance_income_or_expense_insurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "2.181"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[11]"
+      },
+      "metric": "net_finance_income_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "0.015"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[12]"
+      },
+      "metric": "net_insurance_financial_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "8.548"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[13]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-33.299"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[14]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-86.539"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[15]"
+      },
+      "metric": "tax_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "14.365"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[0].metrics[16]"
+      },
+      "metric": "profit_for_year",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-72.174"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "total_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "751.789"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "total_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "366.434"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "total_equity",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "385.355"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "186.7"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[4]"
+      },
+      "metric": "retained_profits",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "198.655"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[5]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "286.801"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[6]"
+      },
+      "metric": "intangible_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "14.584"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[7]"
+      },
+      "metric": "reinsurance_contract_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "1.495"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[8]"
+      },
+      "metric": "investment_assets_at_fair_value_through_profit_or_loss",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "392.078"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[9]"
+      },
+      "metric": "loans_and_receivables_at_amortised_cost",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "41.826"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[10]"
+      },
+      "metric": "insurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "356.858"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[1].metrics[11]"
+      },
+      "metric": "reinsurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported closing carrying value at 31 December 2022 under UK-adopted IFRS17; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "0.786"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "net_cash_flows_operating_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual statement of cash flows amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-36.365"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "net_cash_flows_investing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual statement of cash flows amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "4.432"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "net_cash_flows_financing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual statement of cash flows amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "75"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[3]"
+      },
+      "metric": "net_change_cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual statement of cash flows amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "43.067"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[4]"
+      },
+      "metric": "dividends_paid",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported positive magnitude of cash shareholder distribution; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[2].metrics[5]"
+      },
+      "metric": "issue_of_share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed annual statement of cash flows amount; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "75"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "incurred_claims_and_other_directly_attributable_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "517.662"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "adjustments_to_liabilities_for_incurred_claims",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-3.859"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[3].metrics[2]"
+      },
+      "metric": "losses_or_reversals_on_onerous_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "-3.146"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[3].metrics[3]"
+      },
+      "metric": "amortisation_of_insurance_acquisition_cash_flows",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense; FY22 comparative retrospectively restated under IFRS17 in FY23 original",
+      "unit": "GBP million",
+      "value": "37.235"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "regulatory_capital_held",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2022; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "354.487"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[4].metrics[1]"
+      },
+      "metric": "regulatory_capital_required",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2022; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "248.2"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2022-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[4].metrics[2]"
+      },
+      "metric": "regulatory_capital_surplus",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2022; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "106.287"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "insurance_revenue",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "503.574"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[1]"
+      },
+      "metric": "insurance_service_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-472.523"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[2]"
+      },
+      "metric": "insurance_service_result_before_reinsurance",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "31.051"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[3]"
+      },
+      "metric": "allocation_of_reinsurance_premiums",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-37.194"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[4]"
+      },
+      "metric": "reinsurance_claims_recoverable_or_payable",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "7.781"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[5]"
+      },
+      "metric": "net_expenses_from_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-29.413"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[6]"
+      },
+      "metric": "insurance_service_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "1.638"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[7]"
+      },
+      "metric": "investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "28.755"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[8]"
+      },
+      "metric": "net_fair_value_gains_or_losses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "1.569"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[9]"
+      },
+      "metric": "total_investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "30.324"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[10]"
+      },
+      "metric": "net_finance_income_or_expense_insurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-8.405"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[11]"
+      },
+      "metric": "net_finance_income_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "0.002"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[12]"
+      },
+      "metric": "net_insurance_financial_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "21.921"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[13]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-29.019"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[14]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-5.46"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[15]"
+      },
+      "metric": "tax_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "0.472"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[5].metrics[16]"
+      },
+      "metric": "profit_for_year",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-4.988"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "total_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "716.834"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[1]"
+      },
+      "metric": "total_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "366.467"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[2]"
+      },
+      "metric": "total_equity",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "350.367"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[3]"
+      },
+      "metric": "share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "186.7"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[4]"
+      },
+      "metric": "retained_profits",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "163.667"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[5]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "240.099"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[6]"
+      },
+      "metric": "intangible_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "11.273"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[7]"
+      },
+      "metric": "reinsurance_contract_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "7.959"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[8]"
+      },
+      "metric": "investment_assets_at_fair_value_through_profit_or_loss",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "410.331"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[9]"
+      },
+      "metric": "loans_and_receivables_at_amortised_cost",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "47.172"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[10]"
+      },
+      "metric": "insurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "356.963"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[6].metrics[11]"
+      },
+      "metric": "reinsurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported closing carrying value at 31 December 2023 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "1.57"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[0]"
+      },
+      "metric": "net_cash_flows_operating_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-28.773"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[1]"
+      },
+      "metric": "net_cash_flows_investing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "12.071"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[2]"
+      },
+      "metric": "net_cash_flows_financing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-30"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[3]"
+      },
+      "metric": "net_change_cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-46.702"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[4]"
+      },
+      "metric": "dividends_paid",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported positive magnitude of cash shareholder distribution",
+      "unit": "GBP million",
+      "value": "30"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[7].metrics[5]"
+      },
+      "metric": "issue_of_share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[8].metrics[0]"
+      },
+      "metric": "incurred_claims_and_other_directly_attributable_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "435.118"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[8].metrics[1]"
+      },
+      "metric": "adjustments_to_liabilities_for_incurred_claims",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "5.227"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[8].metrics[2]"
+      },
+      "metric": "losses_or_reversals_on_onerous_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "-0.799"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[8].metrics[3]"
+      },
+      "metric": "amortisation_of_insurance_acquisition_cash_flows",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "32.977"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[9].metrics[0]"
+      },
+      "metric": "regulatory_capital_held",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2023; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "341.523"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[9].metrics[1]"
+      },
+      "metric": "regulatory_capital_required",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2023; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "232.018"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2023-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[9].metrics[2]"
+      },
+      "metric": "regulatory_capital_surplus",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2023; positive magnitude; Solvency II before Solvency UK reforms",
+      "unit": "GBP million",
+      "value": "109.505"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[0]"
+      },
+      "metric": "insurance_revenue",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "645.683"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[1]"
+      },
+      "metric": "insurance_service_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-556.003"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[2]"
+      },
+      "metric": "insurance_service_result_before_reinsurance",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "89.68"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[3]"
+      },
+      "metric": "allocation_of_reinsurance_premiums",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-46.423"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[4]"
+      },
+      "metric": "reinsurance_claims_recoverable_or_payable",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "5.691"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[5]"
+      },
+      "metric": "net_expenses_from_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-40.732"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[6]"
+      },
+      "metric": "insurance_service_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "48.948"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[7]"
+      },
+      "metric": "investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "34.573"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[8]"
+      },
+      "metric": "net_fair_value_gains_or_losses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "0.291"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[9]"
+      },
+      "metric": "total_investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "34.864"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[10]"
+      },
+      "metric": "net_finance_income_or_expense_insurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-6.402"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[11]"
+      },
+      "metric": "net_finance_income_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "0.134"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[12]"
+      },
+      "metric": "net_insurance_financial_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "28.596"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[13]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-24.37"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[14]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "53.174"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[15]"
+      },
+      "metric": "tax_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-14.379"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[10].metrics[16]"
+      },
+      "metric": "profit_for_year",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "38.795"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[0]"
+      },
+      "metric": "total_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "896.754"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[1]"
+      },
+      "metric": "total_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "407.592"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[2]"
+      },
+      "metric": "total_equity",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "489.162"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[3]"
+      },
+      "metric": "share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "336.7"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[4]"
+      },
+      "metric": "retained_profits",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "152.462"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[5]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "235.178"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[6]"
+      },
+      "metric": "intangible_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "7.204"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[7]"
+      },
+      "metric": "reinsurance_contract_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "10.286"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[8]"
+      },
+      "metric": "investment_assets_at_fair_value_through_profit_or_loss",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "433.711"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[9]"
+      },
+      "metric": "loans_and_receivables_at_amortised_cost",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "60.375"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[10]"
+      },
+      "metric": "investment_in_subsidiaries",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "150"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[11]"
+      },
+      "metric": "insurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "391.088"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[11].metrics[12]"
+      },
+      "metric": "reinsurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported closing carrying value at 31 December 2024 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "0.515"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[0]"
+      },
+      "metric": "net_cash_flows_operating_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "33.595"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[1]"
+      },
+      "metric": "net_cash_flows_investing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-138.516"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[2]"
+      },
+      "metric": "net_cash_flows_financing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "100"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[3]"
+      },
+      "metric": "net_change_cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-4.921"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[4]"
+      },
+      "metric": "dividends_paid",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported positive magnitude of cash shareholder distribution",
+      "unit": "GBP million",
+      "value": "50"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[12].metrics[5]"
+      },
+      "metric": "issue_of_share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "150"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[13].metrics[0]"
+      },
+      "metric": "incurred_claims_and_other_directly_attributable_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "510.369"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[13].metrics[1]"
+      },
+      "metric": "adjustments_to_liabilities_for_incurred_claims",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "8.773"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[13].metrics[2]"
+      },
+      "metric": "losses_or_reversals_on_onerous_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "-0.009"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[13].metrics[3]"
+      },
+      "metric": "amortisation_of_insurance_acquisition_cash_flows",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "36.87"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[14].metrics[0]"
+      },
+      "metric": "regulatory_capital_held",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2024; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "367.562"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[14].metrics[1]"
+      },
+      "metric": "regulatory_capital_required",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2024; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "237.444"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2024-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[14].metrics[2]"
+      },
+      "metric": "regulatory_capital_surplus",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2024; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "130.118"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[0]"
+      },
+      "metric": "insurance_revenue",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "747.777"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[1]"
+      },
+      "metric": "insurance_service_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-603.258"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[2]"
+      },
+      "metric": "insurance_service_result_before_reinsurance",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "144.519"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[3]"
+      },
+      "metric": "allocation_of_reinsurance_premiums",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-48.731"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[4]"
+      },
+      "metric": "reinsurance_claims_recoverable_or_payable",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "4.199"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[5]"
+      },
+      "metric": "net_expenses_from_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-44.532"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[6]"
+      },
+      "metric": "insurance_service_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "99.987"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[7]"
+      },
+      "metric": "investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "29.785"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[8]"
+      },
+      "metric": "net_fair_value_gains_or_losses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "1.813"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[9]"
+      },
+      "metric": "total_investment_income",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "31.598"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[10]"
+      },
+      "metric": "net_finance_income_or_expense_insurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-9.396"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[11]"
+      },
+      "metric": "net_finance_income_reinsurance_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "0.217"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[12]"
+      },
+      "metric": "net_insurance_financial_result",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "22.419"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[13]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-24.812"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[14]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "97.594"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[15]"
+      },
+      "metric": "tax_expense",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "-25.453"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[15].metrics[16]"
+      },
+      "metric": "profit_for_year",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual UK-adopted IFRS17 statement amount",
+      "unit": "GBP million",
+      "value": "72.141"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[0]"
+      },
+      "metric": "total_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "950.217"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[1]"
+      },
+      "metric": "total_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "438.914"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[2]"
+      },
+      "metric": "total_equity",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "511.303"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[3]"
+      },
+      "metric": "share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "336.7"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[4]"
+      },
+      "metric": "retained_profits",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "174.603"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[5]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "150.522"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[6]"
+      },
+      "metric": "intangible_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "3.016"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[7]"
+      },
+      "metric": "reinsurance_contract_assets",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "6.368"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[8]"
+      },
+      "metric": "investment_assets_at_fair_value_through_profit_or_loss",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "577.366"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[9]"
+      },
+      "metric": "loans_and_receivables_at_amortised_cost",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "62.945"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[10]"
+      },
+      "metric": "investment_in_subsidiaries",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "150"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[16].metrics[11]"
+      },
+      "metric": "reinsurance_contract_liabilities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported closing carrying value at 31 December 2025 under UK-adopted IFRS17",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[0]"
+      },
+      "metric": "net_cash_flows_operating_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "77.401"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[1]"
+      },
+      "metric": "net_cash_flows_investing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-112.057"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[2]"
+      },
+      "metric": "net_cash_flows_financing_activities",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-50"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[3]"
+      },
+      "metric": "net_change_cash_and_cash_equivalents",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "-84.656"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[4]"
+      },
+      "metric": "dividends_paid",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported positive magnitude of cash shareholder distribution",
+      "unit": "GBP million",
+      "value": "50"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[17].metrics[5]"
+      },
+      "metric": "issue_of_share_capital",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed annual statement of cash flows amount",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[18].metrics[0]"
+      },
+      "metric": "incurred_claims_and_other_directly_attributable_expenses",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "596.063"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[18].metrics[1]"
+      },
+      "metric": "adjustments_to_liabilities_for_incurred_claims",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "-29.014"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[18].metrics[2]"
+      },
+      "metric": "losses_or_reversals_on_onerous_contracts",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "-0.021"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-claims",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[18].metrics[3]"
+      },
+      "metric": "amortisation_of_insurance_acquisition_cash_flows",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported signed components on expense-positive note basis; sum equals positive insurance service expense",
+      "unit": "GBP million",
+      "value": "36.23"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[19].metrics[0]"
+      },
+      "metric": "regulatory_capital_held",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2025; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "432.183"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[19].metrics[1]"
+      },
+      "metric": "regulatory_capital_required",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2025; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "280.113"
+    },
+    {
+      "strand": "LBG",
+      "group_id": "R104-LBG-2025-capital",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-observations.json",
+        "json_pointer": "$.records[19].metrics[2]"
+      },
+      "metric": "regulatory_capital_surplus",
+      "scope": "Lloyds Bank General Insurance Limited (00204373), separate UK legal-entity accounts within Lloyds Banking Group",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported unaudited insurance regulatory capital at 31 December 2025; positive magnitude; Solvency II label under modified Solvency UK framework",
+      "unit": "GBP million",
+      "value": "152.07"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p4; Note 24(a) p68; Note 2(a) p28"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Directors report p13; Notes 11 pp43–44 and 24(a) p68"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p4; Directors report p11; Notes 11 pp41–42 and 24(a) p65"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F09",
+        "R74-LBG-F10",
+        "R74-LBG-F20",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-P01",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C02",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 1, IFRS17 transition, pp25–27; statement of changes in equity p24"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C04",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p5, KPI review"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report p5–6, KPI review"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp4–6, KPI and risk review; Note 2(a) p38; Note 22(b) p60"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F07",
+        "R74-LBG-F09",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-M03",
+        "R74-LBG-M06",
+        "R74-LBG-M13",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C05",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 21 p59 and Note 22(b) p63"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 21 p59 and Note 22(b) p63"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 21 p56; Note 22(b) p60"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C06",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 7 p42; Note 24 p68"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 6 p41; Notes 10–11 pp43–44; Note 24 pp68–69"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp9–10; Notes 6 p39, 9–11 pp41–42, 24 pp65–66"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F13",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F29",
+        "R74-LBG-F31",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C07",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Company information p3; Strategic report pp8–10; Directors report p11; Note 6 p39"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M19",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C08",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report p5; Note 22(d) p66, FY24 capital figures and ratio"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p5; Note 22(d) p63, FY24 comparative and FY25 capital figures; Balance Sheet p22; Note 15.1 p43"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C09",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 24(b) p68 original FY23 other related-party expense"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 24(b) pp68–69 restated FY23 comparative; Note 22(b) p63 FY24 current catastrophe terms"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 22(b) p60 FY24 comparative; Note 21 p56 current Flood Re description"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C10",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p5; Note 22(d) p66"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report pp5–6; Note 22(d) p66"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp5–6; Note 22(d) p63; Note 21 p56"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M14",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C11",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ]
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C12",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Directors report p13; Notes 11 and 24(a) pp43–44,68"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p4; Notes 10–11 pp41–42,24(a) p65"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C13",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "LBG",
+      "id": "R104-LBG-C14",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ]
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C01",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI24",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C02",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C03",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-UKEF2017",
+          "location": "Body paragraphs beginning with partnership announcement, direct bank trade finance model, suppliers, secure digital platform"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F08",
+        "R74-NWG-F09",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F14",
+        "R74-NWG-F20",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M04",
+        "R74-NWG-M19",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C04",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-DYNISMA",
+          "location": "The challenge; The solution; The impact"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M01",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C05",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-SDC25",
+          "location": "p.1 generation date; printed/PDF p.11 row 19 Banking Contract"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F19",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M01",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C06",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-SDCINDEX",
+          "location": "Council expenditure over £500; 2026-27 Sep, Oct, Nov links"
+        },
+        {
+          "source_id": "R104-NWG-S-SDCSEP",
+          "location": "CSV row 1 report title, row 2 column headings; Supplier Name and Company No fields across all remaining rows"
+        },
+        {
+          "source_id": "R104-NWG-S-SDCOCT",
+          "location": "CSV row 1 report title, row 2 column headings; Supplier Name and Company No fields across all remaining rows"
+        },
+        {
+          "source_id": "R104-NWG-S-SDCNOV",
+          "location": "CSV row 1 report title, row 2 column headings; Supplier Name and Company No fields across all remaining rows"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F31",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C07",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI24",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-DYNISMA",
+          "location": "The challenge; The solution; The impact"
+        },
+        {
+          "source_id": "R104-NWG-S-UKEF2017",
+          "location": "Body paragraphs beginning with partnership announcement, direct bank trade finance model, suppliers, secure digital platform"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F17",
+        "R74-NWG-F18",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C08",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-DYNISMA",
+          "location": "The challenge; The solution; The impact"
+        },
+        {
+          "source_id": "R104-NWG-S-SDC25",
+          "location": "p.1 generation date; printed/PDF p.11 row 19 Banking Contract"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F10",
+        "R74-NWG-F13",
+        "R74-NWG-F14",
+        "R74-NWG-F15",
+        "R74-NWG-F16",
+        "R74-NWG-F17",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07",
+        "R74-NWG-M03",
+        "R74-NWG-M04",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C09",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI24",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-DYNISMA",
+          "location": "The challenge; The solution; The impact"
+        },
+        {
+          "source_id": "R104-NWG-S-SDC25",
+          "location": "p.1 generation date; printed/PDF p.11 row 19 Banking Contract"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C10",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        },
+        {
+          "source_id": "R104-NWG-S-DYNISMA",
+          "location": "The challenge; The solution; The impact"
+        },
+        {
+          "source_id": "R104-NWG-S-SDC25",
+          "location": "p.1 generation date; printed/PDF p.11 row 19 Banking Contract"
+        },
+        {
+          "source_id": "R104-NWG-S-UKEF2017",
+          "location": "Body paragraphs beginning with partnership announcement, direct bank trade finance model, suppliers, secure digital platform"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F08",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M08",
+        "R74-NWG-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C11",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F14",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R104-NWG-C12",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-SDCPOL",
+          "location": "Last reviewed; Open Government Licence"
+        },
+        {
+          "source_id": "R104-NWG-S-UKEFTERM",
+          "location": "Using www.ukexportfinance.gov.uk content; Disclaimer"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F08",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F29",
+        "R74-NWG-F31",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A; §5"
+        },
+        {
+          "source_id": "R104-UKB-S-SST-INDEX-HTML",
+          "location": "Overview"
+        },
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Application information for UK FMIs; Recognition of non-UK CCPs"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-SERVICE-CENSUS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A, products and funds"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§3 Table A footnotes (a),(b)"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§3 Participation and Table A"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-OVERSEAS-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Recognition of non-UK CCPs; UK FMI application information"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-WATERFALL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 opening and Core Credit Stress Test; Annex A"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 steps 1–5, Table B"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-PAYMENT-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C Charts A–C"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§7 Box B"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§7 Liquidity risks to CCPs"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST-INDEX-HTML",
+          "location": "Overview and series timeline"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§4 common reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§4 reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§4 Reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§4 Reference date; §8"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-15",
+        "UKB-19",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-STRESS-2022",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§5 Standard Credit Stress Test and Credit & Concentration Stress Test, Charts 1–2"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-LIQUIDITY-2022",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§7 Liquidity Stress Test Charts 8–10; §8 Chart 12 and liquidity analysis"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-STRESS-2023",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 Standard Credit Stress Test; Credit & Concentration Stress Test, Charts 1–3"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-LIQUIDITY-2023",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Charts 8–10, Box C and conclusions; §8 Charts 11–12"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-STRESS-2024",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§§2,5,6; Charts 1–3, Box B"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-STRESS-2025",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 Core Credit Stress Test Chart 1, Credit and Concentration Stress Test Chart 2; §6"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-MARGIN-2025",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§7 Liquidity risks to clients and members, Charts 9–10"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-INTERNAL-MODEL",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§2,6 Box A, Chart A; §8"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-COMPARABILITY",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 Chart 2; risk model response after 2022"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§5 Changes in CCPs’ resources"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 Comparing stress test results over time, Charts 4–5"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-NEAR-FINAL-STATUS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "Foreword; §§1.1–1.27; §13.1"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF pp1–2; commencement provision D"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-MARGIN-TRANSPARENCY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.13,1.14,1.26; chapters 3–4"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF p2 commencement D; Annex I Margin Requirements"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-SECOND-SKIN",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§5.1–5.8; §1.27"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF pp1–2 commencement D; Annex L Default Waterfall pp63ff"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-CROSS-SECTOR-HEDGING",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.4–1.15; §2 scope and safeguards"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-05",
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-LOC-PROPOSAL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.1,1.7,1.31,2.14–2.25; response deadline"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-LOC-CBA",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§3.24,3.28–3.29; ex ante cost-benefit assessment"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-14",
+        "UKB-16",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-TOKENISED-COLLATERAL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§§1.1–1.3, 2.1–2.10, Box A; Annex 1 sections on liquidity, valuation, legal finality, cyber and custody"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-MOSAIC",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "Table A and §5 default waterfall"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C"
+        },
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.4–1.15"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-14",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-NATIVE",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[23]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "Table A, §5 Charts 1–2, §7 Charts 9–10"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§6 Chart 3"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.13–1.27, chapters 3–5"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-HYPOTHESIS",
+      "kind": "hypothesis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[24]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§5–7; liquidity risks"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "Chapters 3–5,10"
+        },
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§2"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-12",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-HELD-HISTORY",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[25]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§5,7–8; Chart 4"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§2; §5"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-10",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-HELD-CENSUS-CONTRACT",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[26]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Recognition of non-UK CCPs"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-HELD-REGULATION",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[27]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.24–1.27,13.1"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "p2 commencement D"
+        },
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§1.31"
+        },
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§4"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-HELD-SOURCE-REVIEW",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[28]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKB",
+      "id": "R104-UKB-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[29]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "id": "R104-LBG-C08",
+      "strand": "LBG",
+      "issue": "Two material basis/contradiction holds: FY24 note 22 reports £367.562m available regulatory capital, £237.444m required and £130.118m surplus, all expressly unaudited, reported ratio 163%. Simple division of those monetary amounts is ~154.8%, not 163%. FY25 repeats FY24 comparator; do not infer alternate formula or replace reported ratio without original local SFCR/QRT/issuer explanation. FY25 note 15.1 insurance contract liability total £411.234m (home £410.324m + other £0.910m), vs balance sheet £411.233m. Difference £0.001m, reason unverified; balance sheet totals still reconcile. No new closed atomic FY25 insurance liability or FY24 ratio candidate. Independently adjudicate exact amounts, rounding, basis; FY24 Solvency UK reform basis change and lack of solo SFCR (PRA waiver reported) prevent simplistic longitudinal ratios. Reported monetary values retained with audit qualifier; no prudential-compliance inference.",
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report p5; Note 22(d) p66, FY24 capital figures and ratio"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p5; Note 22(d) p63, FY24 comparative and FY25 capital figures; Balance Sheet p22; Note 15.1 p43"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "id": "R104-LBG-C09",
+      "strand": "LBG",
+      "issue": "Related-party operating expense FY23 initially £185.808m, FY24 annual report comparator restated to £199.676m to include internal claims handling charges; exact reported distinction, retain both in context; no closed same-period overwrite. FY24 note 22 aggregate catastrophe protection 70% of £101.1m vs FY25 prior-year comparative 70% of £104.1m; FY24 maximum per event contribution £117.9m vs FY25 comparator £115.8m. No stated correction reason; hold comparable aggregate programme term axis and timeline. FY25 note 21 current Flood Re description vs note 22 2024 temporal wording: verify current counterparties and governing agreement rather than claim stopped contract. No prospective procurement intelligence or buyer intent.",
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 24(b) p68 original FY23 other related-party expense"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 24(b) pp68–69 restated FY23 comparative; Note 22(b) p63 FY24 current catastrophe terms"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 22(b) p60 FY24 comparative; Note 21 p56 current Flood Re description"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "id": "R104-LBG-C13",
+      "strand": "LBG",
+      "issue": "Further holds: no independently verified current assessment or accepted certification/readback. Latest LBGI interim accounts and latest live solo/group solvency denominator not established; 2025 original alternate direct clean candidate first returned 404 before successful lbgil locator, no restricted redirect pursued. No standalone FY22 original. No exact current regulator permission/name/legal-control and board appointment verification; no complete named technology/application/supplier/outsourcing, policyholders/corporate counterparties, contract purposes/state, service journey outcomes or UK production-unit evidence. R62 LBGI H1 2026 complaints source already retained as candidate: R104 no-repeat pointer original manifest deduplicated_exact_revision_pairs[39], SHA 9c660b9ab8c825e66a61f613bc274dd514f4933b62686da4528f96834bd091a6; no retrieval or repeated row. Previously held R98 MBNA Wilmington discrepancies, workforce restatement, standalone interim and Source lifecycle remain held separately. No current or prior hold reopened, no new permissions. Historical Lloyds issuer downloads index was recognised as previously held during URL screening and not captured or reused as evidence; no held documents fetched.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "id": "R104-NWG-C11",
+      "strand": "NWG",
+      "issue": "Holds: investor NatWest Markets N.V. 2023–25 and 2026 H1 PDF locators discovered but no direct requests or claims due restrictive investor-domain disclaimer; no mirror pursued. Find a Tender original PDFs HTTP403; Wokingham FOI rights uncertain for commercial reuse, exact hash metadata only; no facts adopted. Prior FY2025/26 NS&I source held and four exact prior UKEF URLs screened out. Original signed/current service, broader economics, leadership and technical estate remain missing.",
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-NSI25",
+          "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "id": "R104-NWG-C12",
+      "strand": "NWG",
+      "issue": "Rights boundary: Stroud transparency page specifies OGL and attribution; UKEF own site terms generally identify Crown/OGL content but exclusions apply. Treat facts and links as research candidate only; no media, quotations, raw disclosures or blanket third-party rights. Publication, serving or retained Source use requires independent owner/purpose/audience/operation/withdrawal verification.",
+      "source_refs": [
+        {
+          "source_id": "R104-NWG-S-SDCPOL",
+          "location": "Last reviewed; Open Government Licence"
+        },
+        {
+          "source_id": "R104-NWG-S-UKEFTERM",
+          "location": "Using www.ukexportfinance.gov.uk content; Disclaimer"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "id": "R104-UKB-C-HELD-HISTORY",
+      "strand": "UKB",
+      "issue": "Missing actual comparable three annual plus latest interim clearing activity, geographic revenue/cost/value added, participant, margin holdings, default resource and service performance figures. Four stress-date snapshots are not annual/interim actuals; 2024 omitted full liquidity analysis, 2025 qualitative questionnaire instead of full CCP liquidity. No 2026 full test expected in 2025 statement. Obtain distinct eligible three-year/current-quarter public CCP disclosures and authoritative reporting scope; do not estimate graphical values, fill gaps from scenarios or imply non-applicability.",
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§5,7–8; Chart 4"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§2; §5"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[25]"
+      }
+    },
+    {
+      "id": "R104-UKB-C-HELD-CENSUS-CONTRACT",
+      "strand": "UKB",
+      "issue": "Current approved legal canonical subjects, exact material UK participant/service and overseas recognition populations, named supply/customer contracts, actual state, commercial flows and audited service dependencies remain unverified. Role labels only; no guessed counterparty list. Separate existing legal enterprise Twins from industry core/enabler/control coverage.",
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Recognition of non-UK CCPs"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[26]"
+      }
+    },
+    {
+      "id": "R104-UKB-C-HELD-REGULATION",
+      "strand": "UKB",
+      "issue": "Near-final 2027 instrument retains blank commencement. HMT statutory instruments, final rules, supervisory assessments, outcomes of two pending consultations and current operative rule acceptance not independently read back. January/February 2027 consultation deadlines and contemplated 2028 date are prospective. No legal compliance/certification, access or Source approval implied.",
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.24–1.27,13.1"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "p2 commencement D"
+        },
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§1.31"
+        },
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§4"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[27]"
+      }
+    },
+    {
+      "id": "R104-UKB-C-HELD-SOURCE-REVIEW",
+      "strand": "UKB",
+      "issue": "All ten exact clean revisions candidate/not admitted; no eligible retained reuse or semantic novelty proof. Screen skipped prior IEO December evaluation and Bank response URL matches and did not reread originals; no duplicate research. Existing ONS workbook and other source controls preserved. Exact original, Source rights/operation/purpose/audience/lifecycle/withdrawal/currentness, canonical binding, accepted models, served review and trusted assessment readback remain open; no maturity or certification indication.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[28]"
+      }
+    }
+  ],
+  "independent_stages": {
+    "source_admission": "open; separate Source-owner original/revision, permitted operations, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; exact existing object IDs and approved material scope",
+    "independent_original_review": "open; independently verify source, claims and novelty including conflicts and metric basis",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native view and experience QA",
+    "certification_review": "open; independent authority, complete material obligations and current proof; no seal"
+  },
+  "deduplication": "Distinct subject/scope/period/basis/unit; one exact original revision per group; URL and SHA indexes checked; independent novelty and conflicts remain open. No historic record/digest transformed."
+}

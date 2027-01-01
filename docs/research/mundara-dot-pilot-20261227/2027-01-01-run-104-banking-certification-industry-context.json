@@ -1,0 +1,850 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R104-UKB-industry-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R104-UKB-C-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A; §5"
+        },
+        {
+          "source_id": "R104-UKB-S-SST-INDEX-HTML",
+          "location": "Overview"
+        },
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Application information for UK FMIs; Recognition of non-UK CCPs"
+        }
+      ],
+      "text": "The Bank identifies three UK-authorised CCPs in its fourth public exercise: ICE Clear Europe Limited, LCH Limited and LME Clear Limited. They interpose in cleared transactions and manage counterparty risk, separate from trading venues, clients, clearing members, payment banks and custodians. UK-authorised legal perimeter is not UK geographic production: services clear global exposures; recognised overseas CCPs serving UK counterparties are a separate population. No new enterprise shell or current certified canonical binding."
+    },
+    {
+      "id": "R104-UKB-C-SERVICE-CENSUS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A, products and funds"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§3 Table A footnotes (a),(b)"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§3 Participation and Table A"
+        }
+      ],
+      "text": "2025 scope: ICEU Futures & Options (commodity, equity and fixed-income derivatives); LCH SwapClear (rates, inflation and bond futures), RepoClear (UK gilt repos), EquityClear (cash equities), ForexClear (deliverable/non-deliverable FX); LME Base (base metals). Six distinct service/fund rows, not six enterprises or mutually exclusive official SIC classes. 2022 also listed ICEU CDS and LME Precious, with no published LME Precious result after closure; 2023 table excludes CDS following closure/consolidation into US-regulated ICE Clear Credit LLC and notes Listed Rates shared SwapClear default fund. Compare service scope explicitly; no omitted activity treated as zero."
+    },
+    {
+      "id": "R104-UKB-C-OVERSEAS-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Recognition of non-UK CCPs; UK FMI application information"
+        }
+      ],
+      "text": "Domestic CCP authorisation and non-UK CCP recognition are distinct Bank processes. Recognition summary describes systemic Tier 2 entities as subject to specified UK requirements and direct supervision, jurisdiction equivalence and home-authority MoU requirements. The temporary recognition path requires application by 30 June 2022; entities missing that deadline entered run-off rather than permanent recognition. No exact present recognised list, licences, contracts or legal advice asserted."
+    },
+    {
+      "id": "R104-UKB-C-WATERFALL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 opening and Core Credit Stress Test; Annex A"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 steps 1–5, Table B"
+        }
+      ],
+      "text": "In the reported supervisory framework, defaulting members’ initial margin and default fund contributions absorb default losses first, followed by dedicated CCP resources (skin in the game), mutualised contributions of survivors and then contingent assessment calls on survivors where funded resources are exhausted. Variation margin moves with valuation, distinguished from forward potential-loss initial margin. CCP member cash/liquidity flow and contingent funded resources are not revenue, expenditure, premiums or GVA. Client porting and account segregation change available resources; customer and role populations require independent binding."
+    },
+    {
+      "id": "R104-UKB-C-PAYMENT-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C Charts A–C"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§7 Box B"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§7 Liquidity risks to CCPs"
+        }
+      ],
+      "text": "The 2022/23 liquidity exercises identified concentration in payment banks (cash and settlement processing), custodians including CSDs (protection of securities collateral), investment agents and counterparties (cash/asset investment). Entities may occupy multiple roles and CCP clearing memberships overlap. 2023 Box C states LCH invests collateral directly rather than via agents and describes multicurrency requirements, backup payment arrangements and segregation. The 2025 questionnaire records efforts to spread investment allocations or expand repo counterparties. Actual named supplier contracts, counterparty identity, concentration denominator, realised service failure and operational KPIs remain gaps; no contract inferred from role."
+    },
+    {
+      "id": "R104-UKB-C-TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-15",
+        "UKB-19",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST-INDEX-HTML",
+          "location": "Overview and series timeline"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§4 common reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§4 reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§4 Reference date"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§4 Reference date; §8"
+        }
+      ],
+      "text": "Four public test reference snapshots (not annual-flow statistics): 17 September 2021, 10 February 2023, 22 March 2024, 26 March 2025. Reports published 13 October 2022, 8 November 2023, 29 November 2024, 9 December 2025 respectively. 2025 results state no full public UK CCP stress test planned for 2026, with next public exercise intended for 2027; continuing internal stress work. Not proof of 2027 execution or a fresh 2026 result. No latest exact matched interim found."
+    },
+    {
+      "id": "R104-UKB-C-STRESS-2022",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§5 Standard Credit Stress Test and Credit & Concentration Stress Test, Charts 1–2"
+        }
+      ],
+      "text": "2021–22 core scenario, service-level Cover-2, no client porting, excluding concentration costs: Bank modelled approximately GBP 1,900 million stressed losses above defaulting members’ resources in aggregate; LME Base 35% of mutualised default fund depleted, three service rows zero excess losses. With modelled concentration costs the LME Base fund came close to exhaustion but all service prefunded resources covered the baseline. These conditional stress results are not realised losses, actual fund balances, revenue, probability, or industry economic totals. Baseline uses 2021 exposures, before the 2022 actual shocks."
+    },
+    {
+      "id": "R104-UKB-C-LIQUIDITY-2022",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2022-HTML",
+          "location": "§7 Liquidity Stress Test Charts 8–10; §8 Chart 12 and liquidity analysis"
+        }
+      ],
+      "text": "2021–22 modelled aggregate and currency liquidity balances remained positive over the five-day stress window under central assumptions. One clearing-member group was modelled to have over GBP 13,000 million gross variation margin outflows yet net inflow GBP 100 million. The report distinguishes gross cash timing from netting because members pay CCPs before receipts and may fund client calls before reimbursement. Anonymous case, not measured actual transaction flow, named supplier/customer evidence or UK output."
+    },
+    {
+      "id": "R104-UKB-C-STRESS-2023",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 Standard Credit Stress Test; Credit & Concentration Stress Test, Charts 1–3"
+        }
+      ],
+      "text": "2023 core baseline Cover-2: only ICEU F&O and LME Base exceeded defaulters’ own resources; only LME Base drew mutualised funds. Adding conservative liquidation/concentration costs led both to partial mutualised usage, still within prefunded resources. 2023 Bank attributes reduced depletion versus prior exercise despite greater scenario severity primarily to higher initial margin/default fund sizing following actual 2022 volatility. Scope shrank to six services; not a clean improvement in realised loss, margin cash or economic performance."
+    },
+    {
+      "id": "R104-UKB-C-LIQUIDITY-2023",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Charts 8–10, Box C and conclusions; §8 Charts 11–12"
+        }
+      ],
+      "text": "Under 2023 baseline the Bank modelled all three CCPs positive in aggregate liquidity and in GBP/USD/EUR under no-FX-market access assumption. Under more extreme service nonperformance one ICEU sensitivity produced a small negative aggregate balance if all resources under defaulting investment agents inaccessible. 68% of modelled variation margin flows attributed to SwapClear and 24% ICEU F&O; >86% in GBP, USD or EUR. For ten largest absolute margin-call groups (all G-SIBs), modelled gross outflows each below 5% of high-quality liquid asset holdings. No actual currency flows, market shares, HQLA balances or guarantee across all shocks."
+    },
+    {
+      "id": "R104-UKB-C-STRESS-2024",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§§2,5,6; Charts 1–3, Box B"
+        }
+      ],
+      "text": "2024 core Cover-2 baseline: all six services hold sufficient prefunded resources; modelled concentration add-on increased ICEU F&O mutualised default fund usage from 61% to 72–76% depending on market-depth method. LME Base exhausted mutualised fund and drew 18% of contingent assessment capacity under conservative daily-volume methodology; alternative market-depth measure based on open interest materially reduced estimated costs. This is scenario sensitivity warranting supervisory follow-up, not a realised draw, capital shortfall, breach or actual obligation payout. No full liquidity exercise or member/client analysis in 2024."
+    },
+    {
+      "id": "R104-UKB-C-STRESS-2025",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 Core Credit Stress Test Chart 1, Credit and Concentration Stress Test Chart 2; §6"
+        }
+      ],
+      "text": "2025 core baseline no-porting Cover-2: modelled mutualised fund use 0.4% LCH RepoClear, 19% ICEU F&O and 12% LME Base; no excess default losses at ForexClear or EquityClear. If all ICEU client portfolios port, losses contained within dedicated CCP resources instead of the 19% draw. Adding concentration costs, modelled losses for all services absorbed within prefunded resources. This compares conditional values for stated scenarios, not actual balances, profits, default events or trend scores."
+    },
+    {
+      "id": "R104-UKB-C-MARGIN-2025",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§7 Liquidity risks to clients and members, Charts 9–10"
+        }
+      ],
+      "text": "2025 baseline modelled gross variation margin demand about GBP 90,000 million; banks about GBP 2,500 million net demand, NBFIs GBP 17,000 million gross (up to GBP 40,000 million including unclassified accounts). Gross initial margin calls about GBP 8,400 million and net around GBP 7,000 million; NBFIs GBP 1,200 million. GBP equivalents across currencies, aggregate demands conditional on scenario; omnibus client accounts are not classified, gross/net overlap, do not sum. These are not exact reported realised payments, UK GDP/GVA, clearing revenues or forecast."
+    },
+    {
+      "id": "R104-UKB-C-INTERNAL-MODEL",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-12",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§2,6 Box A, Chart A; §8"
+        }
+      ],
+      "text": "In 2025 the Bank reports internal modelling of around 1,000 severe scenarios selected from 50,000 draws fitted to historical data. Fewer than ten selected scenarios exhausted funded resources at any domestic CCP; these were generally beyond historical worsts. The model uses approximations rather than full service revaluations. Do not compute an event probability from this selected, conditional population or present the exercise as a certificate or model validation by CIOS."
+    },
+    {
+      "id": "R104-UKB-C-COMPARABILITY",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§5 Chart 2; risk model response after 2022"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§5 Changes in CCPs’ resources"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§5 Comparing stress test results over time, Charts 4–5"
+        }
+      ],
+      "text": "Actual exposure/resources context: the 2025 cross-year comparison describes aggregate initial margin rising in 2023 after 2022 volatility, partial unwinding in 2024 and small increases in initial margin/default funds in 2025 driven by volumes in some services. Its desk-based common-scenario comparison estimates 2024 scenario would create most mutualised loss across all three exposure dates; 2023 and 2025 scenario effects similar, with higher resources in 2023. Changes in portfolios, scenario, liquidity methodology, porting, service membership and margin models mean do not construct a homogeneous economic or resilience time-series or chart point estimates from images. Obtain actual reported resource data separately (quarterly public quantitative disclosures)."
+    },
+    {
+      "id": "R104-UKB-C-NEAR-FINAL-STATUS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "Foreword; §§1.1–1.27; §13.1"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF pp1–2; commencement provision D"
+        }
+      ],
+      "text": "Bank issued near-final CCP policy on 16 November 2026 after reporting 19 responses to the July–November 2025 consultation. HMT legislative repeal/replacement and commencement are conditions for final policy; at publication the Bank anticipated first-quarter 2027. Most rule implementation shortened to at least three months from near-final publication, subject to actual legislation. PDF instrument itself leaves commencement date blank. This is dated intended regulatory change, not current new law, compliance finding, final rules or proof of legislation after publication."
+    },
+    {
+      "id": "R104-UKB-C-MARGIN-TRANSPARENCY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.13,1.14,1.26; chapters 3–4"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF p2 commencement D; Annex I Margin Requirements"
+        }
+      ],
+      "text": "Near-final policy describes feasible client access to margin simulators on request, forward-looking scenario indications, and material margin add-on transparency, plus amendments to client porting proposals. Simulator requirements planned 24 months from actual instrument commencement; certain other new margin transparency/procyclicality requirements planned 12 months. Do not treat published target timing or draft rule as actual readiness/delivery. Independent technology implementation and customer access evidence needed."
+    },
+    {
+      "id": "R104-UKB-C-SECOND-SKIN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§5.1–5.8; §1.27"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "PDF pp1–2 commencement D; Annex L Default Waterfall pp63ff"
+        }
+      ],
+      "text": "Near-final second CCP capital tranche alongside survivors’ mutualised resources is recalibrated to 10% of risk-weighted capital requirement (initial proposal 25%); resources already contributing to the 110% notification threshold may count. Stated target 1 April 2028 and one-month replenishment after use; dedicated capital also available for non-default losses. Conditional regulatory design, not current held capital, actual capital call, solvency, expenditure or legal implementation."
+    },
+    {
+      "id": "R104-UKB-C-CROSS-SECTOR-HEDGING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-05",
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.4–1.15; §2 scope and safeguards"
+        }
+      ],
+      "text": "October 2026 consultation explains cash typically used for variation margin; commercial bank guarantees for initial margin historically restricted to fully collateralised guarantees for non-financial direct clearing members. It describes electricity/energy companies and airlines as non-financial hedging users of derivatives for underlying commodity and price risks. Client access via clearing members, guaranteeing banks and cash/asset mobilisation connect financial and aviation/energy ecosystems. This is evidenced role/mechanism, not a named client/supplier, guarantee issued, procurement or commercial opportunity."
+    },
+    {
+      "id": "R104-UKB-C-LOC-PROPOSAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.1,1.7,1.31,2.14–2.25; response deadline"
+        }
+      ],
+      "text": "15 October 2026 Bank consultation proposes uncollateralised letters of credit for initial margin (not variation margin), safeguarded issuer eligibility, ongoing creditworthiness monitoring and a concentration limit reducing 10% to 5% of total posted collateral for LOCs from a single issuer, removing the option to raise to 25% in certain circumstances. Response deadline 15 January 2027. Illustrative policy direction, not operative permission, exposure or bank demand. Verify final decision independently."
+    },
+    {
+      "id": "R104-UKB-C-LOC-CBA",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-14",
+        "UKB-16",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§3.24,3.28–3.29; ex ante cost-benefit assessment"
+        }
+      ],
+      "text": "Regulator’s prospective modelling estimates one-off adoption costs approximately GBP 605,000–620,000 per CCP choosing to accept LOCs, and GBP 40,000–55,000 per non-financial participant choosing LOCs; baseline ongoing participant costs GBP 2,500–3,500 annually. Conditional cost estimates, not actual paid fees, contracts, committed spending or denominator for UK GVA. Independently evaluate model, take-up and realised cost if final policy takes effect."
+    },
+    {
+      "id": "R104-UKB-C-TOKENISED-COLLATERAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§§1.1–1.3, 2.1–2.10, Box A; Annex 1 sections on liquidity, valuation, legal finality, cyber and custody"
+        }
+      ],
+      "text": "29 October 2026 Bank consultation on tokenised forms of otherwise eligible collateral is open until 12 February 2027. Describes proposed supervisory clarity and industry feedback on potentially faster movement, automated reconciliation and mobility, alongside dependencies on custody, settlement finality, operational resilience/cyber, interoperable legacy systems, valuation and legal ownership. Technology neutral proposal only, not proven benefits, actual adoption, vendor selection or permission."
+    },
+    {
+      "id": "R104-UKB-C-MOSAIC",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-14",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "Table A and §5 default waterfall"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C"
+        },
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§§1.4–1.15"
+        }
+      ],
+      "text": "P6.1 nonadditive role partition candidate: post-trade clearing service provision, member intermediation, customer hedging, custody/CSD/securities settlement, collateral investment/cash settlement, bank guarantee issuers and public oversight; related commodity and airline customers remain outside host financial activity by default. Distinguish service fees/net operating revenue and intermediate consumption when available from contract notionals, collateral, balance-sheet stocks, margin flows and modelled losses. Official SIC host classification and geographical production, auxiliary allocation and service duplication remain to validate. No query-bearing ONS workbook use or economic subtotal."
+    },
+    {
+      "id": "R104-UKB-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "Table A, §5 Charts 1–2, §7 Charts 9–10"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§6 Chart 3"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.13–1.27, chapters 3–5"
+        }
+      ],
+      "text": "Landscape: role-based clearing network with separate UK legal perimeter and global counterparties; keep entity/service and service/fund distinctions. Inside: default waterfall and conditional porting/supplier interfaces, separate gross and net cashflow examples. Forces: four dated exercise cards with comparability breaks, 2024 concentration sensitivity, 2026 draft status plus exact due dates; show 2025 scenario figures with explicit hypothetical markings rather than score/line trend. Each point drills to original revision/section. No served graphic created."
+    },
+    {
+      "id": "R104-UKB-C-HYPOTHESIS",
+      "kind": "hypothesis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-12",
+        "UKB-14",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§5–7; liquidity risks"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "Chapters 3–5,10"
+        },
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§2"
+        }
+      ],
+      "text": "Research hypothesis to test independently: clearer margin simulations and safer collateral mobility could reduce timing uncertainty for intermediary/client liquidity without reducing obligations; concentrated portfolios/service-provider dependence or technology failures could offset benefit. No causal evidence, actual buyer intent, cost savings, score or opportunity. Test with observed operations, failed deliveries, stress backtesting and comparable counterevidence if available."
+    },
+    {
+      "id": "R104-UKB-C-HELD-HISTORY",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-10",
+        "UKB-12",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§§5,7–8; Chart 4"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2024-HTML",
+          "location": "§2; §5"
+        }
+      ],
+      "text": "Missing actual comparable three annual plus latest interim clearing activity, geographic revenue/cost/value added, participant, margin holdings, default resource and service performance figures. Four stress-date snapshots are not annual/interim actuals; 2024 omitted full liquidity analysis, 2025 qualitative questionnaire instead of full CCP liquidity. No 2026 full test expected in 2025 statement. Obtain distinct eligible three-year/current-quarter public CCP disclosures and authoritative reporting scope; do not estimate graphical values, fill gaps from scenarios or imply non-applicability."
+    },
+    {
+      "id": "R104-UKB-C-HELD-CENSUS-CONTRACT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-AUTHORISATIONS-HTML",
+          "location": "Recognition of non-UK CCPs"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2023-HTML",
+          "location": "§7 Box C"
+        },
+        {
+          "source_id": "R104-UKB-S-SST2025-HTML",
+          "location": "§3 Table A"
+        }
+      ],
+      "text": "Current approved legal canonical subjects, exact material UK participant/service and overseas recognition populations, named supply/customer contracts, actual state, commercial flows and audited service dependencies remain unverified. Role labels only; no guessed counterparty list. Separate existing legal enterprise Twins from industry core/enabler/control coverage."
+    },
+    {
+      "id": "R104-UKB-C-HELD-REGULATION",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+          "location": "§§1.24–1.27,13.1"
+        },
+        {
+          "source_id": "R104-UKB-S-NEAR-FINAL-PDF",
+          "location": "p2 commencement D"
+        },
+        {
+          "source_id": "R104-UKB-S-LOC-HTML",
+          "location": "§1.31"
+        },
+        {
+          "source_id": "R104-UKB-S-TOKEN-HTML",
+          "location": "§4"
+        }
+      ],
+      "text": "Near-final 2027 instrument retains blank commencement. HMT statutory instruments, final rules, supervisory assessments, outcomes of two pending consultations and current operative rule acceptance not independently read back. January/February 2027 consultation deadlines and contemplated 2028 date are prospective. No legal compliance/certification, access or Source approval implied."
+    },
+    {
+      "id": "R104-UKB-C-HELD-SOURCE-REVIEW",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "All ten exact clean revisions candidate/not admitted; no eligible retained reuse or semantic novelty proof. Screen skipped prior IEO December evaluation and Bank response URL matches and did not reread originals; no duplicate research. Existing ONS workbook and other source controls preserved. Exact original, Source rights/operation/purpose/audience/lifecycle/withdrawal/currentness, canonical binding, accepted models, served review and trusted assessment readback remain open; no maturity or certification indication."
+    },
+    {
+      "id": "R104-UKB-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "Next independent actions: reconcile domestic and overseas service population and legal identifiers to main, compare actual quarterly PFMI disclosures and audited fee/cost data not risks or nominal positions, inspect final legal instruments/consultation responses after publication, verify contract and activity scope, adjudicate duplicates and rights/currentness, then independent model and native evidence QA. Keep P6.1/P6.2 separate; all certification and portfolio activation remains separate; no schedule edits."
+    }
+  ]
+}

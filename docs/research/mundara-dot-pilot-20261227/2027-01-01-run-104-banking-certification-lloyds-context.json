@@ -1,0 +1,740 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R104-LBG-LBGI-gap-closure",
+  "group_links": [
+    {
+      "group_id": "R104-LBG-2022-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2022-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2022-cash",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2022-claims",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M13",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2022-capital",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2023-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2023-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2023-cash",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2023-claims",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M13",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2023-capital",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2024-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2024-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2024-cash",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2024-claims",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M13",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2024-capital",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2025-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2025-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2025-cash",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2025-claims",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M13",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R104-LBG-2025-capital",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R104-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F09",
+        "R74-LBG-F10",
+        "R74-LBG-F20",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-P01",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p4; Note 24(a) p68; Note 2(a) p28"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Directors report p13; Notes 11 pp43–44 and 24(a) p68"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p4; Directors report p11; Notes 11 pp41–42 and 24(a) p65"
+        }
+      ],
+      "text": "Legal operating-company perimeter newly scoped to existing BK-ENT-001: Lloyds Bank General Insurance Limited (00204373), separate legal-company accounts within IP&I; not a separate new Twin. Immediate parent in FY23/FY24 was Lloyds Bank General Insurance Holdings Limited. On 10 July 2024 LBGI purchased all shares of Lloyds Bank Insurance Services Limited (LBIS, general insurance broker, £125m) and St Andrew’s Insurance plc (general insurance underwriter, £25m) from that parent; Board approval 15 June 2023, PRA/FCA approvals 3 June 2024 for respective firms; £150m cash capital subscription supported purchases. On 11 September 2025 its entire shareholding transferred from LBGIH to Scottish Widows Group Limited. Ultimate controlling party remained Lloyds Banking Group plc, only group consolidating these statements. FY25 note 11 lists the two wholly owned subsidiaries, annual reporting 31 December, England incorporation. UK-written policies; home underwriter is distinct from product brands Lloyds Bank, Halifax, Bank of Scotland and MBNA, and from distributor/broker. Obtain exact official legal/regulatory identity/current permissions and separate entities’ accounts before canonical binding."
+    },
+    {
+      "id": "R104-LBG-C02",
+      "kind": "analysis",
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "source_refs": [],
+      "text": "Four annual periods FY22–25 on UK-adopted IFRS17 candidate basis: FY22 restated comparator in FY23 signed original; FY23–25 standalone signed originals. Each year P&L components sum to reported PBT; PBT plus signed tax equals profit; assets equal liabilities plus equity; capital movements and net cash movement reconcile to closing equity/cash; claim expense components reconcile to positive magnitude of service expense; regulatory capital held less required equals surplus. FY22 opening equity on IFRS17 £382.529m + £75m issued capital − £72.174m loss = £385.355m. FY23 £385.355m − £4.988m loss − £30m dividends = £350.367m. FY24 £350.367m + £38.795m profit + £150m capital issue − £50m dividends = £489.162m; cash subscription and acquisition both £150m internal. FY25 £489.162m + £72.141m profit − £50m dividends = £511.303m. FY25 insurance service result £99.987m vs £48.948m FY24, but total investment income £31.598m vs £34.864m; annual PBT £97.594m vs £53.174m. This is an arithmetic decomposition, not attribution of causal drivers or group-wide profitability. FY25 insurance liabilities total discrepancy and regulatory ratio held separately. No interim original found, standalone 2022 original not obtained; no claim all historical data accepted."
+    },
+    {
+      "id": "R104-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 1, IFRS17 transition, pp25–27; statement of changes in equity p24"
+        }
+      ],
+      "text": "IFRS17 adopted in FY23 with fully retrospective FY22 comparator. Premium Allocation Approach changes presentation and recognition versus IFRS4; liabilities for incurred claims include discounted expected future cash flows and explicit non-financial risk adjustment. On 1 January 2022 transition opening equity increased £19.998m, from £362.531m to £382.529m; old/new assets £984.719m/£729.491m. Old/new liabilities £622.188m/£346.962m. Do not stitch IFRS4 premium/revenue, assets, insurance liabilities or equity to IFRS17 series as if identical. Standalone original 2022 remains missing."
+    },
+    {
+      "id": "R104-LBG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F07",
+        "R74-LBG-F09",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-M03",
+        "R74-LBG-M06",
+        "R74-LBG-M13",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p5, KPI review"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report p5–6, KPI review"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp4–6, KPI and risk review; Note 2(a) p38; Note 22(b) p60"
+        }
+      ],
+      "text": "Issuer describes larger FY25 revenue as due to policy volumes and average premiums, higher claims expense due to book growth and weather events; combined ratio reported 122%,108%,97%,90% for FY22–25. FY25 management attributes improved combined ratio partly to digital efficiency and premium growth, not quantified separately. No independent causal model or validated ratio construction; ratios retained only in context. Active home business and creditor, accident/health and pet closed books in run-off; claim risks include storm, flood, water leakage, freeze, fire and subsidence; claims handling uses reserving and multi-peril analysis. No observed customer count, conversions, claims settlement times or causal benefits for apps. Management view is attributable issuer explanation, not established causal force."
+    },
+    {
+      "id": "R104-LBG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 21 p59 and Note 22(b) p63"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 21 p59 and Note 22(b) p63"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 21 p56; Note 22(b) p60"
+        }
+      ],
+      "text": "Home catastrophe excess-of-loss reinsurance renewal dates reported 1 July in 2023, 2024 and 2025. Flood Re named as risk transfer provider for individual flood risks (FY25 note 21 states present purchase; note 22 says “In 2024”); individual property excess-of-loss reinsurance above £2.5m stated FY24/FY25. This provides a named reinsurance counterparty role and historical arrangement renewal, not actual Flood Re contract terms, counterparties of the wider programme, commercial expiry, spend or live procurement intent. FY25 programme single event up to £1254.2m ground-up with £140.1m excess vs FY24 £1050m/£117.9m and FY23 £691.2m/£87.7m. Reported limits/excess, not paid claims or available capital; aggregate term conflict held separately. Verify actual named catastrophe counterparties, identity, participation, share/limits, contract state and revised terms independently."
+    },
+    {
+      "id": "R104-LBG-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F13",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F29",
+        "R74-LBG-F31",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 7 p42; Note 24 p68"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 6 p41; Notes 10–11 pp43–44; Note 24 pp68–69"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp9–10; Notes 6 p39, 9–11 pp41–42, 24 pp65–66"
+        }
+      ],
+      "text": "No direct LBGI employees; other LBG entities supply staff and administrative services, costs cross-charged. FY22/FY23/FY24/FY25 rounded reported recharge £168.7m/£169.1m/£199.7m/£205.3m, portions allocated to insurance service expense £145.8m/£143.0m/£179.4m/£184.7m. Not total technology spend, supplier spend or personnel headcount; no provider entity named in recharge paragraph. Named intra-group broker LBIS generated premium receivables £57.739m FY24, £61.760m FY25 in Note 10 (not aggregate subsidiary receivables). Note 24 separate subsidiary balances £57.762m/£61.767m with wider basis. The £25m customer-list asset acquired from St Andrew’s begins amortisation 1 Jan 2022 and carrying value £3.016m FY25; not software investment, new technology estate, customer identities, or evidence of sale to an external customer. Direct channels and group distributors separate from policyholder risk obligations; corporate partners named nowhere in these locators. Three-way role mapping broker/underwriter/shared service, with identity, customer-servicing partners and exact commercial contract dates still held."
+    },
+    {
+      "id": "R104-LBG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M19",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Company information p3; Strategic report pp8–10; Directors report p11; Note 6 p39"
+        }
+      ],
+      "text": "Historical governance: annual report approved 19 March 2026 lists C J G Moulder as interim chair, C Barua and S T Nyahasha executive directors; J S Wheway resigned 31 Oct 2025, M H Trussell joined 7 Jul 2025, D J Brumpton joined 2 Feb 2026; no current roster or mandate as at 1 Jan 2027 inferred. In Jun 2025 Board approved its Consumer Duty assessment, in Jul 2025 self-assessment cadence changed from biannual to annual, in Oct most independent directors received an operational resilience and third-party risk workshop. Risk Oversight Committee monitored service performance, Board oversaw digital app scalability/security, People Committee oversees workforce matters. Board notes external customer-servicing relationships and internal supplier arrangements with management oversight and approval for significant contracts. These are governance hooks, not independent Consumer Duty compliance, live application/control status or SLA/outcome proof. No actual platform, AI model, vendor or hosting contracts evidenced."
+    },
+    {
+      "id": "R104-LBG-C08",
+      "kind": "exception",
+      "group_ids": [
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report p5; Note 22(d) p66, FY24 capital figures and ratio"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p5; Note 22(d) p63, FY24 comparative and FY25 capital figures; Balance Sheet p22; Note 15.1 p43"
+        }
+      ],
+      "text": "Two material basis/contradiction holds: FY24 note 22 reports £367.562m available regulatory capital, £237.444m required and £130.118m surplus, all expressly unaudited, reported ratio 163%. Simple division of those monetary amounts is ~154.8%, not 163%. FY25 repeats FY24 comparator; do not infer alternate formula or replace reported ratio without original local SFCR/QRT/issuer explanation. FY25 note 15.1 insurance contract liability total £411.234m (home £410.324m + other £0.910m), vs balance sheet £411.233m. Difference £0.001m, reason unverified; balance sheet totals still reconcile. No new closed atomic FY25 insurance liability or FY24 ratio candidate. Independently adjudicate exact amounts, rounding, basis; FY24 Solvency UK reform basis change and lack of solo SFCR (PRA waiver reported) prevent simplistic longitudinal ratios. Reported monetary values retained with audit qualifier; no prudential-compliance inference."
+    },
+    {
+      "id": "R104-LBG-C09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Note 24(b) p68 original FY23 other related-party expense"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Note 24(b) pp68–69 restated FY23 comparative; Note 22(b) p63 FY24 current catastrophe terms"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Note 22(b) p60 FY24 comparative; Note 21 p56 current Flood Re description"
+        }
+      ],
+      "text": "Related-party operating expense FY23 initially £185.808m, FY24 annual report comparator restated to £199.676m to include internal claims handling charges; exact reported distinction, retain both in context; no closed same-period overwrite. FY24 note 22 aggregate catastrophe protection 70% of £101.1m vs FY25 prior-year comparative 70% of £104.1m; FY24 maximum per event contribution £117.9m vs FY25 comparator £115.8m. No stated correction reason; hold comparable aggregate programme term axis and timeline. FY25 note 21 current Flood Re description vs note 22 2024 temporal wording: verify current counterparties and governing agreement rather than claim stopped contract. No prospective procurement intelligence or buyer intent."
+    },
+    {
+      "id": "R104-LBG-C10",
+      "kind": "analysis",
+      "group_ids": [
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M14",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S23",
+          "location": "Strategic report p5; Note 22(d) p66"
+        },
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Strategic report pp5–6; Note 22(d) p66"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report pp5–6; Note 22(d) p63; Note 21 p56"
+        }
+      ],
+      "text": "Solvency capital surplus reported £106.287m/£109.505m/£130.118m/£152.070m FY22–25. Company-reported stressed liquidity coverage 199%/201%/193%/178%, methodology compares liquid assets net of known cash flows against 1-in-200 stress; regulatory basis modified by UK reforms December 2024. These figures are observed disclosures under stated model assumptions, not observed stress-event outcomes; no comparison to bank LCR or group capital. FY25 home net claims development in note 21 includes estimated £404.6m ultimate accident-year FY25 claims; paid £173.5m to date and £231.1m carrying liability for that accident year, all on disclosed development basis; not total annual incurred claims or final payout. No closed modeled figures, certification score, forecast or safety claim. Independently reconcile catastrophe, outstanding claim, discount, risk adjustment, actual settlement and capital models."
+    },
+    {
+      "id": "R104-LBG-C11",
+      "kind": "presentation",
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2025-claims",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [],
+      "text": "Proposed native evidence review after independent admission and model approval: Landscape nested entity/role/brand tree with 10 Jul 2024 and 11 Sep 2025 transfer dates; drill-down exact original mapping. Inside paired annual insurance revenue/service result/PBT bars with FY22 restated comparator marker, annual cash/equity waterfall showing cash/share issue and dividends; separate statutory balance sheet and prudential capital magnitude (unaudited) with December 2024 break. Separate coverage vs claim service process, policyholders → broker/distribution → underwriter → reinsurance risk-transfer arrows, clearly label external named Flood Re role and remaining unnamed counterparties; avoid flow thickness absent measured volume. Forces risk mechanisms, claims development, climate exposure and renewal chronology only after analytical review. No ratio plot while disputed FY24 solvency ratio and FY25 note 15 liability figure held; no current leadership, application estate, supplier spend, measured technology benefit or UK GVA graph."
+    },
+    {
+      "id": "R104-LBG-C12",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R104-LBG-S24",
+          "location": "Directors report p13; Notes 11 and 24(a) pp43–44,68"
+        },
+        {
+          "source_id": "R104-LBG-S25",
+          "location": "Strategic report p4; Notes 10–11 pp41–42,24(a) p65"
+        }
+      ],
+      "text": "P6.1 candidate economic boundary: separate LBGI UK home-risk underwriter, LBIS insurance broker/intermediary, St Andrew’s underwriter, shared group provider, external reinsurance and collective investment vehicles as operating roles within wider financial services. Banks’ branch/distribution brands do not create additional insurance underwriting output. Intra-group share subscriptions, purchase consideration, premium receivables, dividends and shared service recharges are not new UK GVA; insurance service revenue and balance stocks are not UK GVA. Do not assign official SIC from role labels; separate units, valuation convention, geographic production, intermediate consumption, gross/net risk transfers and consolidation/elimination need independent evidence. ONS query-bearing workbook remains held. No P6.1 mosaic modification."
+    },
+    {
+      "id": "R104-LBG-C13",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [],
+      "text": "Further holds: no independently verified current assessment or accepted certification/readback. Latest LBGI interim accounts and latest live solo/group solvency denominator not established; 2025 original alternate direct clean candidate first returned 404 before successful lbgil locator, no restricted redirect pursued. No standalone FY22 original. No exact current regulator permission/name/legal-control and board appointment verification; no complete named technology/application/supplier/outsourcing, policyholders/corporate counterparties, contract purposes/state, service journey outcomes or UK production-unit evidence. R62 LBGI H1 2026 complaints source already retained as candidate: R104 no-repeat pointer original manifest deduplicated_exact_revision_pairs[39], SHA 9c660b9ab8c825e66a61f613bc274dd514f4933b62686da4528f96834bd091a6; no retrieval or repeated row. Previously held R98 MBNA Wilmington discrepancies, workforce restatement, standalone interim and Source lifecycle remain held separately. No current or prior hold reopened, no new permissions. Historical Lloyds issuer downloads index was recognised as previously held during URL screening and not captured or reused as evidence; no held documents fetched."
+    },
+    {
+      "id": "R104-LBG-C14",
+      "kind": "recommendation",
+      "group_ids": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-capital"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Independent next action: compare each axis against retained corpus, current approved source purpose and exact legal entity identity; adjudicate same-period contradictions, FY22 transition and FY24 Solvency UK break. Obtain latest applicable interim, current legal and regulator ownership/permissions, SWG SFCR/QRT and actual claims/provider roles, dated counterparties and operational resilience/technology evidence. Independently verify protected scope and data-model predicates and source operation/rights/lifecycle before any canonical/model/served acceptance; maintain GAP CLOSURE mode pending trusted current certification readback. No manufacturer of evidence, supplier opportunity, gate pass, integration or production release."
+    }
+  ]
+}
