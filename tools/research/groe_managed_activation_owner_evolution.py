@@ -29,7 +29,8 @@ PINS={**industry.PINS,**CHANGES}
 def present(root):
     from . import groe_reviewer_isolation_owner_evolution as isolation
     from . import groe_renewable_portfolio_owner_evolution as renewable
-    if renewable.present(root) or isolation.present(root): return True
+    from . import groe_operator_commission_owner_evolution as operator
+    if operator.present(root) or renewable.present(root) or isolation.present(root): return True
     root=Path(root)
     marker=root/NEW_MARKER
     if marker.exists() or marker.is_symlink():
@@ -43,6 +44,8 @@ def present(root):
 def active_pins(root):
     from . import groe_reviewer_isolation_owner_evolution as isolation
     from . import groe_renewable_portfolio_owner_evolution as renewable
+    from . import groe_operator_commission_owner_evolution as operator
+    if operator.present(root):return operator.PINS
     if renewable.present(root):return renewable.PINS
     return isolation.PINS if isolation.present(root) else PINS
 
@@ -50,6 +53,10 @@ def active_pins(root):
 def assert_exact_successor(root):
     from . import groe_reviewer_isolation_owner_evolution as isolation
     from . import groe_renewable_portfolio_owner_evolution as renewable
+    from . import groe_operator_commission_owner_evolution as operator
+    if operator.present(root):
+        operator.assert_exact_successor(root)
+        return
     if renewable.present(root):
         renewable.assert_exact_successor(root)
         return

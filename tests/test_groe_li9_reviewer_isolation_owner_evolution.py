@@ -6,6 +6,7 @@ import subprocess
 import pytest
 from tools.research import groe_reviewer_isolation_owner_evolution as isolation
 from tools.research import groe_renewable_portfolio_owner_evolution as renewable
+from tools.research import groe_operator_commission_owner_evolution as operator
 from tools.research import groe_managed_activation_owner_evolution as managed
 from tools.research import groe_li8_owner_evolution as li8
 
@@ -37,12 +38,13 @@ def test_exact_reviewer_isolation_owner_and_current_cut():
         assert sha256(data).hexdigest()==expected
         assert git("show",renewable.BASE+":"+path)==data
         if path not in renewable.CHANGES:
-            assert (ROOT/path).read_bytes()==data
+            assert git('show',operator.BASE+':'+path)==data
+            if path not in operator.CHANGES: assert (ROOT/path).read_bytes()==data
         assert sha256(git("show",isolation.BASE+":"+path)).hexdigest()==managed.PINS[path]
         if path not in isolation.CHANGES:
             assert expected==managed.PINS[path]
     assert isolation.present(ROOT)
-    assert li8.active_pins(ROOT)==renewable.PINS
+    assert li8.active_pins(ROOT)==operator.PINS
     li8.assert_exact_successor(ROOT)
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
 

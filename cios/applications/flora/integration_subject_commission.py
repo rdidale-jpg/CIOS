@@ -147,21 +147,26 @@ def _record_for_scope(scope):
 
 def _rows(db,actor,headers):
     from .integration_control import _owner_scope
+    return _rows_for(db,actor.user_id,actor.workspace,lambda scope: _owner_scope(scope,headers))
+
+
+def _rows_for(db,owner_id,workspace_id,assert_scope,*,include_existing=False):
+    # Caller must establish independent owner authority before entering.
     entries,pin=settings()
     records=[]
     for record in EnterpriseCanvasAccessRepository().list():
-        if record.owner_account!=actor.user_id or record.workspace_id!=actor.workspace:
+        if record.owner_account!=owner_id or record.workspace_id!=workspace_id:
             continue
         try:
             scope=d._scope(record)
-            _owner_scope(scope,headers)
+            assert_scope(scope)
             public,identity_sha=_current_identity(record)
             records.append((scope,public,identity_sha))
         except (PermissionError,OSError,ValueError,KeyError,TypeError,AttributeError):
             continue
     eligible=[];target=set()
     for k,entry in sorted(entries.items()):
-        if db.execute('SELECT 1 FROM meta WHERE key=?',(k,)).fetchone():
+        if not include_existing and db.execute('SELECT 1 FROM meta WHERE key=?',(k,)).fetchone():
             continue  # existing or revoked, never silently replace
         matches=[(scope,sha) for scope,public,sha in records if _identity_matches(entry['identity'],public)]
         if len(matches)!=1:

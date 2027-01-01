@@ -164,6 +164,8 @@ def _verified_bundle(raw):
         # scope, policy or Source access. Never persist the provider JWT.
         verified=att.verify(packet['attestation'],p,packet['queue'],packet['offer'])
         _require(verified.trust.pins==pins)
+        from . import integration_operator_commission as commission
+        commission.check_request(verified,p,packet['offer'])
         from . import integration_subject_binding as subjects
         if subjects.MARKER in p:
             public_binding=subjects.binding_receipt(p[subjects.MARKER])
@@ -278,6 +280,7 @@ def _verified_bundle(raw):
             yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
                        categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests,
                        keyless=keyless,public_binding=public_binding,
+                       verified=verified if keyless else None,
                        catalogue=att.catalogue_binding(verified.catalogue) if keyless and verified.catalogue is not None else None)
 
 
@@ -362,13 +365,14 @@ def _record_offer(store,b,existing):
     return {'status':'awaiting_owner_activation','promoted_groups':0,'canonical_mutations':0}
 
 
-def _manifest(rec,actor):
+def _manifest(rec,*,owner_id,workspace_id,operator_id,approval_reference):
     p=rec['proposal']; now=time.time()
+    _require((owner_id,workspace_id)==(p['scope']['owner_id'],p['scope']['workspace_id']))
     return dict(policy_id=p['policy_id'],actor_id='groe-native-'+secrets.token_hex(16),
-        owner_id=actor.user_id,workspace_id=actor.workspace,enterprise_id=p['scope']['enterprise_id'],
+        owner_id=owner_id,workspace_id=workspace_id,enterprise_id=p['scope']['enterprise_id'],
         operation=auto.OPERATION,policy_version=p.get('policy_version',auto.POLICY),not_before=now,expires=p['expires'],
-        max_atoms=p['max_atoms'],allowed_axes=p['axes'],approval_reference='groe-control-'+p['plan_digest'],
-        operator=actor.user_id,approved=True)
+        max_atoms=p['max_atoms'],allowed_axes=p['axes'],approval_reference=approval_reference,
+        operator=operator_id,approved=True)
 
 
 def _assert_plan(rec,db):
@@ -409,8 +413,16 @@ def _provide(db,store,rec,actor):
     disposable random hash is stored; only validated signed requests can
     rotate an in-memory credential for one invocation.
     """
+    return _provide_scoped(db,store,rec,owner_id=actor.user_id,workspace_id=actor.workspace,
+                           operator_id=actor.user_id,approval_reference='groe-control-'+rec['proposal']['plan_digest'])
+
+
+def _provide_scoped(db,store,rec,*,owner_id,workspace_id,operator_id,approval_reference):
+    # Internal only: callers establish independent human or exact release
+    # operator authority before invoking. Always re-read actual scope/Source.
     _assert_plan(rec,db)
-    m=_manifest(rec,actor)
+    m=_manifest(rec,owner_id=owner_id,workspace_id=workspace_id,operator_id=operator_id,
+                approval_reference=approval_reference)
     schema=operator._tables(db)
     scope=operator._scope(db,m)
     if schema=='current':
@@ -438,8 +450,9 @@ def _provide(db,store,rec,actor):
     rec.update(state='proof',cadence_hours=None,policy_actor=m['actor_id'],last_outcome='first_proof_pending')
     _save(db,rec)
     store.audit(db,'integration_control_activated',policy_id=rec['policy_id'],
-                owner_id=actor.user_id,workspace_id=actor.workspace,enterprise_id=rec['scope']['enterprise_id'],
-                plan_digest=rec['proposal']['plan_digest'],expires=m['expires'])
+                owner_id=owner_id,workspace_id=workspace_id,enterprise_id=rec['scope']['enterprise_id'],
+                plan_digest=rec['proposal']['plan_digest'],expires=m['expires'],
+                operator=operator_id,approval_reference=approval_reference)
     db.execute("UPDATE meta SET value=CAST(value AS INTEGER)+1 WHERE key='generation'")
 
 
@@ -574,6 +587,8 @@ def _approved_categories(rec):
 
 def _start(store,rec,b):
     """Mint one in-memory credential only for an already activated exact policy."""
+    from . import integration_operator_commission as commission
+    commission.check_delivery(store,rec,b)
     scope=b['review']['scope']; p=rec['proposal']; policy_id=rec['policy_id']; group=_group(b)
     approved=_approved_categories(rec)
     _require(p.get('public_binding')==b.get('public_binding'))
@@ -684,14 +699,20 @@ def submit(raw):
             with store.transaction() as db:
                 rec=_get(db,p['policy_id'])
             if rec is None or rec['state']=='pending':
-                return _record_offer(store,b,rec)
+                result=_record_offer(store,b,rec)
+                from . import integration_operator_commission as commission
+                commission.activate_offer(store,b)
+                return result
             token=_start(store,rec,b)
             result={'status':'hold_or_denied','canonical_mutations':0}
             try:
                 result=handoff.run_reviewed_group(token,p['checkpoint'],p['group_id'])
             except (PermissionError,ValueError,OSError,sqlite3.Error):
                 pass
-            return _finish(store,p['policy_id'],token,result)
+            outcome=_finish(store,p['policy_id'],token,result)
+            from . import integration_operator_commission as commission
+            commission.refresh(store)
+            return outcome
     except (delivery.DeliveryHold,InvalidSignature,PermissionError,OSError,ValueError,TypeError,
             KeyError,AttributeError,ArithmeticError,sqlite3.Error,auto.AdmissionHold,zipfile.BadZipFile):
         return empty

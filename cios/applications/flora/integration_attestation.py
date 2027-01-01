@@ -67,6 +67,9 @@ def scheduled_mode():
     # Separate revocable production event permission; absent is a denial.
     mode=os.getenv(SCHEDULE_ENV, 'disabled')
     require(mode in ('disabled','proposal','deliver'))
+    if mode!='disabled':
+        from . import integration_operator_commission as commission
+        return commission.effective_mode(mode)
     return mode
 
 
@@ -166,6 +169,7 @@ class Verified:
     scheduled_authority: str = 'disabled'
     local_binding_guard: object = field(default=None, repr=False, compare=False)
     catalogue: tuple | None = None
+    main_sha: str | None = None
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
@@ -242,4 +246,4 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     require(2048<=modulus.bit_length()<=4096 and exponent==65537)
     rsa.RSAPublicNumbers(exponent,modulus).public_key().verify(
         _b64(encoded[2]), '.'.join(encoded[:2]).encode('ascii'),padding.PKCS1v15(),hashes.SHA256())
-    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled,catalogue=catalogue)
+    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled,catalogue=catalogue,main_sha=claims['sha'])

@@ -49,6 +49,8 @@ def active_pins(root):
 
 
 def native_predecessor(path,current):
+    from . import groe_operator_commission_owner_evolution as operator
+    current=operator.native_predecessor(path,current)
     if path!=APP_PATH or sha256(current).hexdigest()!=CHANGES[APP_PATH]:
         return current
     assert current.count(INSERTION)==1,'Unreviewed public subject commissioning route'

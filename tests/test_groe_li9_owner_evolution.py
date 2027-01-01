@@ -38,7 +38,8 @@ def test_exact_joint_review_and_current_owner(exact):
     prior={p:git('show',OLD+':'+p) for p in promotion.DIRECTORY_BEFORE}
     promotion._verify_directory_successor(ROOT,promotion.DIRECTORY_CHANGES,prior.__getitem__)
     app=(ROOT/portfolio.APP_PATH).read_bytes()
-    assert app==git('show',joint.BASE+':'+portfolio.APP_PATH)
+    from tools.research import groe_operator_commission_owner_evolution as operator
+    assert operator.native_predecessor(portfolio.APP_PATH,app)==git('show',joint.BASE+':'+portfolio.APP_PATH)
     assert sha256(handshake.predecessor(portfolio.APP_PATH,app)).hexdigest()==handshake.PREDECESSOR
 
 
