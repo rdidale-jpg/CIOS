@@ -12787,7 +12787,142 @@
       "qualification": "Three prospective pinned authoring shape-validated candidate handoffs. Independent review pending. No certification or accepted coverage inferred. Prior unique research/deep-partial counts retained.",
       "next": "1 January 22:00 Technology; Energy & Utilities returns 2 January 03:00; ongoing hourly, no fixed end."
     },
-    "deep_partial_candidates_after_run_113": 68
+    "deep_partial_candidates_after_run_113": 68,
+    "wave7_run114": {
+      "run_index": 114,
+      "wave": 7,
+      "slot_local": "2027-01-01T22:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "research_start_main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "publication_main_verified": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "exact_expected_parent": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+      "factual_groups": 8,
+      "new_candidate_groups": 8,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 8,
+      "context_items": 57,
+      "reported_fact_context_items": 32,
+      "held_exception_items": 12,
+      "held_capture_metadata_positions": 19,
+      "context_kinds": {
+        "fact_requiring_other_route": 32,
+        "exception": 12,
+        "analysis": 3,
+        "industry_aggregation": 3,
+        "presentation": 3,
+        "recommendation": 3,
+        "context": 1
+      },
+      "exact_source_revisions": 32,
+      "distinct_source_urls": 32,
+      "cross_capture_revision_stability_holds": 0,
+      "source_aliases": 32,
+      "source_no_exact_url_or_digest_match": 32,
+      "source_prior_url_or_digest_matches": 0,
+      "retained_source_pairs_screened": 1269,
+      "retained_source_pointer_positions_overlapping": {
+        "pairs": 1269,
+        "cross": 33217,
+        "holds": 37097
+      },
+      "retained_historical_artifacts": {
+        "observation_files": 50,
+        "observation_positions": 924,
+        "context_files": 12,
+        "context_positions": 250
+      },
+      "retained_historical_typed_axes": 3202,
+      "eligible_retained_claim_reuse": 0,
+      "existing_partial_profiles_strengthened": 2,
+      "additional_industry_role_enrichments": 1,
+      "new_unique_profiles": 0,
+      "role_only_new_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 18,
+      "enterprise_field_domains": 14,
+      "industry_field_domains": 7,
+      "counts_by_mission": {
+        "ARM": {
+          "enterprise": "Arm Holdings",
+          "factual_groups": 0,
+          "new_candidate_groups": 0,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 0,
+          "context_items": 20,
+          "reported_fact_context_items": 11,
+          "exception_items": 5,
+          "exact_sources": 6,
+          "files": [
+            "2027-01-01-run-114-technology-certification-arm-atomic-index-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-arm-context.json",
+            "2027-01-01-run-114-technology-certification-arm-handover.md",
+            "2027-01-01-run-114-technology-certification-arm-lint.json",
+            "2027-01-01-run-114-technology-certification-arm-mission.json",
+            "2027-01-01-run-114-technology-certification-arm-observations.json",
+            "2027-01-01-run-114-technology-certification-arm-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-114-technology-certification-arm-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-arm-summary.json"
+          ]
+        },
+        "MS": {
+          "enterprise": "Microsoft",
+          "factual_groups": 8,
+          "new_candidate_groups": 8,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 8,
+          "context_items": 13,
+          "reported_fact_context_items": 3,
+          "exception_items": 5,
+          "exact_sources": 20,
+          "files": [
+            "2027-01-01-run-114-technology-certification-microsoft-atomic-index-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-microsoft-context.json",
+            "2027-01-01-run-114-technology-certification-microsoft-handover.md",
+            "2027-01-01-run-114-technology-certification-microsoft-lint.json",
+            "2027-01-01-run-114-technology-certification-microsoft-mission.json",
+            "2027-01-01-run-114-technology-certification-microsoft-observations.json",
+            "2027-01-01-run-114-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-114-technology-certification-microsoft-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-microsoft-summary.json"
+          ]
+        },
+        "UKT": {
+          "enterprise": "UK Technology",
+          "factual_groups": 0,
+          "new_candidate_groups": 0,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 0,
+          "context_items": 24,
+          "reported_fact_context_items": 18,
+          "exception_items": 2,
+          "exact_sources": 6,
+          "files": [
+            "2027-01-01-run-114-technology-certification-industry-atomic-index-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-industry-context.json",
+            "2027-01-01-run-114-technology-certification-industry-handover.md",
+            "2027-01-01-run-114-technology-certification-industry-lint.json",
+            "2027-01-01-run-114-technology-certification-industry-mission.json",
+            "2027-01-01-run-114-technology-certification-industry-observations.json",
+            "2027-01-01-run-114-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-114-technology-certification-industry-source-manifest.json",
+            "2027-01-01-run-114-technology-certification-industry-summary.json"
+          ]
+        }
+      },
+      "handover": "2027-01-01-run-114-technology-certification-handover.md",
+      "source_manifest": "2027-01-01-run-114-technology-certification-source-manifest.json",
+      "retained_inventory": "2027-01-01-run-114-technology-certification-retained-inventory.json",
+      "requirements_matrix": "2027-01-01-run-114-technology-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-114-technology-certification-candidate-delta-index.json",
+      "authoring_qa": "2027-01-01-run-114-technology-certification-authoring-qa.json",
+      "qualification": "Three prospective pinned authoring shape-validated candidate handoffs. Independent review pending. No certification or accepted coverage inferred. Prior unique research/deep-partial counts retained.",
+      "next": "1 January 23:00 Telecommunications; Banking 2 January 00:00 priority; Technology returns 2 January 04:00; ongoing hourly, no fixed end."
+    },
+    "deep_partial_candidates_after_run_114": 68
   },
   "waves": [
     {
@@ -27715,13 +27850,13 @@
       ]
     }
   ],
-  "next_wave": "Wave 7 ongoing — 1 January 22:00 Technology; hourly rotation, no fixed end.",
+  "next_wave": "Wave 7 ongoing — 1 January 23:00 Telecommunications; hourly rotation, no fixed end.",
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 113,
-  "latest_verified_main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
-  "branch_expected_parent": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+  "run_index": 114,
+  "latest_verified_main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+  "branch_expected_parent": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
   "run_history": [
     {
       "run_index": 1,
@@ -29289,6 +29424,22 @@
       "prior_run_status": "20:00 completed 2027-01-01T20:15:59.398330Z; sole exposed current at preflight",
       "capture_ledger": "2027-01-01-run-113-energy-certification-source-manifest.json",
       "allocation_index": 93,
+      "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
+    },
+    {
+      "run_index": 114,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "22:00 Technology certification-led depth Arm Holdings, Microsoft public buyer-side actual spending and UK data adoption",
+      "status": "candidate research delivered upon verified exact lease; 3 pinned shape validations; independent review pending",
+      "main_verified": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "expected_parent": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "21:00 completed 2027-01-01T21:14:28.972535Z; sole exposed current at preflight",
+      "capture_ledger": "2027-01-01-run-114-technology-certification-source-manifest.json",
+      "allocation_index": 94,
       "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
     }
   ],
@@ -30958,6 +31109,83 @@
             ]
           }
         }
+      },
+      {
+        "scheduled_for": "2027-01-01T22:00:00+00:00",
+        "allocated_sector": "Technology",
+        "research_run_index": 114,
+        "research_delivery": "candidate research delivery upon verified exact lease; independent review pending; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress; current scheduler completion not assumed",
+        "collision": "none exposed at preflight; exact expected-head lease required",
+        "current_certification_assessment": "Trusted accepted independent current readback unavailable; gap-led; no certification inference",
+        "counts_by_mission": {
+          "ARM": {
+            "enterprise": "Arm Holdings",
+            "factual_groups": 0,
+            "new_candidate_groups": 0,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 0,
+            "context_items": 20,
+            "reported_fact_context_items": 11,
+            "exception_items": 5,
+            "exact_sources": 6,
+            "files": [
+              "2027-01-01-run-114-technology-certification-arm-atomic-index-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-arm-context.json",
+              "2027-01-01-run-114-technology-certification-arm-handover.md",
+              "2027-01-01-run-114-technology-certification-arm-lint.json",
+              "2027-01-01-run-114-technology-certification-arm-mission.json",
+              "2027-01-01-run-114-technology-certification-arm-observations.json",
+              "2027-01-01-run-114-technology-certification-arm-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-114-technology-certification-arm-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-arm-summary.json"
+            ]
+          },
+          "MS": {
+            "enterprise": "Microsoft",
+            "factual_groups": 8,
+            "new_candidate_groups": 8,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 8,
+            "context_items": 13,
+            "reported_fact_context_items": 3,
+            "exception_items": 5,
+            "exact_sources": 20,
+            "files": [
+              "2027-01-01-run-114-technology-certification-microsoft-atomic-index-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-microsoft-context.json",
+              "2027-01-01-run-114-technology-certification-microsoft-handover.md",
+              "2027-01-01-run-114-technology-certification-microsoft-lint.json",
+              "2027-01-01-run-114-technology-certification-microsoft-mission.json",
+              "2027-01-01-run-114-technology-certification-microsoft-observations.json",
+              "2027-01-01-run-114-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-114-technology-certification-microsoft-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-microsoft-summary.json"
+            ]
+          },
+          "UKT": {
+            "enterprise": "UK Technology",
+            "factual_groups": 0,
+            "new_candidate_groups": 0,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 0,
+            "context_items": 24,
+            "reported_fact_context_items": 18,
+            "exception_items": 2,
+            "exact_sources": 6,
+            "files": [
+              "2027-01-01-run-114-technology-certification-industry-atomic-index-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-industry-context.json",
+              "2027-01-01-run-114-technology-certification-industry-handover.md",
+              "2027-01-01-run-114-technology-certification-industry-lint.json",
+              "2027-01-01-run-114-technology-certification-industry-mission.json",
+              "2027-01-01-run-114-technology-certification-industry-observations.json",
+              "2027-01-01-run-114-technology-certification-industry-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-114-technology-certification-industry-source-manifest.json",
+              "2027-01-01-run-114-technology-certification-industry-summary.json"
+            ]
+          }
+        }
       }
     ],
     "table": [
@@ -30999,8 +31227,8 @@
       },
       {
         "industry": "Technology",
-        "planned_due_as_of_current_slot": 15,
-        "candidate_delivered_in_slot": 15,
+        "planned_due_as_of_current_slot": 16,
+        "candidate_delivered_in_slot": 16,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0
@@ -31071,6 +31299,12 @@
         "scheduled_for": "2027-01-01T20:00:00+00:00",
         "scheduler_status": "completed",
         "completed_at": "2027-01-01T20:15:59.398330Z"
+      },
+      {
+        "run_index": 113,
+        "scheduled_for": "2027-01-01T21:00:00+00:00",
+        "scheduler_status": "completed",
+        "completed_at": "2027-01-01T21:14:28.972535Z"
       }
     ]
   }

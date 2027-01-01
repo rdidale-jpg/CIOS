@@ -1,0 +1,1221 @@
+{
+  "run_index": 114,
+  "wave": 7,
+  "slot_local": "2027-01-01T22:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+  "exact_expected_parent": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no admission, canonical/model/served change, certification, integration or deployment; current trusted assessment unavailable.",
+  "subject": "UK Technology",
+  "mission_id": "R114-UKT-UKBDS-data-adoption",
+  "requirements_crosswalk": [
+    {
+      "requirement_id": "UKT-01",
+      "name": "Approve Technology ecosystem perimeter including official J58-63, selected C26 G46 M71/72 etc. and S95 repairs; classify role and geography independently, telecom/media scope shared.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[0]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C05",
+          "R114-UKT-C07",
+          "R114-UKT-C13",
+          "R114-UKT-C17"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-02",
+      "name": "Retain official SIC 2007 codes and overlap with DCMS Digital, CIOS Technology and frontier D&T company-list method; no silent SIC2026 migration; code membership does not assign an enterprise.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[1]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C05",
+          "R114-UKT-C07",
+          "R114-UKT-C13",
+          "R114-UKT-C17"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-03",
+      "name": "Money-basis official GVA by compatible unit/perimeter/period and uncertainty; J weights not £GVA; R&D and job/business counts not output; query-bearing workbook hold.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[2]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C05",
+          "R114-UKT-C12",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-04",
+      "name": "Scope role-specific demand/activity, workforce/job/business/site and output flows with appropriate denominators; units and observations separately scoped.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[3]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C05",
+          "R114-UKT-C12",
+          "R114-UKT-C17",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-05",
+      "name": "Map IP design/licensing, foundry and equipment, distribution/reseller, software/SaaS, platform/cloud infrastructure, service delivery and support; differentiate buyer vs payer vs actual user and recognition.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[4]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C12",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-06",
+      "name": "Three comparable historical annual/snapshot points and applicable latest interim; source revision, APS and IDBR concerns preserved, R&D detail held.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[5]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-07",
+      "name": "Approve actual material named participant roles/tiers with canonical identity, evidence and exclusions. Statistical population is only aggregate scope, not roster.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[6]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C05",
+          "R114-UKT-C15"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-08",
+      "name": "Core IP/design, semiconductor manufacturing, software, cloud and technical service providers; actual role identity and minimal scope independently approved.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[7]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-09",
+      "name": "Identify supporting equipment/EDA, wholesale, telecom/power/hosting, security, integration/managed service and regulator roles; examine smaller providers without inventing identities.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[8]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C15",
+          "R114-UKT-C17"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-10",
+      "name": "Define product/role/customer/geographic market and concentration denominator; separate CMA cloud IaaS/PaaS or business software provisional categories from official population.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[9]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C05",
+          "R114-UKT-C07",
+          "R114-UKT-C13"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-11",
+      "name": "Trace actual directional IP licensing/royalty, material semiconductor design/manufacturing, cloud and software services to reseller/actual user and inter-industry support; no inferred edges.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[10]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-12",
+      "name": "Verify actual dependencies of power, network, compute hardware, operating platform, architecture IP, EDA and data/service control, actual contractual or operational state.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[11]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C04",
+          "R114-UKT-C06",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-13",
+      "name": "Identify material customer demand/alternatives and service flow with region/product/use, evidence of switching, and relevant user/contract scope.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[12]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-14",
+      "name": "Identify material suppliers, foundries, IP/EDA, infrastructure/utility, data and channel dependencies and legal contractual v actual relationship. No supplier inference by logo.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[13]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C09",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C17"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-15",
+      "name": "Exact regulations and standards with role applicability and effective/proposed status; previous CMA cloud scope and business-software proposed SMS, tech standard changes and new regulator original needed.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[14]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-16",
+      "name": "Eligible evidence of skills/labour, physical capacity, policy, affordability, innovation/economic and environmental forcing mechanism; communicate statistical uncertainty and avoid assumed company consequence.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[15]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C18"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-17",
+      "name": "Identify actual adopted/operating technology including endpoints, licensing, cloud interoperability, accelerator infrastructure, security and AI; separate announced, development and deployed status.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[16]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C04",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-18",
+      "name": "Independent PESTLE/Five Forces/SWOT from approved scoped causal inputs, counterevidence/options and no unsupported scores.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[17]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C10",
+          "R114-UKT-C12",
+          "R114-UKT-C14",
+          "R114-UKT-C16"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-19",
+      "name": "Dated structural change, enterprise/site demographic trends, phased product/control infrastructure programmes and actual outcomes; distinguish statistical changes from causal change.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[18]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C18"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-20",
+      "name": "Exact counterparties and roles, signed terms/awards/notice/options/transition if disclosed; no speculative buyer intent or renewal.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[19]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C03",
+          "R114-UKT-C06",
+          "R114-UKT-C09",
+          "R114-UKT-C13",
+          "R114-UKT-C17"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-21",
+      "name": "Independently evidence scenario and triggering condition with method and uncertainty; no outcome or opportunity inferred.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[20]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C10",
+          "R114-UKT-C12",
+          "R114-UKT-C14",
+          "R114-UKT-C16"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-22",
+      "name": "Resolve revision currentness, exact source owner status, digest/purpose/audience, APS sampling and IDBR notice and historic/detailed query holds; preserve contradictions.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[21]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C07",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C16",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-23",
+      "name": "Proposed native Landscape/Inside/Forces, appropriate labelled charts and evidence/role drill-down; actual served/access review separate.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[22]"
+      },
+      "after": {
+        "fact_requiring_other_route": [],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    },
+    {
+      "requirement_id": "UKT-24",
+      "name": "Independent approval of exact scope/role population/unique applicable atoms, model, live evidence and review; no certification from research.",
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.requirements_crosswalk.UKT[23]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C10"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "disposition": "context candidate/hold, no independent closure",
+      "remaining_action": "Independent scope/Source review; compare specific C-items and exact prior requirement actions. Obtain missing actual operating/economic data."
+    }
+  ],
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and geography/economic perimeter",
+      "requirement_links": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "multi-period economics and activity",
+      "requirement_links": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-22"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C05",
+          "R114-UKT-C07",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C16",
+          "R114-UKT-C17",
+          "R114-UKT-C18"
+        ],
+        "analysis": [],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "functions, value chain and service flows",
+      "requirement_links": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "leadership, regulation and accountability",
+      "requirement_links": [
+        "UKT-07",
+        "UKT-09",
+        "UKT-15",
+        "UKT-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "technology and material dependencies",
+      "requirement_links": [
+        "UKT-12",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17",
+          "R114-UKT-C18"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "supplier/customer/contract role and lifecycle",
+      "requirement_links": [
+        "UKT-13",
+        "UKT-14",
+        "UKT-20"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C05",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C17"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": [
+          "R114-UKT-C20"
+        ]
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    },
+    {
+      "domain": "dated strategy, forces, mechanisms and measured outcomes",
+      "requirement_links": [
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+        "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+        "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "after": {
+        "fact_requiring_other_route": [
+          "R114-UKT-C01",
+          "R114-UKT-C02",
+          "R114-UKT-C03",
+          "R114-UKT-C04",
+          "R114-UKT-C06",
+          "R114-UKT-C07",
+          "R114-UKT-C08",
+          "R114-UKT-C09",
+          "R114-UKT-C10",
+          "R114-UKT-C11",
+          "R114-UKT-C12",
+          "R114-UKT-C13",
+          "R114-UKT-C14",
+          "R114-UKT-C15",
+          "R114-UKT-C16",
+          "R114-UKT-C17",
+          "R114-UKT-C18"
+        ],
+        "analysis": [
+          "R114-UKT-C19"
+        ],
+        "exception": [
+          "R114-UKT-C21",
+          "R114-UKT-C22"
+        ],
+        "presentation": [
+          "R114-UKT-C23"
+        ],
+        "recommendation": [
+          "R114-UKT-C24"
+        ],
+        "industry_aggregation": []
+      },
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_or_hold": "See R114-UKT-C23; labelled survey panels, not actual GVA/vendor shares",
+      "remaining_action": "Independent Source and original conflict review, preserve prior gap and distinct scope; served review separate."
+    }
+  ],
+  "stages": {
+    "source_admission": "open; source-specific rights, revision, lifecycle, purpose/audience",
+    "canonical_binding": "open; existing subject name and actual population not verified",
+    "independent_original_review": "open; exact selectors, conflicting cover and executive metadata, survey denominators and novelty",
+    "model_acceptance": "open; no causal or economic model approval",
+    "served_coverage": "unchanged/unverified; independent native HUS/readback",
+    "certification_review": "trusted independent current assessment unavailable"
+  },
+  "scope": "UK business/UK company survey cohorts, SIC J and other end markets; no national technology provider census or new entity",
+  "prior_matrix": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-requirements-and-field-gap-matrix.json",
+    "ref": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+    "blob": "de4fe91ce39d6d745f0e9527d2d3e51195958535",
+    "json_pointer": "$"
+  },
+  "remaining": "Data-role census; clean wave-specific data and actual latest interim, economic/actual deployment, legal/regulatory and customer/supplier relation evidence; independent current assessment."
+}

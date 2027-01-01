@@ -1,0 +1,722 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R114-ARM",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R114-ARM-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F15",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M14",
+        "R72-ARM-P01",
+        "R72-ARM-P03",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed p1–2 (PDF pp2–3), I.A Parties, I.B Dispute"
+        },
+        {
+          "source_id": "R114-ARM-S-COURT-INDEX",
+          "location": "Case title and linked decision dated 30 September 2025"
+        }
+      ],
+      "text": "The district court identifies plaintiff Arm Ltd. as Cambridge-based and describes its architecture licensing business: instruction set specifications enable hardware and software compatibility, architecture reference material supports CPU design, and the technology is licensed. Direct judicial account, separate from Arm Holdings worldwide issuer and R108 registry identity. No entity amalgamation or UK economic attribution."
+    },
+    {
+      "id": "R114-ARM-C-QCOM-LICENCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed p2 (PDF p3), I.B Dispute, JTX-10/11; §§ A.6 and B.1.1; printed pp7–10 (PDF pp8–11), III.A.2–3"
+        }
+      ],
+      "text": "The court identifies Qualcomm’s architecture licence executed 30 May 2013, with global nonexclusive design rights to Arm-compliant cores developed by or for Qualcomm. This is an evidenced historical design licence with a defined role, distinct from generic R108 sales terms and a current contract inventory. No current term/exclusivity, price, royalty, purchase commitment or full contract inferred."
+    },
+    {
+      "id": "R114-ARM-C-NUVIA-CONDITIONS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed p2 (PDF p3), I.B Dispute, JTX-1/2, §§16.3, 14.2, 15.1(a)"
+        }
+      ],
+      "text": "Arm executed a separate architecture licence with Nuvia on 27 September 2019, granting CPU-design rights. The acquisition transfer provision required Arm consent; specified technology was to be returned/destroyed on material breach. These two agreed historic licensing mechanisms are legally distinct from Qualcomm’s grant; no unrestricted transfer or proven breach implied."
+    },
+    {
+      "id": "R114-ARM-C-ACQUISITION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp2–3 (PDF pp3–4), I.A–C and footnote 2; JTX-8"
+        }
+      ],
+      "text": "Nuvia worked with Arm from February 2019 on an Arm-compatible server CPU. In March 2021 Qualcomm acquired Nuvia using a merger structure leaving Nuvia as surviving entity. On 1 February 2022 Arm notified Nuvia of termination effective 1 March 2022; Arm sued on 31 August 2022. Both licences specify California law. This documents distinct legal events, not Nuvia product commercialization or automatic transfer of rights."
+    },
+    {
+      "id": "R114-ARM-C-VERDICT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F17",
+        "R72-ARM-F19",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed p3 (PDF p4), I.C Procedural History, D.I. 572; printed pp7–10 (PDF pp8–11), III.A.2–3"
+        }
+      ],
+      "text": "Direct court revalidation of D15-ARM-37, not a newly discovered verdict: the December 2024 jury found Arm had not established Qualcomm breach of Nuvia’s return/destroy provision and found Qualcomm’s challenged use licensed under its own ALA; it deadlocked on Nuvia breach. The court describes competing contract readings and circumstances the jury could consider. Scope is the actual case and challenged cores—not blanket licensing authority."
+    },
+    {
+      "id": "R114-ARM-C-DESIGN-TESTIMONY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp5–7 (PDF pp6–8), III.A.1 and trial transcript citations"
+        }
+      ],
+      "text": "The opinion separately records competing trial evidence about antecedent CPU design code and design dates. Qualcomm witness evidence stated development of Hamoa began 21 July 2021, Pakala January 2022, Pegasus around summer 2022 and automotive Nordschleife February 2023; prior Nuvia server CPU effort was cancelled according to testimony. Arm argued pre-acquisition work under Nuvia’s licence was reused. These are attributed trial assertions, not established product launches, delivered devices, roadmap commitments or an independent chronology of technical implementation."
+    },
+    {
+      "id": "R114-ARM-C-TRANSFER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp10–12 (PDF pp11–13), III.B, transfer/assumption evidence"
+        }
+      ],
+      "text": "The court distinguishes statutory acquisition structure, transfer and assumption of licence obligations. Arm’s offered consent was conditioned on Qualcomm assuming Nuvia obligations including royalties; Qualcomm declined. The court found evidence from which the jury could conclude Qualcomm did not assume Nuvia’s obligations. No assumption of other obligations, actual consideration, counterparties outside this case, or current contract terms inferred."
+    },
+    {
+      "id": "R114-ARM-C-ORDER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F17",
+        "R72-ARM-F19",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp14–17 (PDF pp15–18), III.C.1b/2 and III.D; signed Order PDF p19"
+        }
+      ],
+      "text": "Direct judicial revalidation sharpens D15-ARM-37: on 30 September 2025, Arm’s renewed judgment/new-trial motion was denied; Nuvia’s motion was granted on failure to establish harm under the applicable evidentiary burden and otherwise denied. The clerk was directed to enter final judgment. No need to decide whether Nuvia breached in the first place; the outcome does not establish that harm was objectively absent or that all conduct was lawful. Subsequent appellate disposition is not verified."
+    },
+    {
+      "id": "R114-ARM-C-HARM-EVIDENCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P02",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp14–16 (PDF pp15–17), III.C.1b–2"
+        }
+      ],
+      "text": "Court describes absence of trial evidence from third-party market participants supporting the asserted ecosystem harm and procedural exclusion of a late-disclosed lost-royalty theory; the opinion also recounts evidence opposing harm, including issuer testimony. No quantified shortfall, zero economic harm, industry impact or assessed loss can be derived from this litigation record."
+    },
+    {
+      "id": "R114-ARM-C-PATENT-TSV",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F17",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M07",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Grant heading; applicant/assignee; application and continuation; prior publication and disclaimers; 19 claims field"
+        }
+      ],
+      "text": "The United States Patent and Trademark Office Official Gazette dated 8 December 2026 identifies Arm Limited, Cambridge, as applicant/assignee for US 12,826,937 B2 (TSV coupled integrated circuits and methods). Application 18/103,313 was filed 30 January 2023, continuation of 17/077,532 filed 22 October 2020, granted US 11,569,219; prior publication US 2023/0178538 A1 on 8 June 2023. Terminal disclaimer and 19 claims displayed. Specific grant and bibliographic history only, no economic contribution, portfolio total, actual product capability or validity assertion."
+    },
+    {
+      "id": "R114-ARM-C-PATENT-CACHE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F17",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M07",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Grant heading; applicant/assignee; application; prior publication; 17 claims field"
+        }
+      ],
+      "text": "The same 8 December 2026 Gazette issue identifies Arm Limited, Cambridge, as applicant/assignee for US 12,824,412 B2 (cache level selection), application 19/016,082 filed 10 January 2025; prior publication US 2026/0203216 A1 on 16 July 2026; 17 claims displayed. Specific bibliographic grant event only; no implemented design, tested performance, products, revenue, or current enforceability established."
+    },
+    {
+      "id": "R114-ARM-C-APPEAL-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F17",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Signed Order PDF p19; historical opinion date"
+        },
+        {
+          "source_id": "R114-ARM-S-COURT-INDEX",
+          "location": "Case title and published opinion link"
+        }
+      ],
+      "text": "D15-ARM-37 cites issuer state 4 November 2026 (appeal pending) and a distinct counterclaim trial in October 2026. Current appellate docket, post-judgment instruments and separate action’s exact court decision were not captured here. Maintain separate lanes; no claim about current appeal, new licensing or later legal disposition. Prior issuer account remains candidate not admitted."
+    },
+    {
+      "id": "R114-ARM-C-RIGHTS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F17",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-P04",
+        "R72-ARM-P06",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COPYRIGHT",
+          "location": "US government works and copyright; exceptions"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Official Gazette bibliographic fields"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Official Gazette bibliographic fields"
+        }
+      ],
+      "text": "The public U.S. government-work guidance is general and excludes some material; Gazette applicant claims, drawings and submitted content are not presumed free to reuse. Specific USPTO rights page returned HTTP403 twice. No patent-scope claim reproduction or grant of source rights. Actual legal status, maintenance, disclaimer scope and any reassignments need current authoritative records; no invention of lifecycle or expiry."
+    },
+    {
+      "id": "R114-ARM-C-UK-FINANCE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F24",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [],
+      "text": "Preserve R108 actual UK legal Arm Limited FY2024–26 and interim applicability holds, parent/issuer currency and consolidation breaks, and prior exact filed-PDF access failure. This run did not retry unchanged registry locator/amounts or obtain a permitted exact original; no invented UK financials or current ownership resolution."
+    },
+    {
+      "id": "R114-ARM-C-RESEARCH-PARTNER-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F08",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-GTR-SPEC",
+          "location": "OpenAPI public interface; organisations path and schemas"
+        }
+      ],
+      "text": "GTR earlier Arm organisation ID endpoint HTTP410 and v3 public organisation endpoint variants HTTP404; terms and access guidance HTML revision bytes drifted between captures. UCL neuromorphic project-related pages and documents returned HTTP403. No exact Arm collaboration, award amount, project role, recipient or contribution established. Seek persistent current award detail/API and corroborated actual partner before binding. Do not replay prior public R&D awards or infer Arm funding from consortium totals."
+    },
+    {
+      "id": "R114-ARM-C-METRIC-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F13",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F31",
+        "R72-ARM-M05",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-P02",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp14–16, III.C.1b–2"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Bibliographic claims count"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Bibliographic claims count"
+        }
+      ],
+      "text": "Closed quantitative schema is not warranted here: individual patent claim counts are not a patent portfolio count or operational metric, litigation discusses evidence but no scoped verified economic figure. No invented licence revenue, damages/royalty metric or new quantitative predicate; retain factual context only."
+    },
+    {
+      "id": "R114-ARM-C-LICENSE-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp2–3, 7–12 and 14–16; signed order"
+        }
+      ],
+      "text": "Analytical candidate only: transfer consent, assumption and independently licensed technology create distinct legal and product dependencies when licensees combine. Actual effects on price, licence income, design continuity, industry participant behaviour and material risk are unquantified. Independently review counterevidence and dated operative instruments before any force or scenario model."
+    },
+    {
+      "id": "R114-ARM-C-P61",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F15",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M05",
+        "R72-ARM-M14",
+        "R72-ARM-P01",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp1–3, parties and licensing activity"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Applicant/assignee and specific US grant"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Applicant/assignee and specific US grant"
+        }
+      ],
+      "text": "P6.1 candidate role distinctions: Cambridge legal IP/licensing business, licensee design, acquired design team, and patent-registration jurisdiction. Separate UK resident productive activity, legal-entity reporting, worldwide royalties, overseas grants and downstream manufactured chip output; never aggregate them as equivalent or sum them into UK GVA. No new enterprise shell or ONS workbook use."
+    },
+    {
+      "id": "R114-ARM-C-P62",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M10",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Printed pp2–3, 7–12, 14–17 and Order"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Grant and application bibliographic chronology"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Grant and application bibliographic chronology"
+        }
+      ],
+      "text": "P6.2 candidate Inside contract-lane diagram with distinct Arm Ltd–Qualcomm design licence and Arm Ltd–Nuvia design licence; dated acquisition and disputed transfer route, separate verdict questions and 2025 order, current appeal status unresolved. Evidence drill-down to exact clause and judicial locator. Separate IP timeline of two granted patent records with prosecution dates, no performance graph or product arrows. Forces event annotation only, no qualified force, ranking or modeled outcome."
+    },
+    {
+      "id": "R114-ARM-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M09",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-ARM-S-COURT",
+          "location": "Signed Order PDF p19"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT1",
+          "location": "Grant and disclaimer fields"
+        },
+        {
+          "source_id": "R114-ARM-S-PATENT2",
+          "location": "Grant and assignee fields"
+        },
+        {
+          "source_id": "R114-ARM-S-GTR-SPEC",
+          "location": "Public API paths"
+        }
+      ],
+      "text": "Next research: seek appeal docket, later separate case instruments, source-approved executed licence/royalty terms and actual performance; current patent legal-state and product binding; UK filed accounts and latest interim applicability; current project partner identifiers. Independently review accepted assessment; absence of readback cannot move Arm to upkeep."
+    }
+  ]
+}
