@@ -261,3 +261,96 @@ def test_scheduled_main_uses_verified_managed_binding_even_with_historical_catal
     assert len(set(seen))==6
     result=json.loads(capsys.readouterr().out)
     assert result["outcomes"]==({"awaiting_owner_activation":6} if phase=="proposal" else {"promoted":6})
+
+
+def test_public_catalogue_scheduled_reviewer_without_server_auth_dependencies():
+    """Exercise the real public catalogue and packet paths in a fresh worker.
+
+    The LI-7 worker deliberately installs no server password/database stack.
+    Full application test imports must not mask that deployment boundary.
+    """
+    import subprocess
+    import sys
+    from pathlib import Path
+    from textwrap import dedent
+
+    script = dedent("""
+        import importlib.abc
+        import sys
+
+        blocked = ('argon2', 'cios.applications.flora.security_store',
+                   'cios.applications.flora.mundara_users',
+                   'cios.applications.flora.blueprint_import.automatic_promotion')
+
+        class NoServerOwner(importlib.abc.MetaPathFinder):
+            def find_spec(self, fullname, path=None, target=None):
+                if any(fullname == prefix or fullname.startswith(prefix + '.')
+                       for prefix in blocked):
+                    raise AssertionError('Scheduled reviewer imported server-only ' + fullname)
+        sys.meta_path.insert(0, NoServerOwner())
+
+        from datetime import datetime, timedelta, timezone
+        from hashlib import sha256
+        import json
+        from tools.research import groe_factory_reviewer as reviewer
+        from tools.research import groe_factory_inventory as inv
+        from cios.applications.flora.memory import structured_facts as vocabulary
+
+        config = dict(schema=reviewer.PUBLIC_SCHEMA, policies=[], bindings=[], legacy_reviews=[])
+        groups, rows, originals = [], {}, {}
+        for sector in inv.SECTORS:
+            subject, perimeter = 'Synthetic Public plc', 'Synthetic Group'
+            period, basis, unit = '2025-01-01/2025-12-31', 'statutory', 'GBP million'
+            source = dict(issuer=subject, scope=perimeter, period=period,
+                          basis=basis, unit=unit, revenue=12)
+            raw = json.dumps(source).encode()
+            url, digest = 'https://www.gov.uk/synthetic-report', sha256(raw).hexdigest()
+            gid = 'factory-' + sector
+            row = dict(id=gid, enterprise=subject, classification='reported fact',
+                       novelty='new_candidate', metrics=[dict(metric='revenue',
+                       scope=perimeter, basis=basis, period=period, unit=unit, value=12)],
+                       source_refs=[dict(source_id='S', location='Revenue')])
+            path = inv.ROOT + '2026-12-30-run-60-' + sector + '-observations.json'
+            result, errors = inv.inventory({path: dict(records=[row],
+                                            sources=[dict(id='S', url=url, sha256=digest)])})
+            assert not errors and len(result) == 1
+            group = result[0]
+            groups.append(group)
+            rows[group.digest] = (row, '2' * 40)
+            originals[url, digest] = raw
+            config['policies'].append(dict(sector=sector, subject=subject,
+                allowed_axes=[[perimeter, 'revenue', basis, 'actual', 'GBP']],
+                max_atoms=20, confidence=90, valid_until=(datetime.now(timezone.utc)
+                + timedelta(days=1)).isoformat().replace('+00:00', 'Z'),
+                version=vocabulary.POLICY, lane='monetary', max_groups_per_cycle=2,
+                proposal_group=group.digest))
+            context = [[['issuer'], subject], [['scope'], perimeter], [['period'], period],
+                       [['basis'], basis], [['unit'], unit]]
+            config['bindings'].append(dict(sector=sector, subject=subject, field='revenue',
+                scope=perimeter, period=period, basis=basis, unit=unit, kind='decimal',
+                url=url, sha256=digest, format='json', selector=['revenue'], context=context,
+                publisher=subject, published='2026-02-02', retrieved='2026-02-03',
+                locator='Revenue row', label='Revenue', review_ref='synthetic-independent-review'))
+
+        converted, markers = reviewer.public_catalogue(config)
+        assert len(markers) == 6
+        for phase in ('proposal', 'deliver'):
+            captured = []
+            def submit(packet):
+                review = packet['review']
+                captured.append(review['public_subject']['sector'])
+                assert review['scope']['owner_id'] == 'public-review'
+                assert review['scope']['workspace_id'] == 'public-review'
+                assert 'attestation' not in packet
+                assert (packet['offer'] is not None) == (phase == 'proposal')
+                # No network or canonical writes: the synthetic receiver holds.
+                return {'status': 'held', 'promoted_groups': 0, 'canonical_mutations': 0}
+            result = reviewer.run(groups, rows, config, checkpoint='1' * 40, mode=phase,
+                                  read_original=lambda u,h: originals[u,h],
+                                  submit_reviewed=submit, rotation=0)
+            assert set(captured) == set(inv.SECTORS)
+            assert result['outcomes'] == {'held': 6}, result
+        assert not any(name in sys.modules for name in blocked)
+    """)
+    subprocess.run([sys.executable, '-c', script], check=True,
+                   cwd=Path(__file__).resolve().parents[1], timeout=60)
