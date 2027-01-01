@@ -1,0 +1,1853 @@
+{
+  "run_index": 108,
+  "wave": 7,
+  "slot_local": "2027-01-01T16:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "exact_expected_parent": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate, no admission, canonical, served, independent certification, integration, release or deployment.",
+  "research_start_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "all_technology_observations_artifacts_at_exact_parent": 47,
+  "historical_group_positions": 904,
+  "directly_comparable_metric_axis_positions": 3182,
+  "literal_canonical_predicate_positions": 699,
+  "exact_artifact_read_ledger": [
+    {
+      "name": "2026-12-27-wave-05-technology-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-05-technology-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "affa230bbb207dc8ae9383be10724967e9cd0de4",
+      "bytes": 208447,
+      "records": 150,
+      "metric_axes": 0,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "TP5-MS01",
+          "title": null,
+          "enterprise": null,
+          "pointer": "$.observations[44]",
+          "scope": "Global group, FY27 from July 2026",
+          "fact_summary": "Microsoft changed its reporting architecture in September 2026 to two segments: Agents and Infra (cloud infrastructure and business applications/agents) and Devices and Consumer (search/advertising, g"
+        },
+        {
+          "id": "TI5-CY01",
+          "title": null,
+          "enterprise": null,
+          "pointer": "$.observations[131]",
+          "scope": "UK cyber sector study 2025",
+          "fact_summary": "2,603 firms, £14,735m revenue, £9,131m GVA, 69,589 FTE. Prior study 2,165/£13,234m/£7,820m/67,299 respectively."
+        }
+      ]
+    },
+    {
+      "name": "2026-12-28-run-15-technology-depth-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "14373bc50ca6f0d4082d382565a3ab5d4ea97d01",
+      "bytes": 201262,
+      "records": 40,
+      "metric_axes": 38,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "D15-ARM-01",
+          "title": null,
+          "enterprise": "Arm Holdings",
+          "pointer": "$.observations[0]",
+          "scope": "Arm Holdings plc (11299879) parent-only accounts, UK FRS 102; USD; not Arm Limited operating accounts",
+          "fact_summary": "Arm Holdings plc is the UK incorporated listed parent (11299879); Arm Limited (02557590) is its directly held wholly owned principal subsidiary following the 2023 share exchange. Significant foreign s"
+        },
+        {
+          "id": "D15-ARM-02",
+          "title": null,
+          "enterprise": "Arm Holdings",
+          "pointer": "$.observations[1]",
+          "scope": "Arm Holdings plc (11299879) parent-only accounts, UK FRS 102; USD; not Arm Limited operating accounts",
+          "fact_summary": "FRS102 parent-only assets were $55,840m and $54,482m, net assets $55,837m and $54,477m, and investments in subsidiaries $53,113m and $53,055m. Parent-only profit was $23m in FY26 and loss $10m in FY25"
+        },
+        {
+          "id": "D15-ARM-03",
+          "title": null,
+          "enterprise": "Arm Holdings",
+          "pointer": "$.observations[2]",
+          "scope": "Arm Limited only, company 02557590",
+          "fact_summary": "Companies House records Arm Limited under UK SIC 82990 (other business support service activities n.e.c.), while the issuer describes its subsidiary as marketing and researching/developing RISC and ph"
+        },
+        {
+          "id": "D15-ARM-32",
+          "title": null,
+          "enterprise": "Arm Holdings",
+          "pointer": "$.observations[31]",
+          "scope": "Worldwide AGI CPU ecosystem initial named roles; not UK attribution",
+          "fact_summary": "Arm identifies Cerebras, Cloudflare, F5, OpenAI, Positron, Rebellions, SAP and SK Telecom as intended AGI CPU use partners, and ASRock Rack, Lenovo, Quanta Computer and Supermicro among OEM/ODM partne"
+        },
+        {
+          "id": "D15-ARM-40",
+          "title": null,
+          "enterprise": "Arm Holdings",
+          "pointer": "$.observations[39]",
+          "scope": "Arm Limited company 02557590",
+          "fact_summary": "Arm Limited standalone FY26 accounts contents remain unverified; Companies House index can establish filing date only. Full legal operating profile remains blocked; neither UK-incorporated parent-only"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-28-run-15-technology-depth-aws-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-aws-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "e65c9cf4390e2dd0e4a06f72c6c2520d8cba7700",
+      "bytes": 178704,
+      "records": 39,
+      "metric_axes": 114,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-28-run-15-technology-depth-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "95cfb8c490a2a94c81cb3b74782db1d562b0da7b",
+      "bytes": 221126,
+      "records": 40,
+      "metric_axes": 145,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "D15-MS-08",
+          "title": null,
+          "enterprise": "Microsoft",
+          "pointer": "$.observations[7]",
+          "scope": "Microsoft Corporation worldwide consolidated US GAAP; years ended 30 June 2026/2025/2024 as stated",
+          "fact_summary": "FY26 significant product/service lines USDm: server/products/cloud 129,425; Microsoft 365 commercial products/cloud 101,997; XBOX 21,790; LinkedIn 19,817; Windows/devices 17,084; search advertising 15"
+        },
+        {
+          "id": "D15-MS-09",
+          "title": null,
+          "enterprise": "Microsoft",
+          "pointer": "$.observations[8]",
+          "scope": "Microsoft Corporation worldwide consolidated US GAAP; years ended 30 June 2026/2025/2024 as stated",
+          "fact_summary": "USA vs other-country customer revenue USDm 170,794/161,045 FY26, 144,546/137,178 FY25, 124,704/120,418 FY24. No individual other country or individual customer exceeded 10% of consolidated sales. USA "
+        }
+      ]
+    },
+    {
+      "name": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "98505b915d0c11c9ab3edcbe5863f99b6f28f953",
+      "bytes": 102796,
+      "records": 34,
+      "metric_axes": 19,
+      "canonical_named_axes": 19,
+      "keyword_hits": [
+        {
+          "id": "D15-REG-M03",
+          "title": null,
+          "enterprise": null,
+          "pointer": "$.observations[16]",
+          "scope": "CMA dataset of UK organisation customer purchases across five digital activities",
+          "fact_summary": "CMA processed data indicates 1–2m unique customers and $9–10bn revenue. Customer counts overlap across activities; PSS 90–100% of customers / 40–50% revenue, security 10–20% customers /20–30% revenue,"
+        },
+        {
+          "id": "D15-REG-M07",
+          "title": null,
+          "enterprise": null,
+          "pointer": "$.observations[20]",
+          "scope": "UK server OS and RDBMS revenue by provider; Azure usage different",
+          "fact_summary": "Windows Server UK all-deployment revenue band 80–90% 2020 to 70–80% 2025. On Azure VMs Windows Server normalized usage share 50–60% to 30–40%, different metric. SQL Server UK RDBMS revenue band 40–50%"
+        },
+        {
+          "id": "D15-REG-M13",
+          "title": null,
+          "enterprise": null,
+          "pointer": "$.observations[26]",
+          "scope": "CMA provider usage dataset for Azure, AWS, Google and Oracle server OS",
+          "fact_summary": "CMA examined normalized virtual-machine hours, an AWS standard based on number of instances, size normalization, and run hours; AWS Windows/Linux EC2 split and counts fully redacted in public C.26. Az"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "c26eae33ea6aa277b64c6df198e908bb1d8b6971",
+      "bytes": 907411,
+      "records": 23,
+      "metric_axes": 271,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R24-ARM-12",
+          "title": "UK statutory group audit component perimeter, no geographic attribution",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[11]",
+          "scope": "Arm Holdings plc consolidated UK IFRS audit, specified operating entities separate",
+          "fact_summary": "Independent auditor describes full financial information audit for two UK components (Arm Holdings plc and Arm Limited) and specified balances at Arm Inc in US and Arm Embedded in India. In-scope comp"
+        },
+        {
+          "id": "R24-ARM-13",
+          "title": "UK legal-employer pay gap metrics and named statutory accountability",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[12]",
+          "scope": "Arm Limited (02557590) UK statutory employer report; reporting population differs from global group",
+          "fact_summary": "Arm Limited statutory employer reports show median hourly gender pay gap 17.9%/17.4%/17.4% at April 2023/24/25 snapshots; mean 18.1%/17.3%/16.4%. Women in upper pay quartile 10.7%/11.2%/11.6%; median "
+        },
+        {
+          "id": "R24-ARM-17",
+          "title": "CSS Mobile 2 product-to-device flow, corroborated by chip and OEM specifications",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[16]",
+          "scope": "Arm IP/product → MediaTek SoC design → vivo advertised OEM device; each endpoint separately scoped",
+          "fact_summary": "Arm Dec 18 update dates CSS for Mobile 2 launch September 2026, combining Arm C2 CPU with SME2 and Mali G2-Ultra neural GPU. MediaTek Dimensity 9600 Pro specification uses Arm C2-based processors, and"
+        },
+        {
+          "id": "R24-ARM-21",
+          "title": "Held Arm Limited FY24–26 legal income history from issuer original PDF locators",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[20]",
+          "scope": "Arm Limited (02557590) standalone statutory company (FRS101, USD functional currency), not UK-resident output",
+          "fact_summary": "Issuer governance links to signed standalone Arm Limited accounts (not Arm Holdings group). Indexed reader shows legal FY24/25/26 revenue $3,227m/$4,003m/$4,918m and operating profit $181m/$674m/$545m"
+        },
+        {
+          "id": "R24-ARM-22",
+          "title": "Held legal assets, group balances and explicit reduced disclosure exemptions",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[21]",
+          "scope": "Arm Limited (02557590) standalone statutory company (FRS101, USD functional currency), not UK-resident output",
+          "fact_summary": "Indexed issuer Arm Limited accounts show FY24/25/26 assets $5,733m/$5,989m/$7,692m, liabilities $3,255m/$2,911m/$4,348m and net assets $2,478m/$3,078m/$3,344m. Note23 FY26 reports group undertaking pa"
+        },
+        {
+          "id": "R24-ARM-23",
+          "title": "Held standalone licensing/royalty mix and monthly staff/expense population",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[22]",
+          "scope": "Arm Limited (02557590) standalone statutory company (FRS101, USD functional currency), not UK-resident output",
+          "fact_summary": "Indexed issuer legal reports show licensing/other $1,426m/$1,834m/$2,305m and royalty $1,801m/$2,169m/$2,613m FY24/25/26 (sums $3,227m/$4,003m/$4,918m, distinct from retained group $3,233m/$4,007m/$4,"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-29-run-24-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "0cfb687618bf2d82ce4e1187460462e1131ecf51",
+      "bytes": 221809,
+      "records": 13,
+      "metric_axes": 245,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-24-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "b35714bd58c967982b8dbd2e80c4d8ceab2b7fae",
+      "bytes": 556672,
+      "records": 24,
+      "metric_axes": 197,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-30-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "fe4faed9338c07df0fd31f74c52200cad8074676",
+      "bytes": 1070379,
+      "records": 15,
+      "metric_axes": 76,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R30-ARM-01",
+          "title": "Separate Arm-China legal counterparty and limited control rights",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[0]",
+          "scope": "Arm Limited legal company 02557590; Arm Technology (China) Co. Ltd distinct counterpart (not a controlled Arm subsidiary).",
+          "fact_summary": "The signed 24 April 2018 licence identifies Arm Limited (02557590) and Arm Technology (China) Co. Ltd as contracting parties, rather than Arm Holdings plc or SoftBank as direct licence signatories. FY"
+        },
+        {
+          "id": "R30-ARM-02",
+          "title": "Arm-China sublicensing product perimeter, exceptions and renewal rules",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[1]",
+          "scope": "Arm Limited legal company 02557590; Arm Technology (China) Co. Ltd distinct counterpart (not a controlled Arm subsidiary).",
+          "fact_summary": "FY26 public issuer description narrows channel eligibility: qualifying PRC ultimate ownership/control, excluding subsidiaries in PRC whose parent is incorporated outside PRC; standard offerings allowe"
+        },
+        {
+          "id": "R30-ARM-03",
+          "title": "Arm-China reporting and independent audit controls; realized audit event distinguished",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[2]",
+          "scope": "Arm Limited legal company 02557590; Arm Technology (China) Co. Ltd distinct counterpart (not a controlled Arm subsidiary).",
+          "fact_summary": "Original IPLA sections 23–26 provide reciprocal quarterly settlement flows, payment reports and books, independent accountant verification rights, correction of under/overpayments and dollar invoicing"
+        },
+        {
+          "id": "R30-ARM-04",
+          "title": "Original joint IP/product-roadmap governance and current technology-risk boundary",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[3]",
+          "scope": "Arm Limited legal company 02557590; Arm Technology (China) Co. Ltd distinct counterpart (not a controlled Arm subsidiary).",
+          "fact_summary": "Original IPLA clauses 37–38 specify a joint IP committee maintaining records and IP component lists, protection actions and claim updates; a roadmap committee addresses concept, change approval and li"
+        },
+        {
+          "id": "R30-ARM-08",
+          "title": "SoftBank master consulting service, IP and termination mechanics",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[7]",
+          "scope": "Arm Limited (legal service provider) and SoftBank Group Corp. (Japan) with designated affiliates; original master terms separated from later reporting-group results.",
+          "fact_summary": "The 21 August 2023 master agreement signed by Arm Limited and SoftBank Group Corp. contemplates designated affiliate technical/strategic advisory work via separately executed SOWs; conflicting SOW ter"
+        },
+        {
+          "id": "R30-ARM-14",
+          "title": "Cortex-M42 portfolio addition and device-level architecture, not repeated access volume",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[13]",
+          "scope": "Arm IP portfolio offering; no identified implementing customer or UK market volume",
+          "fact_summary": "On 10 Nov 2026 Arm described adding Cortex-M42 to Flexible and Total Access, combining Armv8.1-M with Helium SIMD/microcontroller technology and an AHB-based compact design for edge endpoint processin"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-29-run-30-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "d61701c3ca1fafcff39a3837d5920216342cdc1b",
+      "bytes": 162007,
+      "records": 13,
+      "metric_axes": 80,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-30-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "c8f0dca95d6c2132bedac0691a2c40b6c148c200",
+      "bytes": 620196,
+      "records": 20,
+      "metric_axes": 36,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-36-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "00819f0f04bfdee140aca83645e6747bee2430c2",
+      "bytes": 1069090,
+      "records": 15,
+      "metric_axes": 22,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R36-ARM-05",
+          "title": "Security scheme governance moved to GlobalPlatform in September 2025",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[4]",
+          "scope": "PSA security assessment scheme and programme governance; distinct from functional safety, commercial contract, and CIOS certification",
+          "fact_summary": "The official scheme operator states Arm donated PSA Certified to GlobalPlatform in September 2025. The scheme separates security-by-design Level 1, which may apply at device/software scope, from highe"
+        },
+        {
+          "id": "R36-ARM-06",
+          "title": "Corstone-1000 readiness is reference-architecture status, not Level 2 chip certification",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[5]",
+          "scope": "Arm Limited Corstone-1000 exact PSA product entry; reference system",
+          "fact_summary": "PSA product register reports Arm Limited Corstone-1000, hardware AN550_v1 and trusted firmware TF-M 1.5.0-332-gf8c7e5361b, Riscure lab and 2 March 2022 Level 2 Ready record. It is a pre-verified archi"
+        },
+        {
+          "id": "R36-ARM-07",
+          "title": "Musca-B1 and trusted firmware reference-board boundary",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[6]",
+          "scope": "Historical Arm Limited Musca B1 and TF-M exact product revision",
+          "fact_summary": "PSA registry record 0604565272829-10010, issued 14 February 2019, identifies Arm Limited, Musca test board B1, Cortex-M33, TF-M v1.0 Beta software and SGS Brightsight assessment under Level 1 vBeta002"
+        },
+        {
+          "id": "R36-ARM-15",
+          "title": "UK downstream compute deployment cannot bridge Arm group economics",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[14]",
+          "scope": "University of Bristol operated UK Isambard-AI facility, HPE system and NVIDIA GH200; downstream deployment not Arm-owned asset",
+          "fact_summary": "The exact Bristol operating evidence establishes a UK downstream facility using HPE/NVIDIA products containing Arm architecture, and the facility launch records UK public funding/operation context. It"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-29-run-36-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "2dcc7f8c6a45945d4891e4ad882ca2904c325ad1",
+      "bytes": 212707,
+      "records": 14,
+      "metric_axes": 172,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-36-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "368646ca8c3c2663b1767e973264dd6f43c767cd",
+      "bytes": 632928,
+      "records": 17,
+      "metric_axes": 29,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-42-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "94e4e6491475bc057d167421b96ffac9d1a2a409",
+      "bytes": 886145,
+      "records": 19,
+      "metric_axes": 181,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R42-ARM-01",
+          "title": "Tax-reporting jurisdiction pre-tax and current/deferred income-tax partitions",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[0]",
+          "scope": "Arm Holdings plc consolidated US GAAP income tax reporting jurisdiction; UK/foreign tax geography not Arm Limited entity or resident establishments, not UK GVA",
+          "fact_summary": "Issuer separately reports UK pre-tax income $139m/$526m/$828m and foreign $73m/$194m/$329m over FY24–26. Current and deferred benefit/expense tables disclose separate geography in the same group repor"
+        },
+        {
+          "id": "R42-ARM-02",
+          "title": "First FY26 prospective cash tax jurisdiction disclosure and rate reconciliation",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[1]",
+          "scope": "Arm Holdings plc consolidated US GAAP income tax reporting jurisdiction; UK/foreign tax geography not Arm Limited entity or resident establishments, not UK GVA",
+          "fact_summary": "The FY26 return disaggregates net cash income tax by jurisdiction under the prospective ASU 2023-09 presentation. Published values sum to $223m: China $81m, Taiwan $51m, South Korea $30m, US $17m, Sin"
+        },
+        {
+          "id": "R42-ARM-03",
+          "title": "Tax uncertainty measurement and interim examination status",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[2]",
+          "scope": "Arm Holdings plc consolidated US GAAP income tax reporting jurisdiction; UK/foreign tax geography not Arm Limited entity or resident establishments, not UK GVA",
+          "fact_summary": "Gross unrecognized tax benefits rose from $83m at FY24 end to $101m at FY25 end and $200m at FY26 end, with $88m prior-period position increases and $23m current-period increases in FY26, offset partl"
+        },
+        {
+          "id": "R42-ARM-04",
+          "title": "Retirement-benefit service and accounting flow",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[3]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+          "fact_summary": "Group contributes fixed percentages of compensation to defined contribution plans substantially covering Europe and US employees and government pension schemes in specified Asian/other countries. Thre"
+        },
+        {
+          "id": "R42-ARM-05",
+          "title": "Three-period share-based compensation functional economics plus latest interim bridge",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[4]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution; Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+          "fact_summary": "Annual share-based compensation functional cost table separates cost of sales, R&D and selling/general/admin. FY26 R&D share-based compensation $762m vs FY25 $576m, and latest H1 $514m vs prior H1 $37"
+        },
+        {
+          "id": "R42-ARM-06",
+          "title": "Legacy employee/executive share-plan IPO classification and timing break",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[5]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+          "fact_summary": "IPO triggered modification of 2019 employee and executive plans from liability to equity classification except Arm Israel cash-settled AEP awards, with accelerated/incremental expense and reclassifica"
+        },
+        {
+          "id": "R42-ARM-07",
+          "title": "Current share-plan award population and future expense schedule",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[6]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution; Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+          "fact_summary": "Omnibus Incentive Plan adopted August 2023/effective September and grants from October. At March 2024 the exact award count expected to vest was 1,879,276; later totals are rounded to millions (FY25 1"
+        },
+        {
+          "id": "R42-ARM-08",
+          "title": "Employee stock purchase and consolidated benefit-trust settlement mechanisms",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[7]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution; Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+          "fact_summary": "ESPP adopted August and approved September 2024 with first purchase period March–August 2025. Eligible employees can fund purchases via payroll deductions, bounded by up to 10% compensation and $25k p"
+        },
+        {
+          "id": "R42-ARM-09",
+          "title": "Leased property, IT and vehicle estate cost and committed maturity boundaries",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[8]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+          "fact_summary": "Issuer reports operating and finance leases for property, IT and automobiles; operating lease expense $34m/$39m/$59m and finance lease amortization $5m/$13m/$27m, with separate lease liabilities and f"
+        },
+        {
+          "id": "R42-ARM-10",
+          "title": "Cloud/data-centre/software procurement dependencies and obligation perimeter change",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[9]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution; Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+          "fact_summary": "FY24 describes one unnamed cloud-computing provider commitment $340m July 2023–June 2029, $298m remaining ($37m within 12 months) at FY24 end. FY25 and FY26 aggregate different service categories with"
+        },
+        {
+          "id": "R42-ARM-11",
+          "title": "Named Arduino contingent guarantee lifecycle, resolved rather than current supplier liability",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[10]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+          "fact_summary": "The guarantor is Arm group filing issuer, against facility available to Arduino (previously related party). $5.4m facility guarantee at March 2024/2025, extended after January 2024 expiry; FY25 filing"
+        },
+        {
+          "id": "R42-ARM-12",
+          "title": "October 2025 engineering workforce restructuring programme and observed expense",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[11]",
+          "scope": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+          "fact_summary": "Issuer states it commenced a restructuring plan in October 2025 to align engineering workforce to strategic business activities. FY26 net disposal, restructuring and other operating expenses were $8m "
+        }
+      ]
+    },
+    {
+      "name": "2026-12-29-run-42-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "0798fafca6ab05773726f5591c0fb536ce889e7c",
+      "bytes": 279493,
+      "records": 18,
+      "metric_axes": 204,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-29-run-42-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "2f982ca098d074ebb849a8d7dbc32c591fe9eb7b",
+      "bytes": 659167,
+      "records": 13,
+      "metric_axes": 46,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-30-run-48-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "c6ecdd36ba20e1f990f294e981d4934a4c06af39",
+      "bytes": 905022,
+      "records": 19,
+      "metric_axes": 152,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R48-ARM-12",
+          "title": "GitHub Actions arm64 release and Windows image migration lifecycle",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[11]",
+          "scope": "GitHub Actions customer-facing hosted arm64 runners and dated public image lifecycle; Team/Enterprise Cloud eligibility and external release state",
+          "fact_summary": "GitHub announced general availability of hosted arm64 Linux and Windows runners on 3 September 2024 for its Team and Enterprise Cloud customers. On 20 August 2026 it announced the Windows 11 arm64 Vis"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-48-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "5e6e496e18777d090701d6981e1b54064aba14b9",
+      "bytes": 218281,
+      "records": 18,
+      "metric_axes": 100,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-30-run-48-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "57a901e1bdce6c1df6c80990e6e39d92f71b8e2c",
+      "bytes": 762115,
+      "records": 14,
+      "metric_axes": 41,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-30-run-54-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "5ff815c94820da348155236c6d3980a7428d2b10",
+      "bytes": 903055,
+      "records": 18,
+      "metric_axes": 93,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R54-ARM-16",
+          "title": "NXP real-time vehicle central compute product availability and distinct preproduction S32N7 successor",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.records[15]",
+          "scope": "NXP Semiconductors S32N55/S32N5 and preproduction S32N79/S32N7 family product table and 2024 announcement; external vehicle-system designers and OEM/end-users, not Arm internal estate",
+          "fact_summary": "NXP’s April 2024 S32N55 announcement identifies 16 split-lock Arm Cortex-R52 cores with 1.2GHz frequency, ancillary Cortex-M7 management, 48MB SRAM, firewalled security engine, and networking, with th"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "2c5210381cb9fa572b1c237f6bfacd8f423b9df2",
+      "bytes": 200057,
+      "records": 17,
+      "metric_axes": 58,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R54-UKT-06",
+          "title": "NQCC impact indicators across report vintages",
+          "enterprise": null,
+          "pointer": "$.records[5]",
+          "scope": "NQCC national laboratory; published reporting vintage, not whole UK quantum sector",
+          "fact_summary": "2025 report highlights 60 scientific outputs of several kinds, 133+ partner organisations, £8.6m leveraged funding and 27+ external jobs. 2026 impact page reports 167 scientific publications, 144+ col"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-54-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "98168282f1af85566215254e0f61bf6495e053d9",
+      "bytes": 1019252,
+      "records": 18,
+      "metric_axes": 95,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R54-MS-08",
+          "title": "Secure development governance and supply-chain control mechanics",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[7]",
+          "scope": "Microsoft Corporation enterprise-wide SFI programme and explicitly scoped internal production/productivity populations; global, no UK legal or economic allocation",
+          "fact_summary": "September 2024 reported 85% of commercial cloud production build pipelines using governed templates; April 2025 92% of commercial cloud production build pipelines centrally governed, with 99.2% Azure "
+        },
+        {
+          "id": "R54-MS-10",
+          "title": "Central monitoring, retention and telemetry completeness by asset population",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[9]",
+          "scope": "Microsoft Corporation enterprise-wide SFI programme and explicitly scoped internal production/productivity populations; global, no UK legal or economic allocation",
+          "fact_summary": "September 2024 reported >99% network devices with central log collection/retention and central management of identity infrastructure security logs with two-year retention. April 2025 reported >97% pro"
+        },
+        {
+          "id": "R54-MS-11",
+          "title": "Vulnerability mitigation target changes, customer communications and transparency",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[10]",
+          "scope": "Microsoft Corporation enterprise-wide SFI programme and explicitly scoped internal production/productivity populations; global, no UK legal or economic allocation",
+          "fact_summary": "Microsoft established Customer Security Management Office to coordinate customer incident communications; April 2025 report described new process/playbooks from September 2024, an Office of CISO execu"
+        },
+        {
+          "id": "R54-MS-14",
+          "title": "Quantum-safe transition roadmap and product-to-customer security differentiation",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[13]",
+          "scope": "Microsoft Corporation enterprise-wide SFI programme and explicitly scoped internal production/productivity populations; global, no UK legal or economic allocation",
+          "fact_summary": "November 2025 described dedicated M365 AI Administrator and agent-control governance, and Windows/Surface recovery and memory-safety work. July 2026 described Azure Integrated HSM, M365 Baseline Secur"
+        },
+        {
+          "id": "R54-MS-16",
+          "title": "UK National Cyber Security Centre HUNT programme: independently reported Microsoft partner activity",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[15]",
+          "scope": "UK National Cyber Security Centre (NCSC) National Detect Strategy exploratory HUNT partner activity; Microsoft named facilitator, no precise contracting entity or consideration",
+          "fact_summary": "NCSC describes a UK National Detect Strategy pilot, including exploration of a national coordination function through HUNT, bringing defenders together. It reports more than 160 government and industr"
+        },
+        {
+          "id": "R54-MS-18",
+          "title": "Europol cooperation evidence: DCU operational role and counterpart-reported joint action",
+          "enterprise": "Microsoft",
+          "pointer": "$.records[17]",
+          "scope": "Microsoft Digital Crimes Unit (DCU) / Europol European Cybercrime Centre (EC3) Cyber Intelligence Extension Programme; noncommercial cooperation, not UK-only",
+          "fact_summary": "Microsoft reported embedding Digital Crimes Unit investigators in Europol EC3 headquarters pilot; Europol independently lists Microsoft as an early CIEP partner and identifies operational intelligence"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-60-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "ba730fb18e65b584826c70885e0595e25051263b",
+      "bytes": 273146,
+      "records": 14,
+      "metric_axes": 26,
+      "canonical_named_axes": 26,
+      "keyword_hits": [
+        {
+          "id": "R60-ARM-01",
+          "title": "Ambiq identifies ARM Limited and Cadence in third-party licensing arrangements",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[0]",
+          "scope": "Ambiq Micro, Inc. consolidated FY2025 issuer: third-party development, product collaboration and IP licensing counterparty examples; ARM Limited as stated, not verified UK legal registry or Arm Holdings consolidated counterparty.",
+          "fact_summary": "In its Form 10-K, Ambiq names ARM Limited and Cadence Design Systems, Inc. as examples of organisations with which it has made development, product-collaboration and technology-licensing arrangements."
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-60-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "52e603c41bcece57c6dd74df27de74be13ec5e29",
+      "bytes": 358466,
+      "records": 23,
+      "metric_axes": 166,
+      "canonical_named_axes": 166,
+      "keyword_hits": [
+        {
+          "id": "R60-UKT-07",
+          "title": "Overlapping cyber capability taxonomy",
+          "enterprise": null,
+          "pointer": "$.groups[6]",
+          "scope": "UK market cyber supplier population",
+          "fact_summary": "Study coded web descriptions into non-exclusive cyber capabilities. Information risk and professional services each appear at 80%, network security 52%, monitoring/detection 45%, training 43%, inciden"
+        },
+        {
+          "id": "R60-UKT-12",
+          "title": "Official security export series, revision separated",
+          "enterprise": null,
+          "pointer": "$.groups[11]",
+          "scope": "UK cyber security exports estimated by DBT contractor; not domestic supplier revenue or GVA",
+          "fact_summary": "Direct DBT official statistics December 2025 report cyber exports £6.1bn in 2022, £7.2bn in 2023, £8.6bn in 2024. Older DSIT study cited £6.2bn for 2022, retain as prior conflicting vintage rather tha"
+        },
+        {
+          "id": "R60-UKT-14",
+          "title": "AI security explicit offering and specialist role",
+          "enterprise": null,
+          "pointer": "$.groups[13]",
+          "scope": "UK market cyber supplier population",
+          "fact_summary": "Study identifies 111 cyber-for-AI suppliers, 32 specialist and 79 broader providers; previous baseline 66, but expanded web discovery and categories changed. Of 111 with web data, 57% mention model se"
+        },
+        {
+          "id": "R60-UKT-19",
+          "title": "Bill status: agreed text awaits Royal Assent",
+          "enterprise": null,
+          "pointer": "$.groups[18]",
+          "scope": "UK proposed Cyber Security and Resilience (NIS) Bill",
+          "fact_summary": "UK Parliament news page observed on 30 Dec records Commons agreement to Lords amendment 107B on 14 Dec and states both Houses agreed final text, awaiting Royal Assent. Exact stages endpoint returned 4"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-60-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "1634346fea2c9c099af76ab1359ccd9392d49f88",
+      "bytes": 331134,
+      "records": 12,
+      "metric_axes": 16,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R60-MS-01",
+          "title": "Independent pre-recapitalization merger jurisdiction and control assessment",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[0]",
+          "scope": "Global Microsoft Corporation and OpenAI group commercial/equity relationship; keep parent, OpenAI Foundation, original OpenAI legal entities and recapitalized OpenAI Group PBC distinct. No UK legal billing endpoint or geographic allocation. Historic UK merger-law decision, not current corporate control.",
+          "fact_summary": "The CMA concluded on 5 March 2025 that Microsoft had exercised material influence since the partnership began in 2019 but had not acquired de facto control at the date assessed. The regulator declined"
+        },
+        {
+          "id": "R60-MS-03",
+          "title": "October 2025 definitive agreement: additional cloud purchase and IP/compute rights",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[2]",
+          "scope": "Global Microsoft Corporation and OpenAI group commercial/equity relationship; keep parent, OpenAI Foundation, original OpenAI legal entities and recapitalized OpenAI Group PBC distinct. No UK legal billing endpoint or geographic allocation.",
+          "fact_summary": "OpenAI announced that the parties signed a definitive agreement, including an additional USD 250bn contracted purchase of Azure services by OpenAI and removal of Microsoft’s previous right of first re"
+        },
+        {
+          "id": "R60-MS-04",
+          "title": "February confirmation and April amendment: changed revenue, IP and cloud-routing states",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[3]",
+          "scope": "Global Microsoft Corporation and OpenAI group commercial/equity relationship; keep parent, OpenAI Foundation, original OpenAI legal entities and recapitalized OpenAI Group PBC distinct. No UK legal billing endpoint or geographic allocation.",
+          "fact_summary": "Microsoft and OpenAI said on 27 February 2026 the October agreement remained unchanged despite newly announced investors and partners; at that date stateless OpenAI APIs remained Azure-hosted exclusiv"
+        },
+        {
+          "id": "R60-MS-06",
+          "title": "Retained related-party financial anchors: no new duplicate metric or Q1 source substitution",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[5]",
+          "scope": "Global Microsoft Corporation and OpenAI group commercial/equity relationship; keep parent, OpenAI Foundation, original OpenAI legal entities and recapitalized OpenAI Group PBC distinct. No UK legal billing endpoint or geographic allocation.",
+          "fact_summary": "D15-MS-16 retains the prior FY26 approximate 25% as-converted OpenAI investment, USD 24.1bn group revenue from commercial dealings inclusive of revenue sharing, USD 6.0bn June receivable, USD 13.0bn f"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-30-run-66-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "bb9191f4e6d5fd2997e3904446beb6744404f4ff",
+      "bytes": 246741,
+      "records": 22,
+      "metric_axes": 16,
+      "canonical_named_axes": 16,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-30-run-66-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "9e5c5ddc869e61ae9c392c757caf2824a4f191c4",
+      "bytes": 286800,
+      "records": 24,
+      "metric_axes": 109,
+      "canonical_named_axes": 109,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-30-run-66-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "32a4f656d42ea735a530d9e966d4d43d8626ba7b",
+      "bytes": 582158,
+      "records": 14,
+      "metric_axes": 9,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R66-MS-13",
+          "title": "Regulator of Social Housing named Dynamics support lifecycle and later disclosure boundary",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[12]",
+          "scope": "Regulator of Social Housing (England) expenditure/support arrangements; external UK operating customer-side and named systems-support role; no Microsoft invoice or revenue, legal supplier, product-licence price or UK GVA.",
+          "fact_summary": "At 31 March 2025, RSH’s FY2024-25 accounts identified DB Group Limited as providing Dynamics 365 support under a contract disclosed through 31 March 2026. The FY2025-26 accounts report service commitm"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-31-run-72-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "ec0eaab3d49b862682071a023eb4f3e2c54cc06e",
+      "bytes": 264267,
+      "records": 26,
+      "metric_axes": 22,
+      "canonical_named_axes": 22,
+      "keyword_hits": [
+        {
+          "id": "R72-ARM-03",
+          "title": "Zena reported unidentified engagements versus named development relationships",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[2]",
+          "scope": "Arm first-generation Zena CSS announcement; attributed vendor/OEM partner statements as of publication",
+          "fact_summary": "Arm reports a mixture of already-licensed and advanced-engagement OEMs/silicon suppliers without naming which counterparties are in either state. Astemo described existing IoV/SOAFEE collaboration and"
+        },
+        {
+          "id": "R72-ARM-11",
+          "title": "Named Mazda CX-5 vehicle progression and actual PAS cockpit adoption",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[10]",
+          "scope": "Vendor-reported Tier-1 cockpit domain controller adoption in Mazda Motor Corporation all-new CX-5; model-specific",
+          "fact_summary": "PAS announced its controller was adopted in Mazda’s CX-5, following European debut in December 2025 and Japan launch in May 2026. It reports VirtIO integration, centralized infotainment/head-up-displa"
+        },
+        {
+          "id": "R72-ARM-16",
+          "title": "Arm Zena validation on Siemens multi-FPGA platform",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[15]",
+          "scope": "Siemens technical resource about Arm’s validation activity; particular external EDA dependency role, not complete Arm technology estate",
+          "fact_summary": "Siemens describes Arm using Veloce proFPGA CS for initial IP validation through full subsystem bring-up using remotely operated multi-FPGA prototyping. It notes operational and compute-cost challenges"
+        },
+        {
+          "id": "R72-ARM-22",
+          "title": "TI domain controller evaluation design not commercial shipment",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[21]",
+          "scope": "TI TIDEP-01020 reference design for DRA829V and TDA4VM Jacinto 7; evaluation hardware",
+          "fact_summary": "TI provides a domain controller reference PCB with eight layers and connectivity such as Ethernet, CAN-FD and PCIe to evaluate Jacinto 7. TI states the fully assembled board is for test and performanc"
+        },
+        {
+          "id": "R72-ARM-24",
+          "title": "Hold promotional development-platform efficiency comparisons",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[23]",
+          "scope": "Synopsys demonstration versus QEMU and Lenovo CASP comparative cost/development-efficiency claims; two different unrelated propositions",
+          "fact_summary": "Synopsys reports approximately 100-fold acceleration relative to a comparable QEMU simulation in the demonstration, without disclosed full environment/test settings. Lenovo separately claims up to 300"
+        },
+        {
+          "id": "R72-ARM-26",
+          "title": "Inference: standardization changes the boundaries of automotive IP and ecosystem value roles",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[25]",
+          "scope": "Interpretive research question across semiconductor IP, downstream silicon, EDA/reference software, Tier-1 integration and OEM; not assessed force",
+          "fact_summary": "Hypothesis: standardized compute and virtualized device interfaces may enable reuse while differentiated hardware, test support, systems software and final OEM integration remain distinct value roles."
+        }
+      ]
+    },
+    {
+      "name": "2026-12-31-run-72-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "ee73c4c7fc13a2012c30dd5b4aa11faece6ad2b2",
+      "bytes": 271115,
+      "records": 21,
+      "metric_axes": 96,
+      "canonical_named_axes": 96,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-72-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "32408f9add8184a4871812a923ef64c10d627b24",
+      "bytes": 1776769,
+      "records": 17,
+      "metric_axes": 25,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R72-MS-01",
+          "title": "Security operating model: SIEM distinguished from Defender XDR",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[0]",
+          "scope": "Microsoft Sentinel and Microsoft Defender documented global security offering; product and service guidance, not a particular deployment, UK legal entity or UK contribution.",
+          "fact_summary": "Microsoft describes Sentinel as a cloud security information/event management solution, drawing together external and native security data for detection, investigation, and response, while Defender XD"
+        },
+        {
+          "id": "R72-MS-09",
+          "title": "Security technology interoperability ecosystem",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[8]",
+          "scope": "Microsoft Sentinel and Microsoft Defender documented global security offering; product and service guidance, not a particular deployment, UK legal entity or UK contribution.",
+          "fact_summary": "Microsoft lists third-party technology interoperability partners for Defender for Endpoint, including Splunk, ServiceNow, Rapid7, Elastic and Silverfort. These are named compatibility/technical roles "
+        }
+      ]
+    },
+    {
+      "name": "2026-12-31-run-78-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "b43c0b5fd6104f6d89cd8ec7c7cc5bd2cb4c7be6",
+      "bytes": 256751,
+      "records": 18,
+      "metric_axes": 42,
+      "canonical_named_axes": 42,
+      "keyword_hits": [
+        {
+          "id": "R78-ARM-01",
+          "title": "Artisan April agreement versus August completed transfer and named seller",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[0]",
+          "scope": "Artisan IP line transfer; Arm Limited legal seller (buyer disclosure); consolidated group and buyer perimeter distinct",
+          "fact_summary": "Arm reported an April 2025 definitive agreement for sale of its Artisan foundation IP line (standard-cell libraries, memory compilers and general-purpose I/O), expected closing fiscal Q2 2026. Estimat"
+        },
+        {
+          "id": "R78-ARM-04",
+          "title": "Buyer purchase-price allocation revision, not seller book values",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[3]",
+          "scope": "Cadence Design Systems Inc. consolidated buyer, acquisition of Artisan foundation IP from Arm Limited",
+          "fact_summary": "Q3 provisional allocated USD132.355m assets and USD3.864m liabilities, goodwill USD49.917m, intangibles USD81m, other LT assets USD0.502m. FY25 annual keeps consideration and totals unchanged, goodwil"
+        },
+        {
+          "id": "R78-ARM-05",
+          "title": "Transferred intangible categories and estimated lives",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[4]",
+          "scope": "Cadence Design Systems Inc. consolidated buyer, acquisition of Artisan foundation IP from Arm Limited",
+          "fact_summary": "Cadence reports USD45.4m existing technology, USD27.1m agreements/relationships and USD8.3m tradenames/trademarks/patents; weighted average amortization 4.5, 10 and 6.5 years respectively; aggregate U"
+        },
+        {
+          "id": "R78-ARM-06",
+          "title": "Assumed contract revenue category, no isolated value",
+          "enterprise": "Arm Holdings",
+          "pointer": "$.groups[5]",
+          "scope": "Cadence Design Systems Inc. consolidated buyer, acquisition of Artisan foundation IP from Arm Limited",
+          "fact_summary": "Cadence Q3 MD&A classifies revenues associated with assumed Artisan contracts primarily as product/maintenance revenue in IP category and related cost product/maintenance cost; annual MD&A uses Semico"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-31-run-78-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "51c1ab15b95202c18585df1bdb93b96df9012dd7",
+      "bytes": 196373,
+      "records": 15,
+      "metric_axes": 79,
+      "canonical_named_axes": 79,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-78-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "ab526d903f3bd254cca3132b0ff57060de546133",
+      "bytes": 706320,
+      "records": 15,
+      "metric_axes": 34,
+      "canonical_named_axes": 0,
+      "keyword_hits": [
+        {
+          "id": "R78-MS-05",
+          "title": "Actions hosted rates changed; self-hosted charge postponed",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[4]",
+          "scope": "Microsoft Corporation group-owned GitHub platform; global service guidance, not a separate audited business unit, UK entity, contract or UK GVA. Published USD list rates, allowance and usage units; not actual price, consumption, invoice or recognised revenue.",
+          "fact_summary": "December 2025 announcement was updated to postpone proposed self-hosted private-repository platform charge. January 1 2026 hosted-runner reduction confirmed up to 39% by machine. Current standard host"
+        },
+        {
+          "id": "R78-MS-08",
+          "title": "Code residency differs from conditional Copilot inference residency",
+          "enterprise": "Microsoft",
+          "pointer": "$.groups[7]",
+          "scope": "Microsoft Corporation group-owned GitHub platform; global service guidance, not a separate audited business unit, UK entity, contract or UK GVA. Published USD list rates, allowance and usage units; not actual price, consumption, invoice or recognised revenue.",
+          "fact_summary": "October 2024 EU Enterprise Cloud code residency release describes Azure infrastructure. Current guidance distinguishes storage region offering and separately enabled Copilot inference residency policy"
+        }
+      ]
+    },
+    {
+      "name": "2026-12-31-run-84-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "3b63cd8feb36780774dd46d1e8c1c6ddbff22f73",
+      "bytes": 56575,
+      "records": 8,
+      "metric_axes": 6,
+      "canonical_named_axes": 6,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-84-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "6a0e31a82e57a6add6585e1d32ac024bef369d49",
+      "bytes": 121737,
+      "records": 10,
+      "metric_axes": 65,
+      "canonical_named_axes": 65,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-84-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "d6b61bb1fd89f595cf621231af9b4dc40a892ec5",
+      "bytes": 180794,
+      "records": 12,
+      "metric_axes": 4,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-90-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "72bbb54c5bc26b68ad8d251b4404b370387d2bda",
+      "bytes": 7309,
+      "records": 9,
+      "metric_axes": 16,
+      "canonical_named_axes": 16,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-90-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "f4267ed22889efd596a778148b8d0cb86138ff26",
+      "bytes": 10668,
+      "records": 14,
+      "metric_axes": 14,
+      "canonical_named_axes": 14,
+      "keyword_hits": []
+    },
+    {
+      "name": "2026-12-31-run-90-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "e4e5c26a8aa881be63cf1d3fb83965ae091c5b38",
+      "bytes": 732,
+      "records": 1,
+      "metric_axes": 1,
+      "canonical_named_axes": 1,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-96-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "records": 0,
+      "metric_axes": 0,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-96-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "records": 0,
+      "metric_axes": 0,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "historic",
+      "blob": "76fcf7ae020afb8fa3c28b4107ffc0d114d90f68",
+      "bytes": 3200,
+      "records": 4,
+      "metric_axes": 4,
+      "canonical_named_axes": 4,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-102-technology-certification-arm-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "prior",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "bytes": 20,
+      "records": 0,
+      "metric_axes": 0,
+      "canonical_named_axes": 0,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-102-technology-certification-industry-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "prior",
+      "blob": "61eb07eb3ada90b8b2fce9cf1b0829245eb2f447",
+      "bytes": 8922,
+      "records": 8,
+      "metric_axes": 12,
+      "canonical_named_axes": 12,
+      "keyword_hits": []
+    },
+    {
+      "name": "2027-01-01-run-102-technology-certification-microsoft-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-observations.json",
+      "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+      "type": "prior",
+      "blob": "ceb19342dfd08fd715d1f1090cfacfa8b73fa76e",
+      "bytes": 5460,
+      "records": 6,
+      "metric_axes": 6,
+      "canonical_named_axes": 6,
+      "keyword_hits": []
+    }
+  ],
+  "current_exact_axis_matches": [],
+  "semantic_keyword_scope_positions": [
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 2,
+      "id": "TC5-ARM03",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 8,
+      "id": "TC5-NV03",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 13,
+      "id": "TC5-AMD03",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 32,
+      "id": "TC5-TH04",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 37,
+      "id": "TC5-UK01",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 38,
+      "id": "TC5-UK02",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 39,
+      "id": "TC5-LUM01",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 61,
+      "id": "TP5-CRM04",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 105,
+      "id": "TS5-O023",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-27-wave-05-technology-observations.json",
+      "index": 113,
+      "id": "TS5-O031",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-arm-observations.json",
+      "index": 32,
+      "id": "D15-ARM-33",
+      "subject": "Arm Holdings",
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-arm-observations.json",
+      "index": 34,
+      "id": "D15-ARM-35",
+      "subject": "Arm Holdings",
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-aws-observations.json",
+      "index": 19,
+      "id": "D15-AWS-20",
+      "subject": "Amazon Web Services (AWS)",
+      "title": null,
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-aws-observations.json",
+      "index": 26,
+      "id": "D15-AWS-27",
+      "subject": "Amazon Web Services (AWS)",
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-aws-observations.json",
+      "index": 30,
+      "id": "D15-AWS-31",
+      "subject": "Amazon Web Services (AWS)",
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-aws-observations.json",
+      "index": 36,
+      "id": "D15-AWS-37",
+      "subject": "Amazon Web Services (AWS)",
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-microsoft-observations.json",
+      "index": 7,
+      "id": "D15-MS-08",
+      "subject": "Microsoft",
+      "title": null,
+      "target": "MS"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "index": 6,
+      "id": "D15-REG-C07",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "index": 13,
+      "id": "D15-REG-C14",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "index": 27,
+      "id": "D15-REG-C15",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "index": 28,
+      "id": "D15-REG-C16",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "index": 31,
+      "id": "D15-REG-T03",
+      "subject": null,
+      "title": null,
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 2,
+      "id": "R24-ARM-03",
+      "subject": "Arm Holdings",
+      "title": "Internal-use software financial estate, explicit FY26 disclosure-scope change",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 3,
+      "id": "R24-ARM-04",
+      "subject": "Arm Holdings",
+      "title": "EDA payable exposure and design-tool lifecycle financing",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 7,
+      "id": "R24-ARM-08",
+      "subject": "Arm Holdings",
+      "title": "Kigen UK authentication technology investment and related-party boundary",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 9,
+      "id": "R24-ARM-10",
+      "subject": "Arm Holdings",
+      "title": "Related-party authority thresholds, approval controls and exceptions",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 13,
+      "id": "R24-ARM-14",
+      "subject": "Arm Holdings",
+      "title": "Procurement supplier due-diligence lifecycle and source period conflict",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 15,
+      "id": "R24-ARM-16",
+      "subject": "Arm Holdings",
+      "title": "Physical-AI standard partner stage distinctions",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 18,
+      "id": "R24-ARM-19",
+      "subject": "Arm Holdings",
+      "title": "Synopsys agreement renewals and actual AGI design-tool dependency",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-24-technology-certification-arm-observations.json",
+      "index": 19,
+      "id": "R24-ARM-20",
+      "subject": "Arm Holdings",
+      "title": "Chiplet programme partner roles and foundry boundary",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-30-technology-certification-arm-observations.json",
+      "index": 10,
+      "id": "R30-ARM-11",
+      "subject": "Arm Holdings",
+      "title": "Unnamed technology-company agency sales enters related-party perimeter",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-36-technology-certification-arm-observations.json",
+      "index": 4,
+      "id": "R36-ARM-05",
+      "subject": "Arm Holdings",
+      "title": "Security scheme governance moved to GlobalPlatform in September 2025",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-36-technology-certification-industry-observations.json",
+      "index": 13,
+      "id": "R36-UKT-14",
+      "subject": null,
+      "title": "Skills and transition milestones",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-29-run-42-technology-certification-arm-observations.json",
+      "index": 9,
+      "id": "R42-ARM-10",
+      "subject": "Arm Holdings",
+      "title": "Cloud/data-centre/software procurement dependencies and obligation perimeter change",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-42-technology-certification-arm-observations.json",
+      "index": 12,
+      "id": "R42-ARM-13",
+      "subject": "Arm Holdings",
+      "title": "ASTech funded collaborative software-defined vehicle programme: named, distinct participant roles",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-29-run-42-technology-certification-arm-observations.json",
+      "index": 13,
+      "id": "R42-ARM-14",
+      "subject": "Arm Holdings",
+      "title": "Arm-led Morello prototype actually delivered: research partner and co-investment scope",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-48-technology-certification-arm-observations.json",
+      "index": 10,
+      "id": "R48-ARM-11",
+      "subject": "Arm Holdings",
+      "title": "Arm/GitHub native development control and workflow boundaries",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-48-technology-certification-arm-observations.json",
+      "index": 18,
+      "id": "R48-ARM-19",
+      "subject": "Arm Holdings",
+      "title": "Developer engagement leadership role: bounded authorship and public remit",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-arm-observations.json",
+      "index": 2,
+      "id": "R54-ARM-03",
+      "subject": "Arm Holdings",
+      "title": "Commercial contract-combination, enforceability and standalone selling-price judgement gates",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-arm-observations.json",
+      "index": 15,
+      "id": "R54-ARM-16",
+      "subject": "Arm Holdings",
+      "title": "NXP real-time vehicle central compute product availability and distinct preproduction S32N7 successor",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-arm-observations.json",
+      "index": 17,
+      "id": "R54-ARM-18",
+      "subject": "Arm Holdings",
+      "title": "NVIDIA physical-AI channel release and named adopter versus evaluator roles",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 0,
+      "id": "R54-UKT-01",
+      "subject": null,
+      "title": "Commissioning customer, programme funding and role split",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 1,
+      "id": "R54-UKT-02",
+      "subject": null,
+      "title": "Cohort and technical modality census",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 2,
+      "id": "R54-UKT-03",
+      "subject": null,
+      "title": "Three-vintage programme development and site/performance conflict",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 3,
+      "id": "R54-UKT-04",
+      "subject": null,
+      "title": "Delivery performance and evaluation gating",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 4,
+      "id": "R54-UKT-05",
+      "subject": null,
+      "title": "Technical dependencies and Rigetti upgrade state",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 5,
+      "id": "R54-UKT-06",
+      "subject": null,
+      "title": "NQCC impact indicators across report vintages",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 6,
+      "id": "R54-UKT-07",
+      "subject": null,
+      "title": "QCTI economic indicators and programme-vintage overlap",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 7,
+      "id": "R54-UKT-08",
+      "subject": null,
+      "title": "User access and infrastructure role",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 8,
+      "id": "R54-UKT-09",
+      "subject": null,
+      "title": "Sector-facing evidence, not buyer intent",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 9,
+      "id": "R54-UKT-10",
+      "subject": null,
+      "title": "ProQure selection and procurement mechanism",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 10,
+      "id": "R54-UKT-11",
+      "subject": null,
+      "title": "Contrasting conditional technical projects and smaller enabling provider roles",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 11,
+      "id": "R54-UKT-12",
+      "subject": null,
+      "title": "Skills, spinout overlap and evaluated jobs",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 12,
+      "id": "R54-UKT-13",
+      "subject": null,
+      "title": "Funding observation, projection and attribution are different atoms",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 13,
+      "id": "R54-UKT-14",
+      "subject": null,
+      "title": "Benefit-cost method and revision discrepancy",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 14,
+      "id": "R54-UKT-15",
+      "subject": null,
+      "title": "Independent pilot-study observations and adoption costs",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 15,
+      "id": "R54-UKT-16",
+      "subject": null,
+      "title": "Demand-side and cross-sector governance roles",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-industry-observations.json",
+      "index": 16,
+      "id": "R54-UKT-17",
+      "subject": null,
+      "title": "Economic mosaic and distinct enabling role recommendation",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-microsoft-observations.json",
+      "index": 9,
+      "id": "R54-MS-10",
+      "subject": "Microsoft",
+      "title": "Central monitoring, retention and telemetry completeness by asset population",
+      "target": "MS"
+    },
+    {
+      "path": "2026-12-30-run-54-technology-certification-microsoft-observations.json",
+      "index": 17,
+      "id": "R54-MS-18",
+      "subject": "Microsoft",
+      "title": "Europol cooperation evidence: DCU operational role and counterpart-reported joint action",
+      "target": "MS"
+    },
+    {
+      "path": "2026-12-30-run-60-technology-certification-arm-observations.json",
+      "index": 13,
+      "id": "R60-ARM-14",
+      "subject": "Arm Holdings",
+      "title": "Hypothesis to test: common CPU architecture does not imply common accelerator or unified value capture",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-30-run-60-technology-certification-industry-observations.json",
+      "index": 16,
+      "id": "R60-UKT-17",
+      "subject": null,
+      "title": "CyberASAP reported activity and external funding",
+      "target": "UKT"
+    },
+    {
+      "path": "2026-12-30-run-66-technology-certification-arm-observations.json",
+      "index": 14,
+      "id": "R66-ARM-15",
+      "subject": "Arm Holdings",
+      "title": "OCTEON 10 partner demonstration plan at MWC (not occurrence)",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-31-run-72-technology-certification-arm-observations.json",
+      "index": 12,
+      "id": "R72-ARM-13",
+      "subject": "Arm Holdings",
+      "title": "Autoware virtual driving blueprint and named complementary roles",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-31-run-72-technology-certification-arm-observations.json",
+      "index": 15,
+      "id": "R72-ARM-16",
+      "subject": "Arm Holdings",
+      "title": "Arm Zena validation on Siemens multi-FPGA platform",
+      "target": "ARM"
+    },
+    {
+      "path": "2026-12-31-run-72-technology-certification-arm-observations.json",
+      "index": 21,
+      "id": "R72-ARM-22",
+      "subject": "Arm Holdings",
+      "title": "TI domain controller evaluation design not commercial shipment",
+      "target": "ARM"
+    }
+  ],
+  "keyword_review": "Direct exact metric axes plus keyword screening against retained legacy Technology records; see strand-specific review statements in contextual artifacts. Legacy names, incomplete axes and differing historical scopes require independent semantic novelty review. No old row/digest rewritten.",
+  "historical_context_exact_review": {
+    "files": 9,
+    "context_items": 184,
+    "ledger": [
+      {
+        "name": "2026-12-31-run-90-technology-certification-arm-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-arm-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "73042c4d634ecf5df25b0ab61789544a135afa80",
+        "bytes": 18253,
+        "context_items": 14,
+        "keyword_hits": []
+      },
+      {
+        "name": "2026-12-31-run-90-technology-certification-industry-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-industry-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "8ac0c786e99d9e1f4afb6e20ab6e17f43e9257f6",
+        "bytes": 16195,
+        "context_items": 13,
+        "keyword_hits": []
+      },
+      {
+        "name": "2026-12-31-run-90-technology-certification-microsoft-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "ddcf420cdcddbd05b8cdd036a50af552a9d59d4a",
+        "bytes": 25746,
+        "context_items": 23,
+        "keyword_hits": []
+      },
+      {
+        "name": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-arm-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "6f8c4b6ef058348648274cbbb574a2337a6fd99b",
+        "bytes": 43964,
+        "context_items": 27,
+        "keyword_hits": [
+          {
+            "id": "R96-ARM-C-FAB",
+            "kind": "fact_requiring_other_route",
+            "pointer": "$.context_items[5]",
+            "summary": "Reported facts: Rhea1 was taped out in June 2025 (month stated June 2026 kit) and transferred to the Taiwanese TSMC foundry; SiPearl’s July 2025 release reports Arm Neoverse V1-based design and the handoff for manufacture. Company timeline identifies Siemens emulation tooling, Ansys power validation and Synopsys IP as other technological partner ro"
+          },
+          {
+            "id": "R96-ARM-C-PROC",
+            "kind": "fact_requiring_other_route",
+            "pointer": "$.context_items[9]",
+            "summary": "Reported signed procurement announcement dated 3 Oct 2023: EuroHPC JU awarded JUPITER procurement to an Eviden-led consortium with ParTec; EuroHPC owns and JSC operates at Forschungszentrum Jülich. Expected budget EUR 273m for acquiring, delivering, installing and maintenance, funded 50% EuroHPC and remainder equally German federal/state ministries"
+          },
+          {
+            "id": "R96-ARM-C-ALICE",
+            "kind": "fact_requiring_other_route",
+            "pointer": "$.context_items[14]",
+            "summary": "Reported procurement event: CEA on 18 Nov 2025 reports EuroHPC and Jules Verne consortium selection of Eviden for French Alice Recoque exascale system (GENCI/CEA, SURF and GRNET), co-funded France/Netherlands/Greece, hosted at CEA TGCC. The source identifies AMD EPYC Venice/MI430X accelerated computing and a separate SiPearl Rhea2 scalar partition "
+          },
+          {
+            "id": "R96-ARM-C-FORCES",
+            "kind": "hypothesis",
+            "pointer": "$.context_items[22]",
+            "summary": "Hypothesis for later independently qualified risk/pressure analysis: public European HPC sovereignty procurement may create demand for multiple processor architectures while leading-node foundry and IP dependencies remain transnational. Mixed scalar/accelerator partitions and joint projects suggest interoperability and substitution questions, not c"
+          },
+          {
+            "id": "R96-ARM-C-P61",
+            "kind": "industry_aggregation",
+            "pointer": "$.context_items[24]",
+            "summary": "P6.1 research-only partition recommendation: official economic crosswalk should distinguish UK-resident semiconductor IP design/licensing, foreign design company, foundry manufacturing, server integration, hosted research/HPC services and project procurement/public funding. These source amounts are all euro-denominated foreign/project scopes and ov"
+          },
+          {
+            "id": "R96-ARM-C-REMAIN",
+            "kind": "recommendation",
+            "pointer": "$.context_items[25]",
+            "summary": "Carry forward R90 exact matrix, R78 comparative FY24–FY26 and latest interim Arm issuer economics, and unresolved R90 UK legal vehicle/ownership/T R-1 contradiction; not recaptured because unrelated to this new gap and no eligible reuse established. Seek actual Arm legal licensor/investor perimeter, current instrument amount/terms/revenue type/roya"
+          }
+        ]
+      },
+      {
+        "name": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-industry-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "c6237773053da66f9282c786d7096d0f5c074f8e",
+        "bytes": 34163,
+        "context_items": 22,
+        "keyword_hits": []
+      },
+      {
+        "name": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "historic",
+        "blob": "8c776fd78234c90f278f7a4a8ab05b598d339c35",
+        "bytes": 32327,
+        "context_items": 22,
+        "keyword_hits": []
+      },
+      {
+        "name": "2027-01-01-run-102-technology-certification-arm-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "prior",
+        "blob": "045d077c37f7c4320fd12b83a6da5b244de8417f",
+        "bytes": 29762,
+        "context_items": 23,
+        "keyword_hits": []
+      },
+      {
+        "name": "2027-01-01-run-102-technology-certification-industry-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "prior",
+        "blob": "bc8db837993b1fc55c7f7fa9862b0982d7189114",
+        "bytes": 27624,
+        "context_items": 19,
+        "keyword_hits": []
+      },
+      {
+        "name": "2027-01-01-run-102-technology-certification-microsoft-context.json",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-context.json",
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "type": "prior",
+        "blob": "d7dd868da9a3a9d9313b86a08cbd54bd7efe26e1",
+        "bytes": 36896,
+        "context_items": 21,
+        "keyword_hits": []
+      }
+    ],
+    "qualification": "Nine closed-layer historical context artifacts directly inspected; legacy narrative remains in historical observations. Keyword hits are scope candidates, not duplicate findings."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "run_index": 108,
+  "wave": 7,
+  "slot_local": "2027-01-01T16:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "exact_expected_parent": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate, no admission, canonical, served, independent certification, integration, release or deployment.",
+  "research_start_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "factual_groups": 20,
+  "new_candidate_groups": 15,
+  "revalidation_candidate_groups": 5,
+  "metric_positions": 20,
+  "context_items": 66,
+  "context_kinds": {
+    "fact_requiring_other_route": 41,
+    "exception": 10,
+    "analysis": 4,
+    "hypothesis": 2,
+    "presentation": 3,
+    "industry_aggregation": 3,
+    "recommendation": 3
+  },
+  "reported_fact_context_items": 41,
+  "held_exception_items": 10,
+  "exact_source_revisions": 61,
+  "source_no_exact_url_or_digest_match": 59,
+  "source_prior_url_or_digest_matches": 2,
+  "source_prior_exact_pairs_reused": 2,
+  "retained_inventory": {
+    "exact_distinct_technology_original_pairs_screened": 1208,
+    "historical_group_positions_through_R102": 904,
+    "historical_typed_positions_through_R102": 2160,
+    "historical_requirement_traces_through_R102": 2410,
+    "R102_exact_groups_re_read": 14,
+    "R102_exact_metric_positions_re_read": 18,
+    "R102_exact_context_re_read": 63,
+    "comparator_positions_overlapping": {
+      "pairs": 1208,
+      "cross": 32680,
+      "holds": 36869
+    },
+    "eligible_retained_claim_reuse": 0
+  },
+  "all_historic_technology_files_reread": 47,
+  "all_historic_technology_group_positions": 904,
+  "all_historic_technology_metric_axes": 3182,
+  "all_historic_technology_context_files": 9,
+  "all_historic_technology_context_items": 184,
+  "existing_partial_profiles_strengthened": 2,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "full_scope_proven": 0,
+  "role_only_new_profiles": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 15,
+  "enterprise_field_domains": 14,
+  "industry_field_domains": 7,
+  "counts_by_mission": {
+    "ARM": {
+      "enterprise": "Arm Holdings",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 24,
+      "reported_fact_context_items": 14,
+      "exception_items": 5,
+      "exact_sources": 17,
+      "files": [
+        "2027-01-01-run-108-technology-certification-arm-handover.md",
+        "2027-01-01-run-108-technology-certification-arm-lint.json",
+        "2027-01-01-run-108-technology-certification-arm-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-108-technology-certification-arm-summary.json"
+      ]
+    },
+    "MS": {
+      "enterprise": "Microsoft",
+      "factual_groups": 18,
+      "new_candidate_groups": 13,
+      "revalidation_candidate_groups": 5,
+      "metric_positions": 18,
+      "context_items": 22,
+      "reported_fact_context_items": 14,
+      "exception_items": 2,
+      "exact_sources": 24,
+      "files": [
+        "2027-01-01-run-108-technology-certification-microsoft-handover.md",
+        "2027-01-01-run-108-technology-certification-microsoft-lint.json",
+        "2027-01-01-run-108-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-108-technology-certification-microsoft-summary.json"
+      ]
+    },
+    "UKT": {
+      "enterprise": "UK Technology",
+      "factual_groups": 2,
+      "new_candidate_groups": 2,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 2,
+      "context_items": 20,
+      "reported_fact_context_items": 13,
+      "exception_items": 3,
+      "exact_sources": 20,
+      "files": [
+        "2027-01-01-run-108-technology-certification-industry-handover.md",
+        "2027-01-01-run-108-technology-certification-industry-lint.json",
+        "2027-01-01-run-108-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-108-technology-certification-industry-summary.json"
+      ]
+    }
+  }
+}

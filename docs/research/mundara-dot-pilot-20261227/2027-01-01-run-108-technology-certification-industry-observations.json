@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "R108-UKT-PRIMER-COHORT",
+      "enterprise": "UK Technology",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "funded_projects",
+          "scope": "UK Innovate UK Quantum Sensing Mission Primer announced award cohort",
+          "period": "2025-11-07",
+          "basis": "Published count of successful project awards listed on announcement date; cohort membership, not project completion",
+          "unit": "projects",
+          "value": "14"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-primer",
+          "location": "Notes to editors; fourteen distinct Quantum Sensing Mission Primer award winners"
+        }
+      ]
+    },
+    {
+      "id": "R108-UKT-NTP-LOCATIONS",
+      "enterprise": "UK Technology",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "operational_sites",
+          "scope": "NPL UK Network Time Protocol service; separate operational UK server locations only",
+          "period": "2026-02-24",
+          "basis": "Operator statement on upgraded service release; NTP servers hosted from three different UK locations; not entire NTC network",
+          "unit": "sites",
+          "value": "3"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntp",
+          "location": "Article body; paragraph on five operating servers across three locations"
+        }
+      ]
+    }
+  ]
+}

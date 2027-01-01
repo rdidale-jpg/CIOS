@@ -1,0 +1,979 @@
+{
+  "run_index": 108,
+  "wave": 7,
+  "slot_local": "2027-01-01T16:00:00+00:00",
+  "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "exact_expected_parent": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "retrieval_date": "2027-01-01",
+  "authority": "Research-only candidate. No source admission, role/canonical binding, served coverage, certificate, release or integration. #829 calibration only.",
+  "sources": [
+    {
+      "source_id": "R108-MS-S-FY24",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "sha256": "fb83f0ad320340b5aa19c48f9244db5a762d73b7366a5a27b692ae3b8749f049",
+      "bytes": 6861018,
+      "publisher": "Microsoft Corporation filed SEC EDGAR",
+      "title": "Form 10-K fiscal year 2024",
+      "document_date": "2024-07-30",
+      "reporting_period": "FY2022–24 ended June 30",
+      "retrieval_date": "2027-01-01",
+      "scope": "Consolidated worldwide original product categories",
+      "exact_locator": "Part II Item 8 Note 19, p93, significant product and service offerings revenue",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Historical broad Windows/Devices boundary; distinct from December 2024 recast; no UK or standalone margins",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-FY25",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "sha256": "785d1535d7b44c7c0d4e4746dfd4979ced5bc84d773ad5a0f3dadd5128990f9f",
+      "bytes": 8158174,
+      "publisher": "Microsoft Corporation filed SEC EDGAR",
+      "title": "Form 10-K fiscal year 2025",
+      "document_date": "2025-07-30",
+      "reporting_period": "FY2023–25 ended June 30",
+      "retrieval_date": "2027-01-01",
+      "scope": "Consolidated worldwide updated product/service categories",
+      "exact_locator": "Part I Business; Part II MD&A; Note 18 p85 significant product and service offerings revenue",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Historical filing; not current FY27 segment; OEM rate vs offering change not reconciled as levels",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-SEPRECAST",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+      "sha256": "ce6fd131d5f17f27a6e5333e2e35b7ad191d9fea1cade0ab8b73119f70a02f24",
+      "bytes": 34289,
+      "publisher": "Microsoft Corporation filed SEC EDGAR",
+      "title": "Form 8-K Exhibit 99.1: FY27 Segments and Investor Metrics",
+      "document_date": "2026-09-02",
+      "reporting_period": "FY25–26 quarters and annual",
+      "retrieval_date": "2027-01-01",
+      "scope": "Worldwide consolidated Windows OEM and devices product offering",
+      "exact_locator": "Slides 16–17, Products and Service Offerings Revenue, As Reported/As Restated; slide 17 footnote",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Other reclassification; not extra earned revenue, quarterly nesting; prior group/scope amounts independent revalidation",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-LIFE",
+      "url": "https://learn.microsoft.com/en-gb/lifecycle/products/windows-10-home-and-pro",
+      "sha256": "02991a9d10e2945a406c3c4bea34fc52701929ecec3341d837f2301f51eaaa16",
+      "bytes": 31553,
+      "publisher": "Microsoft Learn",
+      "title": "Windows 10 Home and Pro",
+      "document_date": "2024-09-17 metadata",
+      "reporting_period": "Lifecycle to 2025-10-14",
+      "retrieval_date": "2027-01-01",
+      "scope": "Home and Pro versions incl 22H2",
+      "exact_locator": "Support dates, releases and notes",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Version/edition boundaries; LTSC different lifecycle; no estate data",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-RELEASE",
+      "url": "https://learn.microsoft.com/en-gb/windows/release-health/release-information",
+      "sha256": "4e3deb771fe92f130dcab25ff5afa80b507cb7eb5f1b665cd0b1207c55f8e4dd",
+      "bytes": 325585,
+      "publisher": "Microsoft Learn",
+      "title": "Windows 10 - release information",
+      "document_date": "2026-12-11 updated",
+      "reporting_period": "Servicing history as of update",
+      "retrieval_date": "2027-01-01",
+      "scope": "Windows 10 version 22H2 and servicing channels",
+      "exact_locator": "Current status and version release tables",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Mutable documentation, date of edition retirements not installed base",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-ESU",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/extended-security-updates",
+      "sha256": "3c70ff688301ea71dc4d10dad6b288d9f1c98f3a56abad0b9dad2fa2ebe2d50e",
+      "bytes": 55935,
+      "publisher": "Microsoft Learn",
+      "title": "Extended Security Updates (ESU) program for Windows 10",
+      "document_date": "2026-11-10 updated",
+      "reporting_period": "Commercial offer annual coverage post retirement",
+      "retrieval_date": "2027-01-01",
+      "scope": "Published commercial ESU offer",
+      "exact_locator": "Overview, eligibility, pricing and FAQ",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "List price not achieved revenue/cost/GBP; distinct actual terms; no customer coverage proof",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-ESUCSP",
+      "url": "https://learn.microsoft.com/en-us/partner-center/customers/extended-security-updates",
+      "sha256": "36a1d59cdc5f7104bb1504ccd55ebca5a93fcfdc75742d5bd6c23135f5bf2739",
+      "bytes": 60380,
+      "publisher": "Microsoft Learn",
+      "title": "Purchasing Extended Security Update Licenses as a Cloud Solution Provider",
+      "document_date": "2025-10-23 updated",
+      "reporting_period": "Coverage 2025–2028",
+      "retrieval_date": "2027-01-01",
+      "scope": "CSP SKU activation, billing and coverage",
+      "exact_locator": "Coverage year dates, purchase and activation; prerequisites",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Date typographical errors in billing prose; coverage table separate; no actual purchase",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-ESUVM",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates-virtual",
+      "sha256": "80b311c31acacd073c759e82844b5bef89bb5487bb09e2b0a8d137fc89f7efaf",
+      "bytes": 65694,
+      "publisher": "Microsoft Learn",
+      "title": "Enable Windows 10 Extended Security Updates (ESU) for clients accessing cloud and virtual machines",
+      "document_date": "2025-11-21 updated",
+      "reporting_period": "ESU migration program",
+      "retrieval_date": "2027-01-01",
+      "scope": "Cloud/VM/physical device entitlement and activation",
+      "exact_locator": "Windows 365 eligibility, physical devices and virtual machine activation",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Policy not actual entitlement/grant; identity and management requirements; no estate",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-WIN365",
+      "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/windows-365-service-description/windows-365-service-description",
+      "sha256": "0854728fa44e3d0b1a5dbefb1d61c17ba8da6dd706294da8b5f5dae30ffe7692",
+      "bytes": 58876,
+      "publisher": "Microsoft Learn",
+      "title": "Windows 365 service description",
+      "document_date": "2026-07-06 updated",
+      "reporting_period": "Service description at revision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Cloud PC SaaS and editions",
+      "exact_locator": "Overview, Enterprise and Business; Cloud PC management",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "No actual users, contracted seat or revenue; mutable documentation",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-WIN11",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+      "sha256": "8ca7991398699a79892c774b02a219060bdea62cdf577a10b205c1756fecee66",
+      "bytes": 55271,
+      "publisher": "Microsoft Learn",
+      "title": "Windows 11 requirements",
+      "document_date": "2026-07-14 updated",
+      "reporting_period": "Compatibility baseline at revision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Minimum hardware and operating system upgrade requirements",
+      "exact_locator": "Hardware requirements and OS requirements",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "No specific estate compliance; model/version and actual compatibility verification needed",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-OEM",
+      "url": "https://news.microsoft.com/en-cee/2024/05/21/introducing-copilot-pcs/",
+      "sha256": "106d65b021234cd9ebda26efa738f40fd1693ded127ccc92d3f55718e0536d54",
+      "bytes": 80616,
+      "publisher": "Microsoft",
+      "title": "Introducing Copilot+ PCs",
+      "document_date": "2024-05-21",
+      "reporting_period": "May 2024 announced June availability",
+      "retrieval_date": "2027-01-01",
+      "scope": "Microsoft and participating global PC OEMs",
+      "exact_locator": "Product announcement and partner devices",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Announcement not current availability, licence terms or supply contracts",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-CUMBERLAND",
+      "url": "https://cumberland.moderngov.co.uk/documents/s29582/2026.01.26%20-%200126%2026%20ES103%20ICT%20Hosted%20Service%20Jan%202026%20Laptop%20Order%20ODDR%20v1.0.pdf",
+      "sha256": "a8922502d03e8b05542d92373f68c1f026083383fcd9faf1696310b507350e4c",
+      "bytes": 120624,
+      "publisher": "Cumberland Council",
+      "title": "Joint Officer Non Key Decision Notice: Permission to Procure: Purchase of ICT hosted services laptop stock.",
+      "document_date": "2026-01-26 decision; officer approvals Jan19/26/27",
+      "reporting_period": "January 2026 procurement decision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Shared ICT Cumberland, Westmorland and Furness and Cumbria Fire",
+      "exact_locator": "p2 §§1.1–1.6, 2; p3 §§3–6; p4 finance",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Indicative approved procurement not award or actual spend; hardware manufacturer not winning supplier",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-SOUTHWARK",
+      "url": "https://moderngov.southwark.gov.uk/documents/s132354/Agenda%20Pack%20Joint%20It%20Committee%20of%20the%20London%20Boroughs%20of%20Brent%20Lewisham%20and%20Southwark%2017%20March%20202.pdf",
+      "sha256": "e4ca0a88437e3c6addcf1e0b439888c6703574354e8dff9cedc3fd19ee1c60d7",
+      "bytes": 1842227,
+      "publisher": "Joint IT Committee, London Boroughs of Brent, Lewisham and Southwark",
+      "title": "Agenda Pack, Joint IT Committee, 17 March 2026",
+      "document_date": "2026-03-17 meeting",
+      "reporting_period": "Reported deployment/procurement workstreams through early 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Shared IT service and borough-specific endpoint work",
+      "exact_locator": "Printed pp25–26 §9.1; p31 §11.1; p34 §11.3.8 and §12.1",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Different device populations and dates, conflicting timing and counts, named roles not contracts/actual current; reconcile with owner",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-RECAST24",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-ex99_1.htm",
+      "sha256": "90a00c3c30f88915c471aa86d3d48316f3b9611da1d2d1ac0b0bc6bf6c26945b",
+      "bytes": 6057202,
+      "publisher": "Microsoft Corporation filed SEC EDGAR",
+      "title": "Form 8-K Exhibit 99.1: updated historical financial disclosures",
+      "document_date": "2024-12-03",
+      "reporting_period": "FY2022–24 ended June 30",
+      "retrieval_date": "2027-01-01",
+      "scope": "Worldwide consolidated revised product offer",
+      "exact_locator": "Exhibit 99.1 Item 8 Note 19 p61; business and MD&A segment descriptions",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Historical reclassification; FY24 narrow retained; no UK entity or margin",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-AUTO_OEM",
+      "url": "https://learn.microsoft.com/en-us/autopilot/oem-registration",
+      "sha256": "58a92476de5a5586df38d85100ce9f19a353e50adaeaeb0c92ea57406c7aa6c8",
+      "bytes": 49432,
+      "publisher": "Microsoft Learn",
+      "title": "Windows Autopilot OEM Registration Process",
+      "document_date": "2026-11-09 updated",
+      "reporting_period": "Role workflow at revision",
+      "retrieval_date": "2027-01-01",
+      "scope": "OEM endpoint registration",
+      "exact_locator": "OEM registration process and permissions",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Not actual customer entity/data or permission grant",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-AUTO_PARTNER",
+      "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+      "sha256": "b65c84350c34d73d0781d3bf8d42e7ed07f1b96e7ec5f12595389e0c9ac07f41",
+      "bytes": 49671,
+      "publisher": "Microsoft Learn",
+      "title": "Reseller, Distributor, or Partner Registration of Windows Autopilot Devices",
+      "document_date": "2026-11-09 updated",
+      "reporting_period": "Role workflow at revision",
+      "retrieval_date": "2027-01-01",
+      "scope": "CSP and partner authorization",
+      "exact_locator": "Partner registration, Partner Center/API",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Not actual supplier contract or tenant permission",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-AUTO_CONSENT",
+      "url": "https://learn.microsoft.com/en-us/autopilot/registration-auth",
+      "sha256": "18222b79e21509c000373faae34e8559c1d01044b6535d868072e607f5e50e29",
+      "bytes": 55704,
+      "publisher": "Microsoft Learn",
+      "title": "Windows Autopilot customer consent",
+      "document_date": "2026-02-18 updated",
+      "reporting_period": "Control workflow at revision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tenant authorization and consent",
+      "exact_locator": "OEM and CSP registration authorization, customer consent",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Not operational access; no actual identifiers; no rights grant",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-LENOVO",
+      "url": "https://news.lenovo.com/pressroom/press-releases/lenovo-supercharges-next-gen-ai-pcs-with-latest-yoga-slim-7x-and-thinkpad-t14s-gen-6/",
+      "sha256": "66787c1cb69887d134ac6408a7caf8b09b969f8aba215d4bf88b867ebe5e9312",
+      "bytes": 102661,
+      "publisher": "Lenovo",
+      "title": "Lenovo Supercharges Copilot+ PCs with Latest Yoga Slim 7x and ThinkPad T14s Gen 6",
+      "document_date": "2024-05-20",
+      "reporting_period": "May 2024 device announcement",
+      "retrieval_date": "2027-01-01",
+      "scope": "OEM product models and Qualcomm processor role",
+      "exact_locator": "Product announcement and device details",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor announcement; no ongoing availability, terms, shipment or performance assurance",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-HP",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2024/omnibook-elitebook.html",
+      "sha256": "27afa6c0000f53b991d4f1a7e1cf109ec54d4e25e7c0596a8cdc7456a490dde8",
+      "bytes": 322332,
+      "publisher": "HP",
+      "title": "HP Unlocks New Era of AI Experiences Powering Work and Creation",
+      "document_date": "2024-05-20",
+      "reporting_period": "May 2024 device announcement",
+      "retrieval_date": "2027-01-01",
+      "scope": "OEM product models and Qualcomm processor role",
+      "exact_locator": "Product announcement and device details",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor announcement; no ongoing contract, shipment or performance assurance",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-DELL",
+      "url": "https://www.dell.com/en-us/blog/dell-introduces-comprehensive-portfolio-of-copilot-ai-pcs/",
+      "sha256": "abaf0836e047c0f4d67349e6ab332672a0c2397c9f1e8f410eb2af9dba1ec754",
+      "bytes": 510484,
+      "publisher": "Dell Technologies",
+      "title": "Dell Introduces Comprehensive Portfolio of Copilot+ AI PCs",
+      "document_date": "2024-05-20",
+      "reporting_period": "May 2024 device announcement",
+      "retrieval_date": "2027-01-01",
+      "scope": "OEM products XPS, Inspiron and Latitude",
+      "exact_locator": "Product announcement and device details",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor announcement; no ongoing availability, contract or actual sales",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-LEADERSHIP",
+      "url": "https://blogs.microsoft.com/blog/2026/03/12/microsoft-announces-experiences-devices-leadership-changes/",
+      "sha256": "8a2dd662fd534e4b64d4688cda9ff3c03357d77b758b27bcf95724499426daa3",
+      "bytes": 128908,
+      "publisher": "Microsoft",
+      "title": "Microsoft announces Experiences + Devices leadership changes",
+      "document_date": "2026-03-12",
+      "reporting_period": "Announced transition to July 1 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Worldwide executive organization",
+      "exact_locator": "Rajesh Jha and Satya Nadella messages",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Dated announcement and planned organization; no independent current accountability proof",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-HYBRID",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/",
+      "sha256": "59d9519a6196146dc7932e31d82e8470df9176d37c54b4d7784911d9c8bd0a0a",
+      "bytes": 176341,
+      "publisher": "Microsoft Windows Experience Blog / Pavan Davuluri",
+      "title": "Building Windows for hybrid intelligence",
+      "document_date": "2026-10-07",
+      "reporting_period": "October 2026 strategy and availability",
+      "retrieval_date": "2027-01-01",
+      "scope": "Windows agent/AI strategy",
+      "exact_locator": "Author byline, hybrid intelligence and agent containment",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Issuer described features and status; no realized deployment, controls assurance or economics",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-IGNITE",
+      "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+      "sha256": "1ef11ee1bf6fd38200eb2151cc7ac6a279f189ca61a1af9624a28a19e4bf8a92",
+      "bytes": 157447,
+      "publisher": "Microsoft Windows Experience Blog / Pavan Davuluri",
+      "title": "Microsoft Ignite 2026: building Windows for the next era of work",
+      "document_date": "2026-11-17",
+      "reporting_period": "November 2026 announcements and previews",
+      "retrieval_date": "2027-01-01",
+      "scope": "Windows, Windows 365, agent management/hardware ecosystem",
+      "exact_locator": "Endpoint security; Hybrid Intelligence; Windows 365; Windows Server 2028",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Distinguish public preview, planned, GA; no actual adoption or independent efficacy",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R108-MS-S-QUALITY",
+      "url": "https://blogs.windows.com/windows-insider/2026/07/31/windows-quality-an-update-on-the-commitment-we-made-in-march/",
+      "sha256": "589a3481a9051c073d179ec02eb6ecf15e58205a2d9e6a6a10b583d613f4e029",
+      "bytes": 121569,
+      "publisher": "Microsoft Windows Insider Blog / Pavan Davuluri",
+      "title": "Windows quality: an update on the commitment we made in March",
+      "document_date": "2026-07-31",
+      "reporting_period": "March–July 2026 quality work",
+      "retrieval_date": "2027-01-01",
+      "scope": "Windows and ecosystem quality initiatives",
+      "exact_locator": "Immediate changes; update and Driver Quality Initiative",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Issuer reported progress, previews and phased changes; no independent measured outcomes",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "id": "fy24",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "status": "captured",
+      "sha256": "fb83f0ad320340b5aa19c48f9244db5a762d73b7366a5a27b692ae3b8749f049",
+      "bytes": 6861018,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "status": "200",
+          "bytes": "6861018"
+        }
+      ]
+    },
+    {
+      "id": "fy25",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "status": "captured",
+      "sha256": "785d1535d7b44c7c0d4e4746dfd4979ced5bc84d773ad5a0f3dadd5128990f9f",
+      "bytes": 8158174,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "status": "200",
+          "bytes": "8158174"
+        }
+      ]
+    },
+    {
+      "id": "seprecast",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+      "status": "captured",
+      "sha256": "ce6fd131d5f17f27a6e5333e2e35b7ad191d9fea1cade0ab8b73119f70a02f24",
+      "bytes": 34289,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+          "status": "200",
+          "bytes": "34289"
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "requested_url": "https://learn.microsoft.com/en-gb/lifecycle/products/windows-10-home-and-pro",
+      "url": "https://learn.microsoft.com/en-gb/lifecycle/products/windows-10-home-and-pro",
+      "status": "captured",
+      "sha256": "02991a9d10e2945a406c3c4bea34fc52701929ecec3341d837f2301f51eaaa16",
+      "bytes": 31553,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-gb/lifecycle/products/windows-10-home-and-pro",
+          "status": "200",
+          "bytes": "31553"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "requested_url": "https://learn.microsoft.com/en-gb/windows/release-health/release-information",
+      "url": "https://learn.microsoft.com/en-gb/windows/release-health/release-information",
+      "status": "captured",
+      "sha256": "4e3deb771fe92f130dcab25ff5afa80b507cb7eb5f1b665cd0b1207c55f8e4dd",
+      "bytes": 325585,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-gb/windows/release-health/release-information",
+          "status": "200",
+          "bytes": "325585"
+        }
+      ]
+    },
+    {
+      "id": "esu",
+      "requested_url": "https://learn.microsoft.com/en/windows/whats-new/extended-security-updates",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/extended-security-updates",
+      "status": "captured",
+      "sha256": "3c70ff688301ea71dc4d10dad6b288d9f1c98f3a56abad0b9dad2fa2ebe2d50e",
+      "bytes": 55935,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en/windows/whats-new/extended-security-updates",
+          "status": "302",
+          "bytes": "0"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/extended-security-updates",
+          "status": "200",
+          "bytes": "55935"
+        }
+      ]
+    },
+    {
+      "id": "esucsp",
+      "requested_url": "https://learn.microsoft.com/partner-center/customers/extended-security-updates",
+      "url": "https://learn.microsoft.com/en-us/partner-center/customers/extended-security-updates",
+      "status": "captured",
+      "sha256": "36a1d59cdc5f7104bb1504ccd55ebca5a93fcfdc75742d5bd6c23135f5bf2739",
+      "bytes": 60380,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/partner-center/customers/extended-security-updates",
+          "status": "302",
+          "bytes": "0"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/partner-center/customers/extended-security-updates",
+          "status": "200",
+          "bytes": "60380"
+        }
+      ]
+    },
+    {
+      "id": "esuvm",
+      "requested_url": "https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates-virtual",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates-virtual",
+      "status": "captured",
+      "sha256": "80b311c31acacd073c759e82844b5bef89bb5487bb09e2b0a8d137fc89f7efaf",
+      "bytes": 65694,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates-virtual",
+          "status": "200",
+          "bytes": "65694"
+        }
+      ]
+    },
+    {
+      "id": "win365",
+      "requested_url": "https://learn.microsoft.com/office365/servicedescriptions/windows-365-service-description/windows-365-service-description",
+      "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/windows-365-service-description/windows-365-service-description",
+      "status": "captured",
+      "sha256": "0854728fa44e3d0b1a5dbefb1d61c17ba8da6dd706294da8b5f5dae30ffe7692",
+      "bytes": 58876,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/office365/servicedescriptions/windows-365-service-description/windows-365-service-description",
+          "status": "302",
+          "bytes": "0"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/windows-365-service-description/windows-365-service-description",
+          "status": "200",
+          "bytes": "58876"
+        }
+      ]
+    },
+    {
+      "id": "win11",
+      "requested_url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+      "status": "captured",
+      "sha256": "8ca7991398699a79892c774b02a219060bdea62cdf577a10b205c1756fecee66",
+      "bytes": 55271,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+          "status": "200",
+          "bytes": "55271"
+        }
+      ]
+    },
+    {
+      "id": "autopilot",
+      "requested_url": "https://learn.microsoft.com/en-us/autopilot/software-requirements",
+      "url": {
+        "redacted_locator_sha256": "7ec9f6f67bf5134da4350ea199795d6f62434cb58044b954dc0ca9903c0d69d2",
+        "reason": "query or fragment locator held"
+      },
+      "status": "held prior or query",
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-us/autopilot/software-requirements",
+          "status": "301",
+          "bytes": "0"
+        }
+      ]
+    },
+    {
+      "id": "oem",
+      "requested_url": "https://news.microsoft.com/en-cee/2024/05/21/introducing-copilot-pcs/",
+      "url": "https://news.microsoft.com/en-cee/2024/05/21/introducing-copilot-pcs/",
+      "status": "captured",
+      "sha256": "106d65b021234cd9ebda26efa738f40fd1693ded127ccc92d3f55718e0536d54",
+      "bytes": 80616,
+      "attempts": [
+        {
+          "url": "https://news.microsoft.com/en-cee/2024/05/21/introducing-copilot-pcs/",
+          "status": "200",
+          "bytes": "80616"
+        }
+      ]
+    },
+    {
+      "id": "police26",
+      "requested_url": "https://www.find-tender.service.gov.uk/Notice/103141-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/103141-2026",
+      "status": "403",
+      "attempts": [
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/103141-2026",
+          "status": "403",
+          "bytes": "118"
+        }
+      ]
+    },
+    {
+      "id": "police25",
+      "requested_url": "https://www.contractsfinder.service.gov.uk/Notice/d40149d2-59c6-4f5b-b8d2-8f8ab76c406e",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/d40149d2-59c6-4f5b-b8d2-8f8ab76c406e",
+      "status": "403",
+      "attempts": [
+        {
+          "url": "https://www.contractsfinder.service.gov.uk/Notice/d40149d2-59c6-4f5b-b8d2-8f8ab76c406e",
+          "status": "403",
+          "bytes": "118"
+        }
+      ]
+    },
+    {
+      "id": "cumberland",
+      "requested_url": "https://cumberland.moderngov.co.uk/documents/s29582/2026.01.26%20-%200126%2026%20ES103%20ICT%20Hosted%20Service%20Jan%202026%20Laptop%20Order%20ODDR%20v1.0.pdf",
+      "url": "https://cumberland.moderngov.co.uk/documents/s29582/2026.01.26%20-%200126%2026%20ES103%20ICT%20Hosted%20Service%20Jan%202026%20Laptop%20Order%20ODDR%20v1.0.pdf",
+      "status": "captured",
+      "sha256": "a8922502d03e8b05542d92373f68c1f026083383fcd9faf1696310b507350e4c",
+      "bytes": 120624,
+      "attempts": [
+        {
+          "url": "https://cumberland.moderngov.co.uk/documents/s29582/2026.01.26%20-%200126%2026%20ES103%20ICT%20Hosted%20Service%20Jan%202026%20Laptop%20Order%20ODDR%20v1.0.pdf",
+          "status": "200",
+          "bytes": "120624"
+        }
+      ]
+    },
+    {
+      "id": "havering",
+      "requested_url": "https://democracy.havering.gov.uk/documents/s80581/311.%20NKED%20LBH%20Hardware%20Order%20XMA%202025%20Signed.pdf",
+      "url": "https://democracy.havering.gov.uk/documents/s80581/311.%20NKED%20LBH%20Hardware%20Order%20XMA%202025%20Signed.pdf",
+      "status": "503",
+      "attempts": [
+        {
+          "url": "https://democracy.havering.gov.uk/documents/s80581/311.%20NKED%20LBH%20Hardware%20Order%20XMA%202025%20Signed.pdf",
+          "status": "503",
+          "bytes": "98"
+        }
+      ]
+    },
+    {
+      "id": "southwark",
+      "requested_url": "https://moderngov.southwark.gov.uk/documents/s132354/Agenda%20Pack%20Joint%20It%20Committee%20of%20the%20London%20Boroughs%20of%20Brent%20Lewisham%20and%20Southwark%2017%20March%20202.pdf",
+      "url": "https://moderngov.southwark.gov.uk/documents/s132354/Agenda%20Pack%20Joint%20It%20Committee%20of%20the%20London%20Boroughs%20of%20Brent%20Lewisham%20and%20Southwark%2017%20March%20202.pdf",
+      "status": "captured",
+      "sha256": "e4ca0a88437e3c6addcf1e0b439888c6703574354e8dff9cedc3fd19ee1c60d7",
+      "bytes": 1842227,
+      "attempts": [
+        {
+          "url": "https://moderngov.southwark.gov.uk/documents/s132354/Agenda%20Pack%20Joint%20It%20Committee%20of%20the%20London%20Boroughs%20of%20Brent%20Lewisham%20and%20Southwark%2017%20March%20202.pdf",
+          "status": "200",
+          "bytes": "1842227"
+        }
+      ]
+    },
+    {
+      "id": "recast24",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-ex99_1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-ex99_1.htm",
+      "status": "captured",
+      "sha256": "90a00c3c30f88915c471aa86d3d48316f3b9611da1d2d1ac0b0bc6bf6c26945b",
+      "bytes": 6057202,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-ex99_1.htm",
+          "status": "200",
+          "bytes": "6057202"
+        }
+      ]
+    },
+    {
+      "id": "auto_oem",
+      "requested_url": "https://learn.microsoft.com/en-us/autopilot/oem-registration",
+      "url": "https://learn.microsoft.com/en-us/autopilot/oem-registration",
+      "status": "captured",
+      "sha256": "58a92476de5a5586df38d85100ce9f19a353e50adaeaeb0c92ea57406c7aa6c8",
+      "bytes": 49432,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-us/autopilot/oem-registration",
+          "status": "200",
+          "bytes": "49432"
+        }
+      ]
+    },
+    {
+      "id": "auto_partner",
+      "requested_url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+      "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+      "status": "captured",
+      "sha256": "b65c84350c34d73d0781d3bf8d42e7ed07f1b96e7ec5f12595389e0c9ac07f41",
+      "bytes": 49671,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+          "status": "200",
+          "bytes": "49671"
+        }
+      ]
+    },
+    {
+      "id": "auto_consent",
+      "requested_url": "https://learn.microsoft.com/autopilot/registration-auth",
+      "url": "https://learn.microsoft.com/en-us/autopilot/registration-auth",
+      "status": "captured",
+      "sha256": "18222b79e21509c000373faae34e8559c1d01044b6535d868072e607f5e50e29",
+      "bytes": 55704,
+      "attempts": [
+        {
+          "url": "https://learn.microsoft.com/autopilot/registration-auth",
+          "status": "302",
+          "bytes": "0"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/autopilot/registration-auth",
+          "status": "200",
+          "bytes": "55704"
+        }
+      ]
+    },
+    {
+      "id": "lenovo",
+      "requested_url": "https://news.lenovo.com/pressroom/press-releases/lenovo-supercharges-next-gen-ai-pcs-with-latest-yoga-slim-7x-and-thinkpad-t14s-gen-6/",
+      "url": "https://news.lenovo.com/pressroom/press-releases/lenovo-supercharges-next-gen-ai-pcs-with-latest-yoga-slim-7x-and-thinkpad-t14s-gen-6/",
+      "status": "captured",
+      "sha256": "66787c1cb69887d134ac6408a7caf8b09b969f8aba215d4bf88b867ebe5e9312",
+      "bytes": 102661,
+      "attempts": [
+        {
+          "url": "https://news.lenovo.com/pressroom/press-releases/lenovo-supercharges-next-gen-ai-pcs-with-latest-yoga-slim-7x-and-thinkpad-t14s-gen-6/",
+          "status": "200",
+          "bytes": "102661"
+        }
+      ]
+    },
+    {
+      "id": "hp",
+      "requested_url": "https://www.hp.com/us-en/newsroom/press-releases/2024/omnibook-elitebook.html",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2024/omnibook-elitebook.html",
+      "status": "captured",
+      "sha256": "27afa6c0000f53b991d4f1a7e1cf109ec54d4e25e7c0596a8cdc7456a490dde8",
+      "bytes": 322332,
+      "attempts": [
+        {
+          "url": "https://www.hp.com/us-en/newsroom/press-releases/2024/omnibook-elitebook.html",
+          "status": "200",
+          "bytes": "322332"
+        }
+      ]
+    },
+    {
+      "id": "dell",
+      "requested_url": "https://www.dell.com/en-us/blog/dell-introduces-comprehensive-portfolio-of-copilot-ai-pcs/",
+      "url": "https://www.dell.com/en-us/blog/dell-introduces-comprehensive-portfolio-of-copilot-ai-pcs/",
+      "status": "captured",
+      "sha256": "abaf0836e047c0f4d67349e6ab332672a0c2397c9f1e8f410eb2af9dba1ec754",
+      "bytes": 510484,
+      "attempts": [
+        {
+          "url": "https://www.dell.com/en-us/blog/dell-introduces-comprehensive-portfolio-of-copilot-ai-pcs/",
+          "status": "200",
+          "bytes": "510484"
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "requested_url": "https://blogs.microsoft.com/blog/2026/03/12/microsoft-announces-experiences-devices-leadership-changes/",
+      "url": "https://blogs.microsoft.com/blog/2026/03/12/microsoft-announces-experiences-devices-leadership-changes/",
+      "status": "captured",
+      "sha256": "8a2dd662fd534e4b64d4688cda9ff3c03357d77b758b27bcf95724499426daa3",
+      "bytes": 128908,
+      "attempts": [
+        {
+          "url": "https://blogs.microsoft.com/blog/2026/03/12/microsoft-announces-experiences-devices-leadership-changes/",
+          "status": "200",
+          "bytes": "128908"
+        }
+      ]
+    },
+    {
+      "id": "hybrid",
+      "requested_url": "https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/",
+      "status": "captured",
+      "sha256": "59d9519a6196146dc7932e31d82e8470df9176d37c54b4d7784911d9c8bd0a0a",
+      "bytes": 176341,
+      "attempts": [
+        {
+          "url": "https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/",
+          "status": "200",
+          "bytes": "176341"
+        }
+      ]
+    },
+    {
+      "id": "ignite",
+      "requested_url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+      "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+      "status": "captured",
+      "sha256": "1ef11ee1bf6fd38200eb2151cc7ac6a279f189ca61a1af9624a28a19e4bf8a92",
+      "bytes": 157447,
+      "attempts": [
+        {
+          "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+          "status": "200",
+          "bytes": "157447"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "requested_url": "https://blogs.windows.com/windows-insider/2026/07/31/windows-quality-an-update-on-the-commitment-we-made-in-march/",
+      "url": "https://blogs.windows.com/windows-insider/2026/07/31/windows-quality-an-update-on-the-commitment-we-made-in-march/",
+      "status": "captured",
+      "sha256": "589a3481a9051c073d179ec02eb6ecf15e58205a2d9e6a6a10b583d613f4e029",
+      "bytes": 121569,
+      "attempts": [
+        {
+          "url": "https://blogs.windows.com/windows-insider/2026/07/31/windows-quality-an-update-on-the-commitment-we-made-in-march/",
+          "status": "200",
+          "bytes": "121569"
+        }
+      ]
+    }
+  ],
+  "retained_semantic_reconciliation": {
+    "prior_R102": "Exact prior matrix/observation/context/manifest locally reread and checked Git blobs. Advertising strand not repeated. R96 Xbox distinct. D15-MS-08 historical FY24–26 Windows/devices 17026,17314,17084 USDm not replayed; new FY25–26 reporting-perimeter revalidation only. TP5-MS01 retained FY27 broad segment reporting context, not Windows economics; R36/R42 Brent Azure distinct, R54 SFI broad distinct. No eligibility assumed.",
+    "prior_direct_research_read_ledger": [
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+        "blob": "b2c64c949999e40efaa8ee207c606f66794ef891"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-observations.json",
+        "blob": "ceb19342dfd08fd715d1f1090cfacfa8b73fa76e"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-context.json",
+        "blob": "d7dd868da9a3a9d9313b86a08cbd54bd7efe26e1"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-source-manifest.json",
+        "blob": "8b7bf65048a88ed1ec4b56c9f38903bbba7904b8"
+      }
+    ],
+    "selected_historical_pointers": [
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-05-technology-observations.json",
+        "blob": "affa230bbb207dc8ae9383be10724967e9cd0de4",
+        "json_pointer": "$.observations[44]",
+        "id": "TP5-MS01"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-microsoft-observations.json",
+        "blob": "95cfb8c490a2a94c81cb3b74782db1d562b0da7b",
+        "json_pointer": "$.observations[7]",
+        "id": "D15-MS-08"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-microsoft-observations.json",
+        "blob": "368646ca8c3c2663b1767e973264dd6f43c767cd",
+        "json_pointer": "$.records[0]",
+        "id": "R36-MS-01"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-microsoft-observations.json",
+        "blob": "368646ca8c3c2663b1767e973264dd6f43c767cd",
+        "json_pointer": "$.records[1]",
+        "id": "R36-MS-02"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-microsoft-observations.json",
+        "blob": "2f982ca098d074ebb849a8d7dbc32c591fe9eb7b",
+        "json_pointer": "$.records[0]",
+        "id": "R42-MS-01"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-microsoft-observations.json",
+        "blob": "2f982ca098d074ebb849a8d7dbc32c591fe9eb7b",
+        "json_pointer": "$.records[1]",
+        "id": "R42-MS-02"
+      },
+      {
+        "ref": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-microsoft-observations.json",
+        "blob": "98168282f1af85566215254e0f61bf6495e053d9",
+        "json_pointer": "$.records[13]",
+        "id": "R54-MS-14"
+      }
+    ],
+    "historical_observation_files_read": 47,
+    "novelty": "Candidate tentative; 47 historical Technology observation files local direct scan, prior source URL/hash screen and scoped Microsoft/OEM terms. Independent semantic review still mandatory."
+  },
+  "screen": {
+    "files": [
+      "r108-screen/pairs.jsonl",
+      "r108-screen/cross.jsonl",
+      "r108-screen/holds.jsonl"
+    ],
+    "technology_exact_pairs": 1208,
+    "cross_sector_comparator_positions": 32680,
+    "overlapping_hold_positions": 36869,
+    "direct_new_source_exact_URL_or_SHA_matches": 0,
+    "qualification": "Normalized URL and SHA-256 compare against prior indexes. Not semantic proof or approval. No held original requested."
+  },
+  "holds": [
+    "UK statutory original company 04825183 query-bearing source links not opened",
+    "Retained FY27 Q1 issuer/SEC hold preserved; no latest interim reopening",
+    "Direct UK economic/perimeter, local device counts/date conflict, award/receipt/contract terms; actual OEM/ESU/cloud uptake and prices, current leadership and security controls, independent certification readback",
+    "Autopilot top-level redirect query-bearing locator held; police notices HTTP403, Havering order HTTP503",
+    "Query-bearing ONS workbook held; untouched"
+  ]
+}

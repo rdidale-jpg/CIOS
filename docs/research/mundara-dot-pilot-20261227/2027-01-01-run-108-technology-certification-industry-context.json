@@ -1,0 +1,723 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "run-108-technology-certification-industry",
+  "group_links": [
+    {
+      "group_id": "R108-UKT-PRIMER-COHORT",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R108-UKT-NTP-LOCATIONS",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-07",
+        "UKT-08",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R108-UKT-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-primer",
+          "location": "Notes to editors, all 14 award listings"
+        },
+        {
+          "source_id": "R108-UKT-S-contracts",
+          "location": "Advancing quantum innovation; successful projects"
+        }
+      ],
+      "text": "DSIT announced 14 funded Quantum Sensing Mission Primer projects 7 November 2025. Award amounts disclosed (GBP million): Delta G gravity cartography 1.364536; Xairos UK TimeLink 1.396392; MoniRail RQINS maturity 1.263818; NPL Management Orbitrap sensing 0.649307; Nascent Semiconductor Q-ASSET 1.331496; Siloton eye scan 0.703858; Cerca brain imaging 1.488588; Toshiba Europe imaging/ranging components 0.856068; ColdQuanta UK QuDiFi 1.402428; Curtiss-Wright Wimborne tritium analysis 0.854810; AQuark Technologies AQlock2 1.399573; Quantum Fabrix SrROCK 0.705509; Fraunhofer UK lidar 0.814578; British Telecommunications SPECTRA 0.539586. UKRI confirms £14.8m award pool on 11 Nov. Arithmetic sum of exact awards £14.770547m, compatible with UKRI rounding, not an extra funding pot; government calls it over £14m. Project duration/payment milestones and legislative award/contract instruments not in these originals; monetary amounts contextual, no artificial period, no actual spend, no implied completion or canonical entity bindings."
+    },
+    {
+      "id": "R108-UKT-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT"
+      ],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-contracts",
+          "location": "Successful projects: Gravity cartography mission; RQINS product maturity roadmap development"
+        }
+      ],
+      "text": "MoniRail leads maturity/evaluation work on quantum inertial railway navigation, Imperial College London and University of Sussex provide underlying sensor capability, QinetiQ contributes map matching, Transport for London is specifically named direct end user; PA Consulting and GBRX named supporting participants. Earlier Quantum Catalyst work demonstrated concept per UKRI; current work evaluates performance and product maturity, no independently observed operational deployment, performance improvement, contractual purchase, TfL grant amount or buyer intention. Delta.g gravity-cartography collaboration names University of Birmingham, Quantum Sensors Imaging and Timing Hub, STL, Tattu Innovations, DfT, HMGCC and BAE Systems; partner roles are programme roles not customer purchase or supplier amounts. Keep as distinct role candidates and authenticate legal binding, no new shells."
+    },
+    {
+      "id": "R108-UKT-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT"
+      ],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-contracts",
+          "location": "Successful projects: TimeLink and Q-ASSET"
+        },
+        {
+          "source_id": "R108-UKT-S-primer",
+          "location": "Notes to editors, relevant award projects"
+        }
+      ],
+      "text": "PNT equipment roles within the 2025 award cohort: Xairos intends phase-one last-mile timing hardware based on correlated photons; Nascent Semiconductor had demonstrated a semiconductor-based quantum clock in 2025 and aims to improve stability and environmental resilience; AQuark and Quantum Fabrix develop clock devices; Toshiba Europe component role; BT SPECTRA receiver development. Current grant awards do not establish products available for sale, qualified customer contracts, accuracy achieved at scale, or deployability under live regulatory requirements. Future performance claims/early prototype modelling stay contextual pending actual measured conditions and original technical reports."
+    },
+    {
+      "id": "R108-UKT-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-network",
+          "location": "Opening paragraphs, selected winners, networking and QuEST apprentices programme"
+        }
+      ],
+      "text": "Government 13 Oct 2026 reports winners supported by a £50m Sensing and PNT competition, e.g. MoniRail railway track/signalling fault localisation, Siloton handheld eye scanner, ColdQuanta UK mobile radio localisation. Same organisations as 2025 primer but different described maturity/award scope; do not infer duplicate or add award totals without official project-level IDs/overlap reconciliation. Separate £20m commercial quantum network capability competition identifies Aegiq specialist laser and photonic chip supply roles. £8m QuEST apprenticeship expansion, aim 150 apprentices by 2030, neither filled positions nor current workforce. Named role and dated programme choices only; intended benefits and national ambitions are not measured impacts."
+    },
+    {
+      "id": "R108-UKT-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-call24",
+          "location": "Funding opportunity, dates and eligibility"
+        },
+        {
+          "source_id": "R108-UKT-S-call26",
+          "location": "Funding opportunity, dates and summary"
+        },
+        {
+          "source_id": "R108-UKT-S-supply",
+          "location": "Description; funding type and project size; eligibility; dates"
+        }
+      ],
+      "text": "Track mechanisms separately: 2024 PNT collaborative R&D demonstrators funding opportunity listed maximum £5.999999m, opened 28 Aug–9 Oct 2024, UK registered collaborations. 2026 adoption call opened 4 Aug–17 Sep with up to £14.3m to address adoption barriers. 2026 DSIT/Innovate UK supply-chain call up to £32.8m, 3 Jun–8 Jul 2026, eligible requests £4–6m per project, limits per partner, start not before 1 Nov; these are competition envelopes and eligibility, not observed receipts or awarded totals. Joint supplier/OEM, business requirements and integration capability are role hypotheses from call design, not actual relationships. No summation with October/November award cohorts, payment or benefit."
+    },
+    {
+      "id": "R108-UKT-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntc20",
+          "location": "Opening and investment announcement"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcgov",
+          "location": "Programme funding, sites and delivery; Notes to editors"
+        },
+        {
+          "source_id": "R108-UKT-S-office",
+          "location": "Responsibilities and policy framework"
+        }
+      ],
+      "text": "Distinct sovereign timing infrastructure: BEIS announced £36m NTC investment 19 Feb 2020. DSIT 7 Mar 2026 announced £180m programme following NPL R&D ending March 2025. Two future dedicated sites, fibre, satellite/radio and internet delivery, skills and precision timing; new programme investment announcement and planned sites, not live operation. NPL is national metrology institute/lead delivery, PNT Office is policy coordination across government. Do not add £36m and £180m or any later whole-programme figures as expenditure, no budget continuity reconciliation, no verified 2027 delivery date."
+    },
+    {
+      "id": "R108-UKT-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntcnpl",
+          "location": "Innovation Nodes; NPL service nodes; working with industry"
+        }
+      ],
+      "text": "NPL current service architecture overview (undated page retrieved 1 Jan 2027, no invented publication day): UTC(NPL) primary reference; three research/test nodes at Cranfield University, University of Strathclyde and University of Surrey; dedicated fibre service nodes at Daisy Reading and Telehouse London used primarily for financial sector NPLTime distribution. Nodes and roles not ownership/contract counterparties or new NTC dedicated sites; no assumption those nodes equal NTP locations, no summed site count. Named downstream sectors, no named financial customer, direct contracts, acceptance, coverage or pricing. Role census includes primary time generation, distribution/service nodes, technical integrators, finance/telecom end users, and assurance."
+    },
+    {
+      "id": "R108-UKT-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntp",
+          "location": "Article body, current and prior servers/location and funding paragraphs"
+        }
+      ],
+      "text": "NPL 24 Feb 2026 reports release of upgraded NTP service: prior two independent servers, now five at three UK locations. Atomic clocks provide stratum 1 reference, secure guidance includes authentication and hardware timestamping. Uses existing NPLTime infrastructure; funded by UK Government Integrated Security Fund and delivered with DSIT PNT Office; accountable NTC programme head Dr Leon Lobo. Count of reported locations captured separately; server-count predicate unsupported, no proof of individual site identity/availability, performance, uptake, successful NTC future rollout or independent accreditation."
+    },
+    {
+      "id": "R108-UKT-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntcvf",
+          "location": "Trial, planned telecom service accuracy and named roles"
+        },
+        {
+          "source_id": "R108-UKT-S-vfparent",
+          "location": "Opening and First UK Operator; further trials"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcvf2",
+          "location": "National Timing Centre and dedicated fibre trial paragraph"
+        }
+      ],
+      "text": "NPL and Vodafone independently published 28 Apr 2026 completed terrestrial fibre timing trials, using NPLTime as alternative to satellite-derived timing. Vodafone Group reports pilot synchronisation within 40 nanoseconds; NPL follow-up 3 Dec 2026 confirms Vodafone demonstrated this accuracy in its network. NPL April announcement also defines accuracy objective within 40 ns for new service, distinct from actual trial. NPL identifies VodafoneThree UK network as testing role; Vodafone Group confirmation distinguishes UK pilot and planned further trials/market expansion. Named accountable NPL CEO Dr Peter Thompson, VodafoneThree Chief Network Officer Andrea Donà, Vodafone Group network architecture director Marco Zangani. This is a verified named collaboration and observed pilot performance report; no operator-wide uptime, end-user impacts, full-scale rollout, signed commercial contract/value, nor evidence that the wider £11bn network programme is PNT spend. Exact pilot date/time, measurement conditions, sample, uptime, error distribution and formal acceptance missing. Telecom handoff for next slot, does not create separate enterprise scope or duplicate coverage."
+    },
+    {
+      "id": "R108-UKT-C10",
+      "kind": "analysis",
+      "group_ids": [
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntcnpl",
+          "location": "Distribution and industry applications"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcvf2",
+          "location": "Dedicated fibre, radio and NTP paragraphs"
+        },
+        {
+          "source_id": "R108-UKT-S-ntp",
+          "location": "NTP service and secure guidance"
+        }
+      ],
+      "text": "Mechanism inference from operator evidence: traceable sovereign time → diverse physical distribution (dedicated fibre, IP and radio) → network clock synchronisation → applications requiring accurate time. Different delivery modes may reduce common-mode satellite dependency; this is engineering rationale, not measured national availability or causally quantified service reliability. NPL notes fibre precision for demanding networks, radio alternatives and general NTP for digital systems; no unverified user claims or force scores. GNSS and quantum-enabled instrumentation are distinct; ordinary timing service does not necessarily constitute second-generation quantum product."
+    },
+    {
+      "id": "R108-UKT-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-space",
+          "location": "Building Resilient Positioning, Navigation and Timing table"
+        },
+        {
+          "source_id": "R108-UKT-S-roadmap",
+          "location": "Publication introduction; roadmap stages and applications"
+        }
+      ],
+      "text": "Space Strategy technical annex (updated 15 Sep 2026), resilient PNT activity FY26/27–29/30 unless specified: ESA NAVISP £52m across earlier R&D, commercialisation and government-related activities, including ground/space hybrid and timing transfer; separate £13m interference-monitoring capability, FutureNav LEO-PNT £5m / quantum-AI £0.9m / Genesis £0.6m and £3m space time transfer studies. Allocation/delivery leads UKSA, BIST and other departments, not observed activity or additive UK quantum funding. UKSA October 2026 roadmap prioritises timing, sensing, secure communications and later computing opportunities with staged maturity concepts; not achieved readiness or legal commitments. No separate macro funding total imported from Space Strategy, no duplication with earlier R54 computing work."
+    },
+    {
+      "id": "R108-UKT-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "pp 36–37, investment and precise Table 6 role partitions and proposal-stage footnote"
+        },
+        {
+          "source_id": "R108-UKT-S-evalindex",
+          "location": "Publication details, final report link"
+        }
+      ],
+      "text": "Innovate UK commissioned Technopolis final evaluation V1 June 2025 (published 8 Aug) provides *distinct supply-chain* role partitions, not programme mandate or NQCC/EPSRC computing evaluation in R54. Table 6 actual reported proposal-stage commitments (GBP million ISCF grant/matching contribution): academia/RTO 55.847756/0.167163 n41; underpinning 26.823535/16.095379 n32; QT components 40.138123/25.292703 n39; systems 43.728633/24.568639 n35; end users 4.605296/3.209884 n35; other 1.148172/0.480474 n7. Distinguish roles and proposed committed finance, not realised payments, market size or allocations to PNT alone. Source states 35 end-user organisations, 42 project participations, 28 instances did not seek ISCF funding, and 24 contributed matched funds; do not infer 24 subset of 28 due ambiguous wording. Exact start/end dates absent and scope across QT, no atomic row. Distinct customer user/advisery roles exist without commercial orders."
+    },
+    {
+      "id": "R108-UKT-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "pp 52–54, Tables 17 and 18; mapping methodology and source; Table 29 p96"
+        }
+      ],
+      "text": "Same evaluation’s Table 18 mapping identifies 330 companies at 2021 baseline, 185 newly identified, cumulated mapping 515 at 2025; categories underpinning 152, components 116, systems 79, end user 139, other 29. Two acquisitions and 25 baseline companies dissolved; not a live active-entity census, no market share or SIC. Table 17 wider organisations include academia/RTO and counts 158 for end-user organisations vs 139 companies in Table 18; preserve distinct population, no forced equality. Data from applications and web scraping, non-applicant discovery reflects selection/coverage and may overlap other ecosystem roles. Useful candidate material role census design only, not a new canonical roster or new profiles."
+    },
+    {
+      "id": "R108-UKT-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "pp 47,64–65, Table 11 and Table 21 incl sample, FAME and baseline notes"
+        }
+      ],
+      "text": "Evaluation Table 21 sample with FAME coverage both years: core 168 companies (86% mapping coverage), total employees 34,665 in 2017 and 45,617 in 2023; underpinning 134 (88%) employees 22,354 and 19,594. For businesses incorporated year x, evaluation imputes zero in x and earlier; businesses >100k staff excluded (BT example). Accounting geography/headcount vs UK workforce is not established, not annual or latest industry economics, no extrapolation. Table 11 sample survey March–May 2025 successful n34 and unsuccessful n12 (excluding end-users/outliers) FY2023/24 mean business turnover £10m/£1.5m, QT-attributed means £0.976m/£0.029m. Respondent accounting periods and baseline (two years before respective project/application) differ. Context only, no precise calendar period or quantum-specific UK value added inferred, no causal effect from selected samples."
+    },
+    {
+      "id": "R108-UKT-C15",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "pp 36–39 Table 6/7; p47 Table 11; pp64–65 Table 21"
+        }
+      ],
+      "text": "Evaluation precision and inference holds: Table 11 unsuccessful median annual turnover baseline £46k and FY23/24 £163k but reports change £17k; differences in reported basis/aggregation not resolved, do not correct. Table 7 R&D text FY2022/23 versus table FY2023/24 and calendar endpoints uncertain: successful n21 vs unsuccessful n9 mean total business R&D £3.3m/£0.144m and QT R&D £0.308m/£0.036m, baseline two years before respective project/application. Preserve conflict rather than assuming comparable year or causal result. Proposal-stage matching and grants are not spent cash, and sample company/accounting scope and programme additionality do not imply industry productivity uplift. Distinct evaluation versus earlier NQCC computing; no indiscriminate repeated headline metrics, no qualifying atomic measurement without precise date, population and basis. Acquire recipient-level public annual/interim figures and reconciled project IDs/payment milestones; no access to raw FAME/application or survey data."
+    },
+    {
+      "id": "R108-UKT-C16",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-gnsspdf",
+          "location": "Executive Summary pp1–3; sections 3,5 and 7; Table 20 p91 (24-hour loss), Tables 27 p121 and 28 p123 (annual benefits and 7-day losses)"
+        },
+        {
+          "source_id": "R108-UKT-S-gnsssummary",
+          "location": "Sections 1,2.1 and seven-day comparison/decomposition and 24-hour scenario"
+        }
+      ],
+      "text": "London Economics GNSS analysis (2021 update, final August 2023, published 18 Oct) gives annual estimated benefit £13,622.2m vs GNSS not chosen/developed, hypothetical seven-day outage £7,644.5m and 24-hour outage £1,424.4m compared against fully functional GNSS, not measured losses or actual economic contribution. Do not add benefits to loss or compare against unlike baselines; emergency, road, maritime, rail, aviation and finance scenarios differ in holdover and mitigation. Seven-day executive-summary typographical discrepancy £7,6445m and decomposition reaches £7,625.3m; prefer exact original section 7 table with scope and precision, but retain conflicting executive wording without silent repair. No substitution of estimates for realised GVA, no national causal savings claimed from pilot. This is scenario evidence, not new factual row; original rights limited."
+    },
+    {
+      "id": "R108-UKT-C17",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT",
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "Table 6; Table 29 supply-chain categories"
+        },
+        {
+          "source_id": "R108-UKT-S-contracts",
+          "location": "Successful projects"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcnpl",
+          "location": "Roles and node types"
+        },
+        {
+          "source_id": "R108-UKT-S-space",
+          "location": "Resilient PNT activity and delivery roles"
+        },
+        {
+          "source_id": "R108-UKT-S-gnsspdf",
+          "location": "Sections 3,4,7 scope and scenarios"
+        }
+      ],
+      "text": "P6.1 candidate nonadditive functional crosswalk: selected C26 precision/optical electronics and semiconductor components, M71 engineering/test and M72 R&D, J software/data and J61 telecommunications time distribution, G distribution where evidenced; cross-sector users (banking, telecom, government, aviation/transport, energy, healthcare) retain primary activity boundaries. National metrology/public commissioning, academia, component providers, systems integration, delivery nodes and end users are economic roles, not official SIC classifications. No actual UK value-added allocation without establishment/official data; no addition of award totals, costs, modelled resilience loss or broad evaluation sample to UK economic mosaic. Preserve ONS query-bearing workbook hold."
+    },
+    {
+      "id": "R108-UKT-C18",
+      "kind": "presentation",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT",
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntcnpl",
+          "location": "Services/nodes"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcvf",
+          "location": "Trial and future service"
+        },
+        {
+          "source_id": "R108-UKT-S-ntp",
+          "location": "Current NTP rollout"
+        },
+        {
+          "source_id": "R108-UKT-S-gnsspdf",
+          "location": "Sections 3,5,7"
+        },
+        {
+          "source_id": "R108-UKT-S-primer",
+          "location": "Award cohort"
+        },
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "Table 6"
+        }
+      ],
+      "text": "Native proposal only: Landscape role bands for quantum/PNT producers/components, integration/assurance, time generation/distribution and distinct consumer sectors. Funding announcements/call envelopes, observed cohort count and contextual supply-chain commitments shown in separate stage labels, not stacked aggregate or GVA. Inside flow diagram UTC(NPL) → fibre/IP/radio → clocks of operator/end-user, drill-down NPL/Vodafone trial within 40ns and actual NTP host locations, distinguish achieved pilot from intended rollout and omit unsupported uptime/coverage. Forces annotated GNSS dependency/modelled scenarios and dated milestones, no risk magnitude score; explicitly show scenario baseline, no graphics treating estimates as actual. A source drill-down must display exact alias, period, basis, source status, original locator, limitation and not served status. Hide unsupported chart/metric instead of zero."
+    },
+    {
+      "id": "R108-UKT-C19",
+      "kind": "exception",
+      "group_ids": [
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-ntcgov",
+          "location": "New programme and future site announcement"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcvf",
+          "location": "Partnership and tests"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcnpl",
+          "location": "Nodes and service roles"
+        }
+      ],
+      "text": "Exact original Find a Tender notices 087231-2026 and 076364-2026 returned HTTP 403 on direct candidate capture; no original bytes/hashes or values captured, no snippet or mirror substitution. Procurement party, signed/award state, scope, date and contract values therefore held. Cross-release funding and planned sites cannot establish contract state/payment. NTC national delivery and traceability assurance, actual signed supplier/customer agreements, legal binding of named organisations, procurement/availability metrics, and UK scoped supplier population missing. Independent Source eligibility/lifecycle and current certification readback not available to research; prior commitments carry open. No expiry invented."
+    },
+    {
+      "id": "R108-UKT-C20",
+      "kind": "recommendation",
+      "group_ids": [
+        "R108-UKT-PRIMER-COHORT",
+        "R108-UKT-NTP-LOCATIONS"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-UKT-S-contracts",
+          "location": "Awarded projects and named role evidence"
+        },
+        {
+          "source_id": "R108-UKT-S-eval",
+          "location": "Table 6 and 18 scope/method notes"
+        },
+        {
+          "source_id": "R108-UKT-S-ntcvf2",
+          "location": "Trial report and service variants"
+        },
+        {
+          "source_id": "R108-UKT-S-gnsspdf",
+          "location": "Scenario analysis"
+        }
+      ],
+      "text": "Independent next action: resolve exact URLs/hashes, permitted source operations, rights, purpose and audience, currentness/withdrawal and semantic novelty; acquire exact tender originals and programme award/change/payment docs, validated timed service performance and network delivery/holdover proof, material role census with company/establishment scope and current legal relationship binding, latest annual/interim comparable actuals and separately accepted economic classifications. Prior R54 computing evaluation and R102 robotics/IP worklist remain unchanged. No Source requests, grants or profile mutation by Research Dot, no certification, model/served proof, release or TPC-004 integration. Handoff NPL/VodafoneThree pilot to next Telecom opportunity without duplicate candidate rows."
+    }
+  ]
+}
