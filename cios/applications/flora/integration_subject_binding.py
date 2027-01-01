@@ -16,7 +16,7 @@ import os
 import zipfile
 
 from . import integration_attestation as att, integration_delivery as d
-from .blueprint_import import automatic_promotion as auto
+from .memory import structured_facts as facts
 from .memory.models import stable_observation_fingerprint, stable_observation_id
 
 SCHEMA = 'groe-public-subject-v1'
@@ -38,7 +38,7 @@ def marker(policy):
     d._keys(policy,POLICY_FIELDS)
     require(policy['sector'] in SECTORS and isinstance(policy['subject'],str)
             and 0<len(policy['subject'])<=300 and policy['lane'] in ('monetary','structured','mixed')
-            and policy['version']==auto.facts.policy_for_lane(policy['lane']))
+            and policy['version']==facts.policy_for_lane(policy['lane']))
     return dict(schema=SCHEMA,sector=policy['sector'],subject=policy['subject'],
                 lane=policy['lane'],policy_sha256=att.digest(policy))
 
@@ -108,6 +108,9 @@ def _manifest(review,files,count,enterprise):
 
 
 def _rows(rows,review,scope,policy):
+    # The public reviewer needs marker/scope only; canonical owner imports
+    # belong exclusively to the existing server-side validation path.
+    from .blueprint_import import automatic_promotion as auto
     p=SimpleNamespace(identity=SimpleNamespace(enterprise_id=scope['enterprise_id']),
                       workspace_id=scope['workspace_id'],package_ref='public-binding',
                       package_sha256=review['archive_sha256'],import_run_id='public-binding')
@@ -131,6 +134,7 @@ def _rows(rows,review,scope,policy):
 
 
 def _rebind_archive(raw,review,scope,policy):
+    from .blueprint_import import automatic_promotion as auto
     paths=['blueprint_manifest.json','records/evidence.ndjson','records/observation.ndjson']
     require(0<len(raw)<=d.MAX_ARCHIVE_BYTES and sha256(raw).hexdigest()==review['archive_sha256'])
     with zipfile.ZipFile(BytesIO(raw)) as z:
