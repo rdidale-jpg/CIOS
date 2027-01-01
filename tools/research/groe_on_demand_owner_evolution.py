@@ -111,6 +111,8 @@ def present(root):
         for p,h in CHANGES.items())
 
 def predecessor(path, raw):
+    from . import groe_on_demand_syntax_evolution as syntax
+    raw=syntax.predecessor(path,raw)
     if path not in CHANGES or sha256(raw).hexdigest()!=CHANGES[path]:
         return raw
     # Reverse only the exact reviewed bytes; an unreviewed input is never

@@ -5,6 +5,7 @@ import subprocess
 import pytest
 from tools.research import groe_inventory_receipt_evolution as inv
 from tools.research import groe_on_demand_owner_evolution as on_demand
+from tools.research import groe_on_demand_syntax_evolution as syntax
 from tools.research import groe_li8_owner_evolution as li8
 from tools.research import groe_operator_commission_owner_evolution as op
 
@@ -23,7 +24,7 @@ def test_exact_runtime_candidate_and_base_history():
         if path in op.PINS:
             assert sha256(git('show',inv.BASE+':'+path)).hexdigest()==op.PINS[path]
             assert inv.predecessor(path,on_demand.predecessor(path,(ROOT/path).read_bytes()))==git('show',inv.BASE+':'+path)
-    assert li8.active_pins(ROOT)==on_demand.PINS
+    assert li8.active_pins(ROOT)==syntax.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture

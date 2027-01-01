@@ -47,6 +47,8 @@ def active_pins(root):
     from . import groe_operator_commission_owner_evolution as operator
     from . import groe_inventory_receipt_evolution as inventory
     from . import groe_on_demand_owner_evolution as on_demand
+    from . import groe_on_demand_syntax_evolution as syntax
+    if syntax.present(root):return syntax.PINS
     if on_demand.present(root):return on_demand.PINS
     if inventory.present(root):return inventory.PINS
     if operator.present(root):return operator.PINS
@@ -60,6 +62,10 @@ def assert_exact_successor(root):
     from . import groe_operator_commission_owner_evolution as operator
     from . import groe_inventory_receipt_evolution as inventory
     from . import groe_on_demand_owner_evolution as on_demand
+    from . import groe_on_demand_syntax_evolution as syntax
+    if syntax.present(root):
+        syntax.assert_exact_successor(root)
+        return
     if on_demand.present(root):
         on_demand.assert_exact_successor(root)
         return
