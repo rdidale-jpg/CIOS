@@ -1,0 +1,910 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R94-HMRC",
+  "group_links": [
+    {
+      "group_id": "R94-HMRC-F001",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F002",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F003",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F004",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F005",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F006",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F007",
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F008",
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R94-HMRC-F009",
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R94-HMRC-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F004",
+        "R94-HMRC-F005",
+        "R94-HMRC-F006",
+        "R94-HMRC-F007",
+        "R94-HMRC-F008",
+        "R94-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S02",
+          "location": "§§2.5–2.7, 3.1, 7.2; 8.1–8.2"
+        },
+        {
+          "source_id": "R94-HMRC-S13",
+          "location": "Documents; 1 July 2026 update"
+        },
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "p.37 notes 1.3–1.5 and 2.1–2.4"
+        }
+      ],
+      "text": "The HMRC annual release covers UK tax reliefs where data support publication, including charities and community amateur sports clubs. Basic-rate Gift Aid and its Small Donations Scheme use tax year of payment; a claim can follow the donation by several years. Interest and later adjustments are excluded from the main statistics. From spring 2023 most reliefs require a charity subject to UK law, so the three annual periods ending 2024–2026 are used as the same-release primary comparison, with FY2023 only bridge context; exact statutory commencement and transitional provisions remain for independent review. There is no valid geographic allocation of Gift Aid from these tables; even a charity address need not identify destination of its charitable work."
+    },
+    {
+      "id": "R94-HMRC-C002",
+      "kind": "context",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F004",
+        "R94-HMRC-F005",
+        "R94-HMRC-F006"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F07",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S03",
+          "location": "Table 1; Gift Aid; Gift Aid Small Donations Scheme; Non-domestic rates relief"
+        },
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "p.2 Table 1 and p.37 notes 1.3–1.12"
+        }
+      ],
+      "text": "The main Gift Aid is a repayment of basic-rate tax to organisations. Small Donations Scheme is government spending, excluded from Grand Total tax relief since 2019. The 2026 Table 1 relief of GBP 2,870 million business rates is a forecast based on local authority reporting, GBP 1,280 million inheritance tax relief is a forecast, GBP 920 million higher-rate Gift Aid is forecast relief to donors; these are contextual forecasts, not atomic actual payments or HMRC administrative operating revenue. Stream-level accounts must distinguish actual relief payments, expenditure, foregone tax, donor-year forecasts, and department resource cost. Do not aggregate with trust gross tax revenue or independently unverified fiscal balances."
+    },
+    {
+      "id": "R94-HMRC-C003",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F007",
+        "R94-HMRC-F008",
+        "R94-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-M05",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "p.4 Table 2b Total and Over £1 million columns, tax years ending 2024–2026; note rounding; p.37 notes 2.1–2.4"
+        }
+      ],
+      "text": "UK organisations receiving positive Gift Aid payments, rounded to nearest ten organisations: 2024 66,310 (190 in the over GBP 1 million payment band); 2025 67,320 (190); 2026 67,650 (210). The numbers are recipient-organisation counts, not commercial customers, individual donors, claims, cases, staffing or unique beneficiaries. Closed structured-fact vocabulary has no exact recipient-organisation count predicate; retain here for owner review. Excludes zero-payment organisations."
+    },
+    {
+      "id": "R94-HMRC-C004",
+      "kind": "context",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F004",
+        "R94-HMRC-F007"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "p.2 Table 1; pp.3–4 Tables 2a/2b FY ending April 2023; p.37 notes"
+        },
+        {
+          "source_id": "R94-HMRC-S02",
+          "location": "§2.7 Reference area"
+        }
+      ],
+      "text": "Prior tax year ending 5 April 2023 is published at GBP 1,600m Gift Aid, GBP 30m GASDS, GBP 840m Gift Aid paid to recipients above GBP 1m, and 64,170 recipient organisations / 190 in that band. This year straddles the spring 2023 charity-law perimeter change; retain as contextual bridge rather than atomic comparable time series. No causal claim from the boundary."
+    },
+    {
+      "id": "R94-HMRC-C005",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S06",
+          "location": "Before you start; Register with HMRC"
+        },
+        {
+          "source_id": "R94-HMRC-S11",
+          "location": "Overview; What the donor needs to do"
+        },
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§§6.1.1, 6.1.5, 6.4.1"
+        }
+      ],
+      "text": "Service participants: an eligible charity or sports club applies to HMRC for tax recognition and obtains the unique reference before a first claim. Recognition needs organisational bank/account details, officials’ details, regulator registration if relevant, charitable purpose and governing document. Donor declarations and sufficient UK Income Tax or Capital Gains Tax support ordinary Gift Aid; HMRC only repays UK tax. No personal identifying details captured and no login attempted. Charity-regulator registration and tax recognition are distinct steps."
+    },
+    {
+      "id": "R94-HMRC-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§§6.3.7–6.3.8, 6.4.1–6.4.3, 6.5.1, 6.6.1"
+        },
+        {
+          "source_id": "R94-HMRC-S10",
+          "location": "How to claim; When you must claim; Keeping records"
+        }
+      ],
+      "text": "The published service allows online Charities Online or paper ChR1 only; donor and donation schedules accompany claims. Digital users may use eligible software or spreadsheets, with software mandatory above 1,000 donations in a claim. Ordinary Gift Aid claim time limit is four years from relevant tax year or accounting period end, GASDS two years from donation tax-year end; detailed guide specifies record retention a further two years and BACS payment. These are published rules/process rather than measured usage or throughput; no private data or exact application architecture inferred."
+    },
+    {
+      "id": "R94-HMRC-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F22",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§§6.3.1–6.3.9"
+        },
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "Using an intermediary or agent"
+        }
+      ],
+      "text": "An authorised official, nominee or collection agency notified to HMRC can submit eligible claims. Registration requires one or more authorised official roles and at least two other officials. Responsibility for accuracy remains with the charity even if another party prepares or submits its claim; HMRC can recover overclaims. This evidences functional accountability and intermediary roles, not named HMRC executives, named taxpayer recipients, supplier contract, outsourcing or delegated public authority."
+    },
+    {
+      "id": "R94-HMRC-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S05",
+          "location": "§§7.3.1–7.3.2, 7.4.1–7.4.4, 7.5.1–7.5.5"
+        },
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "An update to the charities detailed guidance notes"
+        }
+      ],
+      "text": "Published audit mechanism: questionnaire and supporting claim records; decide correspondence or visit and full/sample review; test donor declarations, account/cash records and traceability to the received payment; possible advice, recovery, additional repayment, refusal or referral. The December 2026 newsletter says policy and operational specialists are reviewing Chapter 7 and existing guidance remains applicable until revised. No observed audit volume, selection criteria, recovery amounts or control effectiveness proved."
+    },
+    {
+      "id": "R94-HMRC-C009",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S11",
+          "location": "Overview online payment timing"
+        },
+        {
+          "source_id": "R94-HMRC-S10",
+          "location": "When you’ll get paid"
+        }
+      ],
+      "text": "HOLD: overview says online payment should be within five weeks, while detailed How to claim says BACS within four weeks online and five weeks by post. Both exact current public pages retrieved, public-updated-at metadata 8 December 2014. These may be differing guidance expectations, not actual achieved SLAs; independent service owner must reconcile operative commitment and publish denominator/outturn. Do not model performance or choose one silently."
+    },
+    {
+      "id": "R94-HMRC-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F14",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M02",
+        "R76-HMRC-M04",
+        "R76-HMRC-M07",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S07",
+          "location": "Opening statement; Access UK Ltd, Blackbaud Europe Ltd, Streeva Ltd table rows"
+        }
+      ],
+      "text": "HMRC public compatibility directory dated 13 November 2026 names Access UK Ltd (thankQ and Access Gamma), Blackbaud Europe Ltd (The Raiser’s Edge and Blackbaud CRM), and Streeva Ltd (Swiftaid), among other software/service providers. Publisher states listed suppliers demonstrated software that interacts with Charities Online. These are external charity-side ecosystem participants and potential interface-role binding candidates only; no HMRC purchase, contract award, exclusivity, active installation, endorsement, market share or customer identity established. No names added to canonical data."
+    },
+    {
+      "id": "R94-HMRC-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S09",
+          "location": "Enhancements to the charities service — claim Gift Aid online; Updates to HMRC internal systems"
+        }
+      ],
+      "text": "The September 9 2026 newsletter reports streamlined single-purpose claim screens and structured guidance went live at the beginning of September 2026, with no change to claim requirements. Internal changes may require extra identity verification during helpline interactions. Exact go-live day unspecified; no observed time saved, error reduction, specific system/vendor or achieved access improvement evidenced."
+    },
+    {
+      "id": "R94-HMRC-C012",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "A simpler charity registration process"
+        },
+        {
+          "source_id": "R94-HMRC-S06",
+          "location": "Register with HMRC"
+        }
+      ],
+      "text": "By the December 22 2026 newsletter, HMRC online charity registration had changed: regulated organisations supply their charity regulator registration number rather than uploading the registration certificate. Paper forms were being updated; number accepted if an old form requested a certificate. This establishes an announced operational change, not measured processing time or evidence of an API/data-sharing contract between regulator and HMRC. Existing registration gateway remains distinct from regulator registration."
+    },
+    {
+      "id": "R94-HMRC-C013",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M15",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "The introduction of guidance for the Digital Markets, Competition and Consumer Act"
+        }
+      ],
+      "text": "The December 22 2026 newsletter reports guidance updated following concerns about subscription-contract consumer protections under the Digital Markets, Competition and Consumers Act 2024 and subsequent exemptions for certain charitable memberships. For research only, preserve this policy/eligibility mechanism and published guidance state. No claim about the precise legal extent or commencement, change in charity revenues, or new demand inferred; independent enacted text/current applicability review needed."
+    },
+    {
+      "id": "R94-HMRC-C014",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F08",
+        "R76-HMRC-F22",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S12",
+          "location": "Applies to England and Wales; §§1, 5"
+        }
+      ],
+      "text": "The Charity Commission for England and Wales distinguishes HMRC tax enforcement from its own charitable trustee/regulatory remit. Its published policy describes assessing misconduct concerns and sharing relevant information with HMRC under Charities Act 2011 information-sharing powers (sections 54–59). Evidence of stated public-body interaction only, not current data access, joint-case numbers, agreement, legal opinion or wider coverage across devolved regulators."
+    },
+    {
+      "id": "R94-HMRC-C015",
+      "kind": "analysis",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F007",
+        "R94-HMRC-F008",
+        "R94-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "pp.3–4 Table 2a and 2b, FY2024–26"
+        },
+        {
+          "source_id": "R94-HMRC-S03",
+          "location": "Table 2: Gift Aid payments to charities; About this release"
+        }
+      ],
+      "text": "Payment concentration is material and separate from workload: GBP 980m of the published GBP 1,880m total in FY2026 went to the over-GBP 1m band; using rounded reported totals gives about 52%, while 210 of 67,650 recipient organisations is about 0.31% (both ratios are author calculation, approximate and not atomic). Do not extrapolate claims per staff member, risk by charity size, grant efficiency or payment quality. Build explicit recipient-band and observed payment measures rather than generic market-share/market concentration scores."
+    },
+    {
+      "id": "R94-HMRC-C016",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F004",
+        "R94-HMRC-F005",
+        "R94-HMRC-F006"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F29",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "p.2 Table 1 and p.37 notes 1.3–1.12"
+        },
+        {
+          "source_id": "R94-HMRC-S02",
+          "location": "§§2.5–2.7; 8.1"
+        }
+      ],
+      "text": "Candidate P6.1 classification only: central government administrative function distributes tax repayments/spending and verifies eligibility. Charity/CASC recipients and their CRM intermediaries are distinct ecosystem roles, not a SIC category or UK value-added partition. No payment volume is HMRC production, sales, labour cost, gross value added, procurement or departmental operating spending. For an additive economic mosaic use HMRC resource accounts, actual service cost/FTE and official approved activity crosswalk/overlap keys; current official payment statistics cannot yield a UK GVA allocation. Hold query-bearing ONS workbook unchanged."
+    },
+    {
+      "id": "R94-HMRC-C017",
+      "kind": "presentation",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F004",
+        "R94-HMRC-F005",
+        "R94-HMRC-F006",
+        "R94-HMRC-F007",
+        "R94-HMRC-F008",
+        "R94-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "pp.2–4, Tables 1, 2a and 2b; p.37 methodology notes"
+        }
+      ],
+      "text": "Proposed Inside fiscal-service evidence view: two separate small line panels of direct payments (basic-rate Gift Aid and GASDS) for tax years ending 2024–26; source rounding and GOV expenditure vs tax relief prominently labelled, no sum or operating metric. Optional third recipient band bar with exact values and separate rounded count labels from contextual evidence only after permissible route. Explain “These are payments administered by HMRC in the tax year, not departmental spending or value added.” Drill to original PDF row, notes and approved source status. No customer-count/market-share pie or unverified processing SLA graphic."
+    },
+    {
+      "id": "R94-HMRC-C018",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F07",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S03",
+          "location": "About this release; Table 2"
+        },
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§§6.3–6.6"
+        },
+        {
+          "source_id": "R94-HMRC-S05",
+          "location": "§§7.3–7.5"
+        }
+      ],
+      "text": "HOLD: three comparable payment years now evidenced; same-scope latest interim monthly/quarterly release not found, annual release anticipates Summer 2027. No claims volume, unique claim completion, actual processing/SLA, audit or recovery count, appeals, digital uptake, unit cost, staffing, service budget or named HMRC accountable leadership in these originals. Request current operational MI, reconciled cost-centre/Resource accounts, role assignments and denominator definitions; absence does not make obligations inapplicable."
+    },
+    {
+      "id": "R94-HMRC-C019",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M16",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S07",
+          "location": "Public directory explanatory paragraph"
+        },
+        {
+          "source_id": "R94-HMRC-S09",
+          "location": "Updates to HMRC internal systems"
+        },
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "A simpler charity registration process"
+        }
+      ],
+      "text": "HOLD: actual Charities Online application/hosting estate, interface specification/integration lifecycle, controls/privacy, resilience and availability, internal-system dependency, contract legal party/counterparty, awards and actual state/expiry and spend remain unverified. Compatibility directory cannot bridge this gap. Request current system ownership and data access inventory plus separate eligible procurement evidence; do not infer vendor or architecture from product listing."
+    },
+    {
+      "id": "R94-HMRC-C020",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F24",
+        "R76-HMRC-M01",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§6.1.1–6.1.5"
+        },
+        {
+          "source_id": "R94-HMRC-S02",
+          "location": "§§2.3–2.4; 2.7"
+        }
+      ],
+      "text": "HOLD: quality report groups Gift Aid and related reliefs together (including certain trusts), while claims Chapter 6.1.2 explicitly excludes donations by trusts and other organisations from basic-rate repayment claims. Distinguish basic-rate ordinary eligible individual donations from trust income/other reliefs; independent tax policy/legal reviewer must reconcile exact eligibility language and current statutory perimeter. No legal interpretation published by pilot."
+    },
+    {
+      "id": "R94-HMRC-C021",
+      "kind": "hypothesis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F12",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-M03",
+        "R76-HMRC-M06",
+        "R76-HMRC-M10",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S09",
+          "location": "Enhancements to the charities service; Updates to HMRC internal systems"
+        },
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "A simpler charity registration process"
+        }
+      ],
+      "text": "Hypothesis to test, not a force/outcome: simplified digital screens and removal of certificate-upload step may change session completion or evidence burden, while enhanced helpline verification may add friction. To test, obtain pre/post same-definition monthly completion, error and service time metrics by channel, adjust for demand/cohort changes, accessibility and exception cases; do not attribute fiscal payment growth to these interventions."
+    },
+    {
+      "id": "R94-HMRC-C022",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "An update to the charities detailed guidance notes; A simpler charity registration process"
+        },
+        {
+          "source_id": "R94-HMRC-S02",
+          "location": "§7.2 Data revision"
+        }
+      ],
+      "text": "Next independent reviewer: recapture the exact 2026 published source revision and verify rights/purpose/audience/lifecycle, canonical HMRC subject and separate scheme roles, every row and measurement basis, novelty against full register; obtain operational owners/current MI; revisit the revised audit guidance upon publication; then model and native-view evidence checks only under independent gates. TPC-004 remains outside research. No commercial opportunity or procurement proposition."
+    },
+    {
+      "id": "R94-HMRC-C023",
+      "kind": "context",
+      "group_ids": [
+        "R94-HMRC-F001",
+        "R94-HMRC-F002",
+        "R94-HMRC-F003",
+        "R94-HMRC-F004",
+        "R94-HMRC-F005",
+        "R94-HMRC-F006",
+        "R94-HMRC-F007",
+        "R94-HMRC-F008",
+        "R94-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "location": "pp.3–4, Table 2a/2b seven payment bands, 2024–2026"
+        }
+      ],
+      "text": "Full rounded payment-band context, in order up to GBP 1,000; GBP 1,001–5,000; 5,001–10,000; 10,001–50,000; 50,001–100,000; 100,001–1m; over 1m. GBP million rows: 2024 10/50/60/220/100/370/790; 2025 10/60/60/230/110/410/850; 2026 10/50/60/230/110/430/980. Organisation counts nearest ten: 2024 23,250/21,870/7,790/10,320/1,420/1,470/190; 2025 23,050/22,300/8,050/10,630/1,530/1,580/190; 2026 22,720/22,340/8,130/10,930/1,670/1,660/210. These are contextual bands with exact locators and rounding preserved, not additional atomic counts. Components may not add to independently rounded totals; the top bands are already referenced atomic groups and must not be appended twice."
+    },
+    {
+      "id": "R94-HMRC-C024",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R94-HMRC-S04",
+          "location": "§§6.3–6.5"
+        },
+        {
+          "source_id": "R94-HMRC-S05",
+          "location": "§§7.3–7.5"
+        },
+        {
+          "source_id": "R94-HMRC-S07",
+          "location": "Directory explanatory statement"
+        },
+        {
+          "source_id": "R94-HMRC-S08",
+          "location": "Using an intermediary or agent; A simpler charity registration process"
+        }
+      ],
+      "text": "Proposed Inside service-flow graphic after admission: donor declaration → charity/CASC recognised by HMRC → authorised official or external intermediary → Charities Online or ChR1 → HMRC assessment and BACS → recipient; separate conditional audit/referral/recovery edges. Show charity regulator registration as separate precondition when applicable, unweighted dotted software compatibility edge to charity-side tools, and Charity Commission regulator role only for England/Wales. Tooltips explain published process vs actual unverified volume and ownership. No width/size coding without MI. Forces view dated September online redesign and December recognition/audit-guidance announcements as reported events; test causal mechanisms separately."
+    }
+  ]
+}
