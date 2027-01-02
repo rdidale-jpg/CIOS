@@ -1,0 +1,648 @@
+{
+  "schema": "groe-863-operational-inputs-v1",
+  "authority_approval": "CIOS-841-8303391146",
+  "prior_operator_pin": "7d78b466347fd0459c65d36e931e11b2a6987358f3ecda3e29eef9f4c5391f61",
+  "prior_subject_pin": "894668f9c6862fa4057340f15615a9ffecddce03308e7297ecbe76e93dffcc11",
+  "prior_source_pin": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+  "prior_catalogue": {
+    "commit": "821fda68cc8a3a610802ad90f2a259593480d05c",
+    "sha256": "c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9"
+  },
+  "previous_reviewer": "3c91d4f3dee4870cf620feb786c4b1ee2cb72f0e",
+  "new_source_policy": {
+    "authority_reference": "CIOS-841-8284644052",
+    "categories": [
+      {
+        "category_id": "groe-aviation-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-aviation-minimal-facts",
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-aviation-acquisition",
+        "max_atoms_per_revision": 11,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/"
+        ],
+        "publisher": "HM Revenue & Customs",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-aviation-terms"
+      },
+      {
+        "category_id": "groe-telecommunications-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-telecommunications-minimal-facts",
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-telecommunications-acquisition",
+        "max_atoms_per_revision": 2,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://www.orr.gov.uk/media/26170/"
+        ],
+        "publisher": "Office of Rail and Road",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-telecommunications-terms"
+      },
+      {
+        "category_id": "groe-energy-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-energy-minimal-facts",
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-energy-acquisition",
+        "max_atoms_per_revision": 6,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/"
+        ],
+        "publisher": "HM Revenue & Customs",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-energy-terms"
+      },
+      {
+        "category_id": "groe-technology-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-technology-minimal-facts",
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-technology-acquisition",
+        "max_atoms_per_revision": 6,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/"
+        ],
+        "publisher": "HM Revenue & Customs",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-technology-terms"
+      },
+      {
+        "category_id": "groe-government-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-government-minimal-facts",
+        "document_category": "issuer_results",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-government-acquisition",
+        "max_atoms_per_revision": 3,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/"
+        ],
+        "publisher": "Civil Service Commission",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-government-terms"
+      },
+      {
+        "category_id": "groe-banking-official-20270101",
+        "cumulative_review_reference": "R841-8284644052-banking-minimal-facts",
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "lanes": [
+          "monetary"
+        ],
+        "lawful_acquisition_reference": "R841-8284644052-banking-acquisition",
+        "max_atoms_per_revision": 6,
+        "max_revisions": 1,
+        "prefixes": [
+          "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/"
+        ],
+        "publisher": "HM Revenue & Customs",
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "terms_review_reference": "R841-8284644052-banking-terms"
+      },
+      {
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "max_revisions": 500,
+        "max_atoms_per_revision": 1000,
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "category_id": "groe-transport-scotland-section70",
+        "publisher": "Transport Scotland",
+        "prefixes": [
+          "https://www.transport.gov.scot/media/"
+        ],
+        "lanes": [
+          "monetary"
+        ],
+        "url_templates": [
+          "https://www.transport.gov.scot/media/{asset}/transport-scotland-section-70-return-{fy}.pdf"
+        ],
+        "lawful_acquisition_reference": "r123-scottish-direct-originals-review",
+        "cumulative_review_reference": "r123-section70-minimal-facts-review",
+        "terms_review_reference": "r123-scottish-crown-ogl-final-page-review"
+      },
+      {
+        "document_category": "official_statistics",
+        "exceptions": [],
+        "max_revisions": 500,
+        "max_atoms_per_revision": 1000,
+        "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+        "category_id": "groe-dgac-market-share-statistics",
+        "publisher": "DGAC (French Ministry of Transport)",
+        "prefixes": [
+          "https://www.ecologie.gouv.fr/sites/default/files/documents/"
+        ],
+        "lanes": [
+          "structured"
+        ],
+        "url_templates": [
+          "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_{year}_V-11-25.pdf",
+          "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_{year}_0.pdf",
+          "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf"
+        ],
+        "lawful_acquisition_reference": "r123-dgac-direct-originals-review",
+        "cumulative_review_reference": "r123-dgac-minimal-facts-review",
+        "terms_review_reference": "r123-dgac-etalab-legal-notice-review"
+      }
+    ],
+    "decision_state": "approved",
+    "reviewer_sha": "24abf87cda1e6664c318ccd114d84a17528791f9",
+    "schema": "groe-standing-source-registration-v2",
+    "valid_from": "2027-01-01T00:00:00Z",
+    "valid_until": "2027-01-08T23:59:59Z"
+  },
+  "new_source_pin": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+  "new_subject_entries": [
+    {
+      "policy": {
+        "allowed_axes": [
+          [
+            "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Air Discount Scheme scheme only",
+            "air_discount_scheme_grant_payments",
+            "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Subsidised Air Services scheme only",
+            "subsidised_air_services_grant_payments",
+            "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_liabilities_declared",
+            "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_liabilities_declared",
+            "liabilities declared on APD trader returns; published; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_receipts",
+            "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_receipts",
+            "cash received into HMRC bank accounts; published; rounded to nearest million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "confidence": 100,
+        "lane": "monetary",
+        "max_atoms": 1,
+        "max_groups_per_cycle": 10,
+        "proposal_group": "2c5be48859947f2d456b213b45bcd2ccc4a198c8018f2fef50c8306ef2082e7c",
+        "sector": "aviation",
+        "subject": "UK Commercial Aviation",
+        "valid_until": "2027-01-08T23:59:59Z",
+        "version": "li8-factual-append-only-v2"
+      },
+      "identity": {
+        "evidence_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "name": "UK Commercial Aviation",
+        "public_subject_id": "groe-industry-gb-aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "sector": "telecommunications",
+        "subject": "UK Telecommunications",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+            "rail_enhancement_programme_expenditure",
+            "Actual scheme expenditure, regulatory cash prices, not telecom-only",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+            "rail_enhancement_programme_expenditure",
+            "Actual cumulative CP6 scheme expenditure, regulatory cash prices; includes FY24",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 1,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "cdcafc73804e46a6fec89c1677a2e28328a3e20165482f2f065cc547d8f62b6f"
+      },
+      "identity": {
+        "evidence_sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684",
+        "evidence_url": "https://www.orr.gov.uk/media/26170/download",
+        "name": "UK Telecommunications",
+        "public_subject_id": "groe-industry-gb-telecommunications",
+        "scope": "UK telecommunications connectivity market; network operators, service providers, infrastructure, regulatory and material enabling roles; adjacent media, sport or digital programmes only with explicit telecom relevance.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "sector": "energy",
+        "subject": "UK Energy & Utilities",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+            "landfill_tax_cash_receipts",
+            "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+            "aggregates_levy_cash_receipts",
+            "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 1,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "9cebec0baac56910932ce340cbe0d6d80706af0e8df0d8f96e1e4636ddd129c5"
+      },
+      "identity": {
+        "evidence_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "name": "UK Energy & Utilities",
+        "public_subject_id": "groe-industry-gb-energy",
+        "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "sector": "technology",
+        "subject": "UK Technology",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "UK all-sector Patent Box fiscal comparator; not technology-sector totals",
+            "patent_box_tax_relief",
+            "Patent Box tax relief derived by HMRC from company corporation tax returns for accounting periods ending in financial year, nominal; published nearest GBP million; September 2026 release",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK all-sector Patent Box fiscal comparator; not technology-sector totals",
+            "patent_box_eligible_profits",
+            "Profits eligible for Patent Box relief from corporation tax returns for accounting periods ending in financial year, nominal, published nearest GBP million; September 2026 release",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 2,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "3792249a6f05a5f8751b6ba405a6683e0ca4ed6dc141ed26566b0cc229e6d145"
+      },
+      "identity": {
+        "evidence_sha256": "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "name": "UK Technology",
+        "public_subject_id": "groe-industry-gb-technology",
+        "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "sector": "government",
+        "subject": "UK Central Government",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "net_cash_from_operating_activities",
+            "cash-flow statement; signed flow as printed; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "net_cash_from_financing_activities",
+            "cash-flow statement; signed flow as printed; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "grant_in_aid_from_sponsor",
+            "sponsor grant-in-aid credited to general reserve; financing not revenue; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 3,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "c818ab6dfaeabade3a5abe49c9089c1aa09717cead4e4aed923e2c19acffd345"
+      },
+      "identity": {
+        "evidence_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "name": "UK Central Government",
+        "public_subject_id": "groe-industry-gb-central-government",
+        "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "sector": "banking",
+        "subject": "UK Banking",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "bank_levy_receipts",
+            "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "bank_surcharge_receipts",
+            "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 2,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "174b8f98d730111161cc9548fe824fab486c3d8cf8e36d3bc155f096b1a290d7"
+      },
+      "identity": {
+        "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "name": "UK Banking",
+        "public_subject_id": "groe-industry-gb-banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry"
+      }
+    },
+    {
+      "policy": {
+        "subject": "easyJet plc",
+        "sector": "aviation",
+        "lane": "structured",
+        "version": "li8-factual-append-only-v2",
+        "max_atoms": 1,
+        "confidence": 100,
+        "max_groups_per_cycle": 10,
+        "proposal_group": "22b493a6c17427bd82723267829881894ef006d3aeba091ed329187a66cc2c00",
+        "valid_until": "2027-01-08T23:59:59Z",
+        "allowed_axes": [
+          [
+            "DGAC Groupe EasyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse); low-cost carrier passenger traffic touching metropolitan France, domestic and international",
+            "low_cost_carrier_market_share",
+            "Reported Table 3 Part 2024 for Groupe EasyJet, original decimal percent 32,1%; not all carriers or UK operations; denominator: all TBC passenger traffic touching metropolitan France, 77.4 million displayed.",
+            "actual",
+            "percent"
+          ],
+          [
+            "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "direct_passenger_market_share",
+            "Reported Table 11 market share; literal EASYJET UK, displayed 22%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 20,0 million passengers",
+            "actual",
+            "percent"
+          ],
+          [
+            "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "direct_passenger_market_share",
+            "Reported Table 11 market share; literal EASYJET UK, displayed 23,7%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,1 million passengers",
+            "actual",
+            "percent"
+          ],
+          [
+            "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "direct_passenger_market_share",
+            "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+            "actual",
+            "percent"
+          ]
+        ]
+      },
+      "identity": {
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+        "name": "easyJet plc",
+        "type": "enterprise",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "evidence_url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+        "evidence_sha256": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31"
+      }
+    }
+  ],
+  "proof_anchor": "groe:public-subject-commission:4ff6587c11b6154377a6d4ebf96822d8469271501f98e03f1818d5b13c01d85c",
+  "lanes": {
+    "groe:public-subject-commission:4ff6587c11b6154377a6d4ebf96822d8469271501f98e03f1818d5b13c01d85c": {
+      "previous_policy_sha256": "30e24b1070f440beea3f9da26d4f1ab40f997ee655740f88ea31946024d36f8a",
+      "source_category_ids": [
+        "groe-aviation-official-20270101",
+        "groe-transport-scotland-section70"
+      ]
+    },
+    "groe:public-subject-commission:41aacf296fe9870061311bd181345014c0574a9eced289cc4a297061ede59285": {
+      "previous_policy_sha256": "ad8056f5151c21c0feeb7cc2453967f602528a29a2851085f72f2a46e7f62125",
+      "source_category_ids": [
+        "groe-telecommunications-official-20270101"
+      ]
+    },
+    "groe:public-subject-commission:394f55b076a00474e0a313331d3149bd80fb406764bab335732cf2110103804f": {
+      "previous_policy_sha256": "e18285dc922cbad7c90078b74b4f8651bbbd7bc13bac5324fd8370bef7824859",
+      "source_category_ids": [
+        "groe-energy-official-20270101"
+      ]
+    },
+    "groe:public-subject-commission:538d258100398c2829b5c89ddc3188f20d8d0449560658e36aafa45a1c2970f2": {
+      "previous_policy_sha256": "ee22b1d98a76f1b49c8d7b3eb85c1b0e42aeb69b7c078473c1e08462edf13147",
+      "source_category_ids": [
+        "groe-technology-official-20270101"
+      ]
+    },
+    "groe:public-subject-commission:784c238e50540738897ba6686c5ce4d0daecf0b88dc758ed7f37961e858b7f4d": {
+      "previous_policy_sha256": "def93cf4bdc74ea1550cb2a3aa4b71de3115d5516764b05e6030448a81efb248",
+      "source_category_ids": [
+        "groe-government-official-20270101"
+      ]
+    },
+    "groe:public-subject-commission:84c97a32e28adb5c671af3f3087be9310ac53cd191d4b93d23f7574f86588357": {
+      "previous_policy_sha256": "6db9976473bfd1a864782166a408df1a34995acd7095015e2b3f551fbfc877c0",
+      "source_category_ids": [
+        "groe-banking-official-20270101"
+      ]
+    },
+    "groe:public-subject-commission:215da7318a34b6f01f50e7474ea915c5bbd44e0b42f1b71900bafa6a0df46997": {
+      "previous_policy_sha256": "4ece27091a23369c4d51a94cc31351c0d572e5054b9506ec17a128e7925077d5",
+      "source_category_ids": [
+        "groe-dgac-market-share-statistics"
+      ]
+    }
+  },
+  "new_catalogue": {
+    "commit": "821fda68cc8a3a610802ad90f2a259593480d05c",
+    "sha256": "c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9"
+  },
+  "new_native_identities": [
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-aviation",
+        "name": "UK Commercial Aviation",
+        "type": "industry",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "evidence_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Commercial Aviation"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-telecommunications",
+        "name": "UK Telecommunications",
+        "type": "industry",
+        "scope": "UK telecommunications connectivity market; network operators, service providers, infrastructure, regulatory and material enabling roles; adjacent media, sport or digital programmes only with explicit telecom relevance.",
+        "evidence_url": "https://www.orr.gov.uk/media/26170/download",
+        "evidence_sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Telecommunications",
+        "UK Telecommunications Industry Twin"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-energy",
+        "name": "UK Energy & Utilities",
+        "type": "industry",
+        "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "evidence_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Energy & Utilities"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-technology",
+        "name": "UK Technology",
+        "type": "industry",
+        "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "evidence_sha256": "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Technology"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-central-government",
+        "name": "UK Central Government",
+        "type": "industry",
+        "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "evidence_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Central Government"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-banking",
+        "name": "UK Banking",
+        "type": "industry",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "UK Banking and wider Financial Services",
+        "UK Banking Industry Twin"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+        "name": "easyJet plc",
+        "type": "enterprise",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "evidence_url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+        "evidence_sha256": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31"
+      },
+      "parent_public_subject_id": "groe-industry-gb-aviation",
+      "aliases": [
+        "easyJet",
+        "EasyJet plc",
+        "easyJet Group"
+      ]
+    }
+  ],
+  "exact_candidate": "638b40bed6d4a407e2fb32c48ed9b677224caa5d",
+  "exact_base": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "candidate_tree": "14f3c3a5ffc9225225e859e878dfc8536f5aaec9",
+  "scope": "Exact #863 performance reviewer rotation only. Same independently accepted Source categories, owner approvals, term, seven identity/policy/ACL bindings and bare catalogue. Current #862 six recurring proof and unopened easyJet routing records preserved. No public-use or certification decisions inferred. Derive settings only after exact R1 and main parent/tree verification.",
+  "source_transition_previous_policy_sha256": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+  "new_reviewer": "24abf87cda1e6664c318ccd114d84a17528791f9",
+  "reviewer_tree": "cc8f45758792ee9704924f8232c159e267f177eb",
+  "reviewer_envelope_sha256": "05b58799da9587a9b7f1f547b4f6b5fd6b31915591bd81e3284e1aac2d44a566",
+  "release_owner_instruction_ref": "2 January 2027 current chat: resolve this performance bottleneck now without another sprint if possible; keep going until all seven live twins and easyJet and Aviation genuine certification; no manual intervention."
+}
