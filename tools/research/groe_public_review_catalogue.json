@@ -5205,6 +5205,345 @@
         "source_encoding": "gbp_prefix",
         "source_sign": "signed"
       }
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "kind": "decimal",
+      "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+      "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+      "format": "pdf",
+      "selector": [
+        "box",
+        64,
+        3874,
+        2614,
+        4046,
+        2617
+      ],
+      "context": [
+        [
+          [
+            "box",
+            64,
+            866,
+            2614,
+            1404,
+            2617
+          ],
+          "EasyJet Europe"
+        ],
+        [
+          [
+            "box",
+            64,
+            3705,
+            1737,
+            4213,
+            1740
+          ],
+          "Quota su tot"
+        ],
+        [
+          [
+            "box",
+            64,
+            3426,
+            1439,
+            4093,
+            1442
+          ],
+          "totalità dei vettori"
+        ],
+        [
+          [
+            "box",
+            1,
+            593,
+            1724,
+            1695,
+            1727
+          ],
+          "2024"
+        ],
+        [
+          [
+            "box",
+            63,
+            3569,
+            2446,
+            4065,
+            2449
+          ],
+          "182,4"
+        ],
+        [
+          [
+            "box",
+            64,
+            2681,
+            2614,
+            3063,
+            2617
+          ],
+          "13.727.432"
+        ]
+      ],
+      "publisher": "Ente Nazionale per l’Aviazione Civile (ENAC)",
+      "published": "2025-07-10",
+      "retrieved": "2027-01-02",
+      "locator": "ENAC Dati di traffico 2024, p64, EasyJet Europe carrier row, Quota su tot; numerator 13.727.432; denominator 182,4 million passengers. See original methodology and carrier classification.",
+      "label": "Quota su tot",
+      "review_ref": "r127-enac-independent-original-review-20270102",
+      "structured_normalization": {
+        "candidate_axes": [
+          "market_share",
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+          "2024-01-01/2024-12-31",
+          "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "percent"
+        ],
+        "source_axes": [
+          "EasyJet Europe",
+          "Quota su tot",
+          "totalità dei vettori",
+          "2024",
+          "182,4",
+          "%"
+        ],
+        "source_encoding": "decimal_comma_percent"
+      }
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "low_cost_carrier_market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "kind": "decimal",
+      "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+      "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+      "format": "pdf",
+      "selector": [
+        "box",
+        68,
+        3825,
+        4418,
+        4014,
+        4421
+      ],
+      "context": [
+        [
+          [
+            "box",
+            68,
+            864,
+            4418,
+            1341,
+            4421
+          ],
+          "EasyJet Europe"
+        ],
+        [
+          [
+            "box",
+            68,
+            3691,
+            3911,
+            4142,
+            3914
+          ],
+          "Quota su tot"
+        ],
+        [
+          [
+            "box",
+            68,
+            3063,
+            1227,
+            3861,
+            1230
+          ],
+          "vettori low cost"
+        ],
+        [
+          [
+            "box",
+            1,
+            593,
+            1724,
+            1695,
+            1727
+          ],
+          "2024"
+        ],
+        [
+          [
+            "box",
+            68,
+            4587,
+            1227,
+            4865,
+            1230
+          ],
+          "114,2"
+        ],
+        [
+          [
+            "box",
+            68,
+            2756,
+            4418,
+            3094,
+            4421
+          ],
+          "13.727.432"
+        ]
+      ],
+      "publisher": "Ente Nazionale per l’Aviazione Civile (ENAC)",
+      "published": "2025-07-10",
+      "retrieved": "2027-01-02",
+      "locator": "ENAC Dati di traffico 2024, p68, EasyJet Europe carrier row, Quota su tot; numerator 13.727.432; denominator 114,2 million passengers. See original methodology and carrier classification.",
+      "label": "Quota su tot",
+      "review_ref": "r127-enac-independent-original-review-20270102",
+      "structured_normalization": {
+        "candidate_axes": [
+          "market_share",
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "2024-01-01/2024-12-31",
+          "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "percent"
+        ],
+        "source_axes": [
+          "EasyJet Europe",
+          "Quota su tot",
+          "vettori low cost",
+          "2024",
+          "114,2",
+          "%"
+        ],
+        "source_encoding": "decimal_comma_percent"
+      }
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "low_cost_carrier_market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "kind": "decimal",
+      "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+      "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+      "format": "pdf",
+      "selector": [
+        "box",
+        67,
+        3826,
+        5065,
+        4015,
+        5068
+      ],
+      "context": [
+        [
+          [
+            "box",
+            67,
+            864,
+            5065,
+            1341,
+            5068
+          ],
+          "EasyJet Europe"
+        ],
+        [
+          [
+            "box",
+            67,
+            3691,
+            4289,
+            4143,
+            4292
+          ],
+          "Quota su tot"
+        ],
+        [
+          [
+            "box",
+            67,
+            3064,
+            1268,
+            3861,
+            1271
+          ],
+          "vettori low cost"
+        ],
+        [
+          [
+            "box",
+            22,
+            3531,
+            971,
+            3941,
+            974
+          ],
+          "2025"
+        ],
+        [
+          [
+            "box",
+            67,
+            4586,
+            1268,
+            4865,
+            1271
+          ],
+          "121,7"
+        ],
+        [
+          [
+            "box",
+            67,
+            2756,
+            5065,
+            3094,
+            5068
+          ],
+          "14.731.109"
+        ]
+      ],
+      "publisher": "Ente Nazionale per l’Aviazione Civile (ENAC)",
+      "published": "2026-07-07",
+      "retrieved": "2027-01-02",
+      "locator": "ENAC Dati di traffico 2025, p67, EasyJet Europe carrier row, Quota su tot; numerator 14.731.109; denominator 121,7 million passengers. See original methodology and carrier classification.",
+      "label": "Quota su tot",
+      "review_ref": "r127-enac-independent-original-review-20270102",
+      "structured_normalization": {
+        "candidate_axes": [
+          "market_share",
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "2025-01-01/2025-12-31",
+          "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "percent"
+        ],
+        "source_axes": [
+          "EasyJet Europe",
+          "Quota su tot",
+          "vettori low cost",
+          "2025",
+          "121,7",
+          "%"
+        ],
+        "source_encoding": "decimal_comma_percent"
+      }
     }
   ],
   "legacy_reviews": [],
@@ -5414,7 +5753,7 @@
       "max_atoms": 1,
       "confidence": 100,
       "max_groups_per_cycle": 10,
-      "proposal_group": "22b493a6c17427bd82723267829881894ef006d3aeba091ed329187a66cc2c00",
+      "proposal_group": "3bb5b9b2debba8b80be09a762f7bf6aa0c5992047374679f7d2c49690c87fb1e",
       "valid_until": "2027-01-08T23:59:59Z",
       "allowed_axes": [
         [
@@ -5442,6 +5781,27 @@
           "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
           "direct_passenger_market_share",
           "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+          "actual",
+          "percent"
+        ],
+        [
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+          "market_share",
+          "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "actual",
+          "percent"
+        ],
+        [
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "low_cost_carrier_market_share",
+          "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "actual",
+          "percent"
+        ],
+        [
+          "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "low_cost_carrier_market_share",
+          "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
           "actual",
           "percent"
         ]

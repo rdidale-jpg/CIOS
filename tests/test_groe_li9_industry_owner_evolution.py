@@ -62,7 +62,7 @@ def test_exact_industry_owner_and_current_cut():
     catalogue="tools/research/groe_public_review_catalogue.json"
     assert git("ls-tree",industry.APPROVED_HEAD,"--",catalogue)==b""
     assert sha256((ROOT/catalogue).read_bytes()).hexdigest()==certification.PINS[catalogue]
-    assert (ROOT/catalogue).read_bytes()==git("show",certification.REVIEWER+":"+catalogue)
+    assert (ROOT/catalogue).read_bytes()==git("show",certification.LANE_BARE+":"+catalogue)
 
 
 @pytest.fixture

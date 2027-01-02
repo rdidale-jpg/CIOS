@@ -29,7 +29,7 @@ SOURCE_ENV = 'FLORA_LI7_SOURCE_AUTHORITY_SHA256'
 SCHEDULE_ENV = 'FLORA_GROE_PORTFOLIO_SCHEDULE_MODE'
 ON_DEMAND_ENV = 'FLORA_GROE_PORTFOLIO_ON_DEMAND'
 ON_DEMAND_EVENT = 'issue_comment'
-ON_DEMAND_REVIEWER = '24abf87cda1e6664c318ccd114d84a17528791f9'
+ON_DEMAND_REVIEWER = '65fdc8a173e428d4cc7817e6c80eeb436ab6b7b7'
 ON_DEMAND_ISSUE = 841
 ON_DEMAND_COMMAND = 'Groe operator request: execute one bounded governed cycle.'
 MANAGED_EVENTS = ('schedule', ON_DEMAND_EVENT)
@@ -69,13 +69,13 @@ def hex_value(value, n):
     return isinstance(value, str) and re.fullmatch('[a-f0-9]{'+str(n)+'}', value) is not None
 
 
-def scheduled_mode():
+def scheduled_mode(marker=None):
     # Separate revocable production event permission; absent is a denial.
     mode=os.getenv(SCHEDULE_ENV, 'disabled')
     require(mode in ('disabled','proposal','deliver'))
     if mode!='disabled':
         from . import integration_operator_commission as commission
-        return commission.effective_mode(mode)
+        return commission.effective_mode(mode,marker)
     return mode
 
 
@@ -187,11 +187,12 @@ class Verified:
     local_binding_guard: object = field(default=None, repr=False, compare=False)
     catalogue: tuple | None = None
     main_sha: str | None = None
+    public_marker: tuple | None = None
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
         if self.event in MANAGED_EVENTS:
-            require(managed_event(self.event) and scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled'
+            require(managed_event(self.event) and scheduled_mode(dict(self.public_marker) if self.public_marker is not None else None)==self.scheduled_authority and self.scheduled_authority!='disabled'
                     and catalogue_pin()==self.catalogue)
         if self.local_binding_guard is not None:
             self.local_binding_guard(purpose)
@@ -221,6 +222,7 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     event=claims.get('event_name')
     scheduled='disabled'
     catalogue=None
+    public_marker=None
     if event in MANAGED_EVENTS:
         require(managed_event(event))
         if event==ON_DEMAND_EVENT:
@@ -231,7 +233,11 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
             require(claims.get('actor_id')==OWNER_ID and trust.workflow_sha==ON_DEMAND_REVIEWER
                     and commission.armed()
                     and catalogue_pin() is not None)
-        scheduled=scheduled_mode()
+        marker=review.get('public_subject')
+        if marker is not None:
+            require(isinstance(marker,dict) and all(isinstance(k,str) and isinstance(v,str) for k,v in marker.items()))
+            public_marker=tuple(sorted(marker.items()))
+        scheduled=scheduled_mode(marker)
         require('fact_lane' in review and ((scheduled=='proposal' and offer is not None)
                 or (scheduled=='deliver' and offer is None)))
         catalogue=catalogue_pin()
@@ -272,4 +278,4 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     require(2048<=modulus.bit_length()<=4096 and exponent==65537)
     rsa.RSAPublicNumbers(exponent,modulus).public_key().verify(
         _b64(encoded[2]), '.'.join(encoded[:2]).encode('ascii'),padding.PKCS1v15(),hashes.SHA256())
-    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled,catalogue=catalogue,main_sha=claims['sha'])
+    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled,catalogue=catalogue,main_sha=claims['sha'],public_marker=public_marker)

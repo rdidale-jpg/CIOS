@@ -56,7 +56,14 @@ def settings(plan, pin, entries):
     require(anchor is not None and anchor['identity']['type']=='industry'
             and anchor['policy']['sector']=='aviation')
     for k,lane in s['lanes'].items():
-        d._keys(lane,('previous_policy_sha256','source_category_ids'))
+        replacement=lane.get('unopened_proof_replacement')
+        d._keys(lane,('previous_policy_sha256','source_category_ids')+
+                (('unopened_proof_replacement',) if replacement is not None else ()))
+        if replacement is not None:
+            d._keys(replacement,('previous_group','replacement_group'))
+            require(lane['previous_policy_sha256'] is not None
+                    and all(att.hex_value(v,64) for v in replacement.values())
+                    and replacement['previous_group']!=replacement['replacement_group'])
         require(lane['previous_policy_sha256'] is None or att.hex_value(lane['previous_policy_sha256'],64))
         ids=lane['source_category_ids']
         require(type(ids) is list and 0<len(ids)<=500 and len(set(ids))==len(ids)
@@ -73,11 +80,17 @@ def categories(entry, lane):
     return selected
 
 
-def _preserve(old, new):
+def _preserve(old, new, *, unopened_replacement=None):
     # Only expressly additive exact terms, never a change of target, review
     # class, confidence, designated first proof or end date. A separately
     # approved term renewal is intentionally not inferred.
     mutable={'allowed_axes','max_atoms','max_groups_per_cycle'}
+    if unopened_replacement is not None:
+        require(old['proposal_group']==unopened_replacement['previous_group']
+                and new['proposal_group']==unopened_replacement['replacement_group']
+                and old['max_atoms']==new['max_atoms']
+                and old['max_groups_per_cycle']==new['max_groups_per_cycle'])
+        mutable.add('proposal_group')
     require({k:v for k,v in old.items() if k not in mutable}==
             {k:v for k,v in new.items() if k not in mutable}
             and set(map(tuple,old['allowed_axes']))<=set(map(tuple,new['allowed_axes']))
@@ -99,17 +112,39 @@ def _unopened_prior_lane(db,op,control,old,s,pid,current,row,entry,cats):
     it was newly introduced; negative or partial policy history is a HOLD.
     No new permission or factual operation is established here.
     """
-    prior_sha=old.get('successor_sha256')
-    require(att.hex_value(prior_sha,64))
-    history=op._stored(db,HISTORY+prior_sha)
-    require(history is not None and att.digest(history)==old['history_sha256']
-            and history['successor_sha256']==prior_sha
-            and sorted(history['records'])==old['continued']
-            and pid not in old['continued'] and pid not in history['predecessor']['specs']
-            and op._stored(db,op.PREFIX+history['predecessor']['manifest_sha256'])==history['predecessor']
-            and current['binding']['policy']==row['binding']['policy']
-            and s['previous_catalogue']==att.catalogue_binding(att.catalogue_pin())
-            and control.operator._tables(db)=='current'
+    # Verify every immutable predecessor until the lane's original addition.
+    # A further release must never treat an existing but unproved lane as new.
+    prior=old;seen=set()
+    for _ in range(32):
+        prior_sha=prior.get('successor_sha256')
+        require(att.hex_value(prior_sha,64) and prior_sha not in seen)
+        seen.add(prior_sha)
+        history=op._stored(db,HISTORY+prior_sha)
+        require(history is not None and att.digest(history)==prior['history_sha256']
+                and history['successor_sha256']==prior_sha
+                and sorted(history['records'])==prior['continued']
+                and pid not in prior['continued']
+                and op._stored(db,op.PREFIX+history['predecessor']['manifest_sha256'])==history['predecessor'])
+        predecessor=history['predecessor']
+        if pid not in predecessor['specs']:
+            break
+        require(pid in history.get('unopened',[]) and pid in prior['specs']
+                and all(prior['specs'][pid][k]==predecessor['specs'][pid][k]
+                        for k in ('key','identity_sha256')))
+        prior=predecessor
+    else:
+        require(False)
+    replacement=s.get('lanes',{}).get(row.get('key'),{}).get('unopened_proof_replacement')
+    if replacement is None:
+        require(current['binding']['policy']==row['binding']['policy']
+                and s['previous_catalogue']==att.catalogue_binding(att.catalogue_pin()))
+    else:
+        # Exact old and new groups are individually pinned by the operator.
+        # The previous catalogue is independently checked against each of
+        # the carried recurring records in _existing. No grant exists here.
+        _preserve(current['binding']['policy'],row['binding']['policy'],unopened_replacement=replacement)
+        require(s['previous_catalogue']!=att.catalogue_binding(att.catalogue_pin()))
+    require(control.operator._tables(db)=='current'
             and control._get(db,pid) is None
             and not db.execute('SELECT 1 FROM integration_promotion_policies WHERE policy_id=?',(pid,)).fetchone()
             and not db.execute('SELECT 1 FROM integration_promotion_receipts WHERE policy_id=?',(pid,)).fetchone()
@@ -148,8 +183,10 @@ def _existing(db, op, control, old, anchor, s, rows, entries):
                 and current['public_identity_sha256']==row['public_identity_sha256']
                 and current['binding']['scope']==row['binding']['scope']
                 and current['binding']['policy_id']==pid)
-        _preserve(current['binding']['policy'],p)
         rec=control._get(db,pid)
+        replacement=lane.get('unopened_proof_replacement')
+        require(replacement is None or rec is None)
+        _preserve(current['binding']['policy'],p,unopened_replacement=replacement)
         if rec is None:
             _unopened_prior_lane(db,op,control,old,s,pid,current,row,entry,cats)
             unopened.add(pid);newrows.append(row)
