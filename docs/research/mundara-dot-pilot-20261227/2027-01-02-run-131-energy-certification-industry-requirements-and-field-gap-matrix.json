@@ -1,0 +1,1785 @@
+{
+  "run_index": 131,
+  "wave": 7,
+  "slot_local": "2027-01-02T15:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+  "exact_expected_parent": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+  "proposed_calibration_only": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only existing PR #809, no Source, ACL, canonical/model, served, certification, promotion, schedule or deployment mutations.",
+  "scope": "Existing UK Energy & Utilities; CCC cross-industry statutory advisory/oversight role, not new or independently bound enterprise.",
+  "requirements_crosswalk": {
+    "UKE": {
+      "industry_scope": "Climate Change Committee (statutory Committee on Climate Change), whole UK non-departmental public body",
+      "proposed_I01_I08": {
+        "I01": [
+          "UKE-01",
+          "UKE-02"
+        ],
+        "I02": [
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06"
+        ],
+        "I03": [
+          "UKE-07",
+          "UKE-08",
+          "UKE-09",
+          "UKE-10"
+        ],
+        "I04": [
+          "UKE-11",
+          "UKE-12"
+        ],
+        "I05": [
+          "UKE-13",
+          "UKE-14"
+        ],
+        "I06": [
+          "UKE-15",
+          "UKE-16",
+          "UKE-17",
+          "UKE-18"
+        ],
+        "I07": [
+          "UKE-19",
+          "UKE-20",
+          "UKE-21"
+        ],
+        "I08": [
+          "UKE-22",
+          "UKE-23",
+          "UKE-24"
+        ]
+      },
+      "native_industry_schedule": [
+        {
+          "requirement_id": "UKE-01",
+          "name": "Geographic/economic perimeter and exclusions",
+          "proposed_family": "I01",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[0]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Confirm exact current authorised industry perimeter and independently bind statutory whole-body CCC as advisory cross-sector role; no energy-only accounts inferred.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-02",
+          "name": "Official classifications and overlap",
+          "proposed_family": "I01",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[1]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Reconcile CCC cross-sector role with authoritative classification and no double counting of intra-government grants/sponsor totals; SIC/GVA crosswalk still held.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-03",
+          "name": "Economic size and contribution",
+          "proposed_family": "I02",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[2]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-REPORTING-BREAKS",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Use scoped CCC annual cost/funding/position only; obtain actual energy industry economic scale and contribution originals; resolve FY24 stock conflict.",
+          "target_native_view": "Landscape/Inside/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-04",
+          "name": "Demand and activity time series",
+          "proposed_family": "I02",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[3]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Retain CCC timely advisory outputs as role activity only. Obtain canonical energy demand/activity series and authoritative actual material population.",
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-05",
+          "name": "Economic mechanisms by major role",
+          "proposed_family": "I02",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[4]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-REPORTING-BREAKS",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-STOCK-CONFLICT"
+            ]
+          },
+          "remaining_action": "Verify financing mechanism, role costs and relative materiality; revenue vs grant flows not conflated.",
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-06",
+          "name": "Historical comparable periods",
+          "proposed_family": "I02",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[5]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE",
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-REPORTING-BREAKS",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT"
+            ]
+          },
+          "remaining_action": "Review FY22–FY26 comparable accounts, lease presentation and exact temporal conflicts; current interim data unobserved.",
+          "target_native_view": "Landscape/Inside/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-07",
+          "name": "Material participant population and tier approvals",
+          "proposed_family": "I03",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[6]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Obtain current independently authorised role census, population/tier/scope; bind existing material role without creating new enterprise.",
+          "target_native_view": "Landscape",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-08",
+          "name": "Core role profiles",
+          "proposed_family": "I03",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[7]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Do not substitute CCC oversight for core generator, network, supply/infrastructure operator profiles; respective retained gaps continue.",
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-09",
+          "name": "Enabling and oversight role profiles",
+          "proposed_family": "I03",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[8]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE",
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Independently validate new oversight role and materiality, sponsors, published actual role activity and cross-industry link; verify existing exact identity.",
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-10",
+          "name": "Competition and structure",
+          "proposed_family": "I03",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[9]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "CCC impartial advice is not a competitive market participant; independently assess sector competition, market concentration and alternatives; no unsupported classification.",
+          "target_native_view": "Landscape/Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-11",
+          "name": "Role value chains",
+          "proposed_family": "I04",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[10]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE",
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Map statutory evidence/advice handoff to policymakers and subsequent sector implementation using distinct evidence; CCC operational cost and capacity are role-level only.",
+          "target_native_view": "Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-12",
+          "name": "Dependencies and control points",
+          "proposed_family": "I04",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[11]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Verify exact dependency state, funding timing and shared service control; no live control/readback or implied source permission.",
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-13",
+          "name": "Customers and demand alternatives",
+          "proposed_family": "I05",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[12]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Evidence identifies UK/devolved governments as advice recipients; not individual buyer intent; map actual industry demand/customer alternatives independently.",
+          "target_native_view": "Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-14",
+          "name": "Suppliers and inter-industry dependencies",
+          "proposed_family": "I05",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[13]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Review evidenced Defra digital, GPA property and FCDO collaboration links against exact current contracts/roles; no invented procurement opportunity.",
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-15",
+          "name": "Regulatory landscape and dated obligations",
+          "proposed_family": "I06",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[14]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REMIT",
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Verify enacted statutory budget obligations and latest government decisions separately from CCC self-reported advice milestones.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-16",
+          "name": "Economic, societal and environmental forces",
+          "proposed_family": "I06",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[15]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Find actual evidence of energy-related regulatory, economic and environmental outcomes; CCC scenario conclusions remain contextual.",
+          "target_native_view": "Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-17",
+          "name": "Technology and competitive disruption",
+          "proposed_family": "I06",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[16]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Review current shared digital/IT transition state, sector technology adoption and measured disruption as separate scope; no inferred vendor contract.",
+          "target_native_view": "Forces/Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-18",
+          "name": "PESTLE, Five Forces, SWOT synthesis",
+          "proposed_family": "I06",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[17]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Independently assess force models with dated evidence, explicit inference and causal caveats; do not infer force status from news/model assertions.",
+          "target_native_view": "Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-19",
+          "name": "Structural change and programmes",
+          "proposed_family": "I07",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[18]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-ACCOUNTABILITY",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Track corporate services and Climate Change Risk Assessment programme delivery and sector budget implementation, including actual post-period reporting.",
+          "target_native_view": "Forces/Inside",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-20",
+          "name": "Disclosed contracts, partnerships and commercial questions",
+          "proposed_family": "I07",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[19]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-DEPENDENCIES",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Verify named government service/funding/collaboration roles and exact current terms; avoid unobserved contracts, opportunities or commercial intent.",
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-21",
+          "name": "Scenarios and decision triggers",
+          "proposed_family": "I07",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[20]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-REGULATION",
+              "R131-UKE-CCC-C-PROGRAMMES",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-OVERLAP",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Source explicit model scenarios/triggers separately and secure independent analytic review; no unsupported forecasts or recommendations promoted.",
+          "target_native_view": "Forces",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-22",
+          "name": "Temporal revision and conflicts",
+          "proposed_family": "I08",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[21]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE",
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-PERIMETER",
+              "R131-UKE-CCC-C-FINANCE",
+              "R131-UKE-CCC-C-REPORTING-BREAKS",
+              "R131-UKE-CCC-C-ACTIVITY",
+              "R131-UKE-CCC-C-CAPABILITY",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Hold FY24 position and FY22 FTE entire groups; retain FY22 prior period restatement and FY25/26 classification break; verify currentness and withdrawal.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-23",
+          "name": "Industry user journey and provenance",
+          "proposed_family": "I08",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[22]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R131-UKE-CCC-G-FY2026-ACCRUAL",
+              "R131-UKE-CCC-G-FY2025-ACCRUAL",
+              "R131-UKE-CCC-G-FY2024-ACCRUAL",
+              "R131-UKE-CCC-G-FY2023-ACCRUAL",
+              "R131-UKE-CCC-G-FY2022-ACCRUAL",
+              "R131-UKE-CCC-G-FY2026-CASH",
+              "R131-UKE-CCC-G-FY2025-CASH",
+              "R131-UKE-CCC-G-FY2024-CASH",
+              "R131-UKE-CCC-G-FY2023-CASH",
+              "R131-UKE-CCC-G-FY2022-CASH",
+              "R131-UKE-CCC-G-FY2026-STOCK",
+              "R131-UKE-CCC-G-FY2025-STOCK",
+              "R131-UKE-CCC-G-FY2023-STOCK",
+              "R131-UKE-CCC-G-FY2022-STOCK",
+              "R131-UKE-CCC-G-FY2026-FTE",
+              "R131-UKE-CCC-G-FY2025-FTE",
+              "R131-UKE-CCC-G-FY2024-FTE",
+              "R131-UKE-CCC-G-FY2023-FTE",
+              "R131-UKE-CCC-G-FY2026-TIMELINESS",
+              "R131-UKE-CCC-G-FY2025-TIMELINESS"
+            ],
+            "context_refs": [
+              "R131-UKE-CCC-C-REPORTING-BREAKS",
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NATIVE",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-FTE-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Review exact Source/semantic/binding and native Landscape/Inside/Forces evidence/drilldown against authorized readback; not observed.",
+          "target_native_view": "Landscape/Inside/Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        },
+        {
+          "requirement_id": "UKE-24",
+          "name": "Scope and independent release review",
+          "proposed_family": "I08",
+          "prior_exact_R125": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+            "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+            "json_pointer": "$.requirements_crosswalk.UKE.native_industry_schedule[23]"
+          },
+          "applicability": "Proposed #829 planning obligation; accepted current denominator unavailable; no inferred exemption.",
+          "before": "Exact R125 native industry row retained unchanged; no full CCC name match in 167 prior Energy or 161 Government research source/observation/handover files; canonical current role or accepted coverage unknown.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+              "R131-UKE-CCC-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R131-UKE-CCC-C-STOCK-CONFLICT",
+              "R131-UKE-CCC-C-SOURCE-HOLD",
+              "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+            ]
+          },
+          "remaining_action": "Obtain independent current assessment, exact denominator, accepted inventory and all requirement gate proof; no linked research count as readiness.",
+          "target_native_view": "Independent assessment",
+          "independent_stages": {
+            "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+            "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+            "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+            "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+            "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+            "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+            "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+          }
+        }
+      ]
+    }
+  },
+  "industry_before_after_fields": [
+    {
+      "field": "identity and economic perimeter",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-ACCRUAL",
+          "R131-UKE-CCC-G-FY2025-ACCRUAL",
+          "R131-UKE-CCC-G-FY2024-ACCRUAL",
+          "R131-UKE-CCC-G-FY2023-ACCRUAL",
+          "R131-UKE-CCC-G-FY2022-ACCRUAL",
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-REMIT",
+          "R131-UKE-CCC-C-ACCOUNTABILITY",
+          "R131-UKE-CCC-C-PERIMETER",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Formal statutory CCC remit and published scope identified; distinguish mitigation and adaptation subcommittees, UK cross-sector advice, whole-body accounting and the role of sponsors.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "multi-period economics and activity",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-22"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-ACCRUAL",
+          "R131-UKE-CCC-G-FY2025-ACCRUAL",
+          "R131-UKE-CCC-G-FY2024-ACCRUAL",
+          "R131-UKE-CCC-G-FY2023-ACCRUAL",
+          "R131-UKE-CCC-G-FY2022-ACCRUAL",
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-PERIMETER",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-REPORTING-BREAKS",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Five-year audited outturn/cash axes; four position years and four average FTE years; two deadline-timeliness years; preserve lease presentation, accounting differences and FY24 balance/FY22 staffing conflicts.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "functions, value chain and service flows",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "requirement_ids": [
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-ACCRUAL",
+          "R131-UKE-CCC-G-FY2025-ACCRUAL",
+          "R131-UKE-CCC-G-FY2024-ACCRUAL",
+          "R131-UKE-CCC-G-FY2023-ACCRUAL",
+          "R131-UKE-CCC-G-FY2022-ACCRUAL",
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-REMIT",
+          "R131-UKE-CCC-C-ACCOUNTABILITY",
+          "R131-UKE-CCC-C-PERIMETER",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Document advice to national/devolved bodies, analytical secretariat, recommendations, budget decisions and downstream implementation boundary.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "leadership, regulation and accountability",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-09",
+        "UKE-15",
+        "UKE-24"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-ACCRUAL",
+          "R131-UKE-CCC-G-FY2025-ACCRUAL",
+          "R131-UKE-CCC-G-FY2024-ACCRUAL",
+          "R131-UKE-CCC-G-FY2023-ACCRUAL",
+          "R131-UKE-CCC-G-FY2022-ACCRUAL",
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-REMIT",
+          "R131-UKE-CCC-C-ACCOUNTABILITY",
+          "R131-UKE-CCC-C-PERIMETER",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Published financial statements, committee sponsor/appointment structures, Accounting Officer and ARAC oversight located; verify current appointment/legislation/readback.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "technology and material dependencies",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "requirement_ids": [
+        "UKE-12",
+        "UKE-14",
+        "UKE-17",
+        "UKE-19"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-ACCOUNTABILITY",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Named Defra digital and GPA property dependencies, FCDO/UK PACT cooperation and programme risks; actual current technology/service control not established.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "supplier/customer/contract role and lifecycle",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "requirement_ids": [
+        "UKE-13",
+        "UKE-14",
+        "UKE-20"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-REMIT",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Named government funding/service relations only; terms, contractual status, buyer intention and downstream procurement not evidenced.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    },
+    {
+      "field": "dated strategy, forces, mechanisms and outcomes",
+      "prior_exact_R125": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+        "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "requirement_ids": [
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "before": "Exact R125 prior field retained; CCC role not observed in screened prior research; accepted/served current state unknown.",
+      "after": {
+        "new_candidate_group_refs": [
+          "R131-UKE-CCC-G-FY2026-ACCRUAL",
+          "R131-UKE-CCC-G-FY2025-ACCRUAL",
+          "R131-UKE-CCC-G-FY2024-ACCRUAL",
+          "R131-UKE-CCC-G-FY2023-ACCRUAL",
+          "R131-UKE-CCC-G-FY2022-ACCRUAL",
+          "R131-UKE-CCC-G-FY2026-CASH",
+          "R131-UKE-CCC-G-FY2025-CASH",
+          "R131-UKE-CCC-G-FY2024-CASH",
+          "R131-UKE-CCC-G-FY2023-CASH",
+          "R131-UKE-CCC-G-FY2022-CASH",
+          "R131-UKE-CCC-G-FY2026-STOCK",
+          "R131-UKE-CCC-G-FY2025-STOCK",
+          "R131-UKE-CCC-G-FY2023-STOCK",
+          "R131-UKE-CCC-G-FY2022-STOCK",
+          "R131-UKE-CCC-G-FY2026-FTE",
+          "R131-UKE-CCC-G-FY2025-FTE",
+          "R131-UKE-CCC-G-FY2024-FTE",
+          "R131-UKE-CCC-G-FY2023-FTE",
+          "R131-UKE-CCC-G-FY2026-TIMELINESS",
+          "R131-UKE-CCC-G-FY2025-TIMELINESS"
+        ],
+        "context_refs": [
+          "R131-UKE-CCC-C-REMIT",
+          "R131-UKE-CCC-C-ACCOUNTABILITY",
+          "R131-UKE-CCC-C-PERIMETER",
+          "R131-UKE-CCC-C-FINANCE",
+          "R131-UKE-CCC-C-REPORTING-BREAKS",
+          "R131-UKE-CCC-C-ACTIVITY",
+          "R131-UKE-CCC-C-CAPABILITY",
+          "R131-UKE-CCC-C-DEPENDENCIES",
+          "R131-UKE-CCC-C-REGULATION",
+          "R131-UKE-CCC-C-PROGRAMMES",
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+          "R131-UKE-CCC-C-OVERLAP",
+          "R131-UKE-CCC-C-NATIVE",
+          "R131-UKE-CCC-C-NEXT"
+        ],
+        "held_exception_refs": [
+          "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+          "R131-UKE-CCC-C-STOCK-CONFLICT",
+          "R131-UKE-CCC-C-FTE-CONFLICT",
+          "R131-UKE-CCC-C-SOURCE-HOLD",
+          "R131-UKE-CCC-C-ASSESSMENT-HOLD"
+        ]
+      },
+      "current_observed_research": "Dated carbon-budget advice, government decision descriptions and energy-transition mechanisms retained as report facts/inference and not actual sector transformation outcomes.",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "remaining_action": "Independent source use and identity/semantic review; reconcile exact material requirement scope, currentness, accepted/model/served and assessment. See individual requirement rows.",
+      "independent_stages": {
+        "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+        "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+        "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+        "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+        "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+        "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+        "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "current_scope": "Climate Change Committee (statutory Committee on Climate Change), whole UK non-departmental public body",
+    "prior_exact_R125": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "blob": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+      "json_pointer": "$.industry_role_census"
+    },
+    "proposed_role": "Statutory independent climate-advice and emissions/ adaptation monitoring across UK and devolved governments; distinct from price regulation, policy ownership, power generation, supply and infrastructure operations",
+    "qualification": "Candidate scoped role, no authoritative complete role population/census, SIC/GVA or certification claim."
+  },
+  "comparative_history_worklist": {
+    "accrual_years": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "cash_years": [
+      "FY2022 restated comparator",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "position_years": [
+      "FY2022 restated comparator",
+      "FY2023",
+      "FY2025 comparative presentation",
+      "FY2026"
+    ],
+    "workforce_years": [
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "timeliness_years": [
+      "FY2025",
+      "FY2026"
+    ],
+    "holds": [
+      "FY24 full position group",
+      "FY22 workforce group"
+    ],
+    "current_interim": "Not observed; blocker rather than exemption."
+  },
+  "stages": {
+    "research_source_discovery": "Four publisher originals SHA verified; 3 explicitly OGL originals typed; fourth context-only; 2 whole conflicts held.",
+    "independent_original_and_semantic_review": "OPEN: independent exact original selectors, canonical predicate/group semantics, period/scope/novelty/conflicts, no review authority authored",
+    "source_admission": "OPEN: independent exact permitted operation, purpose/audience, rights/lifecycle/withdrawal and owner/source decision",
+    "canonical_identity_and_readback": "OPEN: no authoritative current industry-role binding or canonical/readback receipt; exact retained subject label only",
+    "model_acceptance": "OPEN: industry role/overlap/measurement and analytical reconciliation; no model mutation",
+    "served_coverage": "UNCHANGED/UNVERIFIED: exact user journey, evidence/provenance and withdrawal/readback not observed",
+    "independent_assessment": "UNAVAILABLE: current authorised perimeter, denominator/assessment not observed; no research self-certification"
+  },
+  "qualification": "All native rows and I01–I08 linkage are proposed research worklist, not independent approval or denominator. No changes to historical artefacts. No receipt observed."
+}

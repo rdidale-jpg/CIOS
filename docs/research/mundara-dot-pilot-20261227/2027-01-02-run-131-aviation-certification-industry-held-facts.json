@@ -1,0 +1,587 @@
+{
+  "schema": "R131_research_context_held_facts",
+  "mission_id": "R131-UKA-gap",
+  "subject": "UK Commercial Aviation",
+  "groups": [
+    {
+      "held_id": "R131-UKA-H01",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2023-01-01/2023-12-31",
+      "reported_period_label": "2023",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "33199",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "years",
+        38,
+        "value"
+      ],
+      "period_selector": [
+        "years",
+        38,
+        "date"
+      ],
+      "period_exact_display": "2023",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "years",
+            38,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "years",
+            38,
+            "updateDate"
+          ],
+          "expected": "2026-09-29T23:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "held_id": "R131-UKA-H02",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2024-01-01/2024-12-31",
+      "reported_period_label": "2024",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "34434",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "years",
+        39,
+        "value"
+      ],
+      "period_selector": [
+        "years",
+        39,
+        "date"
+      ],
+      "period_exact_display": "2024",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "years",
+            39,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "years",
+            39,
+            "updateDate"
+          ],
+          "expected": "2026-09-29T23:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "held_id": "R131-UKA-H03",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2025-01-01/2025-12-31",
+      "reported_period_label": "2025",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "36054",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "years",
+        40,
+        "value"
+      ],
+      "period_selector": [
+        "years",
+        40,
+        "date"
+      ],
+      "period_exact_display": "2025",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "years",
+            40,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "years",
+            40,
+            "updateDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "superseded_comparator": {
+        "source_id": "R131-UKA-S13",
+        "source_sha256": "d4947e0a4bdba3fb3947e6e01303d0cd8c48e7f584dd89a09de1f1961361facc",
+        "source_selector": [
+          "years",
+          40,
+          "value"
+        ],
+        "period_selector": [
+          "years",
+          40,
+          "date"
+        ],
+        "old_exact_value": "36026",
+        "old_release": "2026-09-30",
+        "new_release": "2026-12-22",
+        "disposition": "Scheduled official revision; keep both separate exact source vintages; no canonical prior acceptance known; not a new period or canonical overwrite."
+      }
+    },
+    {
+      "held_id": "R131-UKA-H04",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2023-07-01/2023-09-30",
+      "reported_period_label": "2023 Q3",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "11129",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "quarters",
+        154,
+        "value"
+      ],
+      "period_selector": [
+        "quarters",
+        154,
+        "date"
+      ],
+      "period_exact_display": "2023 Q3",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "quarters",
+            154,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "quarters",
+            154,
+            "updateDate"
+          ],
+          "expected": "2026-09-29T23:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "held_id": "R131-UKA-H05",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2024-07-01/2024-09-30",
+      "reported_period_label": "2024 Q3",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "11718",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "quarters",
+        158,
+        "value"
+      ],
+      "period_selector": [
+        "quarters",
+        158,
+        "date"
+      ],
+      "period_exact_display": "2024 Q3",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "quarters",
+            158,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "quarters",
+            158,
+            "updateDate"
+          ],
+          "expected": "2026-09-29T23:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "held_id": "R131-UKA-H06",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2025-07-01/2025-09-30",
+      "reported_period_label": "2025 Q3",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "12022",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "quarters",
+        162,
+        "value"
+      ],
+      "period_selector": [
+        "quarters",
+        162,
+        "date"
+      ],
+      "period_exact_display": "2025 Q3",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "quarters",
+            162,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "quarters",
+            162,
+            "updateDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "superseded_comparator": {
+        "source_id": "R131-UKA-S13",
+        "source_sha256": "d4947e0a4bdba3fb3947e6e01303d0cd8c48e7f584dd89a09de1f1961361facc",
+        "source_selector": [
+          "quarters",
+          162,
+          "value"
+        ],
+        "period_selector": [
+          "quarters",
+          162,
+          "date"
+        ],
+        "old_exact_value": "12111",
+        "old_release": "2026-09-30",
+        "new_release": "2026-12-22",
+        "disposition": "Scheduled official revision; keep both separate exact source vintages; no canonical prior acceptance known; not a new period or canonical overwrite."
+      }
+    },
+    {
+      "held_id": "R131-UKA-H07",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported published retrospective statistical estimate, context only",
+      "candidate_predicate_for_independent_review": "household_air_transport_services_expenditure (unapproved)",
+      "scope": "ONS UK Consumer Trends CT, COICOP 07.3.3 Transport services Air; detailed domestic consumption component before separate tourism reconciliation (not UK airline revenue/output/GVA or sole resident customer scope)",
+      "period": "2026-07-01/2026-09-30",
+      "reported_period_label": "2026 Q3",
+      "basis": "Historical official national-accounts statistical estimates, current prices, not seasonally adjusted (CP NSA), published vintage 22 Dec 2026 or 30 Sep 2026; GBP million, literal integer display; no forecast",
+      "unit": "GBP million",
+      "original_displayed_unit": "£m embedded in description.title; description.unit/preUnit empty",
+      "original_displayed_value": "12813",
+      "source_id": "R131-UKA-S12",
+      "source_sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "source_selector": [
+        "quarters",
+        166,
+        "value"
+      ],
+      "period_selector": [
+        "quarters",
+        166,
+        "date"
+      ],
+      "period_exact_display": "2026 Q3",
+      "context_selectors": [
+        {
+          "pointer": [
+            "description",
+            "title"
+          ],
+          "expected": "07.3.3 Transport services Air CP NSA £m"
+        },
+        {
+          "pointer": [
+            "description",
+            "cdid"
+          ],
+          "expected": "AWUB"
+        },
+        {
+          "pointer": [
+            "description",
+            "releaseDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "pointer": [
+            "quarters",
+            166,
+            "sourceDataset"
+          ],
+          "expected": "CT"
+        },
+        {
+          "pointer": [
+            "quarters",
+            166,
+            "updateDate"
+          ],
+          "expected": "2026-12-22T00:00:00.000Z"
+        }
+      ],
+      "status": "HOLD — source-side independent exact scope/semantic axis/unit mapping missing. No atomic row, no review plan, no canonical acceptance.",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ]
+    }
+  ],
+  "typed_groups": 0,
+  "held_current_display_positions": 7,
+  "held_superseded_comparator_positions": 2,
+  "distinct_current_periods": 7,
+  "source_selector_compatibility": "Current exact main JSON raw pointers work for value/period/title; review source unit is embedded, standalone unit/preUnit empty, complete independent semantic axes/executable plan unproven. No money alias heuristic or source-side projection created."
+}

@@ -1,0 +1,329 @@
+{
+  "schema": "R131_retained_discovery_provenance_review",
+  "mission_id": "R131-UKA-gap",
+  "subject": "UK Commercial Aviation",
+  "prior_R129_ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+  "prior_artifact": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-129-aviation-certification-industry-source-manifest.json",
+  "prior_R130_source_manifest": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-aviation-certification-industry-source-manifest.json",
+  "prior_context_unchanged": true,
+  "attempted": 11,
+  "stable_within_run": 10,
+  "genuine_prior_discovery_byte_gaps_resolved": 9,
+  "held_drift_or_duplicate_sources": 2,
+  "independently_admitted": null,
+  "originals_not_republished": true,
+  "records": [
+    {
+      "prior_discovery_id": "R129-UKA-D01",
+      "prior_context_ids": [
+        "R129-UKA-C03",
+        "R129-UKA-C07",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year",
+      "title": "How many people come to the UK each year?",
+      "document_date": "2026-11-26",
+      "first_sha256": "3e248b28132d640d1af2be37d16677919ace18f9cc35682b8aac2570c82b2b8c",
+      "second_sha256": "3e248b28132d640d1af2be37d16677919ace18f9cc35682b8aac2570c82b2b8c",
+      "original_byte_length": 124325,
+      "http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "1cb583d7-0ecc-49a6-9810-40e92ca9be82",
+        "govuk:updated-at": "2026-12-30T09:53:13+00:00",
+        "govuk:public-updated-at": "2026-11-26T09:30:00+00:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "§2, §6.1, Figure 3; accredited official statistics",
+      "scope": "2025-10-01/2026-09-30; all covered arrivals, modal shares and comparator; border interactions, not aviation traffic",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "HOLD — R130 already acquired same rights-evidence original, R131 exact raw hash drift relative to R130 even though visible main text matches. Not a new source discovery closure or reuse.",
+      "prior_R130_sha256": "6ba2f368970d2e376576dc3e92e971803642e29a2c47904b45a749d15063baec",
+      "visible_main_text_matches_R130_local": true
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D02",
+      "prior_context_ids": [
+        "R129-UKA-C04"
+      ],
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2025/how-many-people-come-to-the-uk-each-year",
+      "title": "How many people come to the UK each year?",
+      "document_date": "2026-02-26",
+      "first_sha256": "bd4693bf3affbeeb12fd9b29d39a8b65cf73204d21e70613543acd93687695a9",
+      "second_sha256": "bd4693bf3affbeeb12fd9b29d39a8b65cf73204d21e70613543acd93687695a9",
+      "original_byte_length": 119930,
+      "http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2025/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2025/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "5373a2c6-75f2-445a-95db-85b5e872340a",
+        "govuk:updated-at": "2026-12-30T09:56:16+00:00",
+        "govuk:public-updated-at": "2026-02-26T09:30:00+00:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "§2 and §5.1",
+      "scope": "2025-01-01/2025-12-31, all covered arrivals; percentages displayed whole",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S02"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D03",
+      "prior_context_ids": [
+        "R129-UKA-C05",
+        "R129-UKA-C06"
+      ],
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2024/how-many-people-come-to-the-uk-each-year",
+      "title": "How many people come to the UK each year?",
+      "document_date": "2025-02-27",
+      "first_sha256": "aa5ff7ca58997475153cca747587128fab646f671c776314cedb527450cb4fb2",
+      "second_sha256": "aa5ff7ca58997475153cca747587128fab646f671c776314cedb527450cb4fb2",
+      "original_byte_length": 115842,
+      "http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2024/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2024/how-many-people-come-to-the-uk-each-year text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "1f36ba42-a865-44ae-b424-0c2a0f2a4699",
+        "govuk:updated-at": "2026-12-30T09:53:21+00:00",
+        "govuk:public-updated-at": "2025-02-27T00:00:00+00:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "§2 and §5.1",
+      "scope": "2024-01-01/2024-12-31, all covered arrivals; historical vintage",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S03"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D04",
+      "prior_context_ids": [
+        "R129-UKA-C06"
+      ],
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2023/how-many-people-come-to-the-uk-each-year-including-visitors",
+      "title": "How many people come to the UK each year (including visitors)?",
+      "document_date": "2024-02-29",
+      "first_sha256": "1da593de9f8f303e40683876f55ddf5bc53e64603977d6eabf080b33a4a93df6",
+      "second_sha256": "1da593de9f8f303e40683876f55ddf5bc53e64603977d6eabf080b33a4a93df6",
+      "original_byte_length": 94328,
+      "http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2023/how-many-people-come-to-the-uk-each-year-including-visitors text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2023/how-many-people-come-to-the-uk-each-year-including-visitors text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "c3f8c599-f56a-4c31-b22b-f06400f0040e",
+        "govuk:updated-at": "2026-12-30T10:04:20+00:00",
+        "govuk:public-updated-at": "2024-02-29T00:00:00+00:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "§1 and §4.1",
+      "scope": "CY2023/CY2022 historic vintage, outside CTA, different basis to later publication; no revision asserted",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S04"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D05",
+      "prior_context_ids": [
+        "R129-UKA-C06",
+        "R129-UKA-C07",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/publications/user-guide-to-home-office-immigration-statistics--9/user-guide-to-immigration-statistics",
+      "title": "User guide to Immigration system statistics",
+      "document_date": "2026-11-26",
+      "first_sha256": "3a13cacaa8c62a57587d5c1e0f490525548b3b5cf57fabc0a54b0d25f4bd1672",
+      "second_sha256": "3a13cacaa8c62a57587d5c1e0f490525548b3b5cf57fabc0a54b0d25f4bd1672",
+      "original_byte_length": 1058615,
+      "http": "200 https://www.gov.uk/government/publications/user-guide-to-home-office-immigration-statistics--9/user-guide-to-immigration-statistics text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/publications/user-guide-to-home-office-immigration-statistics--9/user-guide-to-immigration-statistics text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "b55a6ca4-fc94-4c41-915a-a2944482af1f",
+        "govuk:updated-at": "2026-12-30T10:04:05+00:00",
+        "govuk:public-updated-at": "2026-11-26T09:30:20+00:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "§§6.1, 6.2, 6.5",
+      "scope": "BITD and earlier passenger-arrivals methods, excluded movements and limited comparability",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S05"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D06",
+      "prior_context_ids": [
+        "R129-UKA-C01",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/organisations/border-force/about",
+      "title": "About us — Border Force",
+      "document_date": null,
+      "first_sha256": "7b1081adb411f057993cf18e6773139754fb7de4e927292fa3ff6e6881ef8c5d",
+      "second_sha256": "0dd1a945d4225db2c0bf4f5bfa1969685d42b7114718e53c51dab04b932055ec",
+      "original_byte_length": 65302,
+      "http": "200 https://www.gov.uk/government/organisations/border-force/about text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/organisations/border-force/about text/html; charset=utf-8",
+      "same_bytes_two_gets": false,
+      "publication_metadata": {
+        "govuk:content-id": "5f5acc17-7631-11e4-a3cb-005056011aef",
+        "govuk:updated-at": "2026-12-15T16:41:12+00:00",
+        "govuk:public-updated-at": "2020-03-27T17:53:06+00:00"
+      },
+      "locators": "Who we are; Responsibilities",
+      "scope": "Role as displayed when retrieved, 140 sea/air ports UK and overseas, not 140 UK airports",
+      "rights_evidence": "GOV.UK page footer displays Open Government Licence v3.0 except otherwise stated; confirm original exact revision and exceptions; no inferred Source decision.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "HOLD — two original whole response hashes differ; no stable original revision or positive currentness asserted. Do not use to establish role census or claim."
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D07",
+      "prior_context_ids": [
+        "R129-UKA-C02",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/publications/document-checks-and-charges-for-carriers/charging-procedures-a-guide-for-carriers-accessible-version",
+      "title": "Charging procedures: a guide for carriers (accessible)",
+      "document_date": "2026-10-26",
+      "first_sha256": "6ef82c6a0f5bc94e58192fc05f89c3be0c699ecb5adb49458ec1550309623f74",
+      "second_sha256": "6ef82c6a0f5bc94e58192fc05f89c3be0c699ecb5adb49458ec1550309623f74",
+      "original_byte_length": 207764,
+      "http": "200 https://www.gov.uk/government/publications/document-checks-and-charges-for-carriers/charging-procedures-a-guide-for-carriers-accessible-version text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/publications/document-checks-and-charges-for-carriers/charging-procedures-a-guide-for-carriers-accessible-version text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "2a989731-9e3c-4b42-b282-f419a2a8763f",
+        "govuk:updated-at": "2026-10-26T17:21:00+00:00",
+        "govuk:public-updated-at": "2026-10-26T17:21:00+00:00",
+        "govuk:primary-publishing-organisation": "UK Visas and Immigration"
+      },
+      "locators": "§1.5, updated date",
+      "scope": "UK carrier boarding document decisions vs Border Force admission authority; not individual enterprise contract or interpretation",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S07"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D08",
+      "prior_context_ids": [
+        "R129-UKA-C08",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/news/airports-to-go-contactless-in-major-boost-for-uk-passengers",
+      "title": "Airports to go contactless in major boost for UK passengers",
+      "document_date": "2026-10-06",
+      "first_sha256": "ba7f5ccc31e51ec1af1c50a3e84c3196f94913c1fd0569a28faf9dad5f08bdb7",
+      "second_sha256": "ba7f5ccc31e51ec1af1c50a3e84c3196f94913c1fd0569a28faf9dad5f08bdb7",
+      "original_byte_length": 74908,
+      "http": "200 https://www.gov.uk/government/news/airports-to-go-contactless-in-major-boost-for-uk-passengers text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/news/airports-to-go-contactless-in-major-boost-for-uk-passengers text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "0def0800-5b9a-496c-be08-8e572c2d3a47",
+        "govuk:updated-at": "2026-12-30T09:52:22+00:00",
+        "govuk:public-updated-at": "2026-10-06T17:42:00+01:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "Publication body, public announcement and final named airport list",
+      "scope": "Launch versus planned rollout, trial comparator only; public service transformation",
+      "rights_evidence": "GOV.UK page footer displays Open Government Licence v3.0 except otherwise stated; confirm original exact revision and exceptions; no inferred Source decision.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S08"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D09",
+      "prior_context_ids": [
+        "R129-UKA-C09",
+        "R129-UKA-C14"
+      ],
+      "url": "https://www.gov.uk/government/publications/getting-through-the-uk-border-faster",
+      "title": "Getting through the UK border faster",
+      "document_date": "2026-12-18",
+      "first_sha256": "dfc9029345eff103f9850f1c1c0291e6e3d8cca04423d92f6a8c8c7e303dc1c3",
+      "second_sha256": "dfc9029345eff103f9850f1c1c0291e6e3d8cca04423d92f6a8c8c7e303dc1c3",
+      "original_byte_length": 79500,
+      "http": "200 https://www.gov.uk/government/publications/getting-through-the-uk-border-faster text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/publications/getting-through-the-uk-border-faster text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "8965fb7d-0c56-4283-9586-2b0faf17a302",
+        "govuk:updated-at": "2026-12-18T12:42:47+00:00",
+        "govuk:public-updated-at": "2026-12-18T12:42:46+00:00",
+        "govuk:primary-publishing-organisation": "Border Force"
+      },
+      "locators": "Updates to this page: 20 Oct, 4/11/18 Dec 2026; first published 2016-12-06",
+      "scope": "Published update record, not live independent independent site-wide inventory",
+      "rights_evidence": "GOV.UK page footer displays Open Government Licence v3.0 except otherwise stated; confirm original exact revision and exceptions; no inferred Source decision.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S09"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D10",
+      "prior_context_ids": [
+        "R129-UKA-C10"
+      ],
+      "url": "https://www.gov.uk/government/news/8-and-9-year-olds-now-eligible-to-use-egates",
+      "title": "8 and 9-year-olds now eligible to use eGates",
+      "document_date": "2026-07-08",
+      "first_sha256": "38367077bca45dd2fe43e16acef1af60f5fae3e26997405dad320280e6689afb",
+      "second_sha256": "38367077bca45dd2fe43e16acef1af60f5fae3e26997405dad320280e6689afb",
+      "original_byte_length": 70360,
+      "http": "200 https://www.gov.uk/government/news/8-and-9-year-olds-now-eligible-to-use-egates text/html; charset=utf-8",
+      "second_http": "200 https://www.gov.uk/government/news/8-and-9-year-olds-now-eligible-to-use-egates text/html; charset=utf-8",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {
+        "govuk:content-id": "c54174c3-29a8-488f-88be-1f84d9f14b2e",
+        "govuk:updated-at": "2026-12-30T10:04:22+00:00",
+        "govuk:public-updated-at": "2026-07-08T15:35:43+01:00",
+        "govuk:primary-publishing-organisation": "Home Office"
+      },
+      "locators": "Publication body and projected additional eligible children",
+      "scope": "Policy/accessibility; projected number of eligible persons based on 2025 arrivals, not actual usage",
+      "rights_evidence": "GOV.UK page footer displays Open Government Licence v3.0 except otherwise stated; confirm original exact revision and exceptions; no inferred Source decision.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S10"
+    },
+    {
+      "prior_discovery_id": "R129-UKA-D11",
+      "prior_context_ids": [
+        "R129-UKA-C11",
+        "R129-UKA-C14"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf",
+      "title": "Home Office Annual Report and Accounts 2025–26 (HC440)",
+      "document_date": "2026-07-14",
+      "first_sha256": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+      "second_sha256": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+      "original_byte_length": 18763104,
+      "http": "200 https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf application/pdf",
+      "second_http": "200 https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf application/pdf",
+      "same_bytes_two_gets": true,
+      "publication_metadata": {},
+      "locators": "Printed p37 (physical PDF p42), performance report priority outcome 1, border wait-time measure; prose vs chart",
+      "scope": "FY2025-04-01/2026-03-31 report, CY2025 Q4 sampled cross-mode measurements",
+      "rights_evidence": "Publication explicitly states Open Government Licence v3.0 except identified third-party content; check exact revision and permitted purpose/audience independently.",
+      "retrieved": "2027-01-02",
+      "source_admission": null,
+      "disposition": "R129 source-byte discovery gap resolved at research stage only; previously captured R129 contextual evidence, not new candidate facts or independently approved Source.",
+      "source_id": "R131-UKA-S11"
+    }
+  ]
+}

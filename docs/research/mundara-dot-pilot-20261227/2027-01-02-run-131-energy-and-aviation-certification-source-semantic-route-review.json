@@ -1,0 +1,278 @@
+{
+  "run_index": 131,
+  "actual_source_policy_transition": {
+    "hasMore": false,
+    "logs": [
+      {
+        "id": "9bdb6007-c9ac-4e68-80c7-22cce5ba53b9",
+        "timestamp": "2027-01-02T14:50:12.253424646Z",
+        "event": "groe_standing_source_transition",
+        "state": "transitioned",
+        "source_revision_writes": 0,
+        "registration_authority_pointers_carried": 6,
+        "policy_sha256": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+        "commit": "d2020ec7555f55a96ffe81861b2c459faafb3988"
+      }
+    ]
+  },
+  "reviewer_actual_aggregate": {
+    "attempted": 7,
+    "authority": "independent review only; existing server decides",
+    "outcomes": {
+      "held_or_revalidation": 2513,
+      "hold_or_denied": 6,
+      "independent_review_hold": 1,
+      "no_independent_semantic_plan": 3342,
+      "not_designated_proof": 26
+    },
+    "sectors": {
+      "aviation": {
+        "held_or_revalidation": 368,
+        "hold_or_denied": 1,
+        "independent_review_hold": 1,
+        "no_independent_semantic_plan": 404,
+        "not_designated_proof": 16
+      },
+      "banking": {
+        "held_or_revalidation": 303,
+        "hold_or_denied": 1,
+        "no_independent_semantic_plan": 460,
+        "not_designated_proof": 2
+      },
+      "energy": {
+        "held_or_revalidation": 489,
+        "hold_or_denied": 1,
+        "no_independent_semantic_plan": 718,
+        "not_designated_proof": 5
+      },
+      "government": {
+        "held_or_revalidation": 478,
+        "hold_or_denied": 1,
+        "no_independent_semantic_plan": 728
+      },
+      "technology": {
+        "held_or_revalidation": 422,
+        "hold_or_denied": 1,
+        "no_independent_semantic_plan": 533,
+        "not_designated_proof": 2
+      },
+      "telecommunications": {
+        "held_or_revalidation": 453,
+        "hold_or_denied": 1,
+        "no_independent_semantic_plan": 499,
+        "not_designated_proof": 1
+      }
+    }
+  },
+  "retained_previous_review": {
+    "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-source-semantic-route-review.json",
+    "blob": "685aff380231bae59bddedd17ce4fb9cb04055ca"
+  },
+  "qualification": "Literal source/category + catalogue URL SHA matches only; no authority or plan created. Two identical controlled workflow aggregate runs not additive. Exact byte/display comparisons not actual independent admission.",
+  "current_original_source_routes": [
+    {
+      "source_id": "R131-UKE-CCC-S-ARA26",
+      "url": "https://www.theccc.org.uk/wp-content/uploads/2026/12/CCC-Annual-Report-and-Accounts-2025-26-928374824r2873423iu1o2ey2o.pdf",
+      "sha256": "c1f430fe73adbaa2b2be96be353b442cb780e72ded6335791c78a79b39d5d777",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKE-CCC-S-ARA25",
+      "url": "https://www.theccc.org.uk/wp-content/uploads/2025/12/CCC-Annual-Report-And-Accounts-2024-25.pdf",
+      "sha256": "b4d3b9c1f113d2faf2d83996f3379a98b5773476e8282847751d18fed82c5a81",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKE-CCC-S-ARA24",
+      "url": "https://www.theccc.org.uk/wp-content/uploads/2024/12/CCC-Annual-Report-And-Accounts-2023-24.pdf",
+      "sha256": "2fdce8879076560147ef6b2fda4fee307957237f5e4993e2874b7f3ec435b199",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKE-CCC-S-ARA23",
+      "url": "https://www.theccc.org.uk/wp-content/uploads/2023/11/CCC-ARA-2022-23.pdf",
+      "sha256": "2e7097d48499434e67472aa0c16e43609cbcfb142d884c403bd7b09e504e8fd5",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S01",
+      "url": "https://publications.europa.eu/resource/cellar/5bc037cb-2c9c-11f1-906d-01aa75ed71a1.0006.01/DOC_1",
+      "sha256": "972746dbeb2b2636a41f59adab365dbeea940980993f0745143f7586a7b2010f",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S02",
+      "url": "https://publications.europa.eu/resource/cellar/c362c528-b09d-11f1-b9e5-01aa75ed71a1.0006.01/DOC_1",
+      "sha256": "4d7dd69345a2bf46853b0b7701c50d713201b1a7f79972b7e6ec5567b5e2f551",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S03",
+      "url": "https://www.bafu.admin.ch/dam/en/sd-web/UqDjCYj40avH/Swiss%20ETS%20free%20allocation%202025%20per%20aircraft%20operator.pdf",
+      "sha256": "7b3bd6270f8be217c60fe4914629df9c4e5bd99f129d4f8b6a701661d2cac00f",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S04",
+      "url": "https://www.bafu.admin.ch/dam/en/sd-web/gXJdWTWJrohP/Swiss%20ETS%20free%20allocation%202024%20per%20aircraft%20operator.pdf",
+      "sha256": "64872e8229bd477c81b5ddd06187708282a9950299196fa69591d972295c0af3",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S05",
+      "url": "https://www.bafu.admin.ch/dam/en/sd-web/bqJIb95BZvOX/Swiss%20ETS%20free%20allocation%202023%20per%20aircraft%20operator.pdf",
+      "sha256": "165bfc56b050116b4e89214fdc90e094c528415180c8fa8311bd5a8c76503678",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S06",
+      "url": "https://www.bafu.admin.ch/en/ets-aircraft-operators",
+      "sha256": "76ba5d8dceb1061904baae10163eb8350b8d4c967d19b624af7e25771c202b32",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S07",
+      "url": "https://www.admin.ch/en/terms-and-conditions",
+      "sha256": "94628598afa862abef21a33b87724166613f19c7d0a697e8617febd6799cb91f",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-EZJ-S08",
+      "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+      "sha256": "14885e35db27bfc9a63ad60d4725943b97bf34e52d0f30e514c76d02181b5cf7",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S02",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2025/how-many-people-come-to-the-uk-each-year",
+      "sha256": "bd4693bf3affbeeb12fd9b29d39a8b65cf73204d21e70613543acd93687695a9",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S03",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2024/how-many-people-come-to-the-uk-each-year",
+      "sha256": "aa5ff7ca58997475153cca747587128fab646f671c776314cedb527450cb4fb2",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S04",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2023/how-many-people-come-to-the-uk-each-year-including-visitors",
+      "sha256": "1da593de9f8f303e40683876f55ddf5bc53e64603977d6eabf080b33a4a93df6",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S05",
+      "url": "https://www.gov.uk/government/publications/user-guide-to-home-office-immigration-statistics--9/user-guide-to-immigration-statistics",
+      "sha256": "3a13cacaa8c62a57587d5c1e0f490525548b3b5cf57fabc0a54b0d25f4bd1672",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S07",
+      "url": "https://www.gov.uk/government/publications/document-checks-and-charges-for-carriers/charging-procedures-a-guide-for-carriers-accessible-version",
+      "sha256": "6ef82c6a0f5bc94e58192fc05f89c3be0c699ecb5adb49458ec1550309623f74",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S08",
+      "url": "https://www.gov.uk/government/news/airports-to-go-contactless-in-major-boost-for-uk-passengers",
+      "sha256": "ba7f5ccc31e51ec1af1c50a3e84c3196f94913c1fd0569a28faf9dad5f08bdb7",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S09",
+      "url": "https://www.gov.uk/government/publications/getting-through-the-uk-border-faster",
+      "sha256": "dfc9029345eff103f9850f1c1c0291e6e3d8cca04423d92f6a8c8c7e303dc1c3",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S10",
+      "url": "https://www.gov.uk/government/news/8-and-9-year-olds-now-eligible-to-use-egates",
+      "sha256": "38367077bca45dd2fe43e16acef1af60f5fae3e26997405dad320280e6689afb",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S11",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf",
+      "sha256": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S12",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/awub/ct/data",
+      "sha256": "50bc85c3f89e94717b6dbfea9c1136d99434dc5fc97eb0d64e24977a6833bf2b",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S13",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/awub/ct/previous/v45/data",
+      "sha256": "d4947e0a4bdba3fb3947e6e01303d0cd8c48e7f584dd89a09de1f1961361facc",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "source_id": "R131-UKA-S14",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/methodologies/consumertrendsqmi",
+      "sha256": "05d8c75ac6630a674d70a53f7bcb274945b18dc0f8983fc5ef219cbb8fa1338d",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    }
+  ],
+  "historical_alternative_display_checks_by_prior_route": {
+    "outside_finite_category": 12
+  },
+  "retained_alternative_original_review": "2027-01-02-run-131-energy-and-aviation-certification-retained-alternative-original-review.json",
+  "retained_industry_discovery_recovery": "2027-01-02-run-131-aviation-certification-industry-retained-discovery-recovery.json",
+  "candidate_whole_group_route_counts": {
+    "ENE": 0,
+    "EZJ": 0,
+    "UKA": 0
+  },
+  "held_originals": "Rights, lifecycle, exact subject, period, scope, meaning and selector incompatibility preserved in mission manifests; outside finite categories HOLD; exact original evidence useful independently."
+}

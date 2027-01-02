@@ -1,0 +1,2328 @@
+{
+  "schema": "R131_critical_path_worklist_navigation",
+  "run_index": 131,
+  "prior_worklist": {
+    "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+    "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2"
+  },
+  "full_R126_worklist": {
+    "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+    "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b"
+  },
+  "authority": {
+    "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "calibration_planning_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+    "authoring_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+    "standard": {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8"
+    },
+    "proposed_calibration": {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "blob": "4fac140545e0b883d15a9239c8286a2179c67cdc"
+    },
+    "repo_current_catalogue": {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c"
+    },
+    "proposed_operational_inputs": {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+      "blob": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0"
+    },
+    "publication_calibration_readback": {
+      "observed_at": "2027-01-02 14:27:48 UTC",
+      "prior_ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "current_ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "parent": [
+        "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6"
+      ],
+      "tree": "1e6852b822d43c57a55e3afa579b4eb0914391fc",
+      "changed_files": [
+        {
+          "path": "docs/flora-runtime/groe-p8-tc2/groe-863-operational-inputs.json",
+          "sha": "5996de6abe7f97f3834e93a3d09d28452886294c",
+          "size": 31462,
+          "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+          "git_checked": true
+        },
+        {
+          "path": "docs/flora-runtime/groe-p8-tc2/groe-863-render-plan.py",
+          "sha": "709b7b3a64c68bbb1b242629acbd3f821cb68ea6",
+          "size": 4193,
+          "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+          "git_checked": true
+        }
+      ],
+      "deleted": [],
+      "qualification": "Proposed #829 planning branch advanced while candidate blobs prepared. Exact diff only two added #863 continuation operational planning files; both read and Git-hash verified, script not executed. All requirement, calibration worklist and policy/catalogue artifacts used by R130 unchanged. Compared new #863 JSON to previous #862 operational input: categories, authority reference/validity, seven subject policies, seven native identities and bare catalogue identical; new reviewer pin and successor inputs proposed only, not current production. No target denominator, assessment, exact per-target served or model readback supplied. No branch write until fresh recheck."
+    }
+  },
+  "qualification": "20 proposed families under v0.1 and #829 candidate worklists, no independently accepted denominator or individual receipt; preserve all actual/other/source conflicts. Research candidate gaps are not certification gates.",
+  "current_assessment": {
+    "accepted_scope_denominator": "unavailable both targets",
+    "current_live_inventory": "#863 aggregate operator armed seven, adopted seven, zero native creations and fact writes; no exact per-target canonical/model readback",
+    "source_semantic": "Actual Source policy transition matched 8 finite-category policy (six registration pointers carried, zero revised sources); 7 attempted proof proposals twice, six expected denied and one pre-POST independent review hold; 3342 no independent semantic plan repeated not additive; no new approvals/confirmed write",
+    "served": "Operational record reports HTTP200 for aviation/easyJet routes only, not requirement-level served evidence/access",
+    "independent_current_assessment": "not observed. Exact proposed scope/denominator never accepted by research."
+  },
+  "actual_receipts": "2027-01-02-run-131-energy-and-aviation-certification-authority-manifest.json",
+  "retained_alternative_original_review": "2027-01-02-run-131-energy-and-aviation-certification-retained-alternative-original-review.json",
+  "retained_industry_discovery_recovery": "2027-01-02-run-131-aviation-certification-industry-retained-discovery-recovery.json",
+  "easyjet": {
+    "subject": "easyJet plc",
+    "current_scope_proposal": {
+      "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+      "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+      "name": "easyJet plc",
+      "status": "Exact proposed #829 operational manifest corresponding to current main; aggregate adoption does not furnish per-target accepted certification scope/atomic denominator or individual identity/readback"
+    },
+    "mission_matrix": "2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+    "families": [
+      {
+        "family": "E01",
+        "label": "Identity and perimeter",
+        "proposed_seed_links": [
+          "EZJ-F-01",
+          "EZJ-F-02",
+          "EZJ-F-03",
+          "EZJ-F-13",
+          "EZJ-M-03",
+          "EZJ-X01"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[0]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C01",
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C04",
+            "R130-EZJ-C05",
+            "R130-EZJ-C07",
+            "R130-EZJ-C08",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C01",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C08",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-EZJ-EACL-2022",
+          "R87-EZJ-EACL-2023",
+          "R87-EZJ-EACL-2024",
+          "R87-EZJ-EACL-2025",
+          "R87-EZJ-EJUK-2022",
+          "R87-EZJ-EJUK-2023",
+          "R87-EZJ-EJUK-2024",
+          "R87-EZJ-GEO-2023",
+          "R87-EZJ-GEO-2024",
+          "R87-EZJ-GEO-2025",
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2024-flow",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Obtain authoritative scope and exact entity/object population; no new shell.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E02",
+        "label": "Economics",
+        "proposed_seed_links": [
+          "EZJ-F-05",
+          "EZJ-F-06",
+          "EZJ-F-21",
+          "EZJ-M-05",
+          "EZJ-M-09"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[1]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06",
+            "R131-EZJ-C07",
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-EZJ-EACL-2022",
+          "R87-EZJ-EACL-2023",
+          "R87-EZJ-EACL-2024",
+          "R87-EZJ-EACL-2025",
+          "R87-EZJ-EJUK-2022",
+          "R87-EZJ-EJUK-2023",
+          "R87-EZJ-EJUK-2024",
+          "R87-EZJ-GEO-2023",
+          "R87-EZJ-GEO-2024",
+          "R87-EZJ-GEO-2025",
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-headline-reval",
+          "R99-EZY-HOL-2022-flow",
+          "R99-EZY-HOL-2022-revenue-mix",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-headline-reval",
+          "R99-EZY-HOL-2023-flow",
+          "R99-EZY-HOL-2023-revenue-mix",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-headline-reval",
+          "R99-EZY-HOL-2024-flow",
+          "R99-EZY-HOL-2024-revenue-mix",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-cash",
+          "R99-EZY-HOL-2024-cash",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-HOL-2024-dividends",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2022-cashflow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2023-cashflow",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2024-cashflow",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Independent exact issuer rights and actual-period axis/period/group reconciliation; third fiscal year and current interim as applicable.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E03",
+        "label": "Markets and customers",
+        "proposed_seed_links": [
+          "EZJ-F-03",
+          "EZJ-F-04",
+          "EZJ-F-07",
+          "EZJ-F-12",
+          "EZJ-F-25",
+          "EZJ-F-26",
+          "EZJ-F-27",
+          "EZJ-M-07",
+          "EZJ-M-08",
+          "EZJ-M-09"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[2]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C01",
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C05",
+            "R130-EZJ-C07",
+            "R130-EZJ-C08",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C01"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-EZJ-GEO-2023",
+          "R87-EZJ-GEO-2024",
+          "R87-EZJ-GEO-2025",
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-revenue-mix",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2023-revenue-mix",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2024-revenue-mix",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Bind service role and exact evidence to group/legal scope, measurable service outcomes; do not extrapolate France market share.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E04",
+        "label": "Value creation and operating model",
+        "proposed_seed_links": [
+          "EZJ-F-08",
+          "EZJ-F-10",
+          "EZJ-F-11",
+          "EZJ-F-12",
+          "EZJ-F-13",
+          "EZJ-F-21",
+          "EZJ-M-01",
+          "EZJ-M-02",
+          "EZJ-M-03",
+          "EZJ-M-20"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[3]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C01",
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C05",
+            "R130-EZJ-C06",
+            "R130-EZJ-C07",
+            "R130-EZJ-C08",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C01",
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06",
+            "R131-EZJ-C07",
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-EZJ-EJUK-2022",
+          "R87-EZJ-EJUK-2023",
+          "R87-EZJ-EJUK-2024",
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-flow",
+          "R99-EZY-HOL-2022-revenue-mix",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-flow",
+          "R99-EZY-HOL-2023-revenue-mix",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-flow",
+          "R99-EZY-HOL-2024-revenue-mix",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-cash",
+          "R99-EZY-HOL-2024-cash",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-HOL-2024-dividends",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2022-cashflow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2023-cashflow",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2024-cashflow",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Verify actual carrier/airport/assistance handoff, delivery model and scope; separate proposed digital pilot.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E05",
+        "label": "Leadership and accountability",
+        "proposed_seed_links": [
+          "EZJ-F-13",
+          "EZJ-F-22",
+          "EZJ-M-03"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[4]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C01",
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C05",
+            "R130-EZJ-C07",
+            "R130-EZJ-C08"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C01"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2024-flow",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Bind exact current employer and delegated accountability, currentness and complete material leadership population.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E06",
+        "label": "Technology and capabilities",
+        "proposed_seed_links": [
+          "EZJ-F-14",
+          "EZJ-F-15",
+          "EZJ-F-16",
+          "EZJ-F-17",
+          "EZJ-F-24",
+          "EZJ-M-04",
+          "EZJ-M-12",
+          "EZJ-M-16"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[5]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C03",
+            "R130-EZJ-C04",
+            "R130-EZJ-C05",
+            "R130-EZJ-C06"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Reconcile event-date operator/legal entity and exact report rights; separately resolve ICC, Skywise and Starlink state.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E07",
+        "label": "Suppliers and relationships",
+        "proposed_seed_links": [
+          "EZJ-F-08",
+          "EZJ-F-18",
+          "EZJ-F-19",
+          "EZJ-F-26",
+          "EZJ-F-29",
+          "EZJ-M-04",
+          "EZJ-M-20"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[6]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C04",
+            "R130-EZJ-C05",
+            "R130-EZJ-C06",
+            "R130-EZJ-C07",
+            "R130-EZJ-C08",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Confirm roles, counterparties, contract and service states with exact independent evidence.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E08",
+        "label": "Forces and strategy",
+        "proposed_seed_links": [
+          "EZJ-F-07",
+          "EZJ-F-09",
+          "EZJ-F-21",
+          "EZJ-F-23",
+          "EZJ-F-24",
+          "EZJ-F-25",
+          "EZJ-F-26",
+          "EZJ-F-27",
+          "EZJ-F-28",
+          "EZJ-F-29",
+          "EZJ-M-06",
+          "EZJ-M-07",
+          "EZJ-M-08",
+          "EZJ-M-10",
+          "EZJ-M-11",
+          "EZJ-M-13",
+          "EZJ-M-14",
+          "EZJ-M-15",
+          "EZJ-M-17",
+          "EZJ-M-18"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[7]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C04",
+            "R130-EZJ-C06",
+            "R130-EZJ-C07",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06",
+            "R131-EZJ-C07",
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-cash",
+          "R99-EZY-HOL-2024-cash",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-HOL-2024-dividends",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2022-cashflow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2023-cashflow",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2024-cashflow",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Separate recommendation, guidance, planned versus actual, causal hypotheses and evidence.",
+        "target_native_view": "Forces (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E09",
+        "label": "Transformation",
+        "proposed_seed_links": [
+          "EZJ-F-09",
+          "EZJ-F-20",
+          "EZJ-F-21",
+          "EZJ-F-30",
+          "EZJ-M-15",
+          "EZJ-M-16",
+          "EZJ-M-19"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[8]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C04",
+            "R130-EZJ-C06",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06",
+            "R131-EZJ-C07",
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-cash",
+          "R99-EZY-HOL-2024-cash",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-HOL-2024-dividends",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2022-cashflow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2023-cashflow",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2024-cashflow",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Verify real programme states, milestones, owners and actual measured change, not planned/target.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E10",
+        "label": "Commercial relevance",
+        "proposed_seed_links": [
+          "EZJ-F-18",
+          "EZJ-F-19",
+          "EZJ-F-26",
+          "EZJ-F-31",
+          "EZJ-M-11",
+          "EZJ-M-15"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[9]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C06",
+            "R130-EZJ-C07"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-royalty",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Do not manufacture an opportunity; independent exact contract/decision scope.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E11",
+        "label": "Temporal intelligence and conflicts",
+        "proposed_seed_links": [
+          "EZJ-F-06",
+          "EZJ-F-21",
+          "EZJ-F-30",
+          "EZJ-M-18",
+          "EZJ-M-19",
+          "EZJ-X02"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[10]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C01",
+            "R130-EZJ-C02",
+            "R130-EZJ-C03",
+            "R130-EZJ-C04",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-EZY-G-FR-METRO-DIRECT-2022",
+            "R123-EZY-G-FR-METRO-DIRECT-2023",
+            "R123-EZY-G-FR-METRO-DIRECT-2024",
+            "R123-EZY-G-FR-LOWCOST-2024"
+          ],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C02",
+            "R131-EZJ-C03",
+            "R131-EZJ-C04",
+            "R131-EZJ-C05",
+            "R131-EZJ-C06",
+            "R131-EZJ-C07",
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R127-EZY-G-IT-ALL-2024",
+            "R127-EZY-G-IT-DOMESTIC-2024",
+            "R127-EZY-G-IT-INTERNATIONAL-2024",
+            "R127-EZY-G-IT-LOWCOST-2024",
+            "R127-EZY-G-IT-DOMESTIC-2025",
+            "R127-EZY-G-IT-INTERNATIONAL-2025",
+            "R127-EZY-G-IT-LOWCOST-2025",
+            "R126-EZY-G-AESA-COMPLAINTS-2021",
+            "R126-EZY-G-AESA-COMPLAINTS-2022",
+            "R126-EZY-G-AESA-COMPLAINTS-2024",
+            "R128-EZY-G-UKEF-2021",
+            "R128-EZY-G-UKEF-2024"
+          ],
+          "drift_held_groups": [
+            "R111-EZY-G-RAK-OPEN"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-EZJ-EACL-2022",
+          "R87-EZJ-EACL-2023",
+          "R87-EZJ-EACL-2024",
+          "R87-EZJ-EACL-2025",
+          "R87-EZJ-EJUK-2022",
+          "R87-EZJ-EJUK-2023",
+          "R87-EZJ-EJUK-2024",
+          "R87-EZJ-GEO-2023",
+          "R87-EZJ-GEO-2024",
+          "R87-EZJ-GEO-2025",
+          "R111-EZY-G-RAK-OPEN",
+          "R99-EZY-HOL-2022-headline-reval",
+          "R99-EZY-HOL-2022-flow",
+          "R99-EZY-HOL-2022-revenue-mix",
+          "R99-EZY-HOL-2022-balance",
+          "R99-EZY-HOL-2022-contracts",
+          "R99-EZY-HOL-2022-liability-release",
+          "R99-EZY-HOL-2022-staff",
+          "R99-EZY-HOL-2022-royalty",
+          "R99-EZY-HOL-2023-headline-reval",
+          "R99-EZY-HOL-2023-flow",
+          "R99-EZY-HOL-2023-revenue-mix",
+          "R99-EZY-HOL-2023-balance",
+          "R99-EZY-HOL-2023-contracts",
+          "R99-EZY-HOL-2023-liability-release",
+          "R99-EZY-HOL-2023-staff",
+          "R99-EZY-HOL-2023-royalty",
+          "R99-EZY-HOL-2024-headline-reval",
+          "R99-EZY-HOL-2024-flow",
+          "R99-EZY-HOL-2024-revenue-mix",
+          "R99-EZY-HOL-2024-balance",
+          "R99-EZY-HOL-2024-contracts",
+          "R99-EZY-HOL-2024-liability-release",
+          "R99-EZY-HOL-2024-staff",
+          "R99-EZY-HOL-2024-royalty",
+          "R99-EZY-HOL-2023-cash",
+          "R99-EZY-HOL-2024-cash",
+          "R99-EZY-HOL-2023-software",
+          "R99-EZY-HOL-2024-software",
+          "R99-EZY-HOL-2024-dividends",
+          "R99-EZY-FIN-2022-flow",
+          "R99-EZY-FIN-2022-balance",
+          "R99-EZY-FIN-2022-cashflow",
+          "R99-EZY-FIN-2023-flow",
+          "R99-EZY-FIN-2023-balance",
+          "R99-EZY-FIN-2023-cashflow",
+          "R99-EZY-FIN-2024-flow",
+          "R99-EZY-FIN-2024-balance",
+          "R99-EZY-FIN-2024-cashflow",
+          "R99-EZY-FIN-2023-balance-reval",
+          "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024",
+          "R127-EZY-G-IT-ALL-2024",
+          "R127-EZY-G-IT-DOMESTIC-2024",
+          "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "R127-EZY-G-IT-LOWCOST-2024",
+          "R127-EZY-G-IT-DOMESTIC-2025",
+          "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "R127-EZY-G-IT-LOWCOST-2025",
+          "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "R128-EZY-G-UKEF-2021",
+          "R128-EZY-G-UKEF-2024"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Retain chronology without inferred period completion; check revisions, comparative breaks and supersession.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "E12",
+        "label": "Operational experience",
+        "proposed_seed_links": [
+          "EZJ-X03",
+          "EZJ-X04",
+          "EZJ-X05"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.easyjet.families[11]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-EZJ-C08",
+            "R130-EZJ-C09"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-EZJ-C08",
+            "R131-EZJ-C09",
+            "R131-EZJ-C10"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Validate audience, current served content, evidence-to-native drill-down and independent assessment.",
+        "target_native_view": "Evidence / Landscape / Inside / Forces (proposed only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      }
+    ],
+    "retained_counts_unchanged": {
+      "FY26_retained_candidate_ids": 73,
+      "comparative_axes": 84,
+      "nonfinancial": 12,
+      "previously_unmatched_FY24_R21_pointer_links_resolved_in_R126": 25,
+      "FY24_cost_scope_holds": 3,
+      "qualification": "Overlapping candidate navigation; no new independently accepted evidence or denominator."
+    },
+    "retained_worklists": {
+      "FY26_retained_review_navigation": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+        "json_pointer": "$.easyjet.FY26_retained_review_navigation"
+      },
+      "comparative_reconciled_navigation": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+        "json_pointer": "$.easyjet.comparative_reconciled_navigation"
+      },
+      "comparative_scope_split_holds": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+        "json_pointer": "$.easyjet.comparative_scope_split_holds"
+      },
+      "nonfinancial_navigation": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+        "json_pointer": "$.easyjet.nonfinancial_navigation"
+      }
+    }
+  },
+  "uk_commercial_aviation": {
+    "subject": "UK Commercial Aviation",
+    "current_scope_proposal": {
+      "public_subject_id": "groe-industry-gb-aviation",
+      "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+      "name": "UK Commercial Aviation",
+      "status": "Exact proposed #829 operational manifest corresponding to current main; aggregate adoption does not furnish per-target accepted certification scope/atomic denominator or individual identity/readback"
+    },
+    "mission_matrix": "2027-01-02-run-131-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+    "families": [
+      {
+        "family": "I01",
+        "label": "Definition and perimeter",
+        "proposed_seed_links": [
+          "UKA-01",
+          "UKA-02"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[0]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C01",
+            "R130-UKA-C02",
+            "R130-UKA-C03",
+            "R130-UKA-C07",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R87-UKA-F01",
+            "R87-UKA-F02",
+            "R87-UKA-F03",
+            "R87-UKA-F04",
+            "R87-UKA-F05",
+            "R87-UKA-F06",
+            "R87-UKA-F07",
+            "R87-UKA-F08",
+            "R87-UKA-F09",
+            "R87-UKA-F10",
+            "R87-UKA-F11",
+            "R87-UKA-F12",
+            "R87-UKA-F13",
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C01",
+            "R131-UKA-C05",
+            "R131-UKA-C06",
+            "R131-UKA-C08",
+            "R131-UKA-C09",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-UKA-F01",
+          "R87-UKA-F02",
+          "R87-UKA-F03",
+          "R87-UKA-F04",
+          "R87-UKA-F05",
+          "R87-UKA-F06",
+          "R87-UKA-F07",
+          "R87-UKA-F08",
+          "R87-UKA-F09",
+          "R87-UKA-F10",
+          "R87-UKA-F11",
+          "R87-UKA-F12",
+          "R87-UKA-F13",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025",
+          "R128-UKA-G-IND-2019",
+          "R128-UKA-G-PROD-2019",
+          "R128-UKA-G-IND-2020",
+          "R128-UKA-G-PROD-2020",
+          "R128-UKA-G-IND-2021",
+          "R128-UKA-G-PROD-2021",
+          "R128-UKA-G-IND-2022",
+          "R128-UKA-G-PROD-2022"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Accept industry definition/material role and exclusions; no blending CTA or national port perimeter.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I02",
+        "label": "Economic landscape",
+        "proposed_seed_links": [
+          "UKA-03",
+          "UKA-04",
+          "UKA-05",
+          "UKA-06"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[1]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C02",
+            "R130-UKA-C04",
+            "R130-UKA-C07",
+            "R130-UKA-C08",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R87-UKA-F01",
+            "R87-UKA-F02",
+            "R87-UKA-F03",
+            "R87-UKA-F04",
+            "R87-UKA-F05",
+            "R87-UKA-F06",
+            "R87-UKA-F07",
+            "R87-UKA-F08",
+            "R87-UKA-F09",
+            "R87-UKA-F10",
+            "R87-UKA-F11",
+            "R87-UKA-F12",
+            "R87-UKA-F13",
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C01",
+            "R131-UKA-C04",
+            "R131-UKA-C05",
+            "R131-UKA-C06",
+            "R131-UKA-C07",
+            "R131-UKA-C08",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-UKA-F01",
+          "R87-UKA-F02",
+          "R87-UKA-F03",
+          "R87-UKA-F04",
+          "R87-UKA-F05",
+          "R87-UKA-F06",
+          "R87-UKA-F07",
+          "R87-UKA-F08",
+          "R87-UKA-F09",
+          "R87-UKA-F10",
+          "R87-UKA-F11",
+          "R87-UKA-F12",
+          "R87-UKA-F13",
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025",
+          "R128-UKA-G-IND-2019",
+          "R128-UKA-G-PROD-2019",
+          "R128-UKA-G-IND-2020",
+          "R128-UKA-G-PROD-2020",
+          "R128-UKA-G-IND-2021",
+          "R128-UKA-G-PROD-2021",
+          "R128-UKA-G-IND-2022",
+          "R128-UKA-G-PROD-2022"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Acquire current exact Arr_01/02 and transparency workbook; reconcile method, unit, revisions and official aviation GVA separately.",
+        "target_native_view": "Landscape (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I03",
+        "label": "Market structure and players",
+        "proposed_seed_links": [
+          "UKA-07",
+          "UKA-08",
+          "UKA-09",
+          "UKA-10"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[2]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C01",
+            "R130-UKA-C02",
+            "R130-UKA-C03",
+            "R130-UKA-C04",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C02",
+            "R131-UKA-C03",
+            "R131-UKA-C05",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Authenticate Border Force/airport role population and actual current complete industry universe.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I04",
+        "label": "Value chains and operating models",
+        "proposed_seed_links": [
+          "UKA-11",
+          "UKA-12"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[3]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C01",
+            "R130-UKA-C02",
+            "R130-UKA-C03",
+            "R130-UKA-C04",
+            "R130-UKA-C05",
+            "R130-UKA-C06",
+            "R130-UKA-C07",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C01",
+            "R131-UKA-C02",
+            "R131-UKA-C03",
+            "R131-UKA-C04",
+            "R131-UKA-C05",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025",
+          "R128-UKA-G-IND-2019",
+          "R128-UKA-G-PROD-2019",
+          "R128-UKA-G-IND-2020",
+          "R128-UKA-G-PROD-2020",
+          "R128-UKA-G-IND-2021",
+          "R128-UKA-G-PROD-2021",
+          "R128-UKA-G-IND-2022",
+          "R128-UKA-G-PROD-2022"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Verify exact carrier, airport and public responsibility plus measurable flow and dependencies.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I05",
+        "label": "Competition, customers and suppliers",
+        "proposed_seed_links": [
+          "UKA-13",
+          "UKA-14"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[4]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C02",
+            "R130-UKA-C03",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C01",
+            "R131-UKA-C06",
+            "R131-UKA-C07",
+            "R131-UKA-C08",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025",
+          "R128-UKA-G-PROD-2019",
+          "R128-UKA-G-PROD-2020",
+          "R128-UKA-G-PROD-2021",
+          "R128-UKA-G-PROD-2022"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Independent actual relationships and service/customer scopes; no extrapolated market demand.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I06",
+        "label": "External forces and regulation",
+        "proposed_seed_links": [
+          "UKA-15",
+          "UKA-16",
+          "UKA-17",
+          "UKA-18"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[5]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C04",
+            "R130-UKA-C05",
+            "R130-UKA-C06",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R87-UKA-F01",
+            "R87-UKA-F02",
+            "R87-UKA-F03",
+            "R87-UKA-F04",
+            "R87-UKA-F05",
+            "R87-UKA-F06",
+            "R87-UKA-F07",
+            "R87-UKA-F08",
+            "R87-UKA-F09",
+            "R87-UKA-F10",
+            "R87-UKA-F11",
+            "R87-UKA-F12",
+            "R87-UKA-F13",
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C02",
+            "R131-UKA-C03",
+            "R131-UKA-C04",
+            "R131-UKA-C06",
+            "R131-UKA-C07",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-UKA-F01",
+          "R87-UKA-F02",
+          "R87-UKA-F03",
+          "R87-UKA-F04",
+          "R87-UKA-F05",
+          "R87-UKA-F06",
+          "R87-UKA-F07",
+          "R87-UKA-F08",
+          "R87-UKA-F09",
+          "R87-UKA-F10",
+          "R87-UKA-F11",
+          "R87-UKA-F12",
+          "R87-UKA-F13",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Authenticate dates and roles; separate official description from legal interpretation.",
+        "target_native_view": "Forces (proposal only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I07",
+        "label": "Transformation and commercial implications",
+        "proposed_seed_links": [
+          "UKA-19",
+          "UKA-20",
+          "UKA-21"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[6]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C04",
+            "R130-UKA-C05",
+            "R130-UKA-C06",
+            "R130-UKA-C07",
+            "R130-UKA-C08",
+            "R130-UKA-C09",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C03",
+            "R131-UKA-C04",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Check early-2027 reported changes; obtain exact airport-level denominators and actual results.",
+        "target_native_view": "Inside (subject to model and served review)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      },
+      {
+        "family": "I08",
+        "label": "Temporal, evidence and experience",
+        "proposed_seed_links": [
+          "UKA-22",
+          "UKA-23",
+          "UKA-24"
+        ],
+        "prior_pointer": {
+          "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+          "blob": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+          "json_pointer": "$.uk_commercial_aviation.families[7]"
+        },
+        "before": {
+          "linked_context_ids": [
+            "R130-UKA-C01",
+            "R130-UKA-C02",
+            "R130-UKA-C03",
+            "R130-UKA-C04",
+            "R130-UKA-C05",
+            "R130-UKA-C06",
+            "R130-UKA-C07",
+            "R130-UKA-C08",
+            "R130-UKA-C10",
+            "R130-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [
+            "R87-UKA-F01",
+            "R87-UKA-F02",
+            "R87-UKA-F03",
+            "R87-UKA-F04",
+            "R87-UKA-F05",
+            "R87-UKA-F06",
+            "R87-UKA-F07",
+            "R87-UKA-F08",
+            "R87-UKA-F09",
+            "R87-UKA-F10",
+            "R87-UKA-F11",
+            "R87-UKA-F12",
+            "R87-UKA-F13",
+            "R123-UKA-G-ADS-202425",
+            "R123-UKA-G-PSO-202425",
+            "R123-UKA-G-ADS-202526",
+            "R123-UKA-G-PSO-202526"
+          ],
+          "drift_held_groups": [
+            "R123-UKA-G-EIR-COST-202324",
+            "R123-UKA-G-EIR-COST-202425"
+          ],
+          "new_closed_factual_groups": [],
+          "detail": "See current mission field matrix. No source/semantic/admission gate passed by research."
+        },
+        "after_research": {
+          "linked_context_ids": [
+            "R131-UKA-C01",
+            "R131-UKA-C02",
+            "R131-UKA-C03",
+            "R131-UKA-C04",
+            "R131-UKA-C05",
+            "R131-UKA-C06",
+            "R131-UKA-C07",
+            "R131-UKA-C08",
+            "R131-UKA-C09",
+            "R131-UKA-C10",
+            "R131-UKA-C11"
+          ],
+          "retained_groups_with_fresh_exact_byte_and_display_checks": [],
+          "drift_held_groups": [],
+          "new_closed_factual_groups": [],
+          "detail": "Original recovery and evidence route findings in exact linked mission field matrix; no source/semantic/admission or certification gate passed here."
+        },
+        "retained_group_navigation_ids": [
+          "R87-UKA-F01",
+          "R87-UKA-F02",
+          "R87-UKA-F03",
+          "R87-UKA-F04",
+          "R87-UKA-F05",
+          "R87-UKA-F06",
+          "R87-UKA-F07",
+          "R87-UKA-F08",
+          "R87-UKA-F09",
+          "R87-UKA-F10",
+          "R87-UKA-F11",
+          "R87-UKA-F12",
+          "R87-UKA-F13",
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01",
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025",
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE",
+          "R126-UKA-G-FY24-ASSET-STOCK",
+          "R126-UKA-G-FY24-EQUITY-CHANGE",
+          "R126-UKA-G-FY25-ASSET-STOCK",
+          "R126-UKA-G-FY26-LOAN-STOCK",
+          "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425",
+          "R127-UKA-G-BOP-2023",
+          "R127-UKA-G-BOP-2024",
+          "R127-UKA-G-BOP-2025",
+          "R128-UKA-G-IND-2019",
+          "R128-UKA-G-PROD-2019",
+          "R128-UKA-G-IND-2020",
+          "R128-UKA-G-PROD-2020",
+          "R128-UKA-G-IND-2021",
+          "R128-UKA-G-PROD-2021",
+          "R128-UKA-G-IND-2022",
+          "R128-UKA-G-PROD-2022"
+        ],
+        "source_discovery": "Exact originals and distinct alternative evidence routes reconciled; remaining byte drift, scope/unit and rights conditions in mission manifests; never rebind designated DGAC source.",
+        "source_semantic": "HOLD. Current finite category, individual reuse/rights/lifecycle and exact semantic plan required. DGAC direct source hosted acquisition TimeoutError; separate local alternatives are not substitutes.",
+        "canonical_model": "Aggregate adopted seven; HOLD individual exact canonical subject/object/metric/accepted scope and model readback.",
+        "served": "HOLD exact audience/access and rendered requirement-linked evidence, currentness/lifecycle. HTTP200 alone not coverage.",
+        "independent_assessment": "HOLD accepted scope/atomic denominator/exclusions and current signed requirement-level assessment.",
+        "next_action": "Resolve exact immutable originals and comparable series; verify served audience/readback and accepted assessment.",
+        "target_native_view": "Evidence / Landscape / Inside / Forces (proposed only)",
+        "graphic": "See contextual presentation; no graphic rendered or published without exact accepted scope and evidence."
+      }
+    ]
+  },
+  "retained_whole_group_review_route_summary": {
+    "bySubject": {
+      "UK Commercial Aviation": {
+        "groups": 53,
+        "atoms": 165,
+        "routes": {
+          "source_bound_axis_review": 2,
+          "literal_binding_and_policy": 14,
+          "outside_finite_category": 36,
+          "whole_policy_axis_missing_selector": 1
+        },
+        "novelty": {
+          "revalidation_candidate": 2,
+          "new_candidate": 51
+        },
+        "group_linked": 53
+      },
+      "easyJet plc": {
+        "groups": 67,
+        "atoms": 330,
+        "routes": {
+          "outside_finite_category": 63,
+          "predicate_mapping_review": 4
+        },
+        "novelty": {
+          "new_candidate": 62,
+          "revalidation_candidate": 5
+        },
+        "group_linked": 67
+      }
+    },
+    "unique_source_revisions": 35,
+    "distinct_clean_url_source_revisions": 35,
+    "retained_url_drift_groups": 0,
+    "outside_prefix_groups": 99,
+    "exact_retained_detailed_alias_revision_match": 120,
+    "retained_source_metadata_complete": 120,
+    "family_linked_groups": 120,
+    "limited_screen_qualification": "129 historical groups (all records in retrieved R87–R128 aviation filenames, including nine British Airways excluded as non-target), 120 target groups, 495 positions across two existing subjects. No historical original raw bytes or current lifecycle re-acquisition; retained origin SHA verified only as agreement of exact Git-hosted artifacts. No independent proof, novelty, review or live admission.",
+    "revision_drift_note": "No same-URL differing SHA among these retained index pairs; distinct from R126 documented fresh reacquisition drift for two Scottish EIR groups, preserved as HOLD. No current raw-source drift check possible.",
+    "exact_source_pair_check": "120/120 target rows match detailed manifest alias URL SHA and have locator. 35 retained URL+SHA pairs; not current rights eligibility.",
+    "historical_eligible_reuse": 0
+  },
+  "current_display_checks_by_prior_route": {
+    "outside_finite_category": 12
+  },
+  "separate_review_actions": [
+    "Direct DGAC hosted acquisition hold for exact designated easyJet group verified by independent release diagnostic. Preserve exact original and no transport substitution, proxy, catalogue rebind or automatic retry.",
+    "Two distinct UKEF OGL exact source group alternatives have precise money/period/beneficiary liability scope; independent Source/purpose/audience/lifecycle, reviewer plan and actual identity necessary; no automatic substitution or new authority. ENAC and AESA ten further exact original displayed positions still rights/identity/predicate-held. CAC changed raw SHA remains held.",
+    "Retained R129 industry byte recovery, ONS historical vintage and current reported household air-transport series, and other exact operator/perimeter/context routes: review actual distinct source scopes, not enterprise turnover or EU/UK industry total. No unit/selector workaround.",
+    "Current authoritative accepted per-target requirement schedule, exact inventory, served and separate signed assessment still absent. Do not estimate hours to certification or infer acceptance from aggregate operations."
+  ]
+}
