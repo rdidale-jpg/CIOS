@@ -1,0 +1,857 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R119-UKE-mining-remediation",
+  "group_links": [
+    {
+      "group_id": "R119-UKE-G-FY2024-ACCRUAL",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-ACCRUAL",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-ACCRUAL",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-TIMELINESS",
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-FTE",
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R119-UKE-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-UKE-G-FY2024-ACCRUAL",
+        "R119-UKE-G-FY2024-CASH",
+        "R119-UKE-G-FY2024-STOCK",
+        "R119-UKE-G-FY2024-TIMELINESS",
+        "R119-UKE-G-FY2024-FTE",
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK",
+        "R119-UKE-G-FY2026-ACCRUAL",
+        "R119-UKE-G-FY2026-CASH",
+        "R119-UKE-G-FY2026-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-15",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-acc25",
+          "location": "Introduction, §4.1 Functions, duties and powers"
+        },
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "Introduction; §5.1 Functions, duties and powers"
+        },
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "Physical p99 printed p97 Note 1.1 Basis of preparation"
+        }
+      ],
+      "text": "Legal entity remains Coal Authority; operational name Mining Remediation Authority adopted 28 November 2024. Executive non-departmental public body sponsored by DESNZ; statutory mining legacy functions under Coal Industry Act 1994 and Subsidence Act 1991, inherited British Coal Corporation interests, coal mining permissions and mining subsidence/public safety information. Name change is not a new entity or reclassification; current as-of today legal identity independently unverified."
+    },
+    {
+      "id": "R119-UKE-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf24",
+          "location": "Performance highlights; chief executive review, 81 schemes and treatment capacity"
+        },
+        {
+          "source_id": "R119-UKE-S-perf25",
+          "location": "Performance highlights; chief executive review, 82 schemes and treatment capacity"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Performance highlights; chief executive review, 82 schemes and treatment capacity"
+        }
+      ],
+      "text": "Reported 81 / 82 / 82 mine water treatment schemes maintained and operated in FY2023/24, 2024/25 and 2025/26, respectively; stated treatment capacity 231 / at least 232 / up to 232 billion litres. Distinguish scheme count and stated capacity from individual sites and actual treated water. Reported iron prevented from entering watercourses 4,057 / 3,682 / 3,712 tonnes. Capacity phrasing differs and cannot infer actual volume or trend in environmental quality. No supported exact predicate for scheme count or tonnes of iron prevented, so retained as other-route evidence."
+    },
+    {
+      "id": "R119-UKE-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-UKE-G-FY2024-TIMELINESS"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf24",
+          "location": "Performance highlights; business plan actual resolution"
+        },
+        {
+          "source_id": "R119-UKE-S-perf25",
+          "location": "Performance highlights; performance scorecard"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Performance highlights; chief executive report; performance scorecard"
+        }
+      ],
+      "text": "FY2023/24 report gives 896 mining hazards and subsidence claims investigated/assessed; FY2024/25 1,000 mining hazards, subsidence claims and emergency calls; FY2025/26 800 including 603 surface hazards, 142 subsidence claims, 55 additional emergency calls. Workload definitions changed, so not a continuous incidents or commercial customer count; do not compare as a common like-for-like time series. FY2025/26 also 31 emergency partner forums/partnerships, 368 hours of engagement and training. Reported 72% FY24 resolution covered subsidence claims, FY25/26 scorecards by April in their respective annual reports state 91% and 90% for hazards and claims; exact cohort window and denominator counts not explicit. Those two retained on context-only route, comparison held pending denominator and reporting-window reconciliation."
+    },
+    {
+      "id": "R119-UKE-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-15",
+        "UKE-19",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Chief executive report, paragraphs on six schemes and named metal-mine partners"
+        },
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "Governance statement; corporate governance and sponsorship"
+        }
+      ],
+      "text": "FY2025/26 oversight dependency: DESNZ sponsor funding and framework; Defra and Environment Agency metal mine pollution work in England; Welsh Government and NRW work in Wales; new partnership with SEPA and Dumfries and Galloway Council in Scotland to improve legacy metal mine water quality. FY26 performance report notes 6 further schemes reached design and/or construction stage, no completion assumption. Named partners are evidenced roles, not all contracts, counterparties or current legal terms."
+    },
+    {
+      "id": "R119-UKE-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-19",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Chief executive report, paragraphs on Severn Trent Water Ltd and TransPennine Route Upgrade (incidental coal agreements)"
+        }
+      ],
+      "text": "FY2025/26 report describes a granted incidental coal agreement with Severn Trent Water Ltd for its £25m Stoke-on-Trent water-main investment, allowing limited safe excavation where coal encountered; not MRA revenue or awarded contract value. Also issued incidental coal agreements for Network Rail’s TransPennine Route Upgrade; reported 1,958 tonnes of coal excavated, and anticipated later excavation remains a forecast. Exact agreement dates, scope, fees, expiry and full contract terms not supplied. Distinguish infrastructure enabling roles from actual construction or water-utility revenue."
+    },
+    {
+      "id": "R119-UKE-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Chief executive report, mine heat licence/Gateshead agreement; §7.2 Case study Wales’s mining past and clean energy future"
+        }
+      ],
+      "text": "FY2025/26 report states long-term agreement with Gateshead Energy Company provides mine workings access until 2043, with risk controls, operating parameters and monitoring plan. Specific start day, obligations, fees, actual heat volumes, customers and current agreement status not independently verified. Welsh mine water heat opportunity maps developed with Welsh Government; Lindsay scheme developed with Thermal Earth Ltd and Innovate UK support. First UK deployment described of submersible heat exchangers in one treatment lagoon, supplying nearby industrial unit/offices. Source claims annual estimated 17.5t CO2 savings, more than 400% efficiency and around 60% running cost reduction; estimates/rounded comparative performance and system boundary remain context, not actual accepted metrics or commercial recommendations."
+    },
+    {
+      "id": "R119-UKE-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-16",
+        "UKE-17",
+        "UKE-19",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "§11 Case study: work to enhance environmental and social value; §14 Sustainability and environment, social value paragraphs on two construction sites"
+        }
+      ],
+      "text": "FY2025/26 source says operates/maintains 82 mine water treatment schemes, 10 subsidence pumping stations and collects/stores data from more than 700 monitoring points. Treatment includes design, construction and operation, removal of ochre by-product from settling lagoons and refurbishment of reedbeds. Data points not premises or operational site census. Two new schemes under construction; source states more than £2.2m contracts to local suppliers with more than 60% of spend at one site directed to SMEs; lower bounds, no exact payment, complete supplier list, award count or commercial intent."
+    },
+    {
+      "id": "R119-UKE-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-UKE-G-FY2024-ACCRUAL",
+        "R119-UKE-G-FY2024-CASH",
+        "R119-UKE-G-FY2024-STOCK",
+        "R119-UKE-G-FY2024-TIMELINESS",
+        "R119-UKE-G-FY2024-FTE",
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK",
+        "R119-UKE-G-FY2026-ACCRUAL",
+        "R119-UKE-G-FY2026-CASH",
+        "R119-UKE-G-FY2026-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "Physical pp95–97,123; printed pp93–95,121; current column only"
+        },
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "SoCNE, SoCF, SoFP, Note_13"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoCNE, SoCF, SoFP, Note_12"
+        }
+      ],
+      "text": "FReM statutory results show FY24/25/26 total operating income from customer contracts plus other operating income of £18.300m / £21.490m / £24.715m; annual cash financing grant in aid £67.085m / £75.100m / £83.230m separately. Provision balance carrying values 1,611 / 1,709 / 1,571 GBPm and net liabilities -1,600.493 / -1,696.262 / -1,543.563 GBPm are accounting snapshots, not realised future expenditure. All exact signed original displayed units retained. Comparison holds names/perimeters and income vs funding separation. Statutory provisions are discounted valuation balances; movement driven partly by discount changes, not evidence of equivalent changes in obligations or realised savings."
+    },
+    {
+      "id": "R119-UKE-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-16",
+        "UKE-20",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "Note_2 B3:G5, I3:O11, B19:G21 (2023-24 Restated); Financial_Statements A1:B20"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "Financial_Statements A1:B22; SoCNE and Note_3"
+        }
+      ],
+      "text": "FY2024/25 segment note splits four role lanes: development & information, operations environment, operations public safety, commercial & innovation. Current-year expenditure incurred before internal recharges (£10.297m / £30.995m / £24.410m / £14.223m; total £79.925m) not gross statutory expenditure after provisions. FY24 comparison marked restated: £9.328m / £26.594m / £20.225m / £11.926m (total £68.073m). FY26 statement no segment schedule in ODS index; do not use adjacent expenditure lines as same segment. FY25 advisory and technical services £9.996m, mining reports £6.710m, data licensing and mining information £2.317m, licensing and permissions indemnities £1.005m, by-products £0.215m, other customer contract income £0.062m. These are internal segments/activities of public body and not sector-wide GVA or commercial pipeline."
+    },
+    {
+      "id": "R119-UKE-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-UKE-G-FY2024-FTE"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-acc24",
+          "location": "§6.15 Average number of persons employed, preceding FTE wording"
+        },
+        {
+          "source_id": "R119-UKE-S-acc25",
+          "location": "§7.14 Average number of people employed 2024 to 2025; table and introductory wording"
+        },
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "§8.15 Average number of people employed; table and preceding wording"
+        }
+      ],
+      "text": "FY2024 annual report states average 352 FTE staff and other persons (314 staff, 38 other), with departmental tables including digital and information technology 42 FTE and operations 138 FTE. FY25 report labels 407 average people (370 staff, 37 other; formerly average FTE wording); FY26 reports 452 people (439 staff, 13 other) and re-presents FY25 comparator as 398 staff and 9 other, total 407. Do not force those counts into a comparable FTE series or claim category correction due to known total equivalence. Difference in reported staff/other categorisation must be independently reconciled. Source also reports 7.8 / 9 / 3.6 FTE persons charged to capital projects (FY24/25/26), different measured subset."
+    },
+    {
+      "id": "R119-UKE-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-land24",
+          "location": "Documents; licence footer"
+        },
+        {
+          "source_id": "R119-UKE-S-land25",
+          "location": "Documents; licence footer"
+        },
+        {
+          "source_id": "R119-UKE-S-land26",
+          "location": "Documents; licence footer"
+        }
+      ],
+      "text": "Exact official publication links: FY24 landing offers original PDF and XLSX financial statements; only original PDF used, XLSX never accessed. FY25/FY26 landing pages identify published financial ODS plus accessible HTML performance/accountability reports; all linked originals used here direct and double-byte-verified. GOV.UK Crown copyright OGL v3.0 with third-party exclusions; no protected image or full source distribution."
+    },
+    {
+      "id": "R119-UKE-C12",
+      "kind": "analysis",
+      "group_ids": [
+        "R119-UKE-G-FY2024-ACCRUAL",
+        "R119-UKE-G-FY2024-CASH",
+        "R119-UKE-G-FY2024-STOCK",
+        "R119-UKE-G-FY2024-TIMELINESS",
+        "R119-UKE-G-FY2024-FTE",
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK",
+        "R119-UKE-G-FY2026-ACCRUAL",
+        "R119-UKE-G-FY2026-CASH",
+        "R119-UKE-G-FY2026-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "Printed pp93–95,121"
+        },
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "SoCNE E5:E20; SoCF E14:E31; SoFP F/G; Note_13 H13, G12"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoCNE E5:E20; SoCF E14:E31; SoFP F/G; Note_12 H13, G12"
+        }
+      ],
+      "text": "Independent arithmetic and revision screen within captures: all selected FY24/FY25 prior-year accrual, cash and SoFP positions match the later FY25/FY26 ODS comparators exactly, including total closing provisions. This confirms same reported values across publication vintages only; no canonical equivalence. FY24 segment note restated and FY25 staff category comparison differs; no append of comparator copies or inference of corrected underlying source. Net liabilities movement cannot be interpreted as equivalent cash savings: discount rate changes in provision note FY24 -£876m / FY25 -£59m / FY26 -£191m."
+    },
+    {
+      "id": "R119-UKE-C13",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "§5.1 Functions, duties and powers"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoCF and SoFP"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Mine water, infrastructure permissions and heat case studies"
+        }
+      ],
+      "text": "Coal mining legacy management is a public-body oversight/remediation service distinct from current coal extraction, generation and energy retail, water-network operations, property development, construction contractors and heat-supply operation. DESNZ grant-in-aid is financing and statutory carrying provisions are obligations, not additive output. Activity on historic mining land and service expenditure can inform distinct P6.1 value-chain dependencies but no SIC assignment, national total, GVA, share or complete perimeter claim; reconcile with official economic classifications and avoid double inclusion in Government/energy."
+    },
+    {
+      "id": "R119-UKE-C14",
+      "kind": "analysis",
+      "group_ids": [
+        "R119-UKE-G-FY2024-ACCRUAL",
+        "R119-UKE-G-FY2024-CASH",
+        "R119-UKE-G-FY2024-STOCK",
+        "R119-UKE-G-FY2024-TIMELINESS",
+        "R119-UKE-G-FY2024-FTE",
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK",
+        "R119-UKE-G-FY2026-ACCRUAL",
+        "R119-UKE-G-FY2026-CASH",
+        "R119-UKE-G-FY2026-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-18",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "SoCNE and SoCF physical pp95,97"
+        },
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "SoCNE D12:D17, SoCF D14:D29"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoCNE D12:D17, SoCF D14:D29"
+        }
+      ],
+      "text": "Reported operating expenditure before provision movement was -£51.462m / -£57.039m / -£57.370m FY24/25/26; net operating cash outflow -£46.867m / -£50.819m / -£57.281m. Grant-in-aid funding and legacy stock liabilities are separate categories, and net income can become positive following provision releases. An increase in funding/cash outflow alongside different liability carrying values suggests monitoring risk and funding sensitivity, not a demonstrated causal claim or financial efficiency ranking. Do not treat cash flow and income as additive."
+    },
+    {
+      "id": "R119-UKE-C15",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-land24",
+          "location": "Published original file types"
+        },
+        {
+          "source_id": "R119-UKE-S-land25",
+          "location": "Published ODS link"
+        },
+        {
+          "source_id": "R119-UKE-S-land26",
+          "location": "Published ODS link"
+        },
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "Published visible statement index"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "Published visible statement index"
+        }
+      ],
+      "text": "HOLD source semantics and currentness: ODS source is official and visible published statements exact, but includes external-reference/hidden spreadsheet templates. Only published visible statement sheets interpreted; do not execute formulas, open referenced paths or treat unrelated cached content as evidence. Source OGL and current operation/purpose/audience/rights/lifecycle independent review required. FY24 XLSX not accessed; FY24 PDF actual original verified. ONS query-bearing workbook remains held. No original or canonical revision override."
+    },
+    {
+      "id": "R119-UKE-C16",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-20",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf24",
+          "location": "Performance highlights, resolution actual"
+        },
+        {
+          "source_id": "R119-UKE-S-perf25",
+          "location": "Performance highlights and scorecard"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Performance highlights and scorecard"
+        },
+        {
+          "source_id": "R119-UKE-S-acc25",
+          "location": "§7.14 Average persons"
+        },
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "§8.15 Average persons"
+        }
+      ],
+      "text": "HOLD operational comparability: FY24 annual result denominator says subsidence claims while FY25 and FY26 scorecards by April say subsidence hazards and claims; exact achieved cohort window not stated in FY25/26 rows, so no typed annual position. No comparable historical same-denominator series or raw cohort count. Workload totals 896, 1000, 800 also change description, and litres capacity (not actual treated) and iron prevention do not match pinned finite structured vocabulary. Staff averages wording and staff/other counts changed between FY25 original and FY26 comparator; no fabricated FTE/headcount series. No actual current interim identified, full comparable segment and partner role/contract census missing."
+    },
+    {
+      "id": "R119-UKE-C17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-14",
+        "UKE-16",
+        "UKE-17",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Mine heat case study and partners; social value supplier lower bounds"
+        },
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "Physical p123 Note 13.1 estimated future cashflows"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "Note_12 valuation balances"
+        }
+      ],
+      "text": "HOLD estimated climate and cost saving, unspecified customer/location details, exact partner agreements and public procurement role completeness: no additional closed number or named contract terms inferred. Booked provisions are statutory financial carrying balances (retained as reported actual accounting positions), future forecast cashflows and discount valuation sensitivity not earned income or actual expenditure. Independent current assessment readback absent; Source, identity, model, actual native served and certification gates remain open. Maintain #841 separate activation and TPC-004 gates."
+    },
+    {
+      "id": "R119-UKE-C18",
+      "kind": "presentation",
+      "group_ids": [
+        "R119-UKE-G-FY2024-ACCRUAL",
+        "R119-UKE-G-FY2024-CASH",
+        "R119-UKE-G-FY2024-STOCK",
+        "R119-UKE-G-FY2024-TIMELINESS",
+        "R119-UKE-G-FY2024-FTE",
+        "R119-UKE-G-FY2025-ACCRUAL",
+        "R119-UKE-G-FY2025-CASH",
+        "R119-UKE-G-FY2025-STOCK",
+        "R119-UKE-G-FY2026-ACCRUAL",
+        "R119-UKE-G-FY2026-CASH",
+        "R119-UKE-G-FY2026-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-fin24",
+          "location": "Printed pp93–95,121"
+        },
+        {
+          "source_id": "R119-UKE-S-fin25",
+          "location": "SoCNE, SoCF, Note_13"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoCNE, SoCF, Note_12"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Operational roles, heat case study; actual resolution scorecard"
+        }
+      ],
+      "text": "Landscape: separate bars for yearly ordinary operating expenditure before provision changes and financing grant, labelled accounting/financing and legal body scope; no single additive stream or entire industry spending. Separate point-in-time stacked provision categories with carrying basis and explicit non-cash caveat; drill-down by year to exact rows. Inside: map statutory sponsor→remediation/permissions→environment/water/rail partners and data-monitoring/heat-enabling lane, no unsupported suppliers or customer volumes. Forces: distinguish climate/legacy hazard changes, actual workload and denominator caveats, long-term funded obligations; explain why gross account movements differ from cash. No cross-year timeliness trend graphic with incompatible denominator."
+    },
+    {
+      "id": "R119-UKE-C19",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-UKE-S-acc26",
+          "location": "§5.1 Duties and powers, governance"
+        },
+        {
+          "source_id": "R119-UKE-S-perf26",
+          "location": "Performance and risk, case studies"
+        },
+        {
+          "source_id": "R119-UKE-S-fin26",
+          "location": "SoFP, SoCF, Note_12"
+        }
+      ],
+      "text": "Obtain current accepted independent assessment, original body- and role-specific statutory reporting and latest interim if published, reconciliation of provision valuation and forward funding sensitivity, common service denominator cohorts, verified water-treatment operational outcomes and full exact agreements/site population. Check overlap and canonical role mapping with Government and energy twins before binding. Continue gap-led industry research, not a material-change-only switch, until trusted current assessment accepted."
+    }
+  ]
+}

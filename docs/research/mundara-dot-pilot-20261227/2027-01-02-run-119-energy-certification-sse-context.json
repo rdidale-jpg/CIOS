@@ -1,0 +1,714 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R119-SSE",
+  "group_links": [
+    {
+      "group_id": "R119-SSE-G-PAID",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R119-SSE-G-CALLS",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R119-SSE-G-DUE",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R119-SSE-G-RECORDS",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F14",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R119-SSE-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "p1 fn1 SSEN Distribution trading name; named SSEH and SSES entities"
+        },
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p17 licence area impact and p9 group-level outcome"
+        }
+      ],
+      "text": "The revised determination identifies SSEN Distribution as the trading name covering Scottish Hydro Electrical Power Distribution plc (SSEH) and Southern Electric Power Distribution plc (SSES), projects submitted on both their behalf. Separate licence-area performance and group case data; the storm was not significant in SSES. No allocations of group compensation/calls to either legal entity, no transfer to SSE parent consolidated figures."
+    },
+    {
+      "id": "R119-SSE-C-COMPENSATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-SSE-G-PAID"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-ARA23",
+          "location": "PDF p120 Appendix II SSEN outcome June 2022"
+        },
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "pp8–9 compensation and alternative action footnote 7"
+        }
+      ],
+      "text": "June 2022 alternative action, no formal finding of breach: ARA row displays £2,300,000 redress agreed, £4,800,000 voluntary compensation and £8,300,000 mandatory compensation under Guaranteed Standards. The final report states £13.10m already paid out, separate £2.30m consumer package agreed and £1.2m shareholder-funded resilience spend agreed (footnote 7). Do not add the components to the already-paid aggregate or classify commitments as actual payment. No ledger, legal split, exact individual payment days, additional package disbursement or accounting reconciliation established."
+    },
+    {
+      "id": "R119-SSE-C-CALL-TAIL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-SSE-G-CALLS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p36 Table 1 SSEN row and footnote 26"
+        }
+      ],
+      "text": "Peak call centre staffing 56, maximum recorded wait 01:55:34, reported abandoned calls 14,534 from 26 November to 3 December inclusive. Footnote 26 includes unreachable/terminated calls and callbacks beyond 60 minutes; not a pure queue-abandon or blocked-call count. Maximum staffing is not annual headcount/FTE. Do not force unsupported predicates."
+    },
+    {
+      "id": "R119-SSE-C-PSR",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-SSE-G-CALLS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F14",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "pp37–38 §§6.10–6.12, footnote 28"
+        }
+      ],
+      "text": "SSEN kept callback function available in the severe storm despite increased call volume; as reported in 2022 review, it relied on a separate prioritised Priority Services Register phone number rather than automated detection/prioritisation via the general 105 or direct phone line. Dated customer support mechanism, not current application-state proof. Ofgem unsuccessful-call incentive separately referenced in footnote 28; no measured incentive payment inferred."
+    },
+    {
+      "id": "R119-SSE-C-DATA-COMP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R119-SSE-G-DUE",
+        "R119-SSE-G-RECORDS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F14",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p30 Compensation Payments Table, p31 proposed account mechanisms"
+        },
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p42 §§7.6–7.9 customer data dependency"
+        }
+      ],
+      "text": "The E3C table says 8.02% of SSEN compensation-due customers lacked records and all payments for that missing-record cohort were completed week commencing 28 Feb 2022. The table is as-of 10 Mar 2022; not a claim that all payments were exactly on that date. DNO dependence on electricity suppliers for customer contact records delayed compensation; alternative correspondence/visits were required. Proposed customer account, bank transfer and data-sharing mechanisms are not evidence of current deployment or measured impact."
+    },
+    {
+      "id": "R119-SSE-C-FIELD-COMMS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p16 Resilient Field Communications"
+        }
+      ],
+      "text": "E3C recorded SSEN reporting field repair delays from lack of public mobile signal and slower backup communications. An unnamed telecom provider supplied on-site remote communications in one affected area. Exact provider, service agreement, spend, availability and present dependency are not evidenced; do not name supplier or infer procurement intention. Industry report suggested future resilience against PSTN/mobile/Airwave lifecycle."
+    },
+    {
+      "id": "R119-SSE-C-GENERATOR",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F13",
+        "R77-SSE-F15",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p33 §§5.21–5.23 during storm"
+        }
+      ],
+      "text": "SSEH used 72 generators at peak during storm response according to Ofgem, not whole-network asset inventory, installed generation rating, dispatched generation or future procurement. Terrain and specialised staff constraints affect temporary power vs permanent repair sequencing."
+    },
+    {
+      "id": "R119-SSE-C-DETERMINATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "pp24–27 §§3.60–3.82, Table ED12 final allowance column and total"
+        }
+      ],
+      "text": "10 Feb 2025 revised decision: SSEN requested £10.48m overall, table ED12 final allowance £5.88m, direct HV Feeder Monitoring £4.22m, Wood Pole Assessment Tool £0.95m, Cross DNO Interconnection £0.14m, indirect uplift £0.56m. Displayed accepted components sum £5.87m, not exact £5.88m; do not add artificial adjustment. Table requested accepted rows total £7.79m vs whole original request £10.48m. One document sentence §3.82 says two projects while §3.60 and table list three. Table label £m, no explicit price-year in ED12. Decision is not actual cash, expense, delivery or current lawful allocation."
+    },
+    {
+      "id": "R119-SSE-C-APPROVED-TECH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F11",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "p25 §3.68; pp24–26 §§3.62,3.67,3.75; p27 §3.81"
+        },
+        {
+          "source_id": "R119-SSE-S-MOD25",
+          "location": "p14 Appendix 1 SHEPD and SEPD list; original uncorrected notice, context only"
+        }
+      ],
+      "text": "Determination accepted HV feeder visibility/monitoring (200 devices proposed), wood-pole condition measurement (346 Smart Hammers, 14 ResiDrills proposed), and cross-DNO interconnection analysis route. Original Nov 2025 notice Appendix 1 lists planned SHEPD 51 and SEPD 149 feeder devices; 173 Smart Hammers and 7 ResiDrills per licence; SHEPD cross-DNO report explaining final option. Not purchased, installed, operational or measured benefits. No vendor identity or executed terms beyond product descriptions; current corrected licence and delivery held."
+    },
+    {
+      "id": "R119-SSE-C-REJECTED",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F17",
+        "R77-SSE-F20",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M15",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "pp18,24,26 Table ED7 §§3.61,3.76–3.80"
+        }
+      ],
+      "text": "Ofgem rejected SSEN restoring overhead line/vegetation-management proposal (£2.1m request, £0 final in Table ED7) and fixed-location LEO satellite communications proposal, classed communications as business as usual and a matter for broader ED3 discussion. Not refusal to allow all SSEN vegetation management or a commercial ban; not evidence of implementation. Future discussion and cost-benefit expectations stay contextual."
+    },
+    {
+      "id": "R119-SSE-C-PCD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-P02",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-ERR26",
+          "location": "p1 describes PCDs and refund mechanism; pp3–5 errata"
+        },
+        {
+          "source_id": "R119-SSE-S-MOD25",
+          "location": "pp1–2 original instrument para 6–8 and p5 SpC3.17 scope"
+        }
+      ],
+      "text": "The licence change introduces evaluative Price Control Deliverables for SAR-funded projects, allowing consumers to recover funding where outputs/standard not delivered. Erratum specifies corrected effective date 12 Jan 2026 versus pre-correction 06 Jan 2026, with formula and date/year/total corrections. Not evidence of actual delivery, reimbursement, or independent current licence completeness."
+    },
+    {
+      "id": "R119-SSE-C-GSOP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-GSOP23",
+          "location": "Outcome announcement 1 Sep 2023"
+        },
+        {
+          "source_id": "R119-SSE-S-GSOPNEWS",
+          "location": "Bulleted storm compensation cap and payments, period as published"
+        }
+      ],
+      "text": "Dated 2023 regulation announcement says Amendment Regulations came into force 1 Sep. Ofgem announced cap rising £700 to £2,000, initial payment rising £70 to £80, subsequent additional payment frequency moving from 12h to 6h after initial waiting period (category-specific). These are historical announced policy terms, distinct from actual SSEN payouts in linked 2021/22 case, not numeric expenditure or current legal advice. Exact statutory original not retrieved; independent consolidated currentness held."
+    },
+    {
+      "id": "R119-SSE-C-HOLD-LEGAL",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-MOD25",
+          "location": "p2 para10; p14 Appendix 1 and p18 Appendix 2 original layout"
+        },
+        {
+          "source_id": "R119-SSE-S-ERR26",
+          "location": "pp3–5 explicitly corrected dates, regulatory years, timings and totals"
+        }
+      ],
+      "text": "HOLD: exact November 2025 notice still shows pre-correction 6 Jan 2026 effective date, erroneous header and year-by-year allocations/totals; January 2026 erratum states revised decision republished and effective 12 January 2026. No numeric rows from that notice enter closed candidates. Obtain corrected exact original, current consolidated licence and recognised financial-model allowance mapping, then assess whether current conditions, any appeal, actual allocations/spend or outputs are independently proven."
+    },
+    {
+      "id": "R119-SSE-C-HOLD-FIN",
+      "kind": "exception",
+      "group_ids": [
+        "R119-SSE-G-PAID"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p9 paid/commitment distinction"
+        },
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "p27 Table ED12 and paragraphs 3.60/3.82"
+        }
+      ],
+      "text": "HOLD: exact signed audited SSE/SSEN legal statements for three comparable years and latest actual applicable interim, payment dates/reconciliation to licence financial statements, actual cost, spent vs allowed balances and project delivery. No current GVA, annual cash allocation, EBITDA, return, or portfolio rate inferred. Independently resolve ED12 rounded sums, price-year, two/three-project contradiction and actual corrected licence before economic comparison."
+    },
+    {
+      "id": "R119-SSE-C-HOLD-CONTROLS",
+      "kind": "exception",
+      "group_ids": [
+        "R119-SSE-G-CALLS",
+        "R119-SSE-G-DUE",
+        "R119-SSE-G-RECORDS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "pp33,36–38,42 operational gaps"
+        },
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "pp16,30–31 actual and proposed controls"
+        }
+      ],
+      "text": "HOLD: latest resilience event-specific outcome comparators and ordinary audited operational performance; current call routing/PSR customer records, supplier data exchanges, fallback telephony, project delivery/vendor/service terms, assurance testing and named accountability. No claimed changes past 2022 or delivered 2025/26 upgrades. Independent source admission, semantic novelty, binding, model/served and current certification all open."
+    },
+    {
+      "id": "R119-SSE-C-HOLD-SOURCES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-P02",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-GSOP23",
+          "location": "Final decision announcement and referenced regulations"
+        },
+        {
+          "source_id": "R119-SSE-S-RIGHTS",
+          "location": "Permitted OGL scope and exceptions"
+        }
+      ],
+      "text": "HOLD: original UK statutory instrument S.I. 2023/887 (clean https://www.legislation.gov.uk/uksi/2023/887/pdfs/uksi_20230887_en.pdf) returned HTTP 503; no source bytes or claim from it. Current Ofgem rights policy matches retained R113 exact SHA, PDF rights exceptions and original source-specific operations independently checked; November notice restrictive header means contextual hold only. No invented expiry, SOURCE grant or actual independent assessment."
+    },
+    {
+      "id": "R119-SSE-C-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [
+        "R119-SSE-G-CALLS",
+        "R119-SSE-G-DUE",
+        "R119-SSE-G-RECORDS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F14",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M16",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p16 field telecoms and p30 compensation dependency"
+        },
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "pp37–38 and 42 customer support and data dependencies"
+        },
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "pp24–27 resilience technology decisions"
+        }
+      ],
+      "text": "Inference for independent review: severe-weather physical failures can increase customer call volume just when field communications and customer-data exchange are unreliable. Better monitoring, accurate records and resilient channels can matter more than simple generator asset count. Separate liquidity risk of compensation from operational resource and allowance/recovery mechanism, investigate measured current outcomes; no causal score or projected saving."
+    },
+    {
+      "id": "R119-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F08",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p8 DNO monopoly, allowance and supplier recovery mechanism"
+        },
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p30 customer relationship/data"
+        },
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "p1 fn1 legal role"
+        }
+      ],
+      "text": "P6.1 role partition only: regulated distribution network monopoly/license holder, retail energy suppliers, consumers, telecommunications enabling role, DNO cross-peer and regulator are distinct; no wholesale, generation or network compensation sum as UK GVA. Do not sum DNO event-data population and subset or treat supplier charge recovery as retailer income contribution."
+    },
+    {
+      "id": "R119-SSE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R119-SSE-G-PAID",
+        "R119-SSE-G-CALLS",
+        "R119-SSE-G-DUE",
+        "R119-SSE-G-RECORDS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M03",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "p9 and p36 group facts"
+        },
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p30 table"
+        },
+        {
+          "source_id": "R119-SSE-S-ERR26",
+          "location": "pp3–5 correction"
+        }
+      ],
+      "text": "P6.2 candidate explanation: Landscape event card separates £13.10m already paid from £2.30m agreed (not paid); Inside role flow between DNO, consumers and supplier data dependency, with 36,168 due / 2,899 missing-record subset, call workload and average wait period. Forces dated incident → 2022 review → 2023 rules → 2025 determination → 2026 erratum; retain estimated benefits and corrected licence allocations as HOLD. Use clear labels, unit and period, no stacked subsets, no ranking or generic claim of present compliance. Drill to exact original row, source rights, revision, reviewed scope. No graphic until reviewed/model/served evidence accepted."
+    },
+    {
+      "id": "R119-SSE-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F24",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-RIGHTS",
+          "location": "Copyright & disclaimer; Crown OGL permission except logos/third-party"
+        },
+        {
+          "source_id": "R119-SSE-S-ARA23",
+          "location": "p4 OGL"
+        },
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "p2 OGL"
+        },
+        {
+          "source_id": "R119-SSE-S-DET25",
+          "location": "p2 OGL"
+        }
+      ],
+      "text": "Source status not admitted. Current rights HTML exact double capture matches prior retained R113 SHA, so no new policy/eligible-claim reuse. Planned work preserve Source lifecycle and rights conditions. Trusted independent assessment absent. Candidate novelty determined independently."
+    }
+  ]
+}
