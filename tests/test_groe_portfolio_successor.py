@@ -180,3 +180,51 @@ def test_actual_new_eazyjet_and_aviation_groups_with_source_successor(setup,keyl
     repeat=run([g for g in chosen if g!=first])
     assert 'promoted' not in repeat
     assert after==(len(EvidenceRepository()._stored_records()),len(ObservationRepository().list()))
+
+
+@pytest.mark.parametrize('fault',[None,'old_spec','history_digest','old_receipt','continued',
+    'grant','control','receipt','audit','category','policy','catalogue','scope','schema'])
+def test_reviewer_repair_carries_only_exact_never_proposed_lane(monkeypatch,fault):
+    import sqlite3
+    from types import SimpleNamespace
+    from cios.applications.flora.research_intelligence import source_registration
+    pid='new-lane'; cap={'staging':[['cat','a'*64]],'canonical':[['cat','b'*64]]}
+    predecessor={'manifest_sha256':'e'*64,'specs':{'prior':{}}}
+    prior='a'*64
+    history={'predecessor':predecessor,'records':{'prior':{}},'successor_sha256':prior}
+    old={'successor_sha256':prior,'history_sha256':att.digest(history),'continued':['prior']}
+    current={'binding':{'policy':{'exact':1},'policy_id':pid}}
+    row=deepcopy(current); row['binding']['policy_id']='temporary'
+    cat={'commit':'b'*40,'sha256':'c'*64}
+    s={'previous_catalogue':cat}
+    entry={'policy':{'lane':'aviation'}}
+    if fault=='old_spec':predecessor['specs'][pid]={}
+    if fault=='continued':old['continued'].append(pid)
+    if fault=='history_digest':old['history_sha256']='f'*64
+    if fault=='policy':row['binding']['policy']['exact']=2
+    if fault=='catalogue':s['previous_catalogue']={'commit':'d'*40,'sha256':'c'*64}
+    if fault=='old_spec':old['history_sha256']=att.digest(history)
+    db=sqlite3.connect(':memory:')
+    db.executescript('CREATE TABLE meta(key TEXT,value TEXT); CREATE TABLE integration_promotion_policies(policy_id TEXT); CREATE TABLE integration_promotion_receipts(policy_id TEXT); CREATE TABLE audit(payload TEXT);')
+    for table,field,record,trigger in [('integration_promotion_policies','policy_id',pid,'grant'),
+        ('integration_promotion_receipts','policy_id',pid,'receipt'),('audit','payload',json.dumps({'policy_id':pid}),'audit')]:
+        if fault==trigger:db.execute(f'INSERT INTO {table}({field}) VALUES (?)',(record,))
+    calls=[]
+    def validate(db,row,entry):
+        if fault=='scope':raise PermissionError('scope drift')
+        calls.append(row['binding']['policy_id'])
+    mockop=SimpleNamespace(PREFIX='receipt:',_stored=lambda db,key: history if key==successor.HISTORY+prior else
+        (None if fault=='old_receipt' else predecessor),_validate_scope=validate)
+    mockcontrol=SimpleNamespace(_get=lambda db,pid: {} if fault=='control' else None,
+        operator=SimpleNamespace(_tables=lambda db:'legacy' if fault=='schema' else 'current'))
+    monkeypatch.setattr(att,'catalogue_pin',lambda:cat)
+    monkeypatch.setattr(att,'catalogue_binding',lambda p:p)
+    monkeypatch.setattr(source_registration,'approved_categories',lambda lane: {} if fault=='category' else cap)
+    changes=db.total_changes
+    args=(db,mockop,mockcontrol,old,s,pid,current,row,entry,cap)
+    if fault:
+        with pytest.raises(PermissionError):successor._unopened_prior_lane(*args)
+    else:
+        successor._unopened_prior_lane(*args)
+        assert calls==[pid] and row==current
+    assert db.total_changes==changes
