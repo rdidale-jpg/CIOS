@@ -1,0 +1,2085 @@
+{
+  "run_index": 126,
+  "wave": 7,
+  "scheduled_slot": "2027-01-02T10:00:00+00:00",
+  "slot_local": "2027-01-02T10:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "exact_expected_parent": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+  "proposed_calibration_only": "32403dca7c0d6ba609fe9e8a954b52ca1c0bd197",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source, canonical/model/served, certification or production mutation. Trusted independently accepted current assessment unavailable.",
+  "scope": "Existing UK Technology industry subject, official HMRC underlying primary SIC 2007 of claimant companies; C26, J62, J63, M72 and broad J distinct statistical scope; no new subject, GVA, named participants or full profile.",
+  "prior_exact_matrix": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+    "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+    "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+    "json_pointer": "$"
+  },
+  "requirements_crosswalk": {
+    "UKT": [
+      {
+        "requirement_id": "UKT-01",
+        "name": "Approve Technology ecosystem perimeter including official J58-63, selected C26 G46 M71/72 etc. and S95 repairs; classify role and geography independently, telecom/media scope shared.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[0]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[0].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-02",
+        "name": "Retain official SIC 2007 codes and overlap with DCMS Digital, CIOS Technology and frontier D&T company-list method; no silent SIC2026 migration; code membership does not assign an enterprise.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[1]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C14"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[1].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-03",
+        "name": "Money-basis official GVA by compatible unit/perimeter/period and uncertainty; J weights not £GVA; R&D and job/business counts not output; query-bearing workbook hold.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[2]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE",
+          "R126-UKT-C-CORROBORATION"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-PERIOD-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[2].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-04",
+        "name": "Scope role-specific demand/activity, workforce/job/business/site and output flows with appropriate denominators; units and observations separately scoped.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[3]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD",
+          "R126-UKT-C-PERIOD-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-P61"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[3].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-05",
+        "name": "Map IP design/licensing, foundry and equipment, distribution/reseller, software/SaaS, platform/cloud infrastructure, service delivery and support; differentiate buyer vs payer vs actual user and recognition.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[4]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[4].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-06",
+        "name": "Three comparable historical annual/snapshot points and applicable latest interim; source revision, APS and IDBR concerns preserved, R&D detail held.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[5]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-CORROBORATION"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD",
+          "R126-UKT-C-SOURCE-HOLD",
+          "R126-UKT-C-PERIOD-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[5].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-07",
+        "name": "Approve actual material named participant roles/tiers with canonical identity, evidence and exclusions. Statistical population is only aggregate scope, not roster.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[6]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[6].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-08",
+        "name": "Core IP/design, semiconductor manufacturing, software, cloud and technical service providers; actual role identity and minimal scope independently approved.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[7]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[7].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-09",
+        "name": "Identify supporting equipment/EDA, wholesale, telecom/power/hosting, security, integration/managed service and regulator roles; examine smaller providers without inventing identities.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[8]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-FEE-MIX",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[8].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-10",
+        "name": "Define product/role/customer/geographic market and concentration denominator; separate CMA cloud IaaS/PaaS or business software provisional categories from official population.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[9]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C14"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[9].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-11",
+        "name": "Trace actual directional IP licensing/royalty, material semiconductor design/manufacturing, cloud and software services to reseller/actual user and inter-industry support; no inferred edges.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[10]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[10].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-12",
+        "name": "Verify actual dependencies of power, network, compute hardware, operating platform, architecture IP, EDA and data/service control, actual contractual or operational state.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[11]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[11].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-13",
+        "name": "Identify material customer demand/alternatives and service flow with region/product/use, evidence of switching, and relevant user/contract scope.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[12]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[12].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-14",
+        "name": "Identify material suppliers, foundries, IP/EDA, infrastructure/utility, data and channel dependencies and legal contractual v actual relationship. No supplier inference by logo.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[13]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[13].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-15",
+        "name": "Exact regulations and standards with role applicability and effective/proposed status; previous CMA cloud scope and business-software proposed SMS, tech standard changes and new regulator original needed.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[14]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-SOURCE-HOLD",
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[14].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-16",
+        "name": "Eligible evidence of skills/labour, physical capacity, policy, affordability, innovation/economic and environmental forcing mechanism; communicate statistical uncertainty and avoid assumed company consequence.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[15]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD",
+          "R126-UKT-C-PERIOD-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[15].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-17",
+        "name": "Identify actual adopted/operating technology including endpoints, licensing, cloud interoperability, accelerator infrastructure, security and AI; separate announced, development and deployed status.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[16]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[16].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-18",
+        "name": "Independent PESTLE/Five Forces/SWOT from approved scoped causal inputs, counterevidence/options and no unsupported scores.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[17]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[17].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-19",
+        "name": "Dated structural change, enterprise/site demographic trends, phased product/control infrastructure programmes and actual outcomes; distinguish statistical changes from causal change.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[18]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2024-WORKFORCE",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2025-WORKFORCE",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX",
+          "R120-UKT-G-FY2026-WORKFORCE"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION"
+        ],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD",
+          "R126-UKT-C-PERIOD-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[18].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-20",
+        "name": "Exact counterparties and roles, signed terms/awards/notice/options/transition if disclosed; no speculative buyer intent or renewal.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[19]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[19].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-21",
+        "name": "Independently evidence scenario and triggering condition with method and uncertainty; no outcome or opportunity inferred.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[20]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [
+          "R126-UKT-C-MECHANISM"
+        ],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[20].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-22",
+        "name": "Resolve revision currentness, exact source owner status, digest/purpose/audience, APS sampling and IDBR notice and historic/detailed query holds; preserve contradictions.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[21]"
+        },
+        "before_candidate_refs": [
+          "R120-UKT-G-FY2024-INCOME",
+          "R120-UKT-G-FY2024-BALANCE",
+          "R120-UKT-G-FY2024-CASHFLOW",
+          "R120-UKT-G-FY2024-FEE-MIX",
+          "R120-UKT-G-FY2025-INCOME",
+          "R120-UKT-G-FY2025-BALANCE",
+          "R120-UKT-G-FY2025-CASHFLOW",
+          "R120-UKT-G-FY2025-FEE-MIX",
+          "R120-UKT-G-FY2026-INCOME",
+          "R120-UKT-G-FY2026-BALANCE",
+          "R120-UKT-G-FY2026-CASHFLOW",
+          "R120-UKT-G-FY2026-FEE-MIX"
+        ],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-J-COUNT-2022",
+          "R126-UKT-C-J-COUNT-2023",
+          "R126-UKT-C-J-COUNT-2024",
+          "R126-UKT-C-C26-COUNT-2024",
+          "R126-UKT-C-J62-COUNT-2024",
+          "R126-UKT-C-J63-COUNT-2024",
+          "R126-UKT-C-M72-COUNT-2024",
+          "R126-UKT-C-REGISTERED-REGION",
+          "R126-UKT-C-SCOPE",
+          "R126-UKT-C-CORROBORATION"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-J-FY2025-HOLD",
+          "R126-UKT-C-C26-FY2025-HOLD",
+          "R126-UKT-C-J62-FY2025-HOLD",
+          "R126-UKT-C-J63-FY2025-HOLD",
+          "R126-UKT-C-M72-FY2025-HOLD",
+          "R126-UKT-C-SOURCE-HOLD",
+          "R126-UKT-C-PERIOD-HOLD",
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-P61",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[21].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-23",
+        "name": "Proposed native Landscape/Inside/Forces, appropriate labelled charts and evidence/role drill-down; actual served/access review separate.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[22]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [],
+        "after_candidate_claim_refs": [
+          "R126-UKT-G-J-FY2022",
+          "R126-UKT-G-J-FY2023",
+          "R126-UKT-G-J-FY2024",
+          "R126-UKT-G-C26-FY2024",
+          "R126-UKT-G-J62-FY2024",
+          "R126-UKT-G-J63-FY2024",
+          "R126-UKT-G-M72-FY2024"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R126-UKT-C-REGISTERED-REGION"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-VIEWS",
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[22].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      },
+      {
+        "requirement_id": "UKT-24",
+        "name": "Independent approval of exact scope/role population/unique applicable atoms, model, live evidence and review; no certification from research.",
+        "applicability": "Proposed material/conditional research planning only; missing evidence stays unknown, not approved N/A",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.requirements_crosswalk.UKT[23]"
+        },
+        "before_candidate_refs": [],
+        "before_held_refs": [
+          "R120-UKT-C14",
+          "R120-UKT-C15",
+          "R120-UKT-C16",
+          "R120-UKT-C17"
+        ],
+        "after_candidate_claim_refs": [],
+        "after_revalidation_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R126-UKT-C-SOURCE-HOLD",
+          "R126-UKT-C-PERIOD-HOLD",
+          "R126-UKT-C-LIVE-HOLD"
+        ],
+        "after_other_context_refs": [
+          "R126-UKT-C-NEXT"
+        ],
+        "after": "Research candidate only; no accepted closure",
+        "target_native_view": "Landscape / Inside / Forces evidence view as appropriate",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+            "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+            "json_pointer": "$.requirements_crosswalk.UKT[23].remaining_action"
+          },
+          "current": "Independently resolve exact prior obligation, applicable perimeter, evidence/currentness, subject binding, model/served/assessment. R126 only covers fiscal R&D claimant economics and scope/context; earlier material gaps preserved."
+        },
+        "independent_stages": {
+          "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+          "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+          "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+          "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+          "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+          "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+        }
+      }
+    ]
+  },
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and geography/economic perimeter",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-J-COUNT-2022",
+        "R126-UKT-C-J-COUNT-2023",
+        "R126-UKT-C-J-COUNT-2024",
+        "R126-UKT-C-C26-COUNT-2024",
+        "R126-UKT-C-J62-COUNT-2024",
+        "R126-UKT-C-J63-COUNT-2024",
+        "R126-UKT-C-M72-COUNT-2024",
+        "R126-UKT-C-REGISTERED-REGION",
+        "R126-UKT-C-SCOPE"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-J-FY2025-HOLD",
+        "R126-UKT-C-C26-FY2025-HOLD",
+        "R126-UKT-C-J62-FY2025-HOLD",
+        "R126-UKT-C-J63-FY2025-HOLD",
+        "R126-UKT-C-M72-FY2025-HOLD",
+        "R126-UKT-C-LIVE-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-P61",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[0].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "multi-period economics and activity",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-22"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-REGISTERED-REGION",
+        "R126-UKT-C-J-COUNT-2022",
+        "R126-UKT-C-J-COUNT-2023",
+        "R126-UKT-C-J-COUNT-2024",
+        "R126-UKT-C-C26-COUNT-2024",
+        "R126-UKT-C-J62-COUNT-2024",
+        "R126-UKT-C-J63-COUNT-2024",
+        "R126-UKT-C-M72-COUNT-2024",
+        "R126-UKT-C-SCOPE",
+        "R126-UKT-C-CORROBORATION"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-PERIOD-HOLD",
+        "R126-UKT-C-J-FY2025-HOLD",
+        "R126-UKT-C-C26-FY2025-HOLD",
+        "R126-UKT-C-J62-FY2025-HOLD",
+        "R126-UKT-C-J63-FY2025-HOLD",
+        "R126-UKT-C-M72-FY2025-HOLD",
+        "R126-UKT-C-SOURCE-HOLD",
+        "R126-UKT-C-LIVE-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-VIEWS",
+        "R126-UKT-C-P61",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[1].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "functions, value chain and service flows",
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-C26-COUNT-2024",
+        "R126-UKT-C-J62-COUNT-2024",
+        "R126-UKT-C-J63-COUNT-2024",
+        "R126-UKT-C-M72-COUNT-2024",
+        "R126-UKT-C-REGISTERED-REGION",
+        "R126-UKT-C-SCOPE"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-LIVE-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-P61",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[2].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "leadership, regulation and accountability",
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-09",
+        "UKT-15",
+        "UKT-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-C26-COUNT-2024",
+        "R126-UKT-C-J62-COUNT-2024",
+        "R126-UKT-C-J63-COUNT-2024",
+        "R126-UKT-C-M72-COUNT-2024",
+        "R126-UKT-C-SCOPE"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-LIVE-HOLD",
+        "R126-UKT-C-SOURCE-HOLD",
+        "R126-UKT-C-PERIOD-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-P61",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[3].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "technology and material dependencies",
+      "requirement_ids": [
+        "UKT-12",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-J-COUNT-2022",
+        "R126-UKT-C-J-COUNT-2023",
+        "R126-UKT-C-J-COUNT-2024",
+        "R126-UKT-C-REGISTERED-REGION"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-LIVE-HOLD",
+        "R126-UKT-C-J-FY2025-HOLD",
+        "R126-UKT-C-C26-FY2025-HOLD",
+        "R126-UKT-C-J62-FY2025-HOLD",
+        "R126-UKT-C-J63-FY2025-HOLD",
+        "R126-UKT-C-M72-FY2025-HOLD",
+        "R126-UKT-C-PERIOD-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-VIEWS",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[4].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "supplier/customer/contract role and lifecycle",
+      "requirement_ids": [
+        "UKT-13",
+        "UKT-14",
+        "UKT-20"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "after_candidate_claim_refs": [],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-REGISTERED-REGION",
+        "R126-UKT-C-SCOPE"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R126-UKT-C-LIVE-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[5].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    },
+    {
+      "domain": "dated strategy, forces, mechanisms and measured outcomes",
+      "requirement_ids": [
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+        "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "after_candidate_claim_refs": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "after_revalidation_claim_refs": [],
+      "after_contextual_candidate_refs": [
+        "R126-UKT-C-J-COUNT-2022",
+        "R126-UKT-C-J-COUNT-2023",
+        "R126-UKT-C-J-COUNT-2024",
+        "R126-UKT-C-C26-COUNT-2024",
+        "R126-UKT-C-J62-COUNT-2024",
+        "R126-UKT-C-J63-COUNT-2024",
+        "R126-UKT-C-M72-COUNT-2024",
+        "R126-UKT-C-REGISTERED-REGION",
+        "R126-UKT-C-SCOPE",
+        "R126-UKT-C-CORROBORATION"
+      ],
+      "after_inference_claim_refs": [
+        "R126-UKT-C-MECHANISM"
+      ],
+      "after_held_claim_refs": [
+        "R126-UKT-C-SOURCE-HOLD",
+        "R126-UKT-C-LIVE-HOLD",
+        "R126-UKT-C-J-FY2025-HOLD",
+        "R126-UKT-C-C26-FY2025-HOLD",
+        "R126-UKT-C-J62-FY2025-HOLD",
+        "R126-UKT-C-J63-FY2025-HOLD",
+        "R126-UKT-C-M72-FY2025-HOLD",
+        "R126-UKT-C-PERIOD-HOLD"
+      ],
+      "after_other_context_refs": [
+        "R126-UKT-C-VIEWS",
+        "R126-UKT-C-P61",
+        "R126-UKT-C-NEXT"
+      ],
+      "after": "Partial research fiscal-scoped candidate/context only; no current proof or independent gap closure.",
+      "native_target": "Landscape/Inside/Forces evidence view; visible fiscal scope and source basis",
+      "graphic_and_drill_down": "See VIEWS; non-additive J/subdivisions, role and period qualifiers, no hidden scope/units or unsupported geography/relationship.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+          "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+          "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+          "json_pointer": "$.industry_before_after_fields[6].remaining_action"
+        },
+        "current": "Retain every previous field obligation; review exact linked candidate or held context; obtain material enterprise and scope-specific direct evidence."
+      },
+      "independent_stages": {
+        "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+        "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+        "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+        "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+        "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+        "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+      }
+    }
+  ],
+  "industry_role_census": {
+    "prior_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+      "ref": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+      "blob": "0598b04c0dc38cf72b531ce7722e345533c218de",
+      "json_pointer": "$.industry_role_census"
+    },
+    "new_scope": "Claimant and HMRC fiscal administrator roles only, broader technology and adjacent-sector classifications; aggregate statistical role evidence, not a named participant census.",
+    "context_refs": [
+      "R126-UKT-C-J-COUNT-2022",
+      "R126-UKT-C-J-COUNT-2023",
+      "R126-UKT-C-J-COUNT-2024",
+      "R126-UKT-C-C26-COUNT-2024",
+      "R126-UKT-C-J62-COUNT-2024",
+      "R126-UKT-C-J63-COUNT-2024",
+      "R126-UKT-C-M72-COUNT-2024",
+      "R126-UKT-C-J-FY2025-HOLD",
+      "R126-UKT-C-C26-FY2025-HOLD",
+      "R126-UKT-C-J62-FY2025-HOLD",
+      "R126-UKT-C-J63-FY2025-HOLD",
+      "R126-UKT-C-M72-FY2025-HOLD",
+      "R126-UKT-C-REGISTERED-REGION",
+      "R126-UKT-C-SCOPE",
+      "R126-UKT-C-MECHANISM",
+      "R126-UKT-C-CORROBORATION",
+      "R126-UKT-C-SOURCE-HOLD",
+      "R126-UKT-C-PERIOD-HOLD",
+      "R126-UKT-C-P61",
+      "R126-UKT-C-VIEWS",
+      "R126-UKT-C-LIVE-HOLD",
+      "R126-UKT-C-NEXT"
+    ]
+  },
+  "proposed_v01_planning_crosswalk": [
+    {
+      "family": "I01",
+      "source_requirements": [
+        "UKT-01",
+        "UKT-02"
+      ],
+      "candidate_disposition": "Official SIC scope labels and exclusions, no approved industry denominator."
+    },
+    {
+      "family": "I02",
+      "source_requirements": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06"
+      ],
+      "candidate_disposition": "Historical FY22–24 claimant fiscal economics, FY24 granular; not full sector economy, latest FY25 grossed held."
+    },
+    {
+      "family": "I03",
+      "source_requirements": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10"
+      ],
+      "candidate_disposition": "Statistical role classes only, no approved participant census."
+    },
+    {
+      "family": "I04",
+      "source_requirements": [
+        "UKT-05",
+        "UKT-11",
+        "UKT-12"
+      ],
+      "candidate_disposition": "Fiscal role flow initial context; no named typed relationships."
+    },
+    {
+      "family": "I05",
+      "source_requirements": [
+        "UKT-13",
+        "UKT-14",
+        "UKT-20"
+      ],
+      "candidate_disposition": "Current market/user/supplier coverage not closed."
+    },
+    {
+      "family": "I06",
+      "source_requirements": [
+        "UKT-15",
+        "UKT-16",
+        "UKT-18"
+      ],
+      "candidate_disposition": "R&D fiscal scheme changes and pressure mechanism context; causal outcomes open."
+    },
+    {
+      "family": "I07",
+      "source_requirements": [
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21"
+      ],
+      "candidate_disposition": "Observed data revisions and scheme change; transformation and contractual facts open."
+    },
+    {
+      "family": "I08",
+      "source_requirements": [
+        "UKT-06",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "candidate_disposition": "Exact source bytes/locators and eligibility HOLD, independent model/served/current assessment missing."
+    }
+  ],
+  "stages": {
+    "independent_original_review": "OPEN: exact original ODS bytes and selectors, source published rounding and fiscal basis, actual-return vs grossing, independently decide novelty. No existing catalogue match for HMRC R&D source.",
+    "source_admission": "OPEN: independent verification of publisher OGL rights, exact source owner/purpose/audience/operation/lifecycle; historical HTML drift held, current publisher attachment licensing notice only.",
+    "canonical_binding": "OPEN: verify exact existing UK Technology public subject/industry and source-specific SIC claimant scope; no new scope or operating claims.",
+    "model_acceptance": "OPEN: nonadditive statistical partitions, no accepted GVA, role or causal model; require compatible economics and relationship proof.",
+    "served_coverage": "UNVERIFIED: no authorised live native readback or publication, require independent HUS and view coverage.",
+    "certification_review": "OPEN: current trusted accepted assessment, authoritative scope and unique applicable atomic denominator unavailable; research and candidate figures cannot close acceptance."
+  },
+  "counts": {
+    "factual_groups": 7,
+    "new_candidate_groups": 7,
+    "revalidation_candidate_groups": 0,
+    "metric_positions": 40,
+    "context_items": 22,
+    "reported_fact_context_items": 8,
+    "exception_items": 8,
+    "exact_source_revisions": 2,
+    "requirement_rows": 24,
+    "fields": 7,
+    "eligible_reuse": 0,
+    "retained_candidate_source_reuse": 1,
+    "new_profiles": 0
+  }
+}

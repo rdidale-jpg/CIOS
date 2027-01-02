@@ -1,0 +1,85 @@
+{
+  "mission_id": "R126-EZY",
+  "counts": {
+    "groups": 3,
+    "measure_positions": 3,
+    "new_candidate_groups": 3,
+    "revalidation_candidate_groups": 0,
+    "context_items": 18,
+    "fact_context": 11,
+    "held_exceptions": 3,
+    "source_pairs": 12,
+    "requirement_rows": 58,
+    "field_rows": 7,
+    "eligible_reuse": 0,
+    "new_profiles": 0,
+    "partial_profile_deepened": 1
+  },
+  "reported_fact_scope": "Three Spanish AESA regulator complaint group/count candidates: CY2021 UK/Europe jointly scoped 325, CY2022 Europe carrier 347, CY2024 Europe carrier 211; differing legal/measurement scopes and 2023 ADR changes. Stable current UKRI award and CH public charge entries contextual only, currency/rights and unsupported predicates held; no accepted closure.",
+  "exact_sources": [
+    {
+      "source_id": "R126-EZY-S-AESA21",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/220504_Informe_Anual_Derechos_de_los_Pasajeros_2021.pdf",
+      "sha256": "9c548915644a5f9b66a7b86196824c0c44923db7532b113b169526e7944c411e"
+    },
+    {
+      "source_id": "R126-EZY-S-AESA22",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20Publico%20anual%202022.pdf",
+      "sha256": "fc917fbea0d224b2f0929d3dc353ad14dcb417582a0585a08e1f61d5dc5cfc9b"
+    },
+    {
+      "source_id": "R126-EZY-S-AESA2324",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202023-2024%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+      "sha256": "9198738780f7cff15649f77ce93ffc05b62d43ba42db08845845b03cc31b7387"
+    },
+    {
+      "source_id": "R126-EZY-S-AESA25",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202025.pdf",
+      "sha256": "f0fee760afbbee8ef618ddfb63703ac23923f9be3fa94364b0fbd52e89f9a68b"
+    },
+    {
+      "source_id": "R126-EZY-S-UKRI-EZY",
+      "url": "https://gtr.ukri.org/api/v3/awards/0d436bd4-e975-4dec-bc38-d2603cf82759",
+      "sha256": "b914baabe89482f2e3570f8d389fde6bbc9a366a8c686783fea03971bd11a216"
+    },
+    {
+      "source_id": "R126-EZY-S-UKRIDOC",
+      "url": "https://gtr.ukri.org/openapi.yaml",
+      "sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f"
+    },
+    {
+      "source_id": "R126-EZY-S-CH234",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/gMH4Vyw1uruHSuhJfrlXAqJBKgo",
+      "sha256": "061f7ecdd1e7fa31d6e7c1150b807125d3aa23e6a2a7ba27f0d628a4856c2cb4"
+    },
+    {
+      "source_id": "R126-EZY-S-CH235",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/HBjxCkfpZ5-zfGIquccSqkIo_2s",
+      "sha256": "1822b6731f864d14bee3909019a1bbed80c4bbc177809bcdee5a451a2477e4c5"
+    },
+    {
+      "source_id": "R126-EZY-S-CH236",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/FLt85kbMjapqKZx5OojqU19SXPI",
+      "sha256": "1017281d2a5951fcad7d40d88b183aa49216b440632e272387597031d0f7bfee"
+    },
+    {
+      "source_id": "R126-EZY-S-CH237",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/tP89OtFX5umD80CcvKV1pe2j6ys",
+      "sha256": "889e5f31e5d3975416870af3a9fb65fa12d320256684f93bd220f444931e3da5"
+    },
+    {
+      "source_id": "R126-EZY-S-CH238",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/94rBSvxpKwiuFCEgrT0edDfjR_g",
+      "sha256": "0bc4a14dd1e39fce7137db8d1a7382b213815d4ec2d51ed4b124be5be8a9b7df"
+    },
+    {
+      "source_id": "R126-EZY-S-CHLIST",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges",
+      "sha256": "611f4304b009101efa1b5abd800d31114a7b05b4aa113461eb9125cb23190b3b"
+    }
+  ],
+  "current_certification_readback": "Trusted accepted current assessment and denominator unavailable; separate operator held exact current inventory; no new accepted claims or certificates by research.",
+  "accepted_gap_closure": "No independently accepted gap closure observed.",
+  "held_source_attempts": 19,
+  "retained_context_pair_reuse": 1
+}

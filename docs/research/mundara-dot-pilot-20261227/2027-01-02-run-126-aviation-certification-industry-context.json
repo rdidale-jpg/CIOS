@@ -1,0 +1,548 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R126-UKA-public-airport-finance-and-passenger-experience",
+  "group_links": [
+    {
+      "group_id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R126-UKA-G-FY24-EQUITY-CHANGE",
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R126-UKA-G-FY26-LOAN-STOCK",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R126-UKA-C-ROLE-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 CIAL investor/loan paragraphs; p. 212 events after reporting period"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 226 CIAL subsidiary and subsidy paragraph"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 direct loan and equity; p. 225 assurance letter"
+        }
+      ],
+      "text": "The Welsh Government is public investor/creditor and ultimate parent through WGC Holdco Limited; CIAL is a distinct airport operator. Welsh government consolidated disclosures are creditor-side records about a named airport, not CIAL standalone accounts, all-UK aviation output, total public funding or ownership percentage. Preserve separate airport operator, public owner, lender, regulatory and subsidy roles. Exact legal IDs and independent relationship acceptance not established."
+    },
+    {
+      "id": "R126-UKA-C-LOAN-RECONCILIATION",
+      "kind": "exception",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK"
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 CIAL 31 March 2024 and 2023 comparison and extra accrued interest"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201 CIAL FY25 inclusive loan and FY24 separate interest comparative"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 CIAL FY26 inclusive loan and FY25 comparative"
+        }
+      ],
+      "text": "FY24: £26.3m loan plus separately reported £5.7m accrued interest. FY25: £36m loan includes £8.8m capitalised interest. FY26: £39m includes £11.8m capitalised interest. FY24 vs FY25 is a basis break, not evidence of net borrowing growth; do not fabricate a reconciled principal series or add capitalised interest to already-inclusive balances. FY25 and FY26 report the same inclusive basis and prior comparative, but independent comparability/revision review still needed. FY23 prior equity £17.8m and accrued interest £2.7m are displayed comparatives only; no invented principal as-of value. No independent evidence of total borrower funding or creditor recoverability beyond selected accounts."
+    },
+    {
+      "id": "R126-UKA-C-EQUITY-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE"
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 one-off commercial equity investment and valuation paragraph"
+        }
+      ],
+      "text": "FY24 investment funded a regulatory technology upgrade. Officially reported equity carrying value moved from £17.8m prior comparative to £21.9m, with £6.6m new equity and £2.5m further impairment. The flow and valuation bases differ; the upgrade is not evidenced as independently measured service outcome or annual spend by CIAL. No supplier or contract named."
+    },
+    {
+      "id": "R126-UKA-C-EQUITY-IMPAIRMENT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK"
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 Note 6 equity impairment narrative; p. 223 WGC Holdco footnote b"
+        }
+      ],
+      "text": "At 31 March 2026 the Welsh Government CIAL equity carrying value is printed as £nil after an impairment review informed by updated information and longer-term valuation forecasts. WGC Holdco underlying share capital and reserves remain £22m on a different basis because those accounts lack that impairment. Preserve exact £nil label in context, not an invented decimal selector; independent reviewer may explicitly support nil normalization. Neither £nil nor £22m establishes CIAL solvency, actual cash loss, valuation of airport operations or national GVA."
+    },
+    {
+      "id": "R126-UKA-C-SUBSIDY-LIFECYCLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF pp. 201, 226 subsidy approval and post-period first payment"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF pp. 24, 119, 199, 225 subsidy, challenge and assurance"
+        }
+      ],
+      "text": "Welsh Ministers approved a phased arrangement up to £205.2m over ten years in March 2025; transparency database entry and actual first £20m payment April 2025. Earlier proposed £206m differs: current approved maximum is not spent/contracted amount. Bristol Airport challenged the subsidy in June 2025; tribunal dismissed challenge 7 Apr 2026; permission to appeal granted by Court of Appeal order 14 Oct 2026. The accounts list expected hearing 23–25 Feb 2027; future payments conditional on terms and court orders. This is a dated competition/regulatory dependency and later-event assurance, no court-outcome prediction, actual further payment, supplier contract or commercial opportunity."
+    },
+    {
+      "id": "R126-UKA-C-SURVEY-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §§1, 2, 4–7: about release, overall 2023, survey question basis and rounded values"
+        }
+      ],
+      "text": "2023 DfT survey at five core airports: just over 14,000 respondents. Headline displayed values: 87% satisfied/very satisfied, 5% cite queuing as least satisfactory aspect, 78% no least-satisfactory aspect, 52% reported queue <=5 min, 37% 6–15 min, 11% over 15 min; 89% accepted inconvenience. These are selected respondents and their reported perceptions, not objective airport service performance or nationwide passenger experience. The security questions had a pandemic-related interruption before reinstatement Jan 2023."
+    },
+    {
+      "id": "R126-UKA-C-SURVEY-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §§1,2,3,4,5,6,7,8: population, outcomes, comparative core and question basis"
+        }
+      ],
+      "text": "2024 DfT survey at seven airports (core plus Birmingham and London City), >15,000 respondents: 85% satisfied/very satisfied; 5% cited queuing and 78% no least-satisfactory aspect; reported queue <=5 min 56%, 6–15 min 34%, >15 min 10%; acceptability 89% excluding not-applicable answers. Different sample from 2023, uneven interviewer handling; not a UK census or actual timing KPI. Five matched core airports only: 85% satisfaction, 4% queuing least satisfactory and 57% reported <=5 min, separate from seven-airport measures."
+    },
+    {
+      "id": "R126-UKA-C-SURVEY-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1,2,3,4,5,6,7,8: population, outcomes, core and acceptance exclusion"
+        }
+      ],
+      "text": "2025 DfT survey at eight airports (2024 seven plus East Midlands), >15,000 respondents: 86% satisfied/very satisfied; 3% cited queuing and 85% no least-satisfactory aspect; reported queue <=5 min 63%, 6–15 min 31%, >15 min 6%. Acceptance 93% only in analysis excluding Luton and not-applicable responses. Core five airports: 86% satisfaction, 2% queuing least satisfactory, 64% reported <=5 min. Survey not actual wait measurement. No typed passenger-satisfaction predicate in pinned vocabulary; these exact displayed aggregates remain context."
+    },
+    {
+      "id": "R126-UKA-C-CORE-COMPARISON",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §§1–2 five airport scope and headline figures"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §3 2024 vs 2023 comparison, same five airports"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §3 Core airports, comparison 2024 vs 2025"
+        }
+      ],
+      "text": "Comparable core airport population Gatwick, Heathrow, Luton, Manchester, Stansted. Reported rounded satisfaction shares 87% (2023), 85% (2024), 86% (2025); self-reported <=5 minute queue shares 52%, 57%, 64%; queuing cited least satisfactory 5%, 4%, 2%. Scope matched by named airport population, not same survey respondents or known weights; preserve published integer percentages. These contextual survey outcomes neither quantify realised process effectiveness nor extrapolate to all UK traffic or driver causes. Do not add the overlapping all-airport figures to core figures."
+    },
+    {
+      "id": "R126-UKA-C-SURVEY-BREAKS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §§6–8 most-satisfied introduction and base numbers/bias"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§6–8 answer options, perceived times, base numbers, Luton exclusion; rounding and Manchester footnotes"
+        }
+      ],
+      "text": "The most-satisfied question was introduced in 2024 and answer choices changed in 2025; no direct comparable series assumed. Acceptance question excludes not-applicable responses; differing interviewer behaviour may affect comparability, Luton excluded in 2025. Queue duration is self-reported and may exceed actual timings; official footnote highlights high no-answer share in Manchester. No inferred correction, generic service-timeliness predicate substitution, or whole-UK sample. Rounded commentary may differ from rounded components; unrounded tables not silently substituted. No typed atomic row as pinned vocabulary lacks these exact survey measures."
+    },
+    {
+      "id": "R126-UKA-C-TRANSFORM-OBS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKA-G-FY24-EQUITY-CHANGE"
+      ],
+      "requirement_ids": [
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §1 resumption and implementation pre-rollout"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §1 NGSC implementation"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §1 NGSC implementation and completion"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 actual technology-related equity investment"
+        }
+      ],
+      "text": "DfT reports the staged technology/airport infrastructure modernisation rollout in 2024 and its completion in 2025; changes occurred at different times. Welsh equity financing specifically supports compulsory equipment implementation. The surveys cover selected passenger-perceived outcomes in this period but do not identify site-level intervention timing, causal impact, capital costs or throughput benefits sufficient to attribute improvement to the programme. No named supplier, contract or equipment efficacy claim."
+    },
+    {
+      "id": "R126-UKA-C-PUBLICATION-RISK",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-06",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML opening proposed discontinuation notice, update 24 September 2026"
+        }
+      ],
+      "text": "DfT sought feedback on potentially discontinuing this statistical publication; engagement closed 24 Sep 2026 with feedback under review. Do not assume another annual survey release or interruption has been decided. Verify successor evidence/current reporting cadence; keep source lifecycle and later revisions independent."
+    },
+    {
+      "id": "R126-UKA-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 equity/loan descriptions"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201 comparable value and basis break"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF pp. 24, 119, 199, 223, 225 financing and legal events"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1–3 selected sample and core comparison"
+        }
+      ],
+      "text": "Conditional Landscape: distinct creditor-side stock panel, separately labelled equity and loan, show FY24 loan excluding accrued interest and FY25/26 including it; no additive interest component or unsupported interpolated FY24–25 trend. Inside: public investor and lender -> airport operator, with subsidy as separate payment and governance/competition review, not supplier contract. Forces: dated policy upgrade and tribunal statuses, pending hearing conditional. Survey if contextual route approved: three core-airport percentage lines with sample labels and exact source drilldown; never a national performance KPI or objective timings. No display of airport-level security vulnerabilities."
+    },
+    {
+      "id": "R126-UKA-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 public exposure, p. 225 post-period hearing"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1–3 core outcomes, §8 acceptance, proposed discontinuation"
+        }
+      ],
+      "text": "Independent source/semantic review of creditor-side amounts and actual payment; confirm 2024 loan accrued/capitalised basis and verified CIAL canonical identity/relationships, exact subsidy and court lifecycle, payer payments/outturn reconciliations, published CIAL economics/operational outcomes and comparable denominator. Seek independently reviewable actual UK output/input/GVA and complete role census; survey contexts alone cannot close the industry denominator. Reviewer to assess survey-specific semantic route without generalised predicate; assess current actual served and scope receipts separately."
+    },
+    {
+      "id": "R126-UKA-C-ASSESSMENT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Current exact main #861 merged 89006dc..., separate operator reports exact_current_twin_inventory_unavailable at startup; independently current requirement denominator not accepted/read back here. #829 I01–I08 and UKA-01–24 are finite proposed anchors, not approved atomic denominator. No independently accepted current scope, Source eligibility/semantic review/canonical binding, model readback, served experience or assessment claimed. Carry prior R123 regional-grants, older unit, EIR conflict and R117 emissions/perimeter holds unchanged. No production or Source changes; no seal."
+    }
+  ]
+}

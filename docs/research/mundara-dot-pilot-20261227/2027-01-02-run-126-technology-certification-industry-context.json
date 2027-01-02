@@ -1,0 +1,698 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R126-UKT-innovation-tax-relief",
+  "group_links": [
+    {
+      "group_id": "R126-UKT-G-J-FY2022",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-J-FY2023",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-J-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R126-UKT-C-J-COUNT-2022",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2122 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "text": "Published count of claims (not unique companies) for section J in 2021-04-01/2022-03-31: Number of SME Scheme claims: 16,060; Number of RDEC claims by LCs: 560; Number of RDEC claims by SMEs: 1,890; Total Claims: 18,510. Rounded independently to nearest five; accrual by accounting-period end. For FY2023 RD1 annual national status provisional revised; FY2024 provisional revised actual returns. Counts retained as other-route fact; no structured predicate or canonical admission inferred."
+    },
+    {
+      "id": "R126-UKT-C-J-COUNT-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-J-FY2023"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2223 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "text": "Published count of claims (not unique companies) for section J in 2022-04-01/2023-03-31: Number of SME Scheme claims: 13,420; Number of RDEC claims by LCs: 530; Number of RDEC claims by SMEs: 1,745; Total Claims: 15,695. Rounded independently to nearest five; accrual by accounting-period end. For FY2023 RD1 annual national status provisional revised; FY2024 provisional revised actual returns. Counts retained as other-route fact; no structured predicate or canonical admission inferred."
+    },
+    {
+      "id": "R126-UKT-C-J-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-J-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2324 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "text": "Published count of claims (not unique companies) for section J in 2023-04-01/2024-03-31: Number of SME Scheme claims: 8,500; Number of SME Scheme Intensive claims: 1,795; Number of RDEC claims by LCs: 490; Number of RDEC claims by SMEs: 1,690; Total Claims: 12,480. Rounded independently to nearest five; accrual by accounting-period end. For FY2023 RD1 annual national status provisional revised; FY2024 provisional revised actual returns. Counts retained as other-route fact; no structured predicate or canonical admission inferred."
+    },
+    {
+      "id": "R126-UKT-C-C26-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-C26-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 28 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "text": "C: 26 - Manufacture of computer; electronic and optical products: 2023/24 claim counts (not companies): Number of SME scheme claims: 815; Number of SME Scheme Intensive claims: 115; Number of RDEC claims by LCs: 95; Number of RDEC claims by SMEs: 340; Total claims: 1,365. Rounded; revised actual return snapshot, provisional and subject to revalidation. Not a census of operating technology enterprises."
+    },
+    {
+      "id": "R126-UKT-C-J62-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-J62-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 49 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "text": "J: 62 - Computer programming; consultancy and related activities: 2023/24 claim counts (not companies): Number of SME scheme claims: 6,670; Number of SME Scheme Intensive claims: 1,455; Number of RDEC claims by LCs: 330; Number of RDEC claims by SMEs: 1,335; Total claims: 9,790. Rounded; revised actual return snapshot, provisional and subject to revalidation. Not a census of operating technology enterprises."
+    },
+    {
+      "id": "R126-UKT-C-J63-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-J63-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 50 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "text": "J: 63 - Information service activities: 2023/24 claim counts (not companies): Number of SME scheme claims: 640; Number of SME Scheme Intensive claims: 125; Number of RDEC claims by LCs: 50; Number of RDEC claims by SMEs: 105; Total claims: 920. Rounded; revised actual return snapshot, provisional and subject to revalidation. Not a census of operating technology enterprises."
+    },
+    {
+      "id": "R126-UKT-C-M72-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 55 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "text": "M: 72 - Scientific research and development: 2023/24 claim counts (not companies): Number of SME scheme claims: 850; Number of SME Scheme Intensive claims: 525; Number of RDEC claims by LCs: 75; Number of RDEC claims by SMEs: 820; Total claims: 2,265. Rounded; revised actual return snapshot, provisional and subject to revalidation. Not a census of operating technology enterprises."
+    },
+    {
+      "id": "R126-UKT-C-J-FY2025-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2425 row 16, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "text": "FY2024/25 J. Information & Communication published grossed/uplifted figures; NOT an actual fact group. Number of SME Scheme claims: 5,225; Cost of SME Scheme claims: 435; Number of SME Scheme Intensive & ERIS claims: 2,180; Cost of SME Scheme Intensive & ERIS claims: 250; Number of RDEC claims by LCs: 425; Cost of RDEC claims by LCs: 480; Number of RDEC claims by SMEs: 1,405; Cost of RDEC claims by SMEs: 245; Number of Merged RDEC claims by LCs: 90; Cost of Merged RDEC claims by LCs: 110; Number of Merged RDEC claims by SMEs: 1,600; Cost of Merged RDEC claims by SMEs: 110; Total Claims: 10,920; Total Cost: 1,630; Total Expenditure: 9,950. Includes estimates for unreceived claims and next-release revision risk. SME and RDEC historical vs merged schemes not directly comparable. R46-HMRC-14 retained FY24/25 J total claims and cost already; exact prior pointers $.records[13].metrics[8] and [15]; navigation/reuse only for those two; no additional atom."
+    },
+    {
+      "id": "R126-UKT-C-C26-FY2025-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 28, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "text": "FY2024/25 C: 26 - Manufacture of computer; electronic and optical products published grossed/uplifted figures; NOT an actual fact group. Number of SME scheme claims: 580; Cost of SME scheme claims: 45; Number of SME Scheme Intensive & ERIS claims: 160; Cost of SME Scheme Intensive & ERIS claims: 25; Number of RDEC & Merged RDEC claims by LCs: 110; Cost of RDEC & Merged RDEC claims by LCs: 160; Number of RDEC & Merged RDEC claims by SMEs: 495; Cost of RDEC& Merged RDEC claims by SMEs: 55; Total Claims: 1,340; Total Cost: 285; Total Expenditure: 1,800. Includes estimates for unreceived claims and next-release revision risk. SME and RDEC historical vs merged schemes not directly comparable. Newly captured scope exact, independent reviewer decides canonical novelty."
+    },
+    {
+      "id": "R126-UKT-C-J62-FY2025-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 49, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "text": "FY2024/25 J: 62 - Computer programming; consultancy and related activities published grossed/uplifted figures; NOT an actual fact group. Number of SME scheme claims: 4,145; Cost of SME scheme claims: 340; Number of SME Scheme Intensive & ERIS claims: 1,765; Cost of SME Scheme Intensive & ERIS claims: 210; Number of RDEC & Merged RDEC claims by LCs: 355; Cost of RDEC & Merged RDEC claims by LCs: 460; Number of RDEC & Merged RDEC claims by SMEs: 2,415; Cost of RDEC& Merged RDEC claims by SMEs: 280; Total Claims: 8,680; Total Cost: 1,295; Total Expenditure: 7,965. Includes estimates for unreceived claims and next-release revision risk. SME and RDEC historical vs merged schemes not directly comparable. Newly captured scope exact, independent reviewer decides canonical novelty."
+    },
+    {
+      "id": "R126-UKT-C-J63-FY2025-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 50, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "text": "FY2024/25 J: 63 - Information service activities published grossed/uplifted figures; NOT an actual fact group. Number of SME scheme claims: 380; Cost of SME scheme claims: 35; Number of SME Scheme Intensive & ERIS claims: 170; Cost of SME Scheme Intensive & ERIS claims: 15; Number of RDEC & Merged RDEC claims by LCs: 45; Cost of RDEC & Merged RDEC claims by LCs: 50; Number of RDEC & Merged RDEC claims by SMEs: 180; Cost of RDEC& Merged RDEC claims by SMEs: 20; Total Claims: 775; Total Cost: 115; Total Expenditure: 720. Includes estimates for unreceived claims and next-release revision risk. SME and RDEC historical vs merged schemes not directly comparable. Newly captured scope exact, independent reviewer decides canonical novelty."
+    },
+    {
+      "id": "R126-UKT-C-M72-FY2025-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 55, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "text": "FY2024/25 M: 72 - Scientific research and development published grossed/uplifted figures; NOT an actual fact group. Number of SME scheme claims: 560; Cost of SME scheme claims: 145; Number of SME Scheme Intensive & ERIS claims: 730; Cost of SME Scheme Intensive & ERIS claims: 335; Number of RDEC & Merged RDEC claims by LCs: 75; Cost of RDEC & Merged RDEC claims by LCs: 405; Number of RDEC & Merged RDEC claims by SMEs: 1,020; Cost of RDEC& Merged RDEC claims by SMEs: 175; Total Claims: 2,385; Total Cost: 1,055; Total Expenditure: 6,060. Includes estimates for unreceived claims and next-release revision risk. SME and RDEC historical vs merged schemes not directly comparable. Newly captured scope exact, independent reviewer decides canonical novelty."
+    },
+    {
+      "id": "R126-UKT-C-REGISTERED-REGION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-13",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS2_2324 J Information and Communication rows 18, 38, 58, 78, 98, 118, 138, 158, 178, 198, 218, 238; columns K,L,M; Cover A13:A16"
+        }
+      ],
+      "text": "FY2023/24 section J by claimant registered office: North East (England), 255 claims, £20m cost, £90m qualifying expenditure; North West (England), 895 claims, £75m cost, £410m qualifying expenditure; Yorkshire and The Humber, 535 claims, £40m cost, £235m qualifying expenditure; East Midlands (England), 475 claims, £40m cost, £240m qualifying expenditure; West Midlands (England), 630 claims, £50m cost, £285m qualifying expenditure; East (England), 925 claims, £140m cost, £840m qualifying expenditure; London, 4,985 claims, £840m cost, £4,790m qualifying expenditure; South East (England), 1,900 claims, £255m cost, £1,575m qualifying expenditure; South West (England), 860 claims, £55m cost, £320m qualifying expenditure; Wales, 260 claims, £15m cost, £85m qualifying expenditure; Scotland, 505 claims, £65m cost, £420m qualifying expenditure; Northern Ireland, 250 claims, £30m cost, £190m qualifying expenditure. This is not research activity location or physical technology activity; RDS2 excludes unknown two-level SIC, headquarters may concentrate allocated expenditure. The map should say registered office only, not geographic GVA. No independent geographic role closure."
+    },
+    {
+      "id": "R126-UKT-C-SCOPE",
+      "kind": "context",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 A1:A5 and sector labels; Cover A1:A6; Notes"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A13:A19; RDS3 title/headings and row labels"
+        }
+      ],
+      "text": "Preserve official SIC2007 main-activity scope. Section J includes publishing, media and telecom; divisions 62/63 only part of J and not additive with J. C26 includes optical/electronic products beyond chips; M72 spans scientific research in multiple industries. Do not relabel these as CIOS Technology GVA, all R&D performed, physical research location or entity census. No named enterprises, counterparties or commitments inferred. UK Technology exact existing subject; source population not new subject or admitted perimeter."
+    },
+    {
+      "id": "R126-UKT-C-MECHANISM",
+      "kind": "analysis",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "Notes A3:A5; RD6 J rows; Cover A5:A6"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A5:A8; RDS3 current/historical rows"
+        }
+      ],
+      "text": "Fiscal R&D incentives affect the effective cost of qualifying expenditure, but relief cost and qualifying expenditure are not cash investment or all innovation. Claim counts can fall while expenditure or relief rises, as rates/scheme composition and filing patterns change. Do not infer that fewer technology firms innovate or claim a causal impact on Arm/Microsoft from these aggregates. Distinguish policy change, reported fiscal exposure and actual actor outcomes; independent review before Forces modelling."
+    },
+    {
+      "id": "R126-UKT-C-CORROBORATION",
+      "kind": "context",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-06",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2324 J16 J16:L16 and RD6_2425 J row N16:P16; Cover rounding"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324/RDS3_2425 J row J44:L44"
+        }
+      ],
+      "text": "Broad J totals in main and supplementary worksheets match exact displayed count, total cost and expenditure in FY2023/24 and FY2024/25. Repeated same-row cells are source corroboration only, not second groups or duplicate scope. Independently rounded £5m values and claim counts need not sum; retain any differences without synthetic residuals."
+    },
+    {
+      "id": "R126-UKT-C-SOURCE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-06",
+        "UKT-15",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "Stable original and Cover"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Stable original and Cover"
+        }
+      ],
+      "text": "Main ODS exact retained Government candidate SHA matches; supplementary original new URL/digest in screen. Historic commentary, quality page and landing digests changed; they are not candidate fact sources. Exact current publisher attachment-link/licence observation retained only in detailed source governance provenance. GOV.UK general terms had capture drift and canonical licence endpoint returned 403 locally; public OGL wording observed through official publisher page. No Source status, independent rights, lifecycle/operation, semantic plan or catalogue approval inferred."
+    },
+    {
+      "id": "R126-UKT-C-PERIOD-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD1/RD2 annual status; Notes; RD6_2425 A4; Cover A7"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A5:A8; RDS3 current-year A4"
+        }
+      ],
+      "text": "Latest FY2024/25 includes unreceived-claim grossing and scheme break. Keep provisional current-year values only in exceptions; no FY2025/26 closing results or valid interim in this annual September 2026 release; next scheduled release Autumn 2027 as reported, not a CIOS expiry. RDS3 granular prior-comparable division years beyond FY2023/24 not obtained; hold rather than infer from J total. Review earlier release originals separately for actual returns."
+    },
+    {
+      "id": "R126-UKT-C-P61",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 sector rows; Cover notes"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 two-level, RDS2 geographic unit, Cover limitations"
+        }
+      ],
+      "text": "Propose a nonadditive fiscal innovation inset in Technology mosaic: compare broad J historical nominal qualifying expenditure vs relief, and side-by-side C26/J62/J63/M72 for FY24. J62/J63 subset J, C26/M72 distinct statistical divisions but not exact CIOS perimeter, and all are claimants, not GVA. Do not include in UK aggregate or construct sector tax return proportions without suitable denominator; preserve statutory SIC vs functional-role crosswalk."
+    },
+    {
+      "id": "R126-UKT-C-VIEWS",
+      "kind": "presentation",
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 J historical rows"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 and RDS2 scoped rows"
+        }
+      ],
+      "text": "Landscape: separate two-line FY22–24 broad J nominal qualifying-expenditure and relief series with count/coverage footnote; use small multiples for FY24 C26/J62/J63/M72, no stacked J plus subsets. Inside: show role classes (“qualifying claimant”, “HMRC tax administration”) not named buyer/supplier links. Forces: note scheme-change and unresolved causal consequences; FY25 uplifted shown only as qualified contextual point with visible provisional marker or omit from actual chart. Drill to ODS sheet/coordinates and historical revision/hold notes. Native HUS access, modelling and readback pending."
+    },
+    {
+      "id": "R126-UKT-C-LIVE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [],
+      "text": "Independent approved scope, applicable denominator, current required evidence/source decisions, model/canonical binding, served coverage and trusted current certification/readback for UK Technology unavailable to this researcher. No current status inferred. This research does not close missing enterprise group roles, named stakeholder contracts, capability adoption or operating performance. Continue previous exact 24-row schedule and enterprise gaps; do not assume N/A or source approval."
+    },
+    {
+      "id": "R126-UKT-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 and Cover"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 and Cover"
+        }
+      ],
+      "text": "Independent original review: verify exact bytes, displayed values, all selector context, source rights/operation/purpose/audience/lifecycle; bind exact existing UK Technology and distinguish nested SIC roles. Decide semantic novelty and candidate plan; no self approval. Then obtain full independently scoped economic/role model and actual served data, including supporting providers and named directional relationships. Carry prior R120 IP rights and arm/microsoft gaps, latest interim and FY25 review forward; no production action."
+    }
+  ]
+}

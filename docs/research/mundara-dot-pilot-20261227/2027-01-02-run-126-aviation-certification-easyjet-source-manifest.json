@@ -1,0 +1,1025 @@
+{
+  "mission_id": "R126-EZY",
+  "sources": [
+    {
+      "source_id": "R126-EZY-S-AESA21",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/220504_Informe_Anual_Derechos_de_los_Pasajeros_2021.pdf",
+      "sha256": "9c548915644a5f9b66a7b86196824c0c44923db7532b113b169526e7944c411e",
+      "source_bytes": 1122141,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "9c548915644a5f9b66a7b86196824c0c44923db7532b113b169526e7944c411e",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agencia Estatal de Seguridad Aérea (AESA), Ministerio de Transportes (Spain)",
+      "original_title": "Informe Anual 2021 de actividad en Derechos de los Pasajeros",
+      "document_date": "2022-04-28",
+      "document_date_basis": "Printed p3 edition 1.0 applicability date 28/04/2022; PDF ModDate 2022-05-04",
+      "reporting_period": "2021-01-01/2021-12-31",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints attributable jointly to EASYJET UK / EUROPE as displayed (same IATA commercial code grouping; excludes easyJet Switzerland); Regulation 261/2004 and 1107/2006 only, not Group internal complaints or unique passengers.",
+      "locator": "Physical/printed PDF p29, Appendix II, Table 11, row EASYJET UK / EUROPE, column Nº RECLAMACIONES, displayed integer 325; footnotes *, **; p28 combined IATA code note; p3 edition date.",
+      "limitations": "Published individual groups >200 complaints; includes transferrals to NEB, completed/amended, withdrawn, annulled, pending and resolved. Not all company contacts, upheld cases or complaints adjudicated against the airline. The 2021 grouping differs from 2022 and later.",
+      "rights": "AESA portal legal notice Reproducción de contenidos (exact stable HTML https://www.seguridadaerea.gob.es/es/politica-de-privacidad-y-aviso-legal SHA-256 cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b): source-attributed reproduction exception; public originals are marked Información pública. Distinguish open-data Sede Electronic additional statutory terms; not a named CC/OGL grant. No explicit commercial prohibition in this notice, but independent Source reviewer must determine applicability/operation/audience and third-party carveouts before any use. Do not extract AENA third-party traffic datasets; attributed AESA-produced regulatory complaint counts only. AESA20 explicitly reserves rights; held separately.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": [
+        {
+          "group_id": "R126-EZY-G-AESA-COMPLAINTS-2021",
+          "metric": "complaints_received",
+          "physical_pdf_page": 29,
+          "page": "PDF p29",
+          "verified_row_fragment": "EASYJET UK / EUROPE 325 1,6% 3,3%",
+          "table": "Table 11",
+          "original_row_label": "EASYJET UK / EUROPE",
+          "original_column_label": "Nº RECLAMACIONES",
+          "original_displayed_unit": "Nº RECLAMACIONES (integer complaint count; no currency)",
+          "original_displayed_value": "325",
+          "original_signed_integer": 325,
+          "pdf_value_bbox_points_top_left": [
+            296.2200134277344,
+            316.9145202636719,
+            312.342578125,
+            329.6057434082031
+          ],
+          "exact_text_in_value_box": "325",
+          "candidate_unit": "count",
+          "converted_candidate_value": "325",
+          "value": "325",
+          "period": "2021-01-01/2021-12-31",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints attributable jointly to EASYJET UK / EUROPE as displayed (same IATA commercial code grouping; excludes easyJet Switzerland); Regulation 261/2004 and 1107/2006 only, not Group internal complaints or unique passengers.",
+          "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 325; grouped UK/Europe common IATA carrier label; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+          "unit": "count",
+          "qualification": "Author local PDF row/column and bbox verification only. Independent semantic plan, subject/rights binding and novelty not supplied."
+        }
+      ]
+    },
+    {
+      "source_id": "R126-EZY-S-AESA22",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20Publico%20anual%202022.pdf",
+      "sha256": "fc917fbea0d224b2f0929d3dc353ad14dcb417582a0585a08e1f61d5dc5cfc9b",
+      "source_bytes": 1493886,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "fc917fbea0d224b2f0929d3dc353ad14dcb417582a0585a08e1f61d5dc5cfc9b",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agencia Estatal de Seguridad Aérea (AESA), Ministerio de Transportes (Spain)",
+      "original_title": "Informe Anual 2022 de actividad en Derechos de los Pasajeros",
+      "document_date": "2023-11-06",
+      "document_date_basis": "PDF metadata CreationDate/ModDate 2023-11-06; p3 edition effective from publication without separately printed calendar date",
+      "reporting_period": "2022-01-01/2022-12-31",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints for literal EASYJET EUROPE Airlines GmbH legal operating carrier, Regulations 261/2004 and 1107/2006 only; not easyJet plc Group, easyJet UK or internal complaints.",
+      "locator": "Physical/printed PDF p33, Appendix II, Table 11, row EASYJET EUROPE Airlines GmbH, column Nº RECLAMACIONES, displayed integer 347; footnotes *, **; p31 2021 comparator grouping warning.",
+      "limitations": "Published only carriers >200 complaints; receipts include NEB transfers and multiple status categories; excludes outside Reg 261 and 1107. UK/Europe grouped prior year cannot be directly compared to 2022 exact Europe carrier. No assumption of subsidiary cross-geographic equivalence.",
+      "rights": "AESA portal legal notice Reproducción de contenidos (exact stable HTML https://www.seguridadaerea.gob.es/es/politica-de-privacidad-y-aviso-legal SHA-256 cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b): source-attributed reproduction exception; public originals are marked Información pública. Distinguish open-data Sede Electronic additional statutory terms; not a named CC/OGL grant. No explicit commercial prohibition in this notice, but independent Source reviewer must determine applicability/operation/audience and third-party carveouts before any use. Do not extract AENA third-party traffic datasets; attributed AESA-produced regulatory complaint counts only. AESA20 explicitly reserves rights; held separately.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": [
+        {
+          "group_id": "R126-EZY-G-AESA-COMPLAINTS-2022",
+          "metric": "complaints_received",
+          "physical_pdf_page": 33,
+          "page": "PDF p33",
+          "verified_row_fragment": "EASYJET EUROPE Airlines GmbH 347 1,2% 2,2%",
+          "table": "Table 11",
+          "original_row_label": "EASYJET EUROPE Airlines GmbH",
+          "original_column_label": "Nº RECLAMACIONES",
+          "original_displayed_unit": "Nº RECLAMACIONES (integer complaint count; no currency)",
+          "original_displayed_value": "347",
+          "original_signed_integer": 347,
+          "pdf_value_bbox_points_top_left": [
+            296.38999633789064,
+            372.3299865722656,
+            312.53770751953124,
+            381.3699951171875
+          ],
+          "exact_text_in_value_box": "347",
+          "candidate_unit": "count",
+          "converted_candidate_value": "347",
+          "value": "347",
+          "period": "2022-01-01/2022-12-31",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints for literal EASYJET EUROPE Airlines GmbH legal operating carrier, Regulations 261/2004 and 1107/2006 only; not easyJet plc Group, easyJet UK or internal complaints.",
+          "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 347; single Europe carrier row; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+          "unit": "count",
+          "qualification": "Author local PDF row/column and bbox verification only. Independent semantic plan, subject/rights binding and novelty not supplied."
+        }
+      ]
+    },
+    {
+      "source_id": "R126-EZY-S-AESA2324",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202023-2024%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+      "sha256": "9198738780f7cff15649f77ce93ffc05b62d43ba42db08845845b03cc31b7387",
+      "source_bytes": 1682841,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "9198738780f7cff15649f77ce93ffc05b62d43ba42db08845845b03cc31b7387",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agencia Estatal de Seguridad Aérea (AESA), Ministerio de Transportes (Spain)",
+      "original_title": "Informe Anual 2023/2024 de actividad en Derechos de los Pasajeros",
+      "document_date": "Undated edition 02 (publication date not separately located)",
+      "document_date_basis": "Printed p3 Ed 02 effective at publication and correction of Table 11; exact original revision and retrieval retained, no invented date",
+      "reporting_period": "2023-01-01/2024-12-31",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints within AESA competence for literal EASYJET EUROPE operating-carrier row, Regulations 261/2004 and 1107/2006, Spain-origin or eligible EU-carrier third-country-arrival flights; not easyJet plc Group, easyJet UK or internal complaints.",
+      "locator": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold.",
+      "limitations": "CY2024 Table 16 bis count distinct from passenger claimants. From flights dated 2023-06-02, AESA ADR decisions bind carriers; older flight complaints follow informational channel. Report introduces passenger claimant ratio; counts not like-for-like with 2021 or 2022. CY2023 row not published separately under cutoff, do not treat as zero. AENA denominators credited; no third-party data extracted for machine group.",
+      "rights": "AESA portal legal notice Reproducción de contenidos (exact stable HTML https://www.seguridadaerea.gob.es/es/politica-de-privacidad-y-aviso-legal SHA-256 cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b): source-attributed reproduction exception; public originals are marked Información pública. Distinguish open-data Sede Electronic additional statutory terms; not a named CC/OGL grant. No explicit commercial prohibition in this notice, but independent Source reviewer must determine applicability/operation/audience and third-party carveouts before any use. Do not extract AENA third-party traffic datasets; attributed AESA-produced regulatory complaint counts only. AESA20 explicitly reserves rights; held separately.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": [
+        {
+          "group_id": "R126-EZY-G-AESA-COMPLAINTS-2024",
+          "metric": "complaints_received",
+          "physical_pdf_page": 40,
+          "page": "PDF p40",
+          "verified_row_fragment": "EASYJET EUROPE 211 2% 2,1% 449 2%",
+          "table": "Table 16 bis",
+          "original_row_label": "EASYJET EUROPE",
+          "original_column_label": "Nº RECLAMACIONES",
+          "original_displayed_unit": "Nº RECLAMACIONES (integer complaint count; no currency)",
+          "original_displayed_value": "211",
+          "original_signed_integer": 211,
+          "pdf_value_bbox_points_top_left": [
+            204.66000061035157,
+            383.512939453125,
+            220.81761474609374,
+            396.2844543457031
+          ],
+          "exact_text_in_value_box": "211",
+          "candidate_unit": "count",
+          "converted_candidate_value": "211",
+          "value": "211",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints within AESA competence for literal EASYJET EUROPE operating-carrier row, Regulations 261/2004 and 1107/2006, Spain-origin or eligible EU-carrier third-country-arrival flights; not easyJet plc Group, easyJet UK or internal complaints.",
+          "basis": "Published AESA Table 16 bis complaints received within regulator competence, original column Nº RECLAMACIONES and displayed integer 211; not adjacent 449 passenger claimants, not company internal complaint volume; statutory informational/ADR reporting changed for flights from 2023-06-02.",
+          "unit": "count",
+          "qualification": "Author local PDF row/column and bbox verification only. Independent semantic plan, subject/rights binding and novelty not supplied."
+        }
+      ]
+    },
+    {
+      "source_id": "R126-EZY-S-AESA25",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202025.pdf",
+      "sha256": "f0fee760afbbee8ef618ddfb63703ac23923f9be3fa94364b0fbd52e89f9a68b",
+      "source_bytes": 1373521,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "f0fee760afbbee8ef618ddfb63703ac23923f9be3fa94364b0fbd52e89f9a68b",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agencia Estatal de Seguridad Aérea (AESA), Ministerio de Transportes (Spain)",
+      "original_title": "Informe Anual 2025 de actividad en Derechos de los Pasajeros",
+      "document_date": "Undated edition 01 (publication date not separately located)",
+      "document_date_basis": "Printed p3 Ed 01 from publication; exact current public PDF capture; no invented issue date",
+      "reporting_period": "2025-01-01/2025-12-31",
+      "scope": "Separate easyJet Europe, Switzerland, UK carriers for eligible AESA passenger-rights flights in Spain.",
+      "locator": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence.",
+      "limitations": "Context only: statutory claimant rates per 100,000 passengers distinct from complaint count, no supported canonical rate predicate. Relative rates do not represent internal service quality, adjudication or UK-wide data. Missing carrier count remains held; no rounded-ratio reverse engineering. AENA denominator attribution held from atomic extraction.",
+      "rights": "AESA portal legal notice Reproducción de contenidos (exact stable HTML https://www.seguridadaerea.gob.es/es/politica-de-privacidad-y-aviso-legal SHA-256 cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b): source-attributed reproduction exception; public originals are marked Información pública. Distinguish open-data Sede Electronic additional statutory terms; not a named CC/OGL grant. No explicit commercial prohibition in this notice, but independent Source reviewer must determine applicability/operation/audience and third-party carveouts before any use. Do not extract AENA third-party traffic datasets; attributed AESA-produced regulatory complaint counts only. AESA20 explicitly reserves rights; held separately.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-UKRI-EZY",
+      "url": "https://gtr.ukri.org/api/v3/awards/0d436bd4-e975-4dec-bc38-d2603cf82759",
+      "sha256": "b914baabe89482f2e3570f8d389fde6bbc9a366a8c686783fea03971bd11a216",
+      "source_bytes": 6035,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "double_fetch_sha256": "b914baabe89482f2e3570f8d389fde6bbc9a366a8c686783fea03971bd11a216",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "UK Research and Innovation, Gateway to Research (UK)",
+      "original_title": "HEAVEN - Hydrogen Engine Architecture Virtually Engineered Novelly (individual UKRI award, grant 10066117)",
+      "document_date": "2026-12-02",
+      "document_date_basis": "JSON $.lastPublishedUpdateDate = 2026-12-02T10:44:24Z; $.common.lastDataRefreshDate = 2026-12-02",
+      "reporting_period": "2023-01-01/2026-12-31",
+      "scope": "Horizon Europe Guarantee award to EASYJET AIRLINE COMPANY LIMITED only; exact participant UUID 9da29fe3-3cb7-4009-9a55-7915629a9817; not whole plc Group or consortium costs.",
+      "locator": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate.",
+      "limitations": "Reported grant award/offer metadata not recognized revenue, cash receipts, realized expenses or achieved development stage. API raw numeric integers without currency attribute; publisher UI displays amounts in GBP but raw UI drifts, so money candidates held from atomic index. The dataset active status is as last refresh, not proof of current or post-period completion. No named individual detail collected.",
+      "rights": "UKRI Gateway to Research terms-of-use-for-gtr, copyright restrictions and information/metadata clause explicitly OGL v3 including commercial reuse with attribution, except third parties. Both capture text checks confirm clause; raw terms HTML hash drift (5e14cbc92b0945c3e9ce19459423bb54aec51fb386dbbd8143f78d0d27e35e1d / 758b33bc8b4df10855b6ecdc1a3959799a7606141a6cf8fe6884d5921e72f224); retained as rights inspection evidence only, not an indexed original. The stable exact award JSON has no explicit currency field. The equivalent official UI showed GBP signs on both captures but raw UI hash drift; not used as indexed source. Independent reviewer to establish exact verifiable unit/rights and distinct grant-versus-outturn meaning before any atomic group.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-UKRIDOC",
+      "url": "https://gtr.ukri.org/openapi.yaml",
+      "sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+      "source_bytes": 71577,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/yaml; charset=utf-8",
+      "double_fetch_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "UK Research and Innovation, Gateway to Research (UK)",
+      "original_title": "Gateway to Research OpenAPI specification v3",
+      "document_date": "Undated exact current spec",
+      "document_date_basis": "Exact stable OpenAPI revision (matched retained R114 source pair)",
+      "reporting_period": "Not a fact period",
+      "scope": "API schema only; not award record",
+      "locator": "OpenAPI schema participantValues projectCost, grantOffer descriptions; awardListItem totalGrantValue, startDate, endDate; defines grant offered to participant and entire grant value; no currency property.",
+      "limitations": "Retained candidate pointer exact revalidation only; no independently eligible reuse. YAML schema contextual anchor, not a promotion source or financial original.",
+      "rights": "UKRI Gateway to Research terms-of-use-for-gtr, copyright restrictions and information/metadata clause explicitly OGL v3 including commercial reuse with attribution, except third parties. Both capture text checks confirm clause; raw terms HTML hash drift (5e14cbc92b0945c3e9ce19459423bb54aec51fb386dbbd8143f78d0d27e35e1d / 758b33bc8b4df10855b6ecdc1a3959799a7606141a6cf8fe6884d5921e72f224); retained as rights inspection evidence only, not an indexed original. The stable exact award JSON has no explicit currency field. The equivalent official UI showed GBP signs on both captures but raw UI hash drift; not used as indexed source. Independent reviewer to establish exact verifiable unit/rights and distinct grant-versus-outturn meaning before any atomic group.",
+      "prior_url_and_hash_matches": 11,
+      "prior_screen_hits": [
+        {
+          "comparator": "pairs",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.deduplicated_exact_revision_pairs[4]",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "comparator": "cross",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.deduplicated_exact_revision_pairs[4]",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "comparator": "cross",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.sources[4]",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "comparator": "cross",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-02-run-121-telecommunications-certification-source-manifest.json",
+          "blob": "d2a0037eeed00851b82949d8a02701f4aed850a3",
+          "pointer": "$.deduplicated_exact_revision_pairs[2]",
+          "status": "research_reference_not_admitted; see per-alias hold/restrictions"
+        },
+        {
+          "comparator": "cross",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-02-run-121-telecommunications-certification-source-manifest.json",
+          "blob": "d2a0037eeed00851b82949d8a02701f4aed850a3",
+          "pointer": "$.sources[2]",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "comparator": "cross",
+          "source_url": null,
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-02-run-121-telecommunications-certification-source-manifest.json",
+          "blob": "d2a0037eeed00851b82949d8a02701f4aed850a3",
+          "pointer": "$.sources[2].capture[0]",
+          "status": "200"
+        },
+        {
+          "comparator": "cross",
+          "source_url": null,
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-02-run-121-telecommunications-certification-source-manifest.json",
+          "blob": "d2a0037eeed00851b82949d8a02701f4aed850a3",
+          "pointer": "$.sources[2].capture[1]",
+          "status": "200"
+        },
+        {
+          "comparator": "holds",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": null,
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture",
+          "status": "source captured twice identical"
+        },
+        {
+          "comparator": "holds",
+          "source_url": null,
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture.attempts[0]",
+          "status": null
+        },
+        {
+          "comparator": "holds",
+          "source_url": null,
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture.attempts[1]",
+          "status": null
+        },
+        {
+          "comparator": "technology",
+          "source_url": "https://gtr.ukri.org/openapi.yaml",
+          "source_sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.deduplicated_exact_revision_pairs[4]",
+          "status": "candidate_not_admitted"
+        }
+      ],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CH234",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/gMH4Vyw1uruHSuhJfrlXAqJBKgo",
+      "sha256": "061f7ecdd1e7fa31d6e7c1150b807125d3aa23e6a2a7ba27f0d628a4856c2cb4",
+      "source_bytes": 35412,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "061f7ecdd1e7fa31d6e7c1150b807125d3aa23e6a2a7ba27f0d628a4856c2cb4",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "Charge code 0303 4606 0234 – EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2026-01-21",
+      "document_date_basis": "Registrar charge created date; delivered 2026-01-21; current displayed register snapshot captured 2027-01-02",
+      "reporting_period": "2026-01-21 dated charge; status retrieved 2027-01-02",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (register 03034606); distinct recorded aircraft charge and named person entitled, not parent consolidation or fleet ownership.",
+      "locator": "Company 03034606; #mortgage-heading (0303 4606 0234); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01.",
+      "limitations": "Register displays Outstanding only; no loan amount, currency, remaining balance, term, ownership, guarantee or physical operating/airworthiness state. Asset mark identifies charged object, not a current route/operational assignment. Do not reproduce third-party filed document.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CH235",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/HBjxCkfpZ5-zfGIquccSqkIo_2s",
+      "sha256": "1822b6731f864d14bee3909019a1bbed80c4bbc177809bcdee5a451a2477e4c5",
+      "source_bytes": 35413,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "1822b6731f864d14bee3909019a1bbed80c4bbc177809bcdee5a451a2477e4c5",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "Charge code 0303 4606 0235 – EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2026-01-21",
+      "document_date_basis": "Registrar charge created date; delivered 2026-01-21; current displayed register snapshot captured 2027-01-02",
+      "reporting_period": "2026-01-21 dated charge; status retrieved 2027-01-02",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (register 03034606); distinct recorded aircraft charge and named person entitled, not parent consolidation or fleet ownership.",
+      "locator": "Company 03034606; #mortgage-heading (0303 4606 0235); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01.",
+      "limitations": "Register displays Outstanding only; no loan amount, currency, remaining balance, term, ownership, guarantee or physical operating/airworthiness state. Asset mark identifies charged object, not a current route/operational assignment. Do not reproduce third-party filed document.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CH236",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/FLt85kbMjapqKZx5OojqU19SXPI",
+      "sha256": "1017281d2a5951fcad7d40d88b183aa49216b440632e272387597031d0f7bfee",
+      "source_bytes": 35413,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "1017281d2a5951fcad7d40d88b183aa49216b440632e272387597031d0f7bfee",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "Charge code 0303 4606 0236 – EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2026-01-23",
+      "document_date_basis": "Registrar charge created date; delivered 2026-01-23; current displayed register snapshot captured 2027-01-02",
+      "reporting_period": "2026-01-23 dated charge; status retrieved 2027-01-02",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (register 03034606); distinct recorded aircraft charge and named person entitled, not parent consolidation or fleet ownership.",
+      "locator": "Company 03034606; #mortgage-heading (0303 4606 0236); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01.",
+      "limitations": "Register displays Outstanding only; no loan amount, currency, remaining balance, term, ownership, guarantee or physical operating/airworthiness state. Asset mark identifies charged object, not a current route/operational assignment. Do not reproduce third-party filed document.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CH237",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/tP89OtFX5umD80CcvKV1pe2j6ys",
+      "sha256": "889e5f31e5d3975416870af3a9fb65fa12d320256684f93bd220f444931e3da5",
+      "source_bytes": 35428,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "889e5f31e5d3975416870af3a9fb65fa12d320256684f93bd220f444931e3da5",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "Charge code 0303 4606 0237 – EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2026-02-20",
+      "document_date_basis": "Registrar charge created date; delivered 2026-02-23; current displayed register snapshot captured 2027-01-02",
+      "reporting_period": "2026-02-20 dated charge; status retrieved 2027-01-02",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (register 03034606); distinct recorded aircraft charge and named person entitled, not parent consolidation or fleet ownership.",
+      "locator": "Company 03034606; #mortgage-heading (0303 4606 0237); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01.",
+      "limitations": "Register displays Outstanding only; no loan amount, currency, remaining balance, term, ownership, guarantee or physical operating/airworthiness state. Asset mark identifies charged object, not a current route/operational assignment. Do not reproduce third-party filed document.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CH238",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges/94rBSvxpKwiuFCEgrT0edDfjR_g",
+      "sha256": "0bc4a14dd1e39fce7137db8d1a7382b213815d4ec2d51ed4b124be5be8a9b7df",
+      "source_bytes": 35417,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "0bc4a14dd1e39fce7137db8d1a7382b213815d4ec2d51ed4b124be5be8a9b7df",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "Charge code 0303 4606 0238 – EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2026-03-25",
+      "document_date_basis": "Registrar charge created date; delivered 2026-04-05; current displayed register snapshot captured 2027-01-02",
+      "reporting_period": "2026-03-25 dated charge; status retrieved 2027-01-02",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (register 03034606); distinct recorded aircraft charge and named person entitled, not parent consolidation or fleet ownership.",
+      "locator": "Company 03034606; #mortgage-heading (0303 4606 0238); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01.",
+      "limitations": "Register displays Outstanding only; no loan amount, currency, remaining balance, term, ownership, guarantee or physical operating/airworthiness state. Asset mark identifies charged object, not a current route/operational assignment. Do not reproduce third-party filed document.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R126-EZY-S-CHLIST",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/charges",
+      "sha256": "611f4304b009101efa1b5abd800d31114a7b05b4aa113461eb9125cb23190b3b",
+      "source_bytes": 85523,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "double_fetch_sha256": "611f4304b009101efa1b5abd800d31114a7b05b4aa113461eb9125cb23190b3b",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Companies House, Registrar of Companies for England and Wales (UK)",
+      "original_title": "EASYJET AIRLINE COMPANY LIMITED charges – Companies House register",
+      "document_date": "2027-01-02",
+      "document_date_basis": "As-of retrieval date; rolling, not a dated annual account",
+      "reporting_period": "2027-01-02 register snapshot",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED (03034606) statutory charge register, not easyJet Group/net debt/fleet count.",
+      "locator": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes.",
+      "limitations": "Context-only aggregate debt-security register population, may have multiple charges per aircraft and other asset classes; no count as number of aircraft or debt contracts, financial amounts not stated. No claim of exhaustive actual debt or asset census.",
+      "rights": "Companies House public task, copyright and Crown copyright §§2.1,2.2,3 (exact stable OGL guidance https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright SHA-256 4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330): statutory public register inspection and use; no registrar database restrictions; third-party copyright/data rights still apply, register itself not an OGL grant. Research context only minimal public-charge metadata and registrar record state, no underlying MR01 document, contract terms, personal data, insignia or full record reproduction. Independent Source/legal decision required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    }
+  ],
+  "scope": "Existing easyJet plc enterprise research subject, not a new Twin. Distinct PLC legal entity, consolidated Group, UK, Europe, Switzerland operations, legal company 03034606, Holidays and no UK national aggregation from Spain. Do not narrow public scope or transfer subsidiary facts into parent-wide totals.",
+  "blocked_attempts": [
+    {
+      "alias": "R126-EZY-H-AESA20",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Document-specific all-rights reservation (printed PDF preliminary IP page); general portal attribution exception does not supersede clearly reserved publication; no facts indexed.",
+      "attempts": [
+        {
+          "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202020%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+          "effective_url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202020%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+          "status": 200,
+          "bytes": 1317189,
+          "sha256": "5d51856da8d790c48839098bd36ab342838222f0a154c2a193b690091b8e42c4",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202020%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+          "effective_url": "https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202020%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf",
+          "status": 200,
+          "bytes": 1317189,
+          "sha256": "5d51856da8d790c48839098bd36ab342838222f0a154c2a193b690091b8e42c4",
+          "type": "application/pdf"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CCLIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "403 direct rights source; verified search-retrieved explicit personal-use/commercial consent limitation; no commercial facts indexed.",
+      "attempts": [
+        {
+          "url": "https://www.consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://www.consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5339,
+          "sha256": "7093b29cf46f9ff828983d8561cec04c5be8f50674aaa343855855f40dd23107",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://www.consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://www.consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5327,
+          "sha256": "e8b3d648ef76fafe073a0e81d4b1af57a5520f888ad3c05c05daf46fa7d3fff1",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CCLIC2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "403 direct rights source; website terms restrict commercial use, no facts indexed.",
+      "attempts": [
+        {
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5310,
+          "sha256": "11a9f9a5fa5995438688ae51004727c312d7a776916889a74315d58986e789ee",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5317,
+          "sha256": "63195a9a62f4934edb93ee5d7da99a67a1080305aedae8aa5f9c22eea024e802",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CC24",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Publisher site rights restrict use; no document-specific OGL confirmation.",
+      "attempts": [
+        {
+          "url": "https://www.consumercouncil.org.uk/sites/default/files/2024-10/Annual_Complaints_and_Communications_Report_.pdf",
+          "effective_url": "https://www.consumercouncil.org.uk/sites/default/files/2024-10/Annual_Complaints_and_Communications_Report_.pdf",
+          "status": 200,
+          "bytes": 1402529,
+          "sha256": "3543b3a5d4698da83ee1deb74812f5f31fcf380e6f6cf7a2df9f126c0979650f",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.consumercouncil.org.uk/sites/default/files/2024-10/Annual_Complaints_and_Communications_Report_.pdf",
+          "effective_url": "https://www.consumercouncil.org.uk/sites/default/files/2024-10/Annual_Complaints_and_Communications_Report_.pdf",
+          "status": 200,
+          "bytes": 1402529,
+          "sha256": "3543b3a5d4698da83ee1deb74812f5f31fcf380e6f6cf7a2df9f126c0979650f",
+          "type": "application/pdf"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CC25",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Publisher site rights restrict use; no document-specific OGL confirmation.",
+      "attempts": [
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2025-11/Annual%20Complaints%20and%20Communications%20Report%202024-2025.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2025-11/Annual%20Complaints%20and%20Communications%20Report%202024-2025.pdf",
+          "status": 200,
+          "bytes": 1000888,
+          "sha256": "571f0291ec5dc773bbeb5165149ab0c519aa22ec293746a2e3413bd64803fe9b",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2025-11/Annual%20Complaints%20and%20Communications%20Report%202024-2025.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2025-11/Annual%20Complaints%20and%20Communications%20Report%202024-2025.pdf",
+          "status": 200,
+          "bytes": 1000888,
+          "sha256": "571f0291ec5dc773bbeb5165149ab0c519aa22ec293746a2e3413bd64803fe9b",
+          "type": "application/pdf"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CC26",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Publisher site rights restrict use; no document-specific OGL confirmation.",
+      "attempts": [
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "status": 200,
+          "bytes": 1029992,
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "status": 200,
+          "bytes": 1029992,
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "type": "application/pdf"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-ANACLIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Raw notices drifted and explicit website terms restrict outside portal use without consent; ANAC complaints reports not acquired/indexed.",
+      "attempts": [
+        {
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "effective_url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "status": 200,
+          "bytes": 22581,
+          "sha256": "515078a3db8d4395317636921dfa75b1e084c8845c7924229c25397d3d2f10f1",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "effective_url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "status": 200,
+          "bytes": 22581,
+          "sha256": "1f79b15b4545f076153d23588d0674b620999768f8d684b0ca7b356168bcd0af",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRI-EZYUI",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "200 official project display confirms GBP signs but raw bytes drift; excluded as original candidate or index source; same award numeric context only.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/find-research-and-innovation/project/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "effective_url": "https://gtr.ukri.org/find-research-and-innovation/project/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "status": 200,
+          "bytes": 77130,
+          "sha256": "ab8da9135fceed7d53c95da2bc91ced220310b1abf27838fb5dc38110be5ad36",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/find-research-and-innovation/project/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "effective_url": "https://gtr.ukri.org/find-research-and-innovation/project/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "status": 200,
+          "bytes": 77130,
+          "sha256": "c1e122b921c475de4bfae29198d7b10a06638cfe884ea39d2aaff1ddf03cafc9",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRILIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "200 rights inspection; raw drift and redirected URL; exact clause checked in both but not indexed original.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/terms-of-use",
+          "effective_url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "status": 200,
+          "bytes": 76026,
+          "sha256": "60662b04786051199020bfea9f3a4ecaad4868f565f74f649b6db8dc61bb073a",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/terms-of-use",
+          "effective_url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "status": 200,
+          "bytes": 76026,
+          "sha256": "ba885d44281db252683987c6701ed7b90b274a46cd1c01a43f65b042d6f8e558",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRILIC2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "200 direct rights inspection; raw bytes differed; text terms OGL v3 verified on both, use only for independent rights verification record, not original fact source.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "effective_url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "status": 200,
+          "bytes": 75899,
+          "sha256": "5e14cbc92b0945c3e9ce19459423bb54aec51fb386dbbd8143f78d0d27e35e1d",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "effective_url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "status": 200,
+          "bytes": 76026,
+          "sha256": "758b33bc8b4df10855b6ecdc1a3959799a7606141a6cf8fe6884d5921e72f224",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRI-HEAVEN",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "404 direct alternate project ID (v3).",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/api/v3/awards/CD80AC6A-E5F9-4FCC-A452-3D1FE526736F",
+          "effective_url": "https://gtr.ukri.org/api/v3/awards/CD80AC6A-E5F9-4FCC-A452-3D1FE526736F",
+          "status": 404,
+          "bytes": 454,
+          "sha256": "566c4a4213a2812746abe7939612d02b61ab6fa49bf652b3025c85d036cc425b",
+          "type": "application/json; charset=UTF-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/api/v3/awards/CD80AC6A-E5F9-4FCC-A452-3D1FE526736F",
+          "effective_url": "https://gtr.ukri.org/api/v3/awards/CD80AC6A-E5F9-4FCC-A452-3D1FE526736F",
+          "status": 404,
+          "bytes": 454,
+          "sha256": "a4c955fab6fd6427fdf7da17729e0e49a85b6f2caa658cb27d642ccce89ea324",
+          "type": "application/json; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-OLD-EZY",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "410 retired v2 API.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 410,
+          "bytes": 222,
+          "sha256": "f759e62e2bc8ddcc8c8fc502a5aee22397939e9d8c1f3ef5e9826f9b06c31938",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 410,
+          "bytes": 222,
+          "sha256": "f759e62e2bc8ddcc8c8fc502a5aee22397939e9d8c1f3ef5e9826f9b06c31938",
+          "type": "application/json; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-OLD-EZY2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "503 legacy host.",
+      "attempts": [
+        {
+          "url": "https://gtr.gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        },
+        {
+          "url": "https://gtr.gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.gtr.ukri.org/gtr/api/projects/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-OLD-EZY3",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "503 legacy host.",
+      "attempts": [
+        {
+          "url": "https://gtr.gtr.ukri.org/gtr/api/projects/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "effective_url": "https://gtr.gtr.ukri.org/gtr/api/projects/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        },
+        {
+          "url": "https://gtr.gtr.ukri.org/gtr/api/projects/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "effective_url": "https://gtr.gtr.ukri.org/gtr/api/projects/0d436bd4-e975-4dec-bc38-d2603cf82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-OLD-UI",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "503 legacy host.",
+      "attempts": [
+        {
+          "url": "https://gtr.gtr.ukri.org/project/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.gtr.ukri.org/project/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        },
+        {
+          "url": "https://gtr.gtr.ukri.org/project/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "effective_url": "https://gtr.gtr.ukri.org/project/0D436BD4-E975-4DEC-BC38-D2603CF82759",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRIAPI2LIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "404 legacy API doc.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/resources/GtR-2-API-v1.7.2.pdf",
+          "effective_url": "https://gtr.ukri.org/resources/GtR-2-API-v1.7.2.pdf",
+          "status": 404,
+          "bytes": 32927,
+          "sha256": "dd898c05dbe40816c5191e56e7d6659b8a2567116d0fcaee1f5d6905ab7aab46",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://gtr.ukri.org/resources/GtR-2-API-v1.7.2.pdf",
+          "effective_url": "https://gtr.ukri.org/resources/GtR-2-API-v1.7.2.pdf",
+          "status": 404,
+          "bytes": 32927,
+          "sha256": "b679e1bcca6f5fb7010a7f15a70e8f7a08ac996513828d9e15368be0d4236d0e",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRILIC3",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "503 legacy API doc.",
+      "attempts": [
+        {
+          "url": "https://gtr.gtr.ukri.org/resources/GtR-2-API-v1.7.3.pdf",
+          "effective_url": "https://gtr.gtr.ukri.org/resources/GtR-2-API-v1.7.3.pdf",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        },
+        {
+          "url": "https://gtr.gtr.ukri.org/resources/GtR-2-API-v1.7.3.pdf",
+          "effective_url": "https://gtr.gtr.ukri.org/resources/GtR-2-API-v1.7.3.pdf",
+          "status": 503,
+          "bytes": 98,
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "type": "text/plain"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-CHLIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "404 guessed path; corrected clean actual guidance CHLIC2.",
+      "attempts": [
+        {
+          "url": "https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/our-public-task-copyright-and-crown-copyright",
+          "effective_url": "https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/our-public-task-copyright-and-crown-copyright",
+          "status": 404,
+          "bytes": 52491,
+          "sha256": "ccfc0c5e62cdb84e4587d883751b5fa19a91498d5e7510314c039c0648db80bd",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/our-public-task-copyright-and-crown-copyright",
+          "effective_url": "https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/our-public-task-copyright-and-crown-copyright",
+          "status": 404,
+          "bytes": 52491,
+          "sha256": "ccfc0c5e62cdb84e4587d883751b5fa19a91498d5e7510314c039c0648db80bd",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R126-EZY-H-UKRIEZYORG",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "First 503 then 200; not twice stable; no indexed original.",
+      "attempts": [
+        {
+          "url": "https://gtr.ukri.org/api/v3/organisations/9da29fe3-3cb7-4009-9a55-7915629a9817",
+          "effective_url": "https://gtr.ukri.org/api/v3/organisations/9da29fe3-3cb7-4009-9a55-7915629a9817",
+          "status": 503,
+          "bytes": 95,
+          "sha256": "9deff96f9b5925fa5081257849ace321304b382d64cfb67d90a21a3c7cbf2925",
+          "type": "text/plain"
+        },
+        {
+          "url": "https://gtr.ukri.org/api/v3/organisations/9da29fe3-3cb7-4009-9a55-7915629a9817",
+          "effective_url": "https://gtr.ukri.org/api/v3/organisations/9da29fe3-3cb7-4009-9a55-7915629a9817",
+          "status": 200,
+          "bytes": 621,
+          "sha256": "a8f8a4bc2cef5ed8193adb1b59b3eac3e2c518b9c98bd21a1fc72daf84f41f90",
+          "type": "application/json; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    }
+  ],
+  "rights_and_publication_route_evidence": {
+    "AESA_notice": {
+      "url": "https://www.seguridadaerea.gob.es/es/politica-de-privacidad-y-aviso-legal",
+      "sha256": "cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b",
+      "source_bytes": 50161,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "double_fetch_sha256": "cbf66f2be76ae9366def572cb4ee5b0fb3246d81d5dd2ce870c5f60d491b9b3b",
+      "locator": "Reproducción de contenidos, attribution exception; open-data Sede reference"
+    },
+    "AESA_report_landing": {
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/derechos-de-los-pasajeros/otros-contenidos-de-interes/informe-anual-y-encuesta-de-satisfaccion",
+      "sha256": "507cca04bb9e7b2171a6e1b259b316398b6d8b710ccd01bc98502e6fc4468b03",
+      "source_bytes": 46757,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "double_fetch_sha256": "507cca04bb9e7b2171a6e1b259b316398b6d8b710ccd01bc98502e6fc4468b03",
+      "locator": "2021/22/2023–24/2025 exact original links current listing"
+    },
+    "Companies_House_public_task": {
+      "url": "https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright",
+      "sha256": "4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330",
+      "source_bytes": 72073,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "double_fetch_sha256": "4c09d7d452f2f0db46b3ba89bcbdf9b5923e86f2b2fec24067e68dfb1bc88330",
+      "locator": "§2.1, §2.2, §3; statutory public register distinct from Crown OGL materials"
+    },
+    "UKRI_GTR_exact_terms_inspection": {
+      "url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+      "sha256_attempts": [
+        "5e14cbc92b0945c3e9ce19459423bb54aec51fb386dbbd8143f78d0d27e35e1d",
+        "758b33bc8b4df10855b6ecdc1a3959799a7606141a6cf8fe6884d5921e72f224"
+      ],
+      "locator": "Information and metadata reuse clause; Copyright restrictions, OGL v3.0, attribution and commercial use. Raw terms HTML differs; no indexed source for drifting rights page."
+    },
+    "UKRI_UI_verification": {
+      "url": "https://gtr.ukri.org/find-research-and-innovation/project/0d436bd4-e975-4dec-bc38-d2603cf82759",
+      "sha256_attempts": [
+        "ab8da9135fceed7d53c95da2bc91ced220310b1abf27838fb5dc38110be5ad36",
+        "c1e122b921c475de4bfae29198d7b10a06638cfe884ea39d2aaff1ddf03cafc9"
+      ],
+      "locator": "Funded value £65,982; participant project cost £94,260, grant offer £65,982; raw drift; not indexed"
+    }
+  },
+  "deduplication": {
+    "screen": "Exact current head R126 source pairs/cross/hold and historical Technology/Aviation metric and context screens; 6539 metrics, 753 context records. No exact prior candidate Spanish scope/count or UKRI award/CH counterparty source hit; R114 OpenAPI exact source reused for context only. CAA complaint candidates prior R27 distinct UK provider and scope. Independent canonical novelty still unknown.",
+    "retained_eligible_reuse": 0,
+    "retained_context_pair_reuse": 1
+  },
+  "source_review": {
+    "candidate": "Three research factual candidates, scope-bound AESA direct complaint counts; richer stable grant/charge metadata context and hold only. No independently accepted closure.",
+    "source_admission": "Open; exact original rights/operation/audience and current effective revision independently reviewed, no grant inferred.",
+    "canonical_binding": "Open; exact independently accepted parent/operator/perimeter/counterparty/award/fact mapping and novelty/live inventory; exact current inventory unavailable per independent operator.",
+    "independent_original_review": "Open; no researcher-created independent reviewer/semantic plan; exact comparator scope and whole-group source selectors are author checked only.",
+    "model_acceptance": "Open; comparison, economic and relationship/operating models require separate reviewed Evidence/Observation lineage, object/role identity and temporal reconciliation.",
+    "served_coverage": "Unchanged, unobserved; validate actual Landscape/Inside/Forces, provenance drilldown, HUS/ACL/withdrawal.",
+    "certification_review": "No accepted current scope/atomic denominator, proof/readback or independent disposition for E01-E12; no certification or accepted closure."
+  }
+}
