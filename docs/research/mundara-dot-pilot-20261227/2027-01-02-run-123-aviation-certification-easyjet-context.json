@@ -1,0 +1,710 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R123-EZY",
+  "group_links": [
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    },
+    {
+      "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R123-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP22B",
+          "location": "Physical/printed p20, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2022, Métropole, row 2 EASYJET, Parts de marché 24,4%; denominator Trafic total 21,4 M Passagers. Annex III.2 physical/printed p33 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-COMP23B",
+          "location": "Physical/printed p19, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2023, Métropole, row 2 EASYJET UK, Parts de marché 23,7%; denominator Trafic total 21,1 M Passagers. Annex III.2 physical/printed p31 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers."
+        }
+      ],
+      "text": "Each DGAC Observatoire Annex III.2 groups the three easyJet UK, Switzerland and Europe operators into one economic carrier. The Table 11 Métropole row is displayed EASYJET in 2022 and EASYJET UK in 2023/2024; these are the published grouped analytical labels, not separately scoped UK AOC statistics. The directly reported shares 24.4%, 23.7%, 22% respectively concern all represented filtered direct metropolitan passenger traffic, not unique customers or UK domestic flights. Annex thresholds preserve exclusions; the displayed total counts are rounded and do not imply exact numerator."
+    },
+    {
+      "id": "R123-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-LOW24",
+          "location": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC."
+        }
+      ],
+      "text": "DGAC July 2025 low-cost note explicitly defines Groupe EasyJet as UK, Europe and Suisse operators. Table 3 2024 32.1% refers only to low-cost passenger traffic touching metropolitan France, denominator displayed 77.4 million TBC passengers. The 2024 source reports 24.8 million grouped passengers at its rounded reporting precision; retain the source precision and keep this distinct from domestic-only market share and UK economic contribution."
+    },
+    {
+      "id": "R123-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-FR23",
+          "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+        }
+      ],
+      "text": "French DGAC annual bulletin calendar 2023, §3.2 foreign-carrier table, Pax integer column: easyJet common commercial brand 23,242,716; EASYJET EUROPE 15,180,180, EASYJET SUISSE 4,252,129, EASYJET UK 3,810,407 passengers. Explicit source-reported operator labels, not corporate legal identity confirmed by this Dot. Commercial traffic on arrival/departure in France (Metropole and overseas) and statistical treatment of domestic departures in each direction per p4. Passenger traffic not distinct customers and current pinned vocabulary does not support passenger count; do not recode as customer_count. Group brand and operator rows overlap; do not sum on top of brand total or treat as UK flight movements or revenue. 2023, 2024, 2025 each separately sourced and no cross-vintage reinterpretation."
+    },
+    {
+      "id": "R123-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-FR24",
+          "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+        }
+      ],
+      "text": "French DGAC annual bulletin calendar 2024, §3.2 foreign-carrier table, Pax integer column: easyJet common commercial brand 24,793,486; EASYJET EUROPE 15,952,296, EASYJET SUISSE 4,614,656, EASYJET UK 4,226,534 passengers. Explicit source-reported operator labels, not corporate legal identity confirmed by this Dot. Commercial traffic on arrival/departure in France (Metropole and overseas) and statistical treatment of domestic departures in each direction per p4. Passenger traffic not distinct customers and current pinned vocabulary does not support passenger count; do not recode as customer_count. Group brand and operator rows overlap; do not sum on top of brand total or treat as UK flight movements or revenue. 2023, 2024, 2025 each separately sourced and no cross-vintage reinterpretation."
+    },
+    {
+      "id": "R123-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-FR25",
+          "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+        }
+      ],
+      "text": "French DGAC annual bulletin calendar 2025, §3.2 foreign-carrier table, Pax integer column: easyJet common commercial brand 24,924,903; EASYJET EUROPE 15,876,720, EASYJET SUISSE 4,742,412, EASYJET UK 4,305,771 passengers. Explicit source-reported operator labels, not corporate legal identity confirmed by this Dot. Commercial traffic on arrival/departure in France (Metropole and overseas) and statistical treatment of domestic departures in each direction per p4. Passenger traffic not distinct customers and current pinned vocabulary does not support passenger count; do not recode as customer_count. Group brand and operator rows overlap; do not sum on top of brand total or treat as UK flight movements or revenue. 2023, 2024, 2025 each separately sourced and no cross-vintage reinterpretation."
+    },
+    {
+      "id": "R123-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Physical pp2,4, paras 3(i); conclusion paras 134–135"
+        },
+        {
+          "source_id": "R123-EZY-S-ECPR",
+          "location": "Physical p1 title/opening/approval sections"
+        }
+      ],
+      "text": "European Commission 29 November 2024 approved EasyJet Airline Company PLC (literal in decision; separate from PLC assessed Twin and distinct legal/AOC scopes) as short-haul remedy taker for Lufthansa/MEF/ITA transaction, including Milan Linate slot arrangements. IAG and AFKLM are separately long-haul remedy takers, not easyJet contracts. Commission conclusion concerns suitability and consistency with commitments, not actual slot delivery or evidence of route operation. Approval is dated and regulators still monitor implementation."
+    },
+    {
+      "id": "R123-EZY-C-07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Printed pp3,8,9; paras 3(i), 24–25, 30"
+        }
+      ],
+      "text": "Commission public decision para 25 records signed Entry Commitment and Slot Transfer agreements. Six consecutive IATA-season minimum term from summer 2025, necessary minimum frequencies, enforcement and slot-utilisation-shortfall replacement, transfer commitment and conditional grandfathering rights are contractual/regulatory terms, not measured actual operation or proven compliance. Use named agreement state distinct from draft wet-lease heads and virtual interlining arrangements. Do not infer exact quantities, price, procurement/contract award predicate or actual end-date."
+    },
+    {
+      "id": "R123-EZY-C-08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Printed p6 para 14, p3 para 3(i)"
+        }
+      ],
+      "text": "Commission own reasoning addresses proposed ITA virtual interlining as a mandated connection mechanism; it did not find the arrangement created dependence, because easyJet could design its flight plan independently and implementation is monitored. This is dated regulatory assessment, not current reliance or operational performance. Do not copy third-party partner lists, platform commercial terms or redacted metrics without separate rights. Distinguish planned ticketing integration from actual service flow."
+    },
+    {
+      "id": "R123-EZY-C-09",
+      "kind": "exception",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP22B",
+          "location": "Table 15, Métropole group row and total; Annex III.2 MIDT data section"
+        },
+        {
+          "source_id": "R123-EZY-S-COMP23B",
+          "location": "Table 15 and Annex III.2 MIDT data section"
+        },
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Table 15 and Annex III.2 MIDT data section"
+        }
+      ],
+      "text": "Observatoire Table 15 (direct+indirect origin/destination) uses third-party MIDT booking data per Annex III.2; not indexed as atomic evidence even where public authority displays group rows. 2022 Métropole Table 15 displayed 4.9m group numerator and 17.6m total cannot reconcile to the displayed 22.2% at reported precision (also other ratios conflict); no correction, computed replacement or comparison adopted. The directly reported Table 11 own DGAC figures are distinct statistical scope; keep indirect figures and methodology rights independent."
+    },
+    {
+      "id": "R123-EZY-C-10",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [],
+      "text": "Italian ENAC 2024 and 2025 report PDFs were stable double captures, but exact publication re-use terms not confirmed for these PDFs; public open-data portal HTML and report landings drifted and the 2023 report link points to a query-bearing Google Drive view. No ENAC facts indexed or carried as claims; preserve precise attempt ledger/rights hold. Older French competition study 2023 URL 404, revised clean direct PDF separately sourced through official listing. Eur-Lex licence-decision attempted API-like PDF query returned empty 202 status, not relied upon."
+    },
+    {
+      "id": "R123-EZY-C-11",
+      "kind": "analysis",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024",
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-F29",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP22B",
+          "location": "Physical/printed p20, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2022, Métropole, row 2 EASYJET, Parts de marché 24,4%; denominator Trafic total 21,4 M Passagers. Annex III.2 physical/printed p33 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-COMP23B",
+          "location": "Physical/printed p19, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2023, Métropole, row 2 EASYJET UK, Parts de marché 23,7%; denominator Trafic total 21,1 M Passagers. Annex III.2 physical/printed p31 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-LOW24",
+          "location": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC."
+        }
+      ],
+      "text": "Historical directly reported French domestic grouped traffic share declined across 2022–24; this is not a global company share or conclusion about dominance, pricing, route profitability, or Italian merger effects. Compare only same grouped direct domestic methodology, retain displayed precision and identify route/filter revisions. The low-cost 32.1% market is a separate denominator and must not be merged. Reconcile annual actual passenger traffic context and 2023–2025 French revenue evidence only after distinct fiscal/calendar scopes, legal perimeter, and independent source review. No market causal score."
+    },
+    {
+      "id": "R123-EZY-C-12",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024",
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-LOW24",
+          "location": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC."
+        },
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Paras 3(i), 24–25; conclusion"
+        }
+      ],
+      "text": "Industry Twin handoff: French classified low-cost carrier group and distinct metropolitan direct domestic passenger market show international ecosystem links to existing UK-parent Twin only. Do not add overseas passenger volumes to UK GVA, direct/subcontract value-chain, CAA UK statistics or UK economic mosaic. Commission remedy dependency roles separate from stat passenger scope; no assumed supplier/customer edges or ownership of slots/airport infrastructure. Industry census and economic contribution remain distinct."
+    },
+    {
+      "id": "R123-EZY-C-13",
+      "kind": "presentation",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024",
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-LOW24",
+          "location": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC."
+        },
+        {
+          "source_id": "R123-EZY-S-FR25",
+          "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+        },
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Paras 3, 24–25; conclusion"
+        }
+      ],
+      "text": "Proposed Landscape chart: three reported French direct domestic market share data points (24.4%, 23.7%, 22%) with grouped-carrier label, exact year, direct filter and p-table dropdown; separate 2024 low-cost 32.1% card labelled different denominator. Inside: France brand/operator passenger-count table, distinct overlapping rows and no aggregate stacked double count; Italy legal mechanism diagram: conditional clearance → approved short-haul remedy taker → signed agreements → implementation evidence unknown. Forces: show 2024 dated regulatory legal state, not a prediction or achieved route/frequency guarantee. Unserved pending independent QA."
+    },
+    {
+      "id": "R123-EZY-C-14",
+      "kind": "recommendation",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024",
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers."
+        },
+        {
+          "source_id": "R123-EZY-S-FR25",
+          "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+        },
+        {
+          "source_id": "R123-EZY-S-ECDEC",
+          "location": "Paras 24–25; 134–135"
+        }
+      ],
+      "text": "Seek current DGAC same-scope 2025/26 direct Observatory output; do not infer 2025 ratios from bulletin totals. Independent reviewers verify exact grouped-rate scope, source rights and canonical novelty; secure latest comparable interim and three annual financial histories and UK legal/economic details. Separate actual Italy slot-transfer/operations/compliance data from approved legal terms; secure parties, status, settlement/payment and outcome evidence; preserve missing current independent assessment, no readiness claim."
+    }
+  ]
+}

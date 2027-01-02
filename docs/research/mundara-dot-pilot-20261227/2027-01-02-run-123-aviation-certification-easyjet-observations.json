@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+          "unit": "percent",
+          "value": "24.4"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP22B",
+          "location": "p20 Table 11 Métropole row 2 EASYJET; Parts de marché 24,4%; Trafic total 21,4 M Passagers; Annex III.2 p33: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+        }
+      ]
+    },
+    {
+      "id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 23,7%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,1 million passengers",
+          "unit": "percent",
+          "value": "23.7"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP23B",
+          "location": "p19 Table 11 Métropole row 2 EASYJET UK; Parts de marché 23,7%; Trafic total 21,1 M Passagers; Annex III.2 p31: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+        }
+      ]
+    },
+    {
+      "id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 22%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 20,0 million passengers",
+          "unit": "percent",
+          "value": "22"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "p16 Table 11 Métropole row 2 EASYJET UK; Parts de marché 22%; Trafic total 20,0 M Passagers; Annex III.2 p27: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+        }
+      ]
+    },
+    {
+      "id": "R123-EZY-G-FR-LOWCOST-2024",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC Groupe EasyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse); low-cost carrier passenger traffic touching metropolitan France, domestic and international",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported Table 3 Part 2024 for Groupe EasyJet, original decimal percent 32,1%; not all carriers or UK operations; denominator: all TBC passenger traffic touching metropolitan France, 77.4 million displayed.",
+          "unit": "percent",
+          "value": "32.1"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-LOW24",
+          "location": "p9 Table 3 row Groupe EasyJet / Part 2024 32,1%; p1 overall TBC traffic 77,4 M passengers; p6 Annex lists EasyJet UK, EasyJet Europe, EasyJet Suisse. Displayed % 32,1, decimal 32.1."
+        }
+      ]
+    }
+  ]
+}

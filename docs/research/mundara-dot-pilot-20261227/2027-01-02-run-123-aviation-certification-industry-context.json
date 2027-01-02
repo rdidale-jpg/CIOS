@@ -1,0 +1,590 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R123-UKA-regional-air-connectivity-public-finance",
+  "group_links": [
+    {
+      "group_id": "R123-UKA-G-ADS-202425",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202425",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202526",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202526",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R123-UKA-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425",
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526",
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, two Air Services headings, purpose and recipient columns"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML Response, accounting basis and information not held decision"
+        }
+      ],
+      "text": "Scottish statutory grant reporting identifies two distinct regional connectivity support mechanisms: Air Discount Scheme reduces fares in peripheral Highlands and Islands communities; Subsidised Air Services enables PSO air connectivity at Highlands and Islands airports. This is a specific payer and scheme population, not the UK total aviation industry, carrier turnover, passenger journeys or total grants all funding authorities. Named grant recipients do not by themselves establish all ultimate beneficiaries or a customer/supplier contract."
+    },
+    {
+      "id": "R123-UKA-C-GRANTS-2022-23",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2223",
+          "location": "PDF p. 2, Air Services - Air Discount Scheme; Air Services - Route Development Fund; Air Services - Subsidised Air Services, recipient and Total 2022/23 columns"
+        }
+      ],
+      "text": "FY2022-23 statutory return prints ADS total 7,625,878.88 (Loganair Limited same amount), Route Development Fund total 21,254.00 (Loganair Limited same amount, new direct routes rationale), and Subsidised Air Services total 6,934,687.68 (Dundee City Council 432,250.00; Highland Council 1,000,000.00; Loganair Limited 5,502,437.68). No original table currency label or currency symbol found anywhere in PDF text; retain displayed decimals as contextual financial amounts. Do not promote to normalized GBP facts without exact unit confirmation. Distinct route development item not added to the other schemes."
+    },
+    {
+      "id": "R123-UKA-C-GRANTS-2023-24",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2324",
+          "location": "PDF p. 3, Air Services - Air Discount Scheme and Air Services - Subsidised Air Services, Grant Recipient and Total 2023/24"
+        }
+      ],
+      "text": "FY2023-24 statutory return prints ADS total 12,987,796.85, comprising Loganair Limited 12,947,728.21 and Western Isles Island Games Association 40,068.64; Subsidised Air Services total 8,510,539.29, comprising Dundee City Council 1,049,750.00, Highland Council 1,000,000.00 and Loganair Limited 6,460,789.29. Currency label/symbol not found in original PDF; retain displayed values context only, no invented GBP normalization. Distinct payees and programmes; do not infer final recipient benefit or route allocation."
+    },
+    {
+      "id": "R123-UKA-C-GRANTS-2024-25-RECIPIENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2425",
+          "location": "PDF p. 3, both Air Services tables, Grant Recipient / Purpose / Total 2024/25 columns"
+        }
+      ],
+      "text": "Statutory FY2024-25 ADS grant recipients: Loganair Limited 13,334,660.59, Highlands And Islands Airports Limited 303,597.00; Subsidised Air Services: Dundee City Council 741,000.00, Highland Council 1,000,000.00, Loganair Limited 7,176,706.00. GBP currency context from same p. 3 explicit £ totals; individual displayed rows unprefixed. Recipient rows remain contextual, not separate enterprise financial observations; exact scheme totals captured in groups. No onward-payment, contract, profit or employee count inferred."
+    },
+    {
+      "id": "R123-UKA-C-GRANTS-2025-26-RECIPIENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, both Air Services tables, Grant Recipient / Purpose / Total 2025/26 columns"
+        }
+      ],
+      "text": "Statutory FY2025-26 ADS recipients: Loganair Limited 14,167,289.47 and Western Isles Island Games Association 37,967.17; Subsidised Air Services: Dundee City Council 794,621.10; Highland Council 1,000,000.00; Loganair Limited 7,682,804.48. Original rows unprefixed, totals on same page explicit £; these are payer records not complete company-level financial accounts. The changing second ADS payee and persistent local-authority PSO payees inform role census, not scheme-wide market share, customer behavior or a new enterprise scope."
+    },
+    {
+      "id": "R123-UKA-C-ADS-2022-23-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML main content Response, 2022-23 Cost / Amount (£) table"
+        }
+      ],
+      "text": "2022-04-01/2023-03-31 EIR actual cost table printed GBP pounds: reimbursement 9,962,305.49; administration 331,071.83; misuse recovery -29,904.31; Loganair Covid-19 loan repayment -2,000,000; Total 7,993,473.01. Independent arithmetic of printed component lines = 8,263,473.01; differs by 270,000.00 from printed Total. Both displayed figures and arithmetic noted as exception, no adopted correction, no closed group even for individual non-conflicting components. Seek source-owner reconciliation before entire coherent-year group candidate."
+    },
+    {
+      "id": "R123-UKA-C-COST-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML main content Response text after FY2024-25 table and information-not-held section"
+        }
+      ],
+      "text": "EIR published 20 October 2025 reports cash claims actually paid, with timing sometimes after period covered by a claim, and ticket purchase rather than travel date. Includes flights later reimbursed by members for misuse; actual airline claims/administration may differ from accounts using accruals. Scottish Government says island-of-registration air fare split is not held because tracking individual scheme member travel would raise privacy concerns. Thus these are overall scheme cost facts, not per-island claims, actual journeys, individual carrier revenue, accrual expenditure or a complete operational demand series."
+    },
+    {
+      "id": "R123-UKA-C-RECONCILIATION",
+      "kind": "exception",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425",
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526",
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2324",
+          "location": "PDF p. 3, ADS totals"
+        },
+        {
+          "source_id": "R123-UKA-S-section2425",
+          "location": "PDF p. 3, ADS and PSO totals"
+        },
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, ADS and PSO totals"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML 2023-24 and 2024-25 cost tables and explanatory paragraphs"
+        },
+        {
+          "source_id": "R123-UKA-S-loganair2526",
+          "location": "HTML date received/responded, Information requested and Response bullets"
+        }
+      ],
+      "text": "Do not reconcile statutory Section 70 grant payment totals to EIR scheme cost totals: the source does not establish a common accounting perimeter or recognition basis. FY24/25 STAT ADS £13,638,257.59 vs EIR total £13,476,460.53 and reimbursement £13,178,045.22: distinct payer disclosures. March 2026 Loganair EIR published 28 July 2026 reports £13,178,045.22 ADS reimbursement and £7,176,706.27 direct lifeline support on Glasgow–Campbeltown, Tiree and Barra services; first amount exactly repeats FY24/25 EIR scheme-wide reimbursement, second is £0.27 different from FY24/25 statutory Loganair PSO row 7,176,706.00. Request referred to most recent completed year, received 4 March and responded 26 March 2026, but no exact dates in the response. Do not treat publication date as FY25/26 or infer single-carrier attribution for whole-scheme earlier amount, same-basis correction, or contract sum. Need agency period/perimeter and timing reconciliation, including confirmation whether Section 70 currency applies to older editions."
+    },
+    {
+      "id": "R123-UKA-C-ROUTE-REMIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-loganair2526",
+          "location": "HTML Response, item 1 and item 3"
+        }
+      ],
+      "text": "Scottish Government response states no PSO routes from Stornoway to Edinburgh or Glasgow and therefore no such grant payments; information-not-held decision applies to that question. Separately identifies lifeline financial support for Glasgow to Campbeltown, Tiree and Barra services. This is official response about a named recipient and routes, not a verified current route census or a contract award; reporting period held. Do not generalize beyond those named routes or assign support to individual route without allocation."
+    },
+    {
+      "id": "R123-UKA-C-ECONOMICS",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425",
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526",
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, grant purpose, recipients and totals"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML Response, accounting basis paragraph"
+        }
+      ],
+      "text": "Regional air service capillaries: public payer/commissioner, airline operator, airport entity, local authorities and participating organization belong to distinct roles. Grants support service connectivity/access; reimbursements pay ticket discount claims. The same named operator can appear under separate programme streams; do not aggregate totals with recipient lines, grant and cash-cost datasets, operator gross income or GDP/GVA. UK macro partition needs output and intermediate inputs and territorial economic perimeter, not subsidy totals. No demand elasticity, competitive share, commercial intent, buyer forecast, contractual commitment or evidence of delivered journey from payments alone."
+    },
+    {
+      "id": "R123-UKA-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425",
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526",
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, scheme tables"
+        },
+        {
+          "source_id": "R123-UKA-S-section2425",
+          "location": "PDF p. 3, scheme tables"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML Response, 2023-24 and 2024-25 tables"
+        }
+      ],
+      "text": "Conditional Landscape: compact two-series comparison of two statutory scheme totals for FY24/25 and FY25/26, source labels and GBP, no UK industry-wide label. Adjacent but separate cost panel for FY23/24 and FY24/25 EIR claims, admin and recoveries with negative recovery and printed total; show exact accounting basis. Never concatenate datasets, duplicate component plus total into stacked bar, or insert FY22/23 or prior unlabelled statutory values unless independent holds cleared. Inside: public funder -> distinct programme -> reported payee roles; do not imply customer/supplier links or final beneficiaries. Forces: public policy connectivity dependency with dated Source drilldown; not inferred efficiency or actual passenger demand."
+    },
+    {
+      "id": "R123-UKA-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, scheme purpose and grants"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML Response, not-held island breakdown"
+        }
+      ],
+      "text": "Next independent research: ask agency for original currency and 2022/23 EIR reconciliation, accounting bridge between paid claims and statutory returns, latest reporting cycle and disaggregated PSO/discounted passengers and fares by authorized privacy-safe route population, airport/service provider funding overlaps and actual service outcomes. Verify named recipient entity/contract and date, review competition and geographic alternatives, accountable programme owners, measured technology dependencies and independent economic partition; do not manufacture identity, actual uptake or causal impact."
+    },
+    {
+      "id": "R123-UKA-C-ASSESSMENT-OPEN",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Trusted current independent assessment/readback unavailable; maintain gap-led research and all prior evidence, source restrictions and holds including ONS workbook and R117 emissions/compliance conflicts. No Source admission, canonical novelty, model acceptance, served coverage, certification or scoped enterprise binding inferred. Two historical statutory years missing explicit currency and FY2022/23 EIR conflict; latest independent interim or equivalent is unresolved. No refresh/new claim accepted."
+    }
+  ]
+}
