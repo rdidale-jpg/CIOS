@@ -17,7 +17,7 @@ def test_exact_reviewed_runtime_tree_and_current_successor():
     assert [p for p in headers if p.startswith(b'parent ')]==[b'parent '+cert.BASE.encode()]
     assert set(git('diff','--name-only',cert.BASE,cert.REVIEWER).decode().splitlines())==set(cert.RUNTIME_PATHS)
     for path in cert.RUNTIME_PATHS:
-        assert (ROOT/path).read_bytes()==git('show',cert.REVIEWER+':'+path)
+        assert cert.performance_predecessor(path,(ROOT/path).read_bytes())==git('show',cert.REVIEWER+':'+path)
     assert li8.active_pins(ROOT)==cert.PINS
     li8.assert_exact_successor(ROOT)
     for path,expected in cert.PREVIOUS_HASHES.items():
@@ -66,11 +66,11 @@ def test_exact_reviewer_package_and_bare_live_catalogue_are_distinct():
     assert packaged==_wrapped_catalogue() and sha256(packaged).hexdigest()==cert.PACKAGE_ENVELOPE_SHA
     assert json.loads(packaged)['catalogue']==json.loads(git('show',cert.REVIEWER+':'+path))
     assert (ROOT/path).read_bytes()==git('show',cert.PACKAGE_BASE+':'+path)==git('show',cert.REVIEWER+':'+path)
-    assert att.ON_DEMAND_REVIEWER==inventory.REVIEWER==cert.PACKAGE_REVIEWER
+    assert att.ON_DEMAND_REVIEWER==inventory.REVIEWER==cert.PERFORMANCE_REVIEWER
     for p,h in cert.PACKAGE_BASE_PIN_HASHES.items():
         prior=git('show',cert.PACKAGE_BASE+':'+p)
         assert sha256(prior).hexdigest()==h
-        assert (ROOT/p).read_bytes()==prior.replace(cert.REVIEWER.encode(),cert.PACKAGE_REVIEWER.encode())
+        assert cert.performance_predecessor(p,(ROOT/p).read_bytes())==prior.replace(cert.REVIEWER.encode(),cert.PACKAGE_REVIEWER.encode())
     for p in ('tools/research/groe_factory_reviewer.py','.github/workflows/groe-li7-review.yml'):
         assert (ROOT/p).read_bytes()==git('show',cert.PACKAGE_BASE+':'+p)==git('show',cert.PACKAGE_REVIEWER+':'+p)
 
@@ -117,3 +117,30 @@ def test_packaged_on_demand_denial_still_cannot_deliver(tmp_path,monkeypatch,cap
     monkeypatch.setattr(reviewer,'managed_schedule_configuration',lambda:('dry',None,None))
     monkeypatch.setattr(reviewer,'submit',lambda *_:pytest.fail('denied on-demand attempted a submit'))
     reviewer.main();assert 'managed_configuration_unavailable' in capsys.readouterr().out
+
+
+def test_exact_performance_reviewer_pin_rotation_and_historical_reconstruction():
+    import json
+    path='tools/research/groe_public_review_catalogue.json'
+    assert git('rev-parse',cert.PERFORMANCE_BASE+'^{tree}').decode().strip()==cert.PERFORMANCE_BASE_TREE
+    assert git('rev-parse',cert.PERFORMANCE_REVIEWER+'^{tree}').decode().strip()==cert.PERFORMANCE_TREE
+    headers=git('cat-file','-p',cert.PERFORMANCE_REVIEWER).split(b'\n\n',1)[0].splitlines()
+    assert [p for p in headers if p.startswith(b'parent ')]==[b'parent '+cert.PERFORMANCE_BASE.encode()]
+    assert set(git('diff','--name-only',cert.PERFORMANCE_BASE,cert.PERFORMANCE_REVIEWER).decode().splitlines())==set(cert.PERFORMANCE_RUNTIME_PATHS)|{path}
+    assert git('show',cert.PERFORMANCE_REVIEWER+':'+path)==_wrapped_catalogue()
+    assert (ROOT/path).read_bytes()==git('show',cert.PERFORMANCE_BASE+':'+path)
+    for p,h in cert.PERFORMANCE_PREVIOUS_HASHES.items():
+        raw=(ROOT/p).read_bytes()
+        old=cert.performance_predecessor(p,raw)
+        assert sha256(old).hexdigest()==h and old==git('show',cert.PERFORMANCE_BASE+':'+p)
+        if p in cert.PERFORMANCE_RUNTIME_PATHS:
+            assert raw==git('show',cert.PERFORMANCE_REVIEWER+':'+p)
+        else:
+            assert raw==old.replace(cert.PACKAGE_REVIEWER.encode(),cert.PERFORMANCE_REVIEWER.encode())
+    li8.assert_exact_successor(ROOT)
+
+
+@pytest.mark.parametrize('path', tuple(p for p in cert.PERFORMANCE_CHANGES if p in cert.CERTIFICATION_PINS))
+def test_mixed_performance_predecessor_fails(exact,path):
+    p=exact/path;p.write_bytes(cert.performance_predecessor(path,p.read_bytes()))
+    with pytest.raises(AssertionError):li8.assert_exact_successor(exact)

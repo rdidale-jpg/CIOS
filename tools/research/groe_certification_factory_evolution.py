@@ -56,7 +56,93 @@ CHANGES={'.github/workflows/groe-li7-dispatch.yml': 'd319843b70673ca70535dbcd4ec
  'tools/research/groe_factory_verify.py': 'f1b04f7235d0e215a7f116a9532ac0bc3322404bda8586f76ec42c17ca7548ba',
  'tools/research/groe_public_review_catalogue.json': 'c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9'}
 CHANGES['cios/applications/flora/integration_inventory_receipt.py']='30104b01e1c4759edf274c5e98ab75471fd1897841cf83e8a92284afce866e6b'
-PINS={**previous.PINS,**CHANGES}
+CERTIFICATION_PINS={**previous.PINS,**CHANGES}
+PERFORMANCE_BASE='5158034663d0ef9092a6ffdacb1ab373453022b3'
+PERFORMANCE_BASE_TREE="03672a748fca5eb19e722bc3630111df8d76d1e8"
+PERFORMANCE_REVIEWER='24abf87cda1e6664c318ccd114d84a17528791f9'
+PERFORMANCE_TREE='cc8f45758792ee9704924f8232c159e267f177eb'
+PERFORMANCE_RUNTIME_PATHS=('cios/applications/flora/integration_portfolio_successor.py', 'tools/research/groe_factory_research_feed.py', 'tests/test_groe_living_research_feed.py', 'tests/test_groe_portfolio_successor.py')
+PERFORMANCE_CHANGES={'.github/workflows/groe-li7-dispatch.yml': '0dcb32a7f7412cc4a5c67c2f43af1629a45177bb9a600416a2537d64f6043bb1',
+ 'cios/applications/flora/integration_attestation.py': '6b064b6d54f4118d983fb7a7cc73e14aa6052548cf05d28f68c581da99323dea',
+ 'cios/applications/flora/integration_inventory_receipt.py': '1c557e6737e9ac76486b8d2c56b5b697f85e147adb1052fadf8cc4de4f1e3772',
+ 'cios/applications/flora/integration_portfolio_successor.py': '0a5d79dd2a5b4ad500504ed17274f826de890d9dbbc15f6571825376f52719f0',
+ 'tests/test_groe_living_research_feed.py': 'a942be68a74d58170d730289b3645fafea520d3c183a167e726ab8b7a9154787',
+ 'tests/test_groe_portfolio_successor.py': '890323f251e1905153da7c0da57d6cca2584f6911a7eefe96d634d7cabf811a1',
+ 'tools/research/groe_factory_research_feed.py': '0bf8ef6f7fe7a452dec5c9afc45a57ceb3f69efdacd59e7de8caab0dfba28278'}
+PERFORMANCE_PREVIOUS_HASHES={'.github/workflows/groe-li7-dispatch.yml': 'd319843b70673ca70535dbcd4ec495348eedc8b832b99c7d7f35f41a69831fb7',
+ 'cios/applications/flora/integration_attestation.py': '58ecd3620e4b8dc029f9fd2c58295a4798da5abf95e5eda89726ee58a102890d',
+ 'cios/applications/flora/integration_inventory_receipt.py': '30104b01e1c4759edf274c5e98ab75471fd1897841cf83e8a92284afce866e6b',
+ 'cios/applications/flora/integration_portfolio_successor.py': 'c75804b7f48a5321df52f6eb213f17d104f3058155ddc53383f8d73a24b03f5b',
+ 'tests/test_groe_living_research_feed.py': 'b12997bf380898e139a3a3098688f556e60fe16bc288b43c164c21c1fc9f9b72',
+ 'tests/test_groe_portfolio_successor.py': '725b7851fd96e3c0c56d08d08edaa5764562a46cf550f6abe079bc7dc83876a3',
+ 'tools/research/groe_factory_research_feed.py': 'e3d8bc5b700c9e5f3d47a1df876805993c5ea4392f465e0211876b52d8dfb74e'}
+PERFORMANCE_REVERSE_EDITS={'.github/workflows/groe-li7-dispatch.yml': [(69,
+                                              70,
+                                              [b'    uses: rdidale-jpg/CIOS/.github/workflows/gro'
+                                               b'e-li7-review.yml@3c91d4f3dee4870cf620feb786c4b1e'
+                                               b'e2cb72f0e\n']),
+                                             (83,
+                                              84,
+                                              [b'    uses: rdidale-jpg/CIOS/.github/workflows/gro'
+                                               b'e-li7-review.yml@3c91d4f3dee4870cf620feb786c4b1e'
+                                               b'e2cb72f0e\n'])],
+ 'cios/applications/flora/integration_attestation.py': [(31,
+                                                         32,
+                                                         [b"ON_DEMAND_REVIEWER = '3c91d4f3dee487"
+                                                          b"0cf620feb786c4b1ee2cb72f0e'\n"])],
+ 'cios/applications/flora/integration_inventory_receipt.py': [(38,
+                                                               39,
+                                                               [b"REVIEWER='3c91d4f3dee4870cf620fe"
+                                                                b"b786c4b1ee2cb72f0e'\n"])],
+ 'cios/applications/flora/integration_portfolio_successor.py': [(93, 123, []),
+                                                                (130,
+                                                                 131,
+                                                                 [b'    proposals={}; old_record'
+                                                                  b's={}; newrows=[]\n']),
+                                                                (151,
+                                                                 158,
+                                                                 [b'        rec=control._get(db,'
+                                                                  b'pid);grant=control._policy(d'
+                                                                  b'b,pid)\n',
+                                                                  b'        require(rec is not N'
+                                                                  b"one and rec['state']=='recur"
+                                                                  b"ring' and rec['operator_comm"
+                                                                  b"ission']==s['previous_manife"
+                                                                  b"st_sha256']\n"]),
+                                                                (192,
+                                                                 193,
+                                                                 [b'    return newrows,old_recor'
+                                                                  b'ds,proposals\n']),
+                                                                (212,
+                                                                 213,
+                                                                 [b'    rows,prior,proposals=_ex'
+                                                                  b'isting(db,op,control,old,anc'
+                                                                  b'hor,s,rows,entries)\n']),
+                                                                (219, 220, []),
+                                                                (234, 238, [])],
+ 'tests/test_groe_living_research_feed.py': [(165, 212, [])],
+ 'tests/test_groe_portfolio_successor.py': [(182, 230, [])],
+ 'tools/research/groe_factory_research_feed.py': [(14, 15, []),
+                                                  (29, 31, []),
+                                                  (42, 43, [b'def git(*args, cwd=None):\n']),
+                                                  (45,
+                                                   46,
+                                                   [b'                                       timeo'
+                                                    b'ut=120)\n']),
+                                                  (118,
+                                                   177,
+                                                   [b'        size = int(git("cat-file", "-s", blo'
+                                                    b'b, cwd=cwd))\n',
+                                                    b'        require(0 < size <= MAX_INPUT_BYTES)'
+                                                    b'\n',
+                                                    b'        yield path, status\n']),
+                                                  (217, 218, []),
+                                                  (223,
+                                                   225,
+                                                   [b'        for path, status in _delta(parent, c'
+                                                    b'ommit, cwd):\n']),
+                                                  (237, 240, [])]}
+PINS={**CERTIFICATION_PINS,**PERFORMANCE_CHANGES}
 PREVIOUS_HASHES={'.github/workflows/groe-li7-dispatch.yml': 'eedd09412b709f1dfecd4811f4e0cbc20eff76bc3e0e1b45a89a3e0180ef69da',
  'cios/applications/flora/integration_attestation.py': '5f952657189acd92bd5318885465a140a696f3a51cfd4fbd5a39e6312dd11450',
  'cios/applications/flora/integration_control.py': 'e0221b1719c1ffa9447a473ec768be52b1742bf9bba2f84ab8eb875e18aa23c8',
@@ -196,7 +282,18 @@ def present(root):
                 'tests/test_groe_portfolio_successor.py')) or any(
         (root/p).is_file() and sha256((root/p).read_bytes()).hexdigest()==h for p,h in CHANGES.items())
 
+def performance_predecessor(path,raw):
+    if path not in PERFORMANCE_CHANGES or sha256(raw).hexdigest()!=PERFORMANCE_CHANGES[path]:
+        return raw
+    lines=raw.splitlines(keepends=True)
+    for a,b,old in reversed(PERFORMANCE_REVERSE_EDITS[path]):lines[a:b]=old
+    prior=b''.join(lines)
+    assert sha256(prior).hexdigest()==PERFORMANCE_PREVIOUS_HASHES[path]
+    return prior
+
+
 def predecessor(path,raw):
+    raw=performance_predecessor(path,raw)
     if path not in REVERSE_EDITS or sha256(raw).hexdigest() not in (CHANGES[path],PACKAGE_BASE_PIN_HASHES.get(path)):return raw
     lines=raw.splitlines(keepends=True)
     for a,b,old in reversed(REVERSE_EDITS[path]):lines[a:b]=old
