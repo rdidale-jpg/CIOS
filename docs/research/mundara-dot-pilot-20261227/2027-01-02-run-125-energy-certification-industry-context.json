@@ -1,0 +1,695 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R125-UKE-CNPA-public-body-economics",
+  "group_links": [
+    {
+      "group_id": "R125-UKE-G-FY2024-accrual",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2024-cash",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2024-balance",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2025-accrual",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2025-cash",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2025-balance",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2026-accrual",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2026-cash",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R125-UKE-G-FY2026-balance",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R125-UKE-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-12",
+        "UKE-15",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p104/PDF104 Note 1 Statement of Accounting Policies"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p103/PDF103 Note 1 Statement of Accounting Policies"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p104/PDF104 Note 1 Statement of Accounting Policies; p3 Parliamentary presentation"
+        }
+      ],
+      "text": "Official annual accounts identify UK-domiciled Civil Nuclear Police Authority as a DESNZ-sponsored executive NDPB; the reports are submitted pursuant to Energy Act 2004 Schedules 10 and 12. This is the statutory Authority accounting population, not a generation company, network, supplier profile, sector-wide operating total or a new Twin. Keep legal/public accounting and operational brand distinct."
+    },
+    {
+      "id": "R125-UKE-C-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p100/PDF100 SoCNE; p102/PDF102 SoCF"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p99/PDF99 SoCNE; p101/PDF101 SoCF"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100/PDF100 SoCNE; p102/PDF102 SoCF"
+        }
+      ],
+      "text": "Three reporting years FY24/25/26 total income £136.941m/£150.837m/£174.137m; signed net expenditure -£5.082m/-£3.534m/-£4.927m. Net operating cash +£5.475m/+£8.314m/+£3.804m and capital grant cash inflows £2.377m/£2.284m/£1.841m are distinct from accrual income. These are actual statutory accounting basis figures rounded by issuer to £000; no commercial profit, efficiency causation or revenue attribution to any particular operator."
+    },
+    {
+      "id": "R125-UKE-C-STOCK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p101/PDF101 Statement of Financial Position"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p100/PDF100 Statement of Financial Position"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p101/PDF101 Statement of Financial Position"
+        }
+      ],
+      "text": "At each fiscal year-end total assets £92.473m/£104.095m/£108.592m and total equity £68.579m/£68.766m/£63.207m; carrying values, not annual flow, funding requirement or economic contribution. Cash and cash equivalents are year-end stock. FY26 asset presentation differs; compare aggregates only."
+    },
+    {
+      "id": "R125-UKE-C-CHARGING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p111/PDF111 Note 2.1–2.2 Revenue from agreements with Customers"
+        }
+      ],
+      "text": "FY26 Note 2 reports revenue under statutory charging as well as some contractual arrangements; revenue recognized over time as services delivered under adapted IFRS 15 and full-cost charging. Site Licence Companies are a customer-role population; statutory enforceable rights/obligations recognized as contracts for accounting purposes do not establish separate negotiated commercial contracts. Do not infer sector-wide price, commercial opportunity, contractual terms, or site deployment details."
+    },
+    {
+      "id": "R125-UKE-C-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-15",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p132/PDF132 Note 19 related parties"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "pp134–135/PDF134–135 Note 18 related parties"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p133/PDF133 Note 17 related parties"
+        }
+      ],
+      "text": "DESNZ sponsor; the reports identify UK Atomic Energy Authority as providing estates/facilities services and UKAEA Pension Scheme as a related party. They also record material transactions with organisations within the Nuclear Decommissioning Authority group and Office for Nuclear Regulation in a related-party/public-body context. Direction or basis of each unitemised transaction, legal contract terms, aggregate elimination and current service state remain unverified. No operational or location detail, no complete supplier census."
+    },
+    {
+      "id": "R125-UKE-C-CUSTOMER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p133/PDF133 Note 17 industry board member and company-related transaction paragraph"
+        }
+      ],
+      "text": "FY26 report identifies EDF Energy Nuclear Generation Limited as a related party customer for statutory service income in ordinary-course terms; disclosed yearly income exceeds £30m (lower bound, not exact amount or separately negotiated contract). Do not add to total body income, allocate to individual facilities, or infer buying intentions, relationship expiry or complete customer coverage."
+    },
+    {
+      "id": "R125-UKE-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-07",
+        "UKE-09",
+        "UKE-15",
+        "UKE-19",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p101/PDF101 approved/signature 14 November 2024"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p100/PDF100 approved/signature 11 July 2025"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p101/PDF101 approved/signature 10 July 2026; p133 Note 19 Accounts Direction"
+        }
+      ],
+      "text": "Annual accounts signed for CNPA by Simon Chesterman as chief executive/accounting officer and Chief Constable, dated 14 Nov 2024, 11 Jul 2025, 10 Jul 2026, respectively. FY26 accounting direction Secretary of State with HM Treasury approval under Energy Act 2004 Schedule 10. Historical signatory evidence only; appointments and current governance not inferred. Financial audit is not CIOS certification."
+    },
+    {
+      "id": "R125-UKE-C-TECH",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-12",
+        "UKE-14",
+        "UKE-17",
+        "UKE-19",
+        "UKE-20",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100/PDF100 aggregate expenditure statement; p133/PDF133 Note 17 related parties"
+        }
+      ],
+      "text": "Technology/supplier dependency portfolio and actual procurement/contract lifecycle are not established by aggregate goods and services, depreciation or named institutional relationships. No fabricated vendor, platform, contract, expiry, security capability, location, operational staffing or deployment. Retain high-level statutory and economic evidence only; body role scope needs independent review."
+    },
+    {
+      "id": "R125-UKE-C-CASH-RECON",
+      "kind": "exception",
+      "group_ids": [
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p99/PDF99 net operating expenditure; p101/PDF101 cash flow bridge first two rows"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100/PDF100 SoCNE FY25 comparable; p102/PDF102 SoCF FY25 comparative first two rows"
+        }
+      ],
+      "text": "FY25 original SoCNE and SoCF net operating expenditure (-£3.234m) agrees with FY26 SoCNE FY25 comparator, but FY26 cash statement FY25 comparator shows -£2.325m with adjustment for non-cash transactions £7.490m vs FY25 original £8.399m. The difference offsets £0.909m; net operating cash remains +£8.314m. Hold cash bridge sublines for independent accounting reconciliation. FY24/25 display net cash outflow/(inflow) with positive 5,475 and 8,314; preserve displayed positive sign and signed cash arithmetic, not reverse based on row wording. FY26 current purchase of intangible assets displayed dash; no precise zero added."
+    },
+    {
+      "id": "R125-UKE-C-REPORTING",
+      "kind": "exception",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash",
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p3/PDF3 cover period; p61/PDF61 Governance Statement full period; p100/PDF100 fiscal statement heading; p104/PDF104 Note 1; p118/PDF118 Note 6 opening"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p3/PDF3 cover; p99/PDF99 annual statement; p103/PDF103 Note 1"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p3/PDF3; p104/PDF104 Note 1"
+        }
+      ],
+      "text": "FY24 title page displays 31 March 2023 to 1 April 2024, whereas statutory audited statements explicitly year ended 31 March 2024 and FY25 reports matching FY24 figures. Retain cover conflict; group fiscal axis follows annual financial statement reporting period, beginning 1 April 2023 explicitly evidenced by the same report’s Governance Statement p61 and p118 Note 6 opening asset carrying date. FY25 Note 1 quotes 2023/24 FReM despite cover/financial statements FY2024/25. Do not silently correct or claim that version of FReM is independently established; obtain publisher or audit clarification."
+    },
+    {
+      "id": "R125-UKE-C-PRESENTATION-BREAK",
+      "kind": "exception",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p100/PDF100 expense statement; p101/PDF101 financial position"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p99/PDF99 expense statement; p100/PDF100 financial position"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100/PDF100 expense statement; p101/PDF101 financial position; p105/PDF105 accounting changes"
+        }
+      ],
+      "text": "FY26 SoCNE Unwinding of discount replaces earlier Other operating income/(expenditure) label in displayed comparator (-£0.034m FY25), but definitions not presumed equivalent. FY26 adds financial expense interest payable -£0.099m, comparator dash not exact zero. FY26 shows separate right-of-use assets and PPE while preceding £63.710m FY25 PPE included both; later FY25 split £51.477m and £12.233m agrees aggregate. Preserve presentation break; do not splice component series. Total assets and liabilities unchanged in later comparable columns."
+    },
+    {
+      "id": "R125-UKE-C-SOURCES-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash",
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p4/PDF4 OGL rights; p100/PDF100 original annual column"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p4/PDF4 OGL rights; p99/PDF99 original annual column"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p4/PDF4 OGL rights; p100/PDF100 original annual column"
+        }
+      ],
+      "text": "Three clean original official URLs and independent reread SHA, explicit OGL subject to third-party exclusions. Public licence is source-rights evidence only; independent Source lifecycle/admission, approved purpose/audience, semantic reviewer plan, canonical binding, model and actual served coverage not proven. The two separately retained reviewer-catalogue snapshots contained 34 and 28 binding positions, respectively, with no CNPA identity or exact source digest-prefix hit; not proof of live inventory. Retained exact pointer screen found no CNPA matches; no confirmed eligible claim reused. No current independent assessment; no certification or readiness inference. Query-bearing ONS workbook HOLD unchanged."
+    },
+    {
+      "id": "R125-UKE-C-CCW-REUSE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-09",
+        "UKE-13",
+        "UKE-14",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "source_refs": [],
+      "text": "Discovery checked three CCW annual report originals, all previously retained cross-sector in R52 Defra CCW research. Do not repackage those repeated CCW economic facts; retain cross-sector evidence pointers for future role reconciliation. WICS originals with unverified reuse rights remain excluded from closed research; seek government-open authoritative original or rights clarification. No new Source authority."
+    },
+    {
+      "id": "R125-UKE-C-OVERLAP",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash",
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p104/PDF104 legal/accounting perimeter"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p103/PDF103 legal/accounting perimeter"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p104/PDF104 legal/accounting perimeter; p111/PDF111 charging; p133/PDF133 related-parties"
+        }
+      ],
+      "text": "Separate the public governance/enabling service lane from electricity production, network, supply, environmental assurance and central government. Statutory service income and expenses can relate to payments and costs elsewhere in the energy and government ecosystem: no additive GDP/GVA/revenue allocation, price or sector total, no invented SIC classification. Independent overlap, participant census and P6.1 economic partition review remains needed."
+    },
+    {
+      "id": "R125-UKE-C-INTERPRET",
+      "kind": "analysis",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p100/PDF100; p102/PDF102"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p99/PDF99; p101/PDF101"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100/PDF100; p102/PDF102; p111/PDF111 statutory charging"
+        }
+      ],
+      "text": "Three-year gross income and expense magnitudes rise while signed net expenditure varies; positive operating cash and smaller financing receipts are different accounting mechanisms and timings. No causal or operational-performance inference, no business/pipeline opportunity, or unified trend across inconsistent row definitions. Use accounting and statutory charging evidence as Forces input; model remains separately reviewed."
+    },
+    {
+      "id": "R125-UKE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R125-UKE-G-FY2024-accrual",
+        "R125-UKE-G-FY2025-accrual",
+        "R125-UKE-G-FY2026-accrual",
+        "R125-UKE-G-FY2024-cash",
+        "R125-UKE-G-FY2025-cash",
+        "R125-UKE-G-FY2026-cash",
+        "R125-UKE-G-FY2024-balance",
+        "R125-UKE-G-FY2025-balance",
+        "R125-UKE-G-FY2026-balance"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-20",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2024",
+          "location": "p100–102/PDF100–102 statutory statements"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2025",
+          "location": "p99–101/PDF99–101 statutory statements"
+        },
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p100–102/PDF100–102 statutory statements; p104 role; p111 charging; p133 related parties"
+        }
+      ],
+      "text": "Landscape: statutory enabling/service role overlay with DESNZ sponsorship and legal accounting boundaries; no operational locations or security map. Inside: high-level charged services → body accrual income/cost → separate cash financing; annual grouped comparisons for total income, expenditure and operating cash with unit and sign, distinct year-end stock table. Drill down to original displayed £000 and precise period. Forces: documented accounting and funding mechanisms, label breaks and unresolved reconciliation; no unsupported score. Suppress customer chart when only a disclosed lower bound and incomplete populations exist."
+    },
+    {
+      "id": "R125-UKE-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-UKE-S-CNPA-2026",
+          "location": "p104/PDF104 Note 1; p111/PDF111 Note 2 statutory income; p133/PDF133 related parties"
+        }
+      ],
+      "text": "Obtain accepted current independent requirements/assessment and live actual source/canonical/model/served readback. Resolve fiscal cover, FReM wording, cash bridge and asset/classification breaks using publisher/independent reviewer. Reconcile existing industry and government role inventory and institutional overlap, source-purpose licence, dated reporting cycle and comparable published financial series. Verify actual current public governance and material supplier/customer relationships by exact permissible sources, preserve safe high-level scope and no operational security detail. Continue gap-led research until independently accepted certification, not maintenance yet."
+    }
+  ]
+}

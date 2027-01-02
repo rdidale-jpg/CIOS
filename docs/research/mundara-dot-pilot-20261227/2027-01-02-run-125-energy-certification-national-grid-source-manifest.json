@@ -1,0 +1,1208 @@
+{
+  "run_index": 125,
+  "wave": 7,
+  "slot_local": "2027-01-02T09:00:00+00:00",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+  "proposed_calibration_only": "d52ced3f70777a937d03c16baa87ff671b6cc74e",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "retrieval_date": "2027-01-02",
+  "authority": {
+    "source_admission": "OPEN: exact Ofgem-authored originals, Crown copyright/OGL declared except logos/third-party material; separate CIOS operation, rights, audience, lifecycle and owner validation unverified",
+    "canonical_binding": "OPEN: independently bind exact research subject National Grid route to NGET licensed legal reporting scope; no new profile or scope broadening",
+    "independent_original_review": "OPEN: exact decisions, revised years, original selector and price basis, lifecycle, whole group semantic review and candidate novelty",
+    "model_acceptance": "OPEN: allowed capex/revenue regulatory decisions separate from actual cash/cost, technical and contextual models",
+    "served_coverage": "UNCHANGED AND UNVERIFIED: no native readback or publication",
+    "certification_review": "OPEN: no independently accepted current inventory/assessment readback; no researcher closure or certificate"
+  },
+  "sources": [
+    {
+      "source_id": "R125-NG-S-BULK-ECF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/NGET-bulk-ECF.pdf",
+      "sha256": "3041ba87f43725a768ee40e9d484056a42a36d848e0e484e13ae34179a3aa510",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Decision on National Grid Electricity Transmission’s Early Construction Funding applications (GWNC, PTNO, PTC1, CGNC and EDN2,) and modification to Special Conditions of the electricity transmission licence",
+      "document_date": "2026-02-03",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:04:48Z",
+        "2027-01-02T09:04:48Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/NGET-bulk-ECF.pdf 291252",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/NGET-bulk-ECF.pdf 291252"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 291252,
+      "physical_page_count": 26,
+      "reporting_period": "Decision date, future project horizons not actual reporting period",
+      "scope": "NGET four physical construction projects, five NOA codes",
+      "locator": "Physical pp7–10, Table 1 requested shares and Table 2 activity categories; pp13–15 final decision paras4.5–4.8",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Decision on National Grid Electricity Transmission’s Early Construction Funding applications (GWNC, PTNO, PTC1, CGNC and EDN2,) and modification to Special Conditions of the electricity transmission licence, 2026-02-03. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Amounts confidential; absolute £ data absent. Shares and design lengths/capacity unsupported structured predicates or prospective proposals, held context only.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-EG4-CONSULT",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/egl4-consultation.pdf",
+      "sha256": "5d3d80628c4f06b8e972b8fb37473ff620fe81abc5220827cd6ffb812a9465d0",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Eastern Green Link 4 statutory consultation on Early Construction Funding (ECF) and corresponding proposed modification to Special Condition 3.21 of their electricity transmission licence",
+      "document_date": "2026-11-17",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:04:48Z",
+        "2027-01-02T09:04:48Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-11/egl4-consultation.pdf 496724",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-11/egl4-consultation.pdf 496724"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 496724,
+      "physical_page_count": 37,
+      "reporting_period": "2026-11-17/2026-12-20 consultation dates; decision expected February 2027",
+      "scope": "Joint NGET and SP Transmission EGL4 only",
+      "locator": "Physical pp1,4,6–7,10,14–15, consultation stage and ECF2 minded to approve",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Eastern Green Link 4 statutory consultation on Early Construction Funding (ECF) and corresponding proposed modification to Special Condition 3.21 of their electricity transmission licence, 2026-11-17. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Public consultation not final direction. Excludes previously captured 2GW planned capacity per R23-NG-18.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "R23-NG-18 EGL4 2GW proposal; excluded duplicate",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-ENFORCEMENT",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/Decision%20of%20the%20Gas%20and%20Electricity%20Markets%20Authority%20to%20close%20its%20investigation%20into%20National%20Grid%20Electricity%20Transmission%20plc.pdf",
+      "sha256": "94a6abe9c319a631a9772698c387a85acab9c359e1a3fbda5f997b12f2b7b155",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Decision of the Gas and Electricity Markets Authority to close its investigation into National Grid Electricity Transmission plc and its compliance with obligations under Section 9(2) of the Electricity Act 1989 and SLC B7 of its Electricity Transmission Licence in relation to the Harker 132 kV substation",
+      "document_date": "2026-03-11",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:04:48Z",
+        "2027-01-02T09:04:48Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/Decision%20of%20the%20Gas%20and%20Electricity%20Markets%20Authority%20to%20close%20its%20investigation%20into%20National%20Grid%20Electricity%20Transmission%20plc.pdf 99905",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/Decision%20of%20the%20Gas%20and%20Electricity%20Markets%20Authority%20to%20close%20its%20investigation%20into%20National%20Grid%20Electricity%20Transmission%20plc.pdf 99905"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 99905,
+      "physical_page_count": 6,
+      "reporting_period": "Point decision, investigation began March 2022; exact monetary reporting interval not established",
+      "scope": "NGET Harker investigation and Alternative Action",
+      "locator": "Physical p1 opening; p3 Findings; p5 Remedial actions; p6 Conclusions",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Decision of the Gas and Electricity Markets Authority to close its investigation into National Grid Electricity Transmission plc and its compliance with obligations under Section 9(2) of the Electricity Act 1989 and SLC B7 of its Electricity Transmission Licence in relation to the Harker 132 kV substation, 2026-03-11. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Conditional £20m agreement, not cash paid or fine; payment receipt/closure/current controls unverified; monetary amount context only.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-EDEU",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/EDEU-decision.pdf",
+      "sha256": "051f0900a0815784b779947f3bf3ed6173bebac3dbcd0427eadc3621abff282f",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Brinsworth to High Marnham (EDEU) – Decision on Early Construction Funding and Modification to special conditions of the electricity transmission licence",
+      "document_date": "2026-02-03",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:06:03Z",
+        "2027-01-02T09:06:03Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/EDEU-decision.pdf 322102",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/EDEU-decision.pdf 322102"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 322102,
+      "physical_page_count": 25,
+      "reporting_period": "Decision date; proposed 2029 delivery",
+      "scope": "NGET EDEU project only",
+      "locator": "Physical pp8–10, para2.11 and Table 1; p13 paras4.2–4.7",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Brinsworth to High Marnham (EDEU) – Decision on Early Construction Funding and Modification to special conditions of the electricity transmission licence, 2026-02-03. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Final ECF approval shares different original/updated project estimate denominators; absolute amounts confidential. Consumer cost scenario not actual.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-N2T",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/N2T-decision.pdf",
+      "sha256": "57f982bf32dc91dae1af304181c5d7055a668879be2e2f705c5a196873e3234b",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Norwich – Tilbury (AENC/ATNC) – Decision on Early Construction Funding and Modification to special conditions of the electricity transmission licence",
+      "document_date": "2026-02-03",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:06:06Z",
+        "2027-01-02T09:06:06Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/N2T-decision.pdf 294808",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-02/N2T-decision.pdf 294808"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 294808,
+      "physical_page_count": 27,
+      "reporting_period": "Decision date; proposed 2030 acceleration",
+      "scope": "NGET Norwich–Tilbury two separate licence NOA codes, one physical project",
+      "locator": "Physical pp9–10 Table 1; pp15–16 paras4.2–4.9, final shares by NOA and combined scope",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Norwich – Tilbury (AENC/ATNC) – Decision on Early Construction Funding and Modification to special conditions of the electricity transmission licence, 2026-02-03. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Request-stage and final-stage ratios differ; no smoothing or implied currency amount. Conditional modeled savings not observed.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-WHVDC",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-11/WHVDC%20Final%20Decision%20Document.pdf",
+      "sha256": "623103e836554fa7ad488fa96840729827a24c9675fae909883e4cff21620d10",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Decision of the Gas and Electricity Markets Authority to close its investigation into National Grid Electricity Transmission plc and SP Transmission plc and their compliance with obligations relating to the Western HVDC subsea link",
+      "document_date": "2021-11-30 (cover also contains stray XSeptember 2021 template text; official dated decision Nov 30)",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:06:10Z",
+        "2027-01-02T09:06:10Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2021-11/WHVDC%20Final%20Decision%20Document.pdf 177715",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2021-11/WHVDC%20Final%20Decision%20Document.pdf 177715"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 177715,
+      "physical_page_count": 6,
+      "reporting_period": "Point decision; joint package adjustment 2022/23 distinct; exact monetary interval of package not established",
+      "scope": "NGET and SPT joint WHVDC delivery and enforcement",
+      "locator": "Physical pp3–6, paras1.1–1.12",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Decision of the Gas and Electricity Markets Authority to close its investigation into National Grid Electricity Transmission plc and SP Transmission plc and their compliance with obligations relating to the Western HVDC subsea link, 2021-11-30 (cover also contains stray XSeptember 2021 template text; official dated decision Nov 30). OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Joint package and included fund amount not NGET-only; no independent proof actual payment/allowed-revenue adjustments or current operations.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    },
+    {
+      "source_id": "R125-NG-S-IT2021",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-11/NGET%20Non-operational%20IT%20Capex%20Re-opener%20Decision.pdf",
+      "sha256": "c56b33216715336dda268faae73b49bb2e69308ada8e971fa4ea7a42c288d757",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "National Grid Electricity Transmission (NGET) Non-operational IT Capex Re-opener Decision",
+      "document_date": "2021-11-15",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:07:29Z",
+        "2027-01-02T09:07:29Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2021-11/NGET%20Non-operational%20IT%20Capex%20Re-opener%20Decision.pdf 679393",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2021-11/NGET%20Non-operational%20IT%20Capex%20Re-opener%20Decision.pdf 679393"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 679393,
+      "physical_page_count": 9,
+      "reporting_period": "2021-04-01/2026-03-31, five RIIO-ET2 RYs",
+      "scope": "NGET additional AI capability only",
+      "locator": "Physical pp4–6 (printed pp3–5), price base/final decision Tables 1–2; pp8–9 (printed pp7–8), Appendix 1 PCD obligations",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, National Grid Electricity Transmission (NGET) Non-operational IT Capex Re-opener Decision, 2021-11-15. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Historical decision, current outcomes/PCD legal modification not established. Table 2 headings 2022–26 contextualized by regulatory year appendix and RIIO-ET2 dates.",
+      "metric_selectors": [
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-RY2022",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 2, annual profile across RIIO-2; printed p5; row Re-opener Allowance; column 2022",
+          "physical_pdf_page": 6,
+          "table": "Table 2, annual profile across RIIO-2; printed p5",
+          "row_label": "Re-opener Allowance",
+          "column_label": "2022",
+          "pdf_value_bbox_points_top_left": [
+            195.12,
+            591.381,
+            221.364,
+            603.567
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "2.009",
+          "original_display_unit": "£m (GBP million; Table 2 denomination established by paragraph 3.1 and adjacent Table 1)",
+          "original_displayed_value": "2.009",
+          "original_displayed_decimal": "2.009",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "2.009",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-RY2023",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 2, annual profile across RIIO-2; printed p5; row Re-opener Allowance; column 2023",
+          "physical_pdf_page": 6,
+          "table": "Table 2, annual profile across RIIO-2; printed p5",
+          "row_label": "Re-opener Allowance",
+          "column_label": "2023",
+          "pdf_value_bbox_points_top_left": [
+            251.88,
+            591.381,
+            278.124,
+            603.567
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "1.634",
+          "original_display_unit": "£m (GBP million; Table 2 denomination established by paragraph 3.1 and adjacent Table 1)",
+          "original_displayed_value": "1.634",
+          "original_displayed_decimal": "1.634",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "1.634",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-RY2024",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 2, annual profile across RIIO-2; printed p5; row Re-opener Allowance; column 2024",
+          "physical_pdf_page": 6,
+          "table": "Table 2, annual profile across RIIO-2; printed p5",
+          "row_label": "Re-opener Allowance",
+          "column_label": "2024",
+          "pdf_value_bbox_points_top_left": [
+            308.76,
+            591.381,
+            335.004,
+            603.567
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "0.534",
+          "original_display_unit": "£m (GBP million; Table 2 denomination established by paragraph 3.1 and adjacent Table 1)",
+          "original_displayed_value": "0.534",
+          "original_displayed_decimal": "0.534",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "0.534",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-RY2025",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 2, annual profile across RIIO-2; printed p5; row Re-opener Allowance; column 2025",
+          "physical_pdf_page": 6,
+          "table": "Table 2, annual profile across RIIO-2; printed p5",
+          "row_label": "Re-opener Allowance",
+          "column_label": "2025",
+          "pdf_value_bbox_points_top_left": [
+            365.52,
+            591.381,
+            391.764,
+            603.567
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "0.534",
+          "original_display_unit": "£m (GBP million; Table 2 denomination established by paragraph 3.1 and adjacent Table 1)",
+          "original_displayed_value": "0.534",
+          "original_displayed_decimal": "0.534",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "0.534",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-RY2026",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 2, annual profile across RIIO-2; printed p5; row Re-opener Allowance; column 2026",
+          "physical_pdf_page": 6,
+          "table": "Table 2, annual profile across RIIO-2; printed p5",
+          "row_label": "Re-opener Allowance",
+          "column_label": "2026",
+          "pdf_value_bbox_points_top_left": [
+            422.28,
+            591.381,
+            448.524,
+            603.567
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "0.534",
+          "original_display_unit": "£m (GBP million; Table 2 denomination established by paragraph 3.1 and adjacent Table 1)",
+          "original_displayed_value": "0.534",
+          "original_displayed_decimal": "0.534",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "0.534",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-COMPONENTS",
+          "metric": "outage_sequencer_regulatory_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2021-04-01/2026-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 1, approved column; printed p5; row Outage Sequencer; column Decision (NOITt) (£m)",
+          "physical_pdf_page": 6,
+          "table": "Table 1, approved column; printed p5",
+          "row_label": "Outage Sequencer",
+          "column_label": "Decision (NOITt) (£m)",
+          "pdf_value_bbox_points_top_left": [
+            447.24,
+            406.941,
+            473.484,
+            419.127
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "1.637",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "1.637",
+          "original_displayed_decimal": "1.637",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "1.637",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-COMPONENTS",
+          "metric": "outage_cost_forecaster_regulatory_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2021-04-01/2026-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 1, approved column; printed p5; row Outage Cost Forecaster; column Decision (NOITt) (£m)",
+          "physical_pdf_page": 6,
+          "table": "Table 1, approved column; printed p5",
+          "row_label": "Outage Cost Forecaster",
+          "column_label": "Decision (NOITt) (£m)",
+          "pdf_value_bbox_points_top_left": [
+            447.24,
+            440.301,
+            473.484,
+            452.487
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "1.134",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "1.134",
+          "original_displayed_decimal": "1.134",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "1.134",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-COMPONENTS",
+          "metric": "scenario_modeller_regulatory_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2021-04-01/2026-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 1, approved column; printed p5; row Scenario Modeller; column Decision (NOITt) (£m)",
+          "physical_pdf_page": 6,
+          "table": "Table 1, approved column; printed p5",
+          "row_label": "Scenario Modeller",
+          "column_label": "Decision (NOITt) (£m)",
+          "pdf_value_bbox_points_top_left": [
+            447.24,
+            473.661,
+            473.484,
+            485.847
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "2.474",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "2.474",
+          "original_displayed_decimal": "2.474",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "2.474",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-AI-ALLOWANCE-COMPONENTS",
+          "metric": "non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; additional AI capabilities project only",
+          "period": "2021-04-01/2026-03-31",
+          "basis": "Ofgem final 15 November 2021 SpC 3.7 additional AI capability re-opener decision NOITt; 2018/19 constant GBP prices; allowance, not expenditure",
+          "location": "Physical PDF p6; Table 1, approved column; printed p5; row Total; column Decision (NOITt) (£m)",
+          "physical_pdf_page": 6,
+          "table": "Table 1, approved column; printed p5",
+          "row_label": "Total",
+          "column_label": "Decision (NOITt) (£m)",
+          "pdf_value_bbox_points_top_left": [
+            445.92,
+            506.712,
+            474.648,
+            519.087
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "5.245",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "5.245",
+          "original_displayed_decimal": "5.245",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "5.245",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        }
+      ],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "Exact factual candidate source for independent review of closed groups, not admitted"
+    },
+    {
+      "source_id": "R125-NG-S-ETCC2026",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_direction.pdf",
+      "sha256": "ff5c1f0b2b638114ba154366a83adc6536d940bc62a6ae2589376db3ff528cae",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "Direction under Special Condition 3.7 of the Electricity Transmission Licence held by National Grid Electricity Transmission plc to add allowances under the Non-Operational IT Capex Re-opener",
+      "document_date": "2026-03-23",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:07:32Z",
+        "2027-01-02T09:07:32Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_direction.pdf 89382",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_direction.pdf 89382"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 89382,
+      "physical_page_count": 3,
+      "reporting_period": "2021-04-01/2026-03-31, five amended RYs",
+      "scope": "NGET total NOITROt regulatory mechanism, all included projects",
+      "locator": "Physical pp1–2 paras5–6; physical p3 Annex 1 Appendix 1 underlined active values and struck-out superseded values",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored direction on official site; PDF does not repeat rights statement, exact retained site Copyright page and specific open-licenced companion determination establish candidate legal reuse; independently validate legal Source operation and attribution",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Direction under Special Condition 3.7 of the Electricity Transmission Licence held by National Grid Electricity Transmission plc to add allowances under the Non-Operational IT Capex Re-opener, 2026-03-23. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Direction immediate on date; underlined cells active, struck cells superseded; monetary figures in £m as printed. Companion ETCC price basis and RIGs convention contextual only; independently verify aggregate price base. No separate in-document OGL statement; rights site and companion evidence.",
+      "metric_selectors": [
+        {
+          "group_id": "R125-NG-G-NOITRO-REVALIDATE-RY2022",
+          "metric": "total_non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; total Non-Operational IT Capex Re-opener NOITROt under SpC 3.7 (all included projects)",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Ofgem immediately effective 23 March 2026 direction; underlined amended total RIIO-ET2 NOITROt allowance; £m as printed; regulated price-control term, not expenditure",
+          "location": "Physical PDF p3; Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m); row Re-opener Allowance (underlined replacement; not struck-through old row); column 2021/22",
+          "physical_pdf_page": 3,
+          "table": "Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m)",
+          "row_label": "Re-opener Allowance (underlined replacement; not struck-through old row)",
+          "column_label": "2021/22",
+          "pdf_value_bbox_points_top_left": [
+            140.66,
+            327.902,
+            169.628,
+            342.554
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "4.341",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "4.341",
+          "original_displayed_decimal": "4.341",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "4.341",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-NOITRO-REVALIDATE-RY2023",
+          "metric": "total_non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; total Non-Operational IT Capex Re-opener NOITROt under SpC 3.7 (all included projects)",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Ofgem immediately effective 23 March 2026 direction; underlined amended total RIIO-ET2 NOITROt allowance; £m as printed; regulated price-control term, not expenditure",
+          "location": "Physical PDF p3; Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m); row Re-opener Allowance (underlined replacement; not struck-through old row); column 2022/23",
+          "physical_pdf_page": 3,
+          "table": "Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m)",
+          "row_label": "Re-opener Allowance (underlined replacement; not struck-through old row)",
+          "column_label": "2022/23",
+          "pdf_value_bbox_points_top_left": [
+            194.09,
+            327.902,
+            229.526,
+            342.554
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "31.754",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "31.754",
+          "original_displayed_decimal": "31.754",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "31.754",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-NOITRO-REVALIDATE-RY2024",
+          "metric": "total_non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; total Non-Operational IT Capex Re-opener NOITROt under SpC 3.7 (all included projects)",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Ofgem immediately effective 23 March 2026 direction; underlined amended total RIIO-ET2 NOITROt allowance; £m as printed; regulated price-control term, not expenditure",
+          "location": "Physical PDF p3; Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m); row Re-opener Allowance (underlined replacement; not struck-through old row); column 2023/24",
+          "physical_pdf_page": 3,
+          "table": "Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m)",
+          "row_label": "Re-opener Allowance (underlined replacement; not struck-through old row)",
+          "column_label": "2023/24",
+          "pdf_value_bbox_points_top_left": [
+            262.97,
+            327.902,
+            298.406,
+            342.554
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "47.230",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "47.230",
+          "original_displayed_decimal": "47.230",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "47.230",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-NOITRO-REVALIDATE-RY2025",
+          "metric": "total_non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; total Non-Operational IT Capex Re-opener NOITROt under SpC 3.7 (all included projects)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Ofgem immediately effective 23 March 2026 direction; underlined amended total RIIO-ET2 NOITROt allowance; £m as printed; regulated price-control term, not expenditure",
+          "location": "Physical PDF p3; Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m); row Re-opener Allowance (underlined replacement; not struck-through old row); column 2024/25",
+          "physical_pdf_page": 3,
+          "table": "Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m)",
+          "row_label": "Re-opener Allowance (underlined replacement; not struck-through old row)",
+          "column_label": "2024/25",
+          "pdf_value_bbox_points_top_left": [
+            332.11,
+            327.902,
+            367.546,
+            342.554
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "37.559",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "37.559",
+          "original_displayed_decimal": "37.559",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "37.559",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        },
+        {
+          "group_id": "R125-NG-G-NOITRO-REVALIDATE-RY2026",
+          "metric": "total_non_operational_it_capex_reopener_allowance",
+          "scope": "National Grid Electricity Transmission plc (NGET), England and Wales licensed electricity transmission utility; total Non-Operational IT Capex Re-opener NOITROt under SpC 3.7 (all included projects)",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Ofgem immediately effective 23 March 2026 direction; underlined amended total RIIO-ET2 NOITROt allowance; £m as printed; regulated price-control term, not expenditure",
+          "location": "Physical PDF p3; Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m); row Re-opener Allowance (underlined replacement; not struck-through old row); column 2025/26",
+          "physical_pdf_page": 3,
+          "table": "Annex 1 / Appendix 1, Total Non-operational IT Capex Re-opener Allowance (£m)",
+          "row_label": "Re-opener Allowance (underlined replacement; not struck-through old row)",
+          "column_label": "2025/26",
+          "pdf_value_bbox_points_top_left": [
+            401.11,
+            327.902,
+            436.546,
+            342.554
+          ],
+          "pdf_page_size_points": [
+            595.32,
+            841.92
+          ],
+          "exact_text_in_value_box": "64.721",
+          "original_display_unit": "£m (GBP million)",
+          "original_displayed_value": "64.721",
+          "original_displayed_decimal": "64.721",
+          "original_displayed_integer": null,
+          "original_numeric_precision": "three decimal digits in printed GBP million; no inferred full-pound integer",
+          "normalization": "identity from displayed GBP million to GBP million; retain decimal digits and trailing zeros, no scaling, rounding or conversion",
+          "unit": "GBP million",
+          "value": "64.721",
+          "basis_check": "Decision value/legally revised allowance, not actual spending, revenue, consumer benefit or verified operation."
+        }
+      ],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "R23-NG-19 ETCC aggregate scope and cost adjustments; not repeated",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "Exact factual candidate source for independent review of closed groups, not admitted"
+    },
+    {
+      "source_id": "R125-NG-S-ETCC-DECISION",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf",
+      "sha256": "d7ef755fd83fca1f1eb115741c33d76a932b7e1e6684969ea72356bc3ae3ba7b",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "RIIO-2 Non-Operational IT Capex Re-opener Final Determination: NGET ETCC Project",
+      "document_date": "2026-03-23",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:08:37Z",
+        "2027-01-02T09:08:37Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf 174392",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf 174392"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 174392,
+      "physical_page_count": 15,
+      "reporting_period": "RIIO-ET2 2021-04-01/2026-03-31 and RIIO-ET3 horizon",
+      "scope": "NGET ETCC project",
+      "locator": "Physical p1, pp6–8, p12 Table 1 and p14 Conclusions",
+      "source_status": "exact_retained_candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Ofgem-authored official original; specific Crown copyright / Open Government Licence text notice at physical p2 (exclude logos, identify third-party material, credit Crown and title)",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, RIIO-2 Non-Operational IT Capex Re-opener Final Determination: NGET ETCC Project, 2026-03-23. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Retained candidate exact hash unchanged; R23 headline rounded and already captured; contextual only, exact precision/crossover open.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            1,
+            1
+          ],
+          "cross.jsonl": [
+            3,
+            3
+          ],
+          "holds.jsonl": [
+            1,
+            1
+          ]
+        },
+        "exact_retained_context_pointers": [
+          {
+            "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf",
+            "sha256": "d7ef755fd83fca1f1eb115741c33d76a932b7e1e6684969ea72356bc3ae3ba7b",
+            "ref": "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-03.json#$.records[31]",
+            "status": "retained candidate; eligibility unproven",
+            "pair_ref": "EN-RP-d9f2dabf8edb0b7d40a842",
+            "lifecycle": "not_listed"
+          },
+          {
+            "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf",
+            "sha256": "d7ef755fd83fca1f1eb115741c33d76a932b7e1e6684969ea72356bc3ae3ba7b",
+            "ref": "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-03.json#$.records[31]",
+            "status": "retained candidate; eligibility unproven",
+            "pair_ref": "EN-RP-d9f2dabf8edb0b7d40a842",
+            "lifecycle": "not_listed"
+          }
+        ],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "R23-NG-19 ETCC aggregate scope and cost adjustments; not repeated",
+        "qualification": "Exact retained reuse of rights/context only (not admitted/eligible)"
+      },
+      "disposition": "Retained exact context/rights source only"
+    },
+    {
+      "source_id": "R125-NG-S-OFGEM-LICENCE",
+      "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+      "publisher": "Ofgem (official site publisher)",
+      "title": "Copyright",
+      "document_date": "Undated public webpage retrieved 2027-01-02",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:09:13Z",
+        "2027-01-02T09:09:13Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 text/html; charset=utf-8 https://www.ofgem.gov.uk/c-ofgem-2026 191487",
+        "200 text/html; charset=utf-8 https://www.ofgem.gov.uk/c-ofgem-2026 191487"
+      ],
+      "original_format": "HTML",
+      "original_byte_count": 191487,
+      "physical_page_count": null,
+      "reporting_period": "Current retrieved snapshot (not financial source)",
+      "scope": "Ofgem site materials, excludes logos and third-party copyright",
+      "locator": "Copyright and disclaimer, Crown copyright OGL and third-party exclusion statement",
+      "source_status": "exact_retained_candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Crown copyright/OGL site-level statement excluding logos and identified third-party material; source retrieved twice stable",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, Copyright, Undated public webpage retrieved 2027-01-02. OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Stable retained exact HTML rights evidence; no particular CIOS operation/purpose/audience grant.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            1,
+            1
+          ],
+          "cross.jsonl": [
+            7,
+            7
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [
+          {
+            "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+            "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+            "file": "2027-01-01-run-113-energy-certification-source-manifest.json",
+            "blob": "2174d6d711cf3aa8f0452df63237eab2a236c8d0",
+            "pointer": "$.deduplicated_exact_revision_pairs[11]",
+            "ref": "2027-01-01-run-113-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[11]",
+            "source_id": null,
+            "status": "candidate_not_admitted"
+          },
+          {
+            "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+            "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+            "file": "2027-01-01-run-113-energy-certification-source-manifest.json",
+            "blob": "2174d6d711cf3aa8f0452df63237eab2a236c8d0",
+            "pointer": "$.deduplicated_exact_revision_pairs[11]",
+            "ref": "2027-01-01-run-113-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[11]",
+            "source_id": null,
+            "status": "candidate_not_admitted"
+          }
+        ],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Exact retained reuse of rights/context only (not admitted/eligible)"
+      },
+      "disposition": "Retained exact context/rights source only"
+    },
+    {
+      "source_id": "R125-NG-S-ET2-RIGS",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-02/RIIO-ET2_RIGs_%20version%201.7.pdf",
+      "sha256": "5d3860914ce19a8122e06d2b001faec901fa2b6d9e488af7dc68653cf2d39ee9",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority (regulator author)",
+      "title": "RIIO-T2 Electricity Transmission Price Control – Regulatory Instructions and Guidance on Data Templates: Version 1.7",
+      "document_date": "2024-02-27 (cover prints placeholder tbc27th February 2024; confirm exact publication date independently)",
+      "document_date_basis": "Printed original cover or official HTML capture; ambiguity explicitly qualified",
+      "retrieval_date": "2027-01-02",
+      "retrieval_times_utc": [
+        "2027-01-02T09:11:11Z",
+        "2027-01-02T09:11:11Z"
+      ],
+      "retrieval_http_status": 200,
+      "retrieval_scope": "Two independent complete HTTPS GETs from exact clean public original, byte-identical SHA; no raw document publication",
+      "retrieval_http_log": [
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2024-02/RIIO-ET2_RIGs_%20version%201.7.pdf 1673743",
+        "200 application/pdf https://www.ofgem.gov.uk/sites/default/files/2024-02/RIIO-ET2_RIGs_%20version%201.7.pdf 1673743"
+      ],
+      "original_format": "PDF",
+      "original_byte_count": 1673743,
+      "physical_page_count": 173,
+      "reporting_period": "2021-04-01/2026-03-31",
+      "scope": "Ofgem three transmission-owner reporting model, not enterprise outturn",
+      "locator": "Physical p11, printed p10, constant 2018/19 ET2 PCFM price-base and C&V data instructions; physical p1 remit",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only candidate facts/context and original-source review invitation; independently verify specific permitted CIOS operation, audience, purpose and lifecycle; no Source permission/admission or reviewer grant.",
+      "licence_status": "Specific Crown copyright 2022 / Open Government Licence text notice in physical p3 printed p2, exclude logos and third-party rights",
+      "licence_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "attribution": "Crown copyright; Ofgem, RIIO-T2 Electricity Transmission Price Control – Regulatory Instructions and Guidance on Data Templates: Version 1.7, 2024-02-27 (cover prints placeholder tbc27th February 2024; confirm exact publication date independently). OGL subject to exceptions.",
+      "lifecycle": "Exact original available on retrieval; independent Source admission, current eligibility, later withdrawal/supersession and expiry not established. Historical decisions and replaced rows explicitly scoped. No invented expiry.",
+      "limitation": "Guidance version 1.7 and date placeholder noted; no assumption current version or nominal exceptions absent.",
+      "metric_selectors": [],
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "exact_retained_context_pointers": [],
+        "historical_files_screened": 81,
+        "historical_typed_positions_screened": 5020,
+        "historical_topic_comparators": "No overlapping historical typed topic group identified for the specific selected scope; prior and canonical novelty remains independent.",
+        "qualification": "Distinct clean original revision vs local exact current-head comparator; no independent novelty assertion."
+      },
+      "disposition": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "source_id": "R125-NG-S-BULK-ECF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/NGET-bulk-ECF.pdf",
+      "sha256": "3041ba87f43725a768ee40e9d484056a42a36d848e0e484e13ae34179a3aa510",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-EG4-CONSULT",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/egl4-consultation.pdf",
+      "sha256": "5d3d80628c4f06b8e972b8fb37473ff620fe81abc5220827cd6ffb812a9465d0",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-ENFORCEMENT",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/Decision%20of%20the%20Gas%20and%20Electricity%20Markets%20Authority%20to%20close%20its%20investigation%20into%20National%20Grid%20Electricity%20Transmission%20plc.pdf",
+      "sha256": "94a6abe9c319a631a9772698c387a85acab9c359e1a3fbda5f997b12f2b7b155",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-EDEU",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/EDEU-decision.pdf",
+      "sha256": "051f0900a0815784b779947f3bf3ed6173bebac3dbcd0427eadc3621abff282f",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-N2T",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-02/N2T-decision.pdf",
+      "sha256": "57f982bf32dc91dae1af304181c5d7055a668879be2e2f705c5a196873e3234b",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-WHVDC",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-11/WHVDC%20Final%20Decision%20Document.pdf",
+      "sha256": "623103e836554fa7ad488fa96840729827a24c9675fae909883e4cff21620d10",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-IT2021",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-11/NGET%20Non-operational%20IT%20Capex%20Re-opener%20Decision.pdf",
+      "sha256": "c56b33216715336dda268faae73b49bb2e69308ada8e971fa4ea7a42c288d757",
+      "status": "Exact factual candidate source for independent review of closed groups, not admitted",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-ETCC2026",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_direction.pdf",
+      "sha256": "ff5c1f0b2b638114ba154366a83adc6536d940bc62a6ae2589376db3ff528cae",
+      "status": "Exact factual candidate source for independent review of closed groups, not admitted",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-ETCC-DECISION",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/ETCC_Final_Determinations_decision.pdf",
+      "sha256": "d7ef755fd83fca1f1eb115741c33d76a932b7e1e6684969ea72356bc3ae3ba7b",
+      "status": "Retained exact context/rights source only",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-OFGEM-LICENCE",
+      "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+      "status": "Retained exact context/rights source only",
+      "stable_gets": 2
+    },
+    {
+      "source_id": "R125-NG-S-ET2-RIGS",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-02/RIIO-ET2_RIGs_%20version%201.7.pdf",
+      "sha256": "5d3860914ce19a8122e06d2b001faec901fa2b6d9e488af7dc68653cf2d39ee9",
+      "status": "New exact candidate source; independent Source/semantics review required; context only where no metric selectors",
+      "stable_gets": 2
+    }
+  ],
+  "historical_holds_not_accessed": [
+    "Prior 2024–25 ET annual report appendix exact pair EN-RP-f39c90611dca466e3f7c05 and related held original; no reopening regardless of discovery hits.",
+    "Prior issuer and ONS query-bearing workbook holds unchanged."
+  ],
+  "qualification": "All new claims are research candidates; full independent semantic/Source/root provenance acceptance, canonical novelty and live readback absent. Source bytes not republished. OGL government text licences are potential legal eligibility only, not CIOS permission."
+}
