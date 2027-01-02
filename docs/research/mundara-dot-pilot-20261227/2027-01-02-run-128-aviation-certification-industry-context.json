@@ -1,0 +1,511 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R128-UKA-scottish-air-transport-supply-use",
+  "group_links": [
+    {
+      "group_id": "R128-UKA-G-IND-2019",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2019",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2020",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2020",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2021",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2021",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2022",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2022",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R128-UKA-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-INTRO",
+          "location": "Introduction; Scottish onshore economy"
+        },
+        {
+          "source_id": "R128-UKA-S-SIC",
+          "location": "Physical p1 classification rows 51 and 52"
+        },
+        {
+          "source_id": "R128-UKA-S-METHOD",
+          "location": "pp5,8–10 industry/product distinctions; p22 valuation bridge"
+        }
+      ],
+      "text": "The Scottish Government supply/use framework covers its onshore economy, not UK aggregate or aviation ecosystem population. SIC(2007) 51 Air transport services is a direct industrial/product classification; 52 covers warehousing and support for all transport. Airports, air navigation and cross-mode enabling services cannot be represented by assigning all 52 activity to aviation. Distinguish industry output (all products from industry 51) from domestic output of product 51 (all producers), and purchaser-price use from basic-price output. Rest-of-UK imports/exports are cross-Scottish-boundary, not international UK BoP. Require approved wider subject perimeter and exclusions."
+    },
+    {
+      "id": "R128-UKA-C-GVA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-IND-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "pp199,207,215,223 Combined Use Table column 51; TIU/TlSPrdn/CoE/GOS/GVA/TOut"
+        },
+        {
+          "source_id": "R128-UKA-S-METHOD",
+          "location": "pp10,15 GVA production and income approaches; p21 constraining"
+        }
+      ],
+      "text": "2019/2020/2021/2022 SIC 51 Scottish onshore industry GVA (basic prices, £m) 424.8/240.0/274.9/417.0; output (basic prices) 1,405.5/785.7/809.3/1,372.0; intermediate consumption (purchasers prices) 980.7/545.7/534.4/955.1. Compensation of employees 307.4/212.0/217.6/285.9; GOS 96.1/40.8/79.3/110.8; production taxes less subsidies 21.3/-12.8/-22.0/20.2. Current prices, no price-volume inference, sector GOS is not company accounting profit, remuneration includes employment costs; negative production tax-minus-subsidy position is net valuation, not a specific grant or recipient."
+    },
+    {
+      "id": "R128-UKA-C-DEMAND",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "pp23–26 Supply Table row 51; pp202,210,218,226 Combined Use row 51"
+        },
+        {
+          "source_id": "R128-UKA-S-METHOD",
+          "location": "pp8–10 use/demand and expenditure approach; p22 valuation bridge"
+        }
+      ],
+      "text": "2019/2020/2021/2022 product 51 total supply (£m at purchasers prices) 2,801.5/1,168.6/1,170.1/2,383.7; household final consumption 1,441.6/389.3/387.6/1,286.5; total intermediate demand 858.3/505.8/438.5/640.5; total exports 501.6/273.5/343.9/456.7; final use 1,943.2/662.8/731.5/1,743.3. Product use includes domestic and imported supplies and must not be equated to carrier turnover/revenue. Household expenditure is not passenger headcount or ticket yield. The exports breakdown includes non-resident households separately from rest of UK and rest of world; no double addition of components and totals."
+    },
+    {
+      "id": "R128-UKA-C-DEPENDENCIES-MATERIAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-IND-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "pp199,207,215,223 Combined Use Table column 51; exact selected product rows 19,20B;33;51;52;30;77; displayed £m"
+        }
+      ],
+      "text": "2019/2020/2021/2022 selected material intermediate inputs to Scottish SIC51 air transport industry at purchaser prices £m: 19, 20B Coke, petroleum & petrochemicals 379.1/182.0/186.2/578.5; 33 Repair & maintenance 146.8/113.8/82.9/58.4; 51 Air transport 181.3/95.4/72.5/131.5; 52 Support services for transport 12.6/6.0/7.1/6.8; 30 Other transport equipment 23.5/9.2/9.9/8.2; 77 Rental and leasing services 80.1/38.5/51.6/45.5. These are industry-column values, not named suppliers, direct airport contracts, aviation-only classification for transport equipment or fuel volumes. The petroleum/petrochemical row is broader than jet fuel; no cost-of-fuel attribution to easyJet or any other operator."
+    },
+    {
+      "id": "R128-UKA-C-DEPENDENCIES-ENABLING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-IND-2022"
+      ],
+      "requirement_ids": [
+        "UKA-02",
+        "UKA-05",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "pp199,207,215,223 Combined Use Table column 51; product rows 64,65,62,55; exact original matrix cells"
+        }
+      ],
+      "text": "2019/2020/2021/2022 selected enabling intermediate inputs to Scottish SIC51 industry £m: 64 Financial services 24.3/26.3/30.3/30.4; 65 Insurance & pensions 9.8/6.3/13.1/10.7; 62 Computer services 6.1/2.9/3.6/3.3; 55 Accommodation 29.4/19.1/16.8/27.9. Economic role context only, not named counterparties or evidence of deployed platforms/contract state. Input categories are selected material examples, not exhaustive expenditure breakdown."
+    },
+    {
+      "id": "R128-UKA-C-PRODUCT-CUSTOMERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "pp199,207,215,223 Combined Use Table row 51 product, columns 52/53/56/64; exact original cells"
+        }
+      ],
+      "text": "2019/2020/2021/2022 selected Scottish industry intermediate use of product 51 (£m): 52 Support services for transport 67.7/103.7/119.6/142.1; 53 Post & courier 8.0/7.9/9.5/13.7; 56 Food & beverage services 12.1/3.8/6.0/8.8; 64 Financial services 79.3/86.1/92.5/95.6. Each is a column industry and row Air transport product, direction product-to-industry purchaser. These measured industry-role flows do not identify customers or contract commitments. SIC52 is mixed-mode; do not assert aviation-only expenditure."
+    },
+    {
+      "id": "R128-UKA-C-RECONCILIATION",
+      "kind": "analysis",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "Supply Table pp23–26; Combined Use Table pp199,202,207,210,215,218,223,226; original £m units"
+        },
+        {
+          "source_id": "R128-UKA-S-METHOD",
+          "location": "pp10,15,21,22 accounting and valuation"
+        }
+      ],
+      "text": "Industry TOut matches Supply Table Total industry output for all four selected years; product total supply matches reported total use, and reported household expenditure equals reported total final consumption (other consumption categories shown as dashes). Reported GVA, primary-component subtotal, output minus intermediate use, and product component totals reconcile within displayed one-decimal rounding residuals (see author QA). Preserve each reported number and sign, do not synthesize exact balancing entries or assume a dash is actual zero. Product and industry totals are separate valuations/populations, never sum them as sector economic size."
+    },
+    {
+      "id": "R128-UKA-C-TEMPORAL",
+      "kind": "exception",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-16",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-LANDING",
+          "location": "Latest published release and 2020/21 uncertainty; 2022 proxy"
+        },
+        {
+          "source_id": "R128-UKA-S-DEVELOP",
+          "location": "July 2026 delay to early 2027 and Regional Accounts constraining"
+        }
+      ],
+      "text": "These are statistical estimates of historical annual economics, not future forecasts or exact census measurements. 2022 is latest officially available table in the captured release, not 2027 current industry facts. 2019 is separately labelled pre-pandemic comparison; 2020/2021 have greater uncertainty from data processing and structural pandemic effects; 2022 is a post-pandemic proxy. Scottish IO team July 2026 development note postpones 1998–2023 release to early 2027 after ONS Regional Accounts delay. No exact new release date or interim SUT established; latest UK national SUT is XLSX-only and not used, query-bearing ONS workbook HOLD remains. No claim of stable current denominator or same-year revalidation."
+    },
+    {
+      "id": "R128-UKA-C-CURRENT-MODEL",
+      "kind": "exception",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Current approved UKA subject scope, material population/tier and independent atomic denominator unavailable. #829 proposed UKA anchors and retained #809 prior worklists are planning only. Scottish SUT OGL candidate originals are outside already proposed HMRC and transport.gov.scot URL axes, so a distinct independent semantic/rights plan is necessary. No expansion of source grants or reviewer catalogue authority. No current canonical matching/accepted model, served experience/access/withdrawal or independent assessment receipt observed."
+    },
+    {
+      "id": "R128-UKA-C-RIGHTS",
+      "kind": "exception",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-LANDING",
+          "location": "Crown copyright/Open Government Licence v3.0 footer"
+        }
+      ],
+      "text": "Captured exact landing/intro/develop OGL footer and original Scottish Government printable PDF; official current Crown Copyright/OGL web checks allow eligible public information with attribution and exclusions. Landing metadata says all-years PDF 990 pages; exact stable current bytes contain 1076 pages, selected December 2025 footer and 2022 companion original agree. Independent review must retain this discrepancy. Prior exact Crown/OGL URLs were held from fresh capture (historic URL and prior direct licence failure); no claim of new rights document revision or Source permission. No raw PDF distribution. Independent operation, precise public statistical rights/third-party exception and lawful reuse/semantic plan pending."
+    },
+    {
+      "id": "R128-UKA-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [],
+      "text": "Landscape: Scottish region-only small-multiple time trends of GVA and industry output/intermediate consumption, all current-price £m, separately show production taxes lesser subsidies, compensation and GOS with signed net tax position. Explicit 2020/2021 uncertainty and last official 2022 label; no UK total or real growth. Separate product supply/use view showing domestic output and imports, valuation taxes, household/industry demand and export components; avoid adding totals to components. Inside proposal: directional upstream product-category → SIC51 air transport industry, and SIC51 product → consuming industry economic links, no firm attribution; exact row/column evidence drill-down and published scope qualifiers. Forces: economic context, no causal inference."
+    },
+    {
+      "id": "R128-UKA-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R128-UKA-G-IND-2019",
+        "R128-UKA-G-PROD-2019",
+        "R128-UKA-G-IND-2020",
+        "R128-UKA-G-PROD-2020",
+        "R128-UKA-G-IND-2021",
+        "R128-UKA-G-PROD-2021",
+        "R128-UKA-G-IND-2022",
+        "R128-UKA-G-PROD-2022"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Independent reviewers should first confirm Scottish SUT source-use operation, exact subject/region taxonomy and per-group semantics in complete scope, and check canonical duplicate/conflict status. Need newer compatible UK national GVA and industry revenue/cost structure (do not bypass XLSX/query hold), UK-wide material role-population census and named typed value-chain edges, actual dated technology/contract/strategy evidence, and current accepted canonical/served/assessment inventory. Carry forward R127 product BoP and environmental context as separate boundaries; no transformation or certification claimed."
+    }
+  ]
+}

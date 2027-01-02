@@ -1,0 +1,976 @@
+{
+  "mission_id": "R128-EZY",
+  "sources": [
+    {
+      "source_id": "R128-EZY-S-UKEFFULL21",
+      "url": "https://assets.publishing.service.gov.uk/media/60d210618fa8f57cecdab10a/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021.pdf",
+      "sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "source_bytes": 15980113,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Export Credits Guarantee Department (UK Export Finance), United Kingdom",
+      "original_title": "Export Credits Guarantee Department (UK Export Finance), Annual Report and Accounts 2020–21",
+      "document_date": "2021-06-22",
+      "document_date_basis": "Physical PDF p3 ordered printed by House of Commons 22 June 2021; report year ended 31 March 2021",
+      "reporting_period": "2020-04-01/2021-03-31",
+      "scope": "United Kingdom destination market; UKEF business supported: named easyJet Plc exporter and borrower, Export Development Guarantee, non-contract specific support",
+      "locator": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright.",
+      "limitations": "Exact reported historical UKEF maximum liability, pre-issue exposure definition, maximum claims payable including interest, not current amount at risk, funding received, draw, actual cash, current outstanding or Group liability. Single historical reporting-year support row; not additive or outstanding series. Legal entity literal name, not all Group operations or UK economic output.",
+      "rights": "Crown copyright; exact report copyright page explicitly Open Government Licence v3.0 except where specified. Attribution to UKEF; third-party exceptions apply. Table and glossary produced by UKEF, not copied imagery, issuer text or commercial agreements. Independent policy/Source lifecycle and semantic review required; no researcher grant or admission.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": [
+        {
+          "group_id": "R128-EZY-G-UKEF-2021",
+          "metric_pointer": "$.records[0].metrics[0]",
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "locator": "Physical/printed p280, UKEF Export credits business supported, United Kingdom / easyJet Plc / easyJet Plc / non-contract specific support / Export Development Guarantee / Maximum Liability (£) 1,228,019,858; p292 glossary.",
+          "physical_page": 280,
+          "printed_page": 280,
+          "table": "Export credits business supported",
+          "row": "United Kingdom | easyJet Plc | easyJet Plc | Non-contract specific support | Export Development Guarantee",
+          "column": "Maximum Liability (£)",
+          "original_displayed_unit": "£",
+          "original_displayed_value": "1,228,019,858",
+          "original_displayed_integer": "1228019858",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1228.019858",
+          "conversion": "Displayed pounds / 1,000,000 exactly; no rounding.",
+          "source_sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+          "basis_glossary_page": 292,
+          "limitation": "Actual historical support maximum; no outstanding exposure or receipt asserted. Not additive with other vintage."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a9fd2d49b9c0597fdb07fd/UK_Export_Finance_Annual_Report_and_Accounts_2023-24.pdf",
+      "sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "source_bytes": 5772363,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Export Credits Guarantee Department (UK Export Finance), United Kingdom",
+      "original_title": "Export Credits Guarantee Department (UK Export Finance), Annual Report and Accounts 2023/24",
+      "document_date": "2024-07-30",
+      "document_date_basis": "Physical p3 ordered printed by House of Commons 30 July 2024; report year ended 31 March 2024",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "scope": "United Kingdom destination market; UKEF business-supported named EASYJET PLC exporter; borrower field EDG - None; Export Development Guarantee, non-contract specific support",
+      "locator": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright.",
+      "limitations": "Actual published historical maximum claims measure, pre-issue definition, not cash or outstanding. Borrower field EDG - None is source label, not invented borrower/counterparty or no liability. No current repayment, renewal, overlap or refinancing link established; do not aggregate with 2020/21. Distinct UK destination label vs Group or UK value creation.",
+      "rights": "Crown copyright; exact report copyright page explicitly Open Government Licence v3.0 except where specified. Attribution to UKEF; third-party exceptions apply. Table and glossary produced by UKEF, not copied imagery, issuer text or commercial agreements. Independent policy/Source lifecycle and semantic review required; no researcher grant or admission.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": [
+        {
+          "group_id": "R128-EZY-G-UKEF-2024",
+          "metric_pointer": "$.records[1].metrics[0]",
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "locator": "Physical/printed p222, UKEF Export credits business supported, United Kingdom / EASYJET PLC / EDG - None / non-contract specific support / Export Development Guarantee / Maximum Liability (£) 1,378,375,687; p235 glossary.",
+          "physical_page": 222,
+          "printed_page": 222,
+          "table": "Export credits business supported",
+          "row": "United Kingdom | EASYJET PLC | EDG - None | Non-contract specific support | Export Development Guarantee",
+          "column": "Maximum Liability (£)",
+          "original_displayed_unit": "£",
+          "original_displayed_value": "1,378,375,687",
+          "original_displayed_integer": "1378375687",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1378.375687",
+          "conversion": "Displayed pounds / 1,000,000 exactly; no rounding.",
+          "source_sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+          "basis_glossary_page": 235,
+          "limitation": "Actual historical support maximum; no outstanding exposure or receipt asserted. Not additive with other vintage."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL22",
+      "url": "https://assets.publishing.service.gov.uk/media/62bc7fade90e075f21bbf11d/UK_Export_Finance_Annual_Report_and_Accounts_2021_to_2022.pdf",
+      "sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320",
+      "source_bytes": 19440536,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Export Credits Guarantee Department (UK Export Finance), United Kingdom",
+      "original_title": "Export Credits Guarantee Department (UK Export Finance), Annual Report and Accounts 2021–22",
+      "document_date": "2022-06-28",
+      "document_date_basis": "Physical PDF p2 ordered printed by House of Commons 28 June 2022; fiscal year ended 31 March 2022",
+      "reporting_period": "2021-04-01/2022-03-31",
+      "scope": "UKEF COVID-19 risk framework portfolio narrative; named easyJet one beneficiary, not company-level exposure numbers",
+      "locator": "Physical p52, printed p56 COVID-19 Risk Framework graphic; physical p53, printed p57 Chief Risk Officer report; physical p3 copyright OGL v3.0.",
+      "limitations": "Portfolio values and overall framework utilisation not allocated to easyJet, no fresh exposure or balance. Statement on past substantial facilities does not establish issuance in 2021/22; no numerical company claim here.",
+      "rights": "Crown copyright; exact report copyright page explicitly Open Government Licence v3.0 except where specified. Attribution to UKEF; third-party exceptions apply. Table and glossary produced by UKEF, not copied imagery, issuer text or commercial agreements. Independent policy/Source lifecycle and semantic review required; no researcher grant or admission.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R128-EZY-S-ESFINE",
+      "url": "https://www.dsca.gob.es/sites/default/files/noticias/RA%2092-24%20RES%20REV%20EASYJET.pdf",
+      "sha256": "74771a5b9b426eb84c0b6dd00d8094b9f77c5233254c3a5c46f5a03012eba76b",
+      "source_bytes": 453936,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "74771a5b9b426eb84c0b6dd00d8094b9f77c5233254c3a5c46f5a03012eba76b",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Ministerio de Derechos Sociales, Consumo y Agenda 2030, España",
+      "original_title": "Orden del Ministro de Derechos Sociales, Consumo y Agenda 2030: recurso 92-24, recurrente EASYJET AIRLINE COMPANY LIMITED",
+      "document_date": "2024-11-21",
+      "document_date_basis": "Official ministry publication link (13 Dec 2024) and BOE-A-2025-4749 corroborate order date, 21 Nov 2024",
+      "reporting_period": "Initial administrative resolution 2024-05-10; ministerial appeal dismissed 2024-11-21; not fiscal period",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED, Spain proceeding SAN0010/23, not easyJet plc consolidated Group or UK-only",
+      "locator": "Physical p1 opening legal recital exact aggregate fine 29.094.441,00 euros; physical/printed p2 initiation and prior 10 May resolution; physical/printed p10 operative dismissal.",
+      "limitations": "Historic point-in-time established amount imposed, monetary + ancillary sanctions; two very serious and two serious infractions, broader than cabin-bag-only. Exact 29.094441 EUR million contextual revalidation only, no invented monetary interval to pass authoring gate. No payment, enforceability, court outcome, current amount or parent accounting interpretation verified.",
+      "rights": "Candidate Spanish statutory public-act exclusion: Royal Legislative Decree 1/1996 of 12 April, consolidated official BOE PDF p7 Art.13 excludes public bodies’ official acts and court decisions from intellectual property protection. Ministerial appeal order and official procedural notice are governmental public acts; no underlying company submission, third-party protected text, personal information or document reproduction; exact original BOE legal text double captured. Reviewer must determine operation-specific statutory applicability and current rights; no blanket Spanish website licence or researcher admission.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R128-EZY-S-ESBOEPDF",
+      "url": "https://www.boe.es/boe/dias/2025/03/10/pdfs/BOE-A-2025-4749.pdf",
+      "sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709",
+      "source_bytes": 191226,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Ministerio de Derechos Sociales, Consumo y Agenda 2030, España / Agencia Estatal Boletín Oficial del Estado, España",
+      "original_title": "Resolución de 26 de febrero de 2025, de la Secretaría General Técnica, recurso contencioso-administrativo 97/2025",
+      "document_date": "2025-02-26",
+      "document_date_basis": "Official BOE masthead published 10 March 2025, no current ruling inferred",
+      "reporting_period": "Official notice as of 2025-02-26; publication 2025-03-10",
+      "scope": "Easyjet Airline Company Limited judicial challenge to ministerial order 21 Nov 2024 and initial 10 May 2024 decision SAN0010/23",
+      "locator": "Physical p1, printed BOE Sec. III p32555, BOE-A-2025-4749, first paragraph.",
+      "limitations": "Only confirms court challenge being processed in 2025 notice, not whether currently pending/resolved, enforceable, suspended, paid, overturned or upheld. No private filings or identity details beyond legal entity name.",
+      "rights": "Candidate Spanish statutory public-act exclusion: Royal Legislative Decree 1/1996 of 12 April, consolidated official BOE PDF p7 Art.13 excludes public bodies’ official acts and court decisions from intellectual property protection. Ministerial appeal order and official procedural notice are governmental public acts; no underlying company submission, third-party protected text, personal information or document reproduction; exact original BOE legal text double captured. Reviewer must determine operation-specific statutory applicability and current rights; no blanket Spanish website licence or researcher admission.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R128-EZY-S-ESARTPDF",
+      "url": "https://www.boe.es/buscar/pdf/1996/BOE-A-1996-8930-consolidado.pdf",
+      "sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0",
+      "source_bytes": 670420,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado, España",
+      "original_title": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual (consolidado)",
+      "document_date": "1996-04-12",
+      "document_date_basis": "Original act date; consolidated exact current-as-retrieved PDF date not inferred",
+      "reporting_period": "Current consolidated legal text as retrieved",
+      "scope": "Spanish intellectual property law Article 13 exclusions for official legal/public acts",
+      "locator": "Physical/printed p7 Artículo 13, Exclusiones.",
+      "limitations": "Statutory exclusion basis for public acts is not general document-specific Source permission or a legal determination on current licence exclusions. No copied protected third-party material.",
+      "rights": "Exact BOE official legal text; Art.13 statutory exclusion itself covers legal provisions and official public acts. Minimum attributable statutory evidence for independent reviewer only.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    }
+  ],
+  "scope": "Existing easyJet plc research subject AV-ENT-001, no new Twin. Distinct plc direct named UKEF exporter/borrower fields vs regulated operating carrier EASYJET AIRLINE COMPANY LIMITED; prior R127 separate EU/UK/Swiss operators and pending proposed-control event maintained. UK destination export-support label not UK GVA. No artificial reporting scope or scope transfer to global consolidated Group.",
+  "blocked_attempts": [
+    {
+      "alias": "R128-EZY-H-UKEFFULL23",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Text screen found no named easyJet; no zero-valued or current inference, not indexed.",
+      "attempts": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/649dc2a845b6a200123d459f/UK_Export_Finance_Annual_Report_and_Accounts_2022-23.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/649dc2a845b6a200123d459f/UK_Export_Finance_Annual_Report_and_Accounts_2022-23.pdf",
+          "status": 200,
+          "bytes": 17599988,
+          "sha256": "658a021cc2c13509a8a5e38abc137518b60bf3fe06b84c085db938d271b30fef",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/649dc2a845b6a200123d459f/UK_Export_Finance_Annual_Report_and_Accounts_2022-23.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/649dc2a845b6a200123d459f/UK_Export_Finance_Annual_Report_and_Accounts_2022-23.pdf",
+          "status": 200,
+          "bytes": 17599988,
+          "sha256": "658a021cc2c13509a8a5e38abc137518b60bf3fe06b84c085db938d271b30fef",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-UKEFFULL25",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Text screen found no named easyJet; no zero-valued or current inference, not indexed.",
+      "attempts": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/68777b910263c35f52e4dc3e/UKEF_Annual_Report___Accounts_2024-25.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/68777b910263c35f52e4dc3e/UKEF_Annual_Report___Accounts_2024-25.pdf",
+          "status": 200,
+          "bytes": 11778809,
+          "sha256": "43305b76cb5eab30099f2de9a37626521db77cfbc1ff6c52c03c60e7b94700ad",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/68777b910263c35f52e4dc3e/UKEF_Annual_Report___Accounts_2024-25.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/68777b910263c35f52e4dc3e/UKEF_Annual_Report___Accounts_2024-25.pdf",
+          "status": 200,
+          "bytes": 11778809,
+          "sha256": "43305b76cb5eab30099f2de9a37626521db77cfbc1ff6c52c03c60e7b94700ad",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-UKEF26LAND",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FY26 current annual report actual full original not obtained; no company value/current instrument inference.",
+      "attempts": [
+        {
+          "url": "https://www.gov.uk/government/publications/uk-export-finance-annual-report-and-accounts-2025-to-2026",
+          "effective_url": "https://www.gov.uk/government/publications/uk-export-finance-annual-report-and-accounts-2025-to-2026",
+          "status": 200,
+          "bytes": 76065,
+          "sha256": "83ece8c7808bb50150daab98322b72c5fabab4d5a4fb619773c3d5a2c0193fe1",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/uk-export-finance-annual-report-and-accounts-2025-to-2026",
+          "effective_url": "https://www.gov.uk/government/publications/uk-export-finance-annual-report-and-accounts-2025-to-2026",
+          "status": 200,
+          "bytes": 76065,
+          "sha256": "83ece8c7808bb50150daab98322b72c5fabab4d5a4fb619773c3d5a2c0193fe1",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-UKEF21",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Standalone UKEF business-supported table exact derivative not used; full annual report, page and glossary used.",
+      "attempts": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996997/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021_Annexes.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996997/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021_Annexes.pdf",
+          "status": 200,
+          "bytes": 520988,
+          "sha256": "26ee2b1f8a5a4beee2cb1b085c8166b6769eef6a59663fb8da7eabb33bf99032",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996997/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021_Annexes.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996997/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021_Annexes.pdf",
+          "status": 200,
+          "bytes": 520988,
+          "sha256": "26ee2b1f8a5a4beee2cb1b085c8166b6769eef6a59663fb8da7eabb33bf99032",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-UKEF24",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Standalone UKEF business-supported table exact derivative not used; full annual report, page and glossary used.",
+      "attempts": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/66a8c24aa3c2a28abb50d976/Pages_from_UK_Export_Finance_Annual_Report_and_Accounts_2023-24_Annexes.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/66a8c24aa3c2a28abb50d976/Pages_from_UK_Export_Finance_Annual_Report_and_Accounts_2023-24_Annexes.pdf",
+          "status": 200,
+          "bytes": 513393,
+          "sha256": "83724ea058c6c087222b76fb19f070cc0039679bfa521212c068c110b02fb111",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/66a8c24aa3c2a28abb50d976/Pages_from_UK_Export_Finance_Annual_Report_and_Accounts_2023-24_Annexes.pdf",
+          "effective_url": "https://assets.publishing.service.gov.uk/media/66a8c24aa3c2a28abb50d976/Pages_from_UK_Export_Finance_Annual_Report_and_Accounts_2023-24_Annexes.pdf",
+          "status": 200,
+          "bytes": 513393,
+          "sha256": "83724ea058c6c087222b76fb19f070cc0039679bfa521212c068c110b02fb111",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSROUTE",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FOCA route licence original stable; exact statutory applicability/operation rights evidence not verified; held outside indexed research facts.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/dam/de/sd-web/wZeF9ywnP97H/konzessionierte_schweizerluftfahrtunternehmen.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/de/sd-web/wZeF9ywnP97H/konzessionierte_schweizerluftfahrtunternehmen.pdf",
+          "status": 200,
+          "bytes": 112558,
+          "sha256": "b836ffe6b85f6bef82905e5ce92e983370e1227c9bc0c28f81883e1300fdebd5",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/dam/de/sd-web/wZeF9ywnP97H/konzessionierte_schweizerluftfahrtunternehmen.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/de/sd-web/wZeF9ywnP97H/konzessionierte_schweizerluftfahrtunternehmen.pdf",
+          "status": 200,
+          "bytes": 112558,
+          "sha256": "b836ffe6b85f6bef82905e5ce92e983370e1227c9bc0c28f81883e1300fdebd5",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSPERMIT",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FOCA foreign carrier permit original stable, source rights unresolved; no surfaced facts.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/dam/de/sd-web/YLt93XdEgyNF/Liste%20ausl%C3%A4ndische%20Gesellschaften.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/de/sd-web/YLt93XdEgyNF/Liste%20ausl%C3%A4ndische%20Gesellschaften.pdf",
+          "status": 200,
+          "bytes": 196973,
+          "sha256": "04d4369d03a833089746d6526b56e7b2d924f5881a1d9f77fc99573c292c0bc8",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/dam/de/sd-web/YLt93XdEgyNF/Liste%20ausl%C3%A4ndische%20Gesellschaften.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/de/sd-web/YLt93XdEgyNF/Liste%20ausl%C3%A4ndische%20Gesellschaften.pdf",
+          "status": 200,
+          "bytes": 196973,
+          "sha256": "04d4369d03a833089746d6526b56e7b2d924f5881a1d9f77fc99573c292c0bc8",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSAOC",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FOCA AOC list prior R93 comparator URL/digest screen; preserve prior hold and identity/permission, do not repeat.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "status": 200,
+          "bytes": 180431,
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "status": 200,
+          "bytes": 180431,
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [
+        {
+          "comparator": "pairs",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[141]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[141]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+          "blob": "f2003efff48dc331d2d8412da98b737fec89b722",
+          "pointer": "$.exact_aviation_candidate_revision_pairs[141]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "aviation",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[141]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/019TuiBwenwi/gm-info_list-aoc-holders_complex-airplanes.pdf",
+          "sha256": "35baea30d48d7df76686926c1e846d52858561d6015ff7599b832a09e9c3d124",
+          "status": "retained candidate"
+        }
+      ],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSCAMO",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FOCA CAMO list prior R93 comparator URL/digest screen; preserve prior hold and identity/permission, do not repeat.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "status": 200,
+          "bytes": 229251,
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "effective_url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "status": 200,
+          "bytes": 229251,
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [
+        {
+          "comparator": "pairs",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[142]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[142]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+          "blob": "f2003efff48dc331d2d8412da98b737fec89b722",
+          "pointer": "$.exact_aviation_candidate_revision_pairs[142]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "status": "retained candidate"
+        },
+        {
+          "comparator": "aviation",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+          "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+          "pointer": "$.records[142]",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/A3L1vEAsNa6S/list_of_approvedcamo.pdf",
+          "sha256": "d087a217dc70d748e086007300f93ecc7db09d74bbc653f0598c0c391f4cce81",
+          "status": "retained candidate"
+        }
+      ],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSCOA",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Fedlex legal text retrieval resulted in browser app shell rather than independently inspectable legal provision; no statutory rights determination.",
+      "attempts": [
+        {
+          "url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en",
+          "effective_url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en",
+          "status": 200,
+          "bytes": 77651,
+          "sha256": "5cb00b2108eab1c767bbd53401048bab954227b539cc0e522c48c1f6a022a029",
+          "type": "text/html;charset=UTF-8"
+        },
+        {
+          "url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en",
+          "effective_url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en",
+          "status": 200,
+          "bytes": 77651,
+          "sha256": "5cb00b2108eab1c767bbd53401048bab954227b539cc0e522c48c1f6a022a029",
+          "type": "text/html;charset=UTF-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSARTPDF",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Fedlex PDF path returned text/html app shell, not PDF; no rights determination.",
+      "attempts": [
+        {
+          "url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en/pdf-a",
+          "effective_url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en/pdf-a",
+          "status": 200,
+          "bytes": 77651,
+          "sha256": "5cb00b2108eab1c767bbd53401048bab954227b539cc0e522c48c1f6a022a029",
+          "type": "text/html;charset=UTF-8"
+        },
+        {
+          "url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en/pdf-a",
+          "effective_url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en/pdf-a",
+          "status": 200,
+          "bytes": 77651,
+          "sha256": "5cb00b2108eab1c767bbd53401048bab954227b539cc0e522c48c1f6a022a029",
+          "type": "text/html;charset=UTF-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSFOCALAND",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "FOCA landing bytes drift, no evidence indexed.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/en/aoc-en",
+          "effective_url": "https://www.bazl.admin.ch/en/aoc-en",
+          "status": 200,
+          "bytes": 267491,
+          "sha256": "8491859d7507ba930b83b7b890a643350449916a026d2ea005a897c20197eb10",
+          "type": "text/html;charset=utf-8"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/en/aoc-en",
+          "effective_url": "https://www.bazl.admin.ch/en/aoc-en",
+          "status": 200,
+          "bytes": 267475,
+          "sha256": "c66a45751813826f708915a91268998ca5409befc53312008425fa7365197647",
+          "type": "text/html;charset=utf-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-SWISSROUTELAND",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "404, no original from this route.",
+      "attempts": [
+        {
+          "url": "https://www.bazl.admin.ch/en/scheduled-air-services",
+          "effective_url": "https://www.bazl.admin.ch/en/scheduled-air-services",
+          "status": 404,
+          "bytes": 419,
+          "sha256": "c17103c5345c7fccf2d940722ae64073161670a741dda4da8e6724849e5f9518",
+          "type": "application/json"
+        },
+        {
+          "url": "https://www.bazl.admin.ch/en/scheduled-air-services",
+          "effective_url": "https://www.bazl.admin.ch/en/scheduled-air-services",
+          "status": 404,
+          "bytes": 419,
+          "sha256": "c17103c5345c7fccf2d940722ae64073161670a741dda4da8e6724849e5f9518",
+          "type": "application/json"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-NI26",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Northern Ireland consumer regulator report previously encountered; report-specific commercial rights not verified, no extracted counts.",
+      "attempts": [
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "status": 200,
+          "bytes": 1029992,
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "effective_url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "status": 200,
+          "bytes": 1029992,
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[16].capture.attempts[0]",
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "status": 200
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[16].capture.attempts[1]",
+          "url": "https://consumercouncil.org.uk/sites/default/files/2026-10/Annual%20Enquiries%20%26%20Complaints%20Report%20-%202025%2026%20.pdf",
+          "sha256": "d8b44ad22ef71c0322b8d56eeea836d3a4d4380e535e3c9459a2e2be6af0a6a7",
+          "status": 200
+        }
+      ],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-NI25",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Consumer regulator report rights not verified; no counts indexed.",
+      "attempts": [
+        {
+          "url": "https://www.consumercouncil.org.uk/sites/default/files/2025-10/Annual%20Complaints%20and%20Communications%20Report%202024-2025_1.pdf",
+          "effective_url": "https://www.consumercouncil.org.uk/sites/default/files/2025-10/Annual%20Complaints%20and%20Communications%20Report%202024-2025_1.pdf",
+          "status": 200,
+          "bytes": 919844,
+          "sha256": "f67bc21dc967567cfaac8b080c884bc1edbbc4975e542fb2b59e41259174e999",
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://www.consumercouncil.org.uk/sites/default/files/2025-10/Annual%20Complaints%20and%20Communications%20Report%202024-2025_1.pdf",
+          "effective_url": "https://www.consumercouncil.org.uk/sites/default/files/2025-10/Annual%20Complaints%20and%20Communications%20Report%202024-2025_1.pdf",
+          "status": 200,
+          "bytes": 919844,
+          "sha256": "f67bc21dc967567cfaac8b080c884bc1edbbc4975e542fb2b59e41259174e999",
+          "type": "application/pdf"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-NITERM",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Rights page 403/drift; no restriction override.",
+      "attempts": [
+        {
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5326,
+          "sha256": "227b5d045b4df067d0f9b5d44ffeafa6f6ed436b64e485d934b796a75f536c8b",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "effective_url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "status": 403,
+          "bytes": 5326,
+          "sha256": "be504e7125dd20dfc9ff662ddeb32f110e9ec475b074d28f2b3f737adb3aa5a8",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "prior_screen_hits": [
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[13].capture.attempts[0]",
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "sha256": "11a9f9a5fa5995438688ae51004727c312d7a776916889a74315d58986e789ee",
+          "status": 403
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[13].capture.attempts[1]",
+          "url": "https://consumercouncil.org.uk/disclaimer-and-terms-and-conditions",
+          "sha256": "63195a9a62f4934edb93ee5d7da99a67a1080305aedae8aa5f9c22eea024e802",
+          "status": 403
+        }
+      ],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-ANACTERMS",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "ANAC terms commercial reuse restricted and raw bytes changed; no eligible original rows.",
+      "attempts": [
+        {
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "effective_url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "status": 200,
+          "bytes": 22581,
+          "sha256": "90e5d8ba0a913d99f6f01bc9837174dc25ed7c6506634a916e8ea719022efb98",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "effective_url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "status": 200,
+          "bytes": 22581,
+          "sha256": "3395701e62a0ad41f7f2dc08f4e708ddae7466b4b7e96d0ebdbfdd58391ed2b1",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "prior_screen_hits": [
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[17].capture.attempts[0]",
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "sha256": "515078a3db8d4395317636921dfa75b1e084c8845c7924229c25397d3d2f10f1",
+          "status": 200
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-02-run-126-technology-certification-source-manifest.json",
+          "blob": "27cdc729629075e4b428fb5ef0663ddbd5336222",
+          "pointer": "$.capture_and_hold_metadata[17].capture.attempts[1]",
+          "url": "https://www.anac.pt/vPT/Footer/Paginas/TermoseCondicoes.aspx",
+          "sha256": "1f79b15b4545f076153d23588d0674b620999768f8d684b0ca7b356168bcd0af",
+          "status": 200
+        }
+      ],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-ESBOE",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "HTML body invalid/error despite 200; exact separate direct official BOE original PDF acquired.",
+      "attempts": [
+        {
+          "url": "https://www.boe.es/eli/es/res/2025/02/26/BOE-A-2025-4749",
+          "effective_url": "https://www.boe.es/eli/es/res/2025/02/26/BOE-A-2025-4749",
+          "status": 200,
+          "bytes": 12243,
+          "sha256": "8fc8ff0aff58a3e35c0f0005d4d342d6c94b1590bba0e763f1a970c0c68f8122",
+          "type": "text/html;charset=UTF-8"
+        },
+        {
+          "url": "https://www.boe.es/eli/es/res/2025/02/26/BOE-A-2025-4749",
+          "effective_url": "https://www.boe.es/eli/es/res/2025/02/26/BOE-A-2025-4749",
+          "status": 200,
+          "bytes": 12243,
+          "sha256": "8fc8ff0aff58a3e35c0f0005d4d342d6c94b1590bba0e763f1a970c0c68f8122",
+          "type": "text/html;charset=UTF-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-ESBOEHTML",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "Query-bearing alternate URL not used; clean exact original PDF used.",
+      "attempts": [
+        {
+          "url": "[held query-bearing locator; SHA256 7d38741bd73ea7f088844f900b0e357879ce42194193f080be660e75d432da99]",
+          "effective_url": "[held query-bearing locator; SHA256 7d38741bd73ea7f088844f900b0e357879ce42194193f080be660e75d432da99]",
+          "status": 200,
+          "bytes": 15329,
+          "sha256": "6de23888815bec82e3a119312cbf1aa2aa04993589b8b7b54e332598921fa715",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "[held query-bearing locator; SHA256 7d38741bd73ea7f088844f900b0e357879ce42194193f080be660e75d432da99]",
+          "effective_url": "[held query-bearing locator; SHA256 7d38741bd73ea7f088844f900b0e357879ce42194193f080be660e75d432da99]",
+          "status": 200,
+          "bytes": 15329,
+          "sha256": "6de23888815bec82e3a119312cbf1aa2aa04993589b8b7b54e332598921fa715",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R128-EZY-H-ESNOTICE",
+      "purpose": "discovery or rights/novelty exclusion",
+      "reason": "404 alternate ministry URL; exact official release and order acquired separately.",
+      "attempts": [
+        {
+          "url": "https://www.dsca.gob.es/es/aviso-legal",
+          "effective_url": "https://www.dsca.gob.es/es/aviso-legal",
+          "status": 404,
+          "bytes": 56814,
+          "sha256": "5156884bde8f1de32b9a7ee061b02bf482f51a723c065fecc9a1ca18f83ac097",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://www.dsca.gob.es/es/aviso-legal",
+          "effective_url": "https://www.dsca.gob.es/es/aviso-legal",
+          "status": 404,
+          "bytes": 56814,
+          "sha256": "5156884bde8f1de32b9a7ee061b02bf482f51a723c065fecc9a1ca18f83ac097",
+          "type": "text/html; charset=utf-8"
+        }
+      ],
+      "prior_screen_hits": [],
+      "disposition": "Outside atomic index; no new eligibility or canonical acceptance"
+    }
+  ],
+  "rights_and_publication_route_evidence": {
+    "UKEFFULL21": {
+      "url": "https://assets.publishing.service.gov.uk/media/60d210618fa8f57cecdab10a/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021.pdf",
+      "sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "source_bytes": 15980113,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "locator": "Physical p4 explicit OGL v3.0"
+    },
+    "UKEFFULL24": {
+      "url": "https://assets.publishing.service.gov.uk/media/66a9fd2d49b9c0597fdb07fd/UK_Export_Finance_Annual_Report_and_Accounts_2023-24.pdf",
+      "sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "source_bytes": 5772363,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "locator": "Physical p4 explicit OGL v3.0"
+    },
+    "UKEFFULL22": {
+      "url": "https://assets.publishing.service.gov.uk/media/62bc7fade90e075f21bbf11d/UK_Export_Finance_Annual_Report_and_Accounts_2021_to_2022.pdf",
+      "sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320",
+      "source_bytes": 19440536,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320",
+      "locator": "Physical p3 explicit OGL v3.0"
+    },
+    "ESARTPDF": {
+      "url": "https://www.boe.es/buscar/pdf/1996/BOE-A-1996-8930-consolidado.pdf",
+      "sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0",
+      "source_bytes": 670420,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0",
+      "locator": "Physical/printed p7 Art.13 public official acts excluded"
+    },
+    "ESFINEPUB": {
+      "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/consumo-publica-ordenes-ministeriales-sanciones-aerolineas-low-cost",
+      "sha256": "de67d86d355bbc35dab43040aba7dbdeb0e5f77444d0d979299131bfaf3f582b",
+      "source_bytes": 65281,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "double_fetch_sha256": "de67d86d355bbc35dab43040aba7dbdeb0e5f77444d0d979299131bfaf3f582b",
+      "locator": "13 Dec 2024 ministry published order link and date"
+    },
+    "ESBOEPDF": {
+      "url": "https://www.boe.es/boe/dias/2025/03/10/pdfs/BOE-A-2025-4749.pdf",
+      "sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709",
+      "source_bytes": 191226,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709",
+      "locator": "Official challenge notice physical p1 printed 32555"
+    }
+  },
+  "related_historical_revalidation": {
+    "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+    "records": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+        "blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+        "pointer": "$.records[16]",
+        "group_id": "D21-EZJ-17",
+        "enterprise": "easyJet plc",
+        "metric": "spanish_cabin_bag_fine",
+        "scope": "easyJet plc consolidated Group; international not UK-only (no UK GVA)",
+        "period": "2024 notice; FY26 status",
+        "basis": "Amount of disputed fine notified in 2024",
+        "unit": "EUR m",
+        "value": 29,
+        "metric_pointer": "$.records[16].metrics[0]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+        "blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+        "pointer": "$.records[16]",
+        "group_id": "D21-EZJ-17",
+        "enterprise": "easyJet plc",
+        "metric": "spanish_cabin_bag_guarantee",
+        "scope": "easyJet plc consolidated Group; international not UK-only (no UK GVA)",
+        "period": "2024-10-01/2025-09-30",
+        "basis": "Bank guarantee covering fine posted FY25 according to issuer",
+        "unit": "EUR m",
+        "value": 29,
+        "metric_pointer": "$.records[16].metrics[1]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+        "blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+        "pointer": "$.records[16]",
+        "group_id": "D21-EZJ-17",
+        "enterprise": "easyJet plc",
+        "metric": "ets_repurchase_proceeds",
+        "scope": "easyJet plc consolidated Group; international not UK-only (no UK GVA)",
+        "period": "2026-10",
+        "basis": "Cash raised through sale and repurchase agreements for EU/UK ETS allowances, future repurchase required",
+        "unit": "approx GBP m",
+        "value": 600,
+        "metric_pointer": "$.records[16].metrics[2]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+        "blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+        "pointer": "$.records[16]",
+        "group_id": "D21-EZJ-17",
+        "enterprise": "easyJet plc",
+        "metric": "ets_saf_allowances_grant",
+        "scope": "easyJet plc consolidated Group; international not UK-only (no UK GVA)",
+        "period": "2025-10-01/2026-09-30",
+        "basis": "Fair value of ETS allowances awarded during FY26 regarding CY2025 SAF usage, recognised reduction in fuel costs",
+        "unit": "GBP m",
+        "value": 17,
+        "metric_pointer": "$.records[16].metrics[3]"
+      }
+    ],
+    "disposition": "Exact regulator event amount and narrower legal identity contextual revalidation. No modification, duplicate append or invented reporting duration; separate historical Group FY25 bank guarantee intact."
+  },
+  "deduplication": {
+    "screen": "R128 historical exact sources URL/hash plus 7961 historical metric positions; no exact indexed URL/hash match. No historic exact UKEF axes; related historical fine context revalidation only. Independent canonical novelty unknown. Swiss AOC/CAMO, NI26 prior discovery holds identified and no facts repeated.",
+    "retained_eligible_reuse": 0,
+    "retained_context_revalidation_link_count": 1,
+    "retained_comparator_repeat_suppressed": 3
+  },
+  "source_review": {
+    "candidate": "Two historical actual OGL UKEF maximum-liability whole factual candidate groups; Spanish statutory exact event amount and administrative/judicial lifecycle contextual revalidation/hold, no fabricated period.",
+    "source_admission": "Open independent exact OGL original and statutory official act legal use/lifecycle review. No Source grant or operation inferred. Root #861 live startup held inventory and zero Source revision writes not individual review or certification receipt.",
+    "canonical_binding": "Open, actual independently accepted plc and airline legal scope, UKEF exporter/borrower semantics, instrument and current lifecycle, original fine context lineage. No current accepted inventory/readback.",
+    "independent_original_review": "Open, no researcher semantic plan or self-approval. Two exact OGL direct report rows and glossary original integers, Spanish event route separate.",
+    "model_acceptance": "Open, exact canonical evidence and financial risk model lineage; no authoritative scope/current denominator.",
+    "served_coverage": "Unobserved, actual Landscape/Inside/Forces user journey/provenance/entitlement/HUS/withdrawal proof unavailable.",
+    "certification_review": "No trusted accepted current scope/denominator, model/served proof or independent disposition, no certification closure or production receipts."
+  }
+}
