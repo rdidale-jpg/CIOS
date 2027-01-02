@@ -1,0 +1,906 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R124-HMRC-ECONOMIC-CRIME-SUPERVISION",
+  "group_links": [
+    {
+      "group_id": "R124-HMRC-ECS-FEE-2020",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FTE-2020",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FEE-2021",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FTE-2021",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FEE-2022",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FTE-2022",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FEE-2023",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FTE-2023",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FEE-2024",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-FTE-2024",
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-PEN-2022",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R124-HMRC-ECS-PEN-2023",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R124-HMRC-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h2#the-supervision-landscape; h3#oversight-and-engagement-within-hmrc; h3#senior-level-oversight and h3#working-level-oversight"
+        }
+      ],
+      "text": "Historic assessment describes HMRC as one of 3 statutory UK AML supervisors alongside FCA and Gambling Commission in a population of 25. HMRC then estimated responsibility for about 36,000 businesses and nearly 73,000 premises across nine regulated sectors: accountancy, art markets, bill payment, estate agency, high value dealers, technology-mediated payment services, letting agencies, money service businesses, and trust/company service providers. These are approximate historical supervised populations, not unique HMRC taxpayers, UK banking enterprise count or current legal/perimeter assertion. Within HMRC the role belongs to CCG/FIS; the Director of Fraud Investigation Service and Chief Investigation Officer is accountable with delegation to Deputy Director for Economic Crime and leadership team; operational/policy/corporate staff are in regional centres, working groups support oversight. No current individual role-holder, complete site/enterprise census or legal successor assumed."
+    },
+    {
+      "id": "R124-HMRC-C002",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h3#resourcing; h4#hmrc-supervision-fee-income--and-staffing-levels-at-full-time-equivalent-fte, Fee Income (£) all columns and note"
+        }
+      ],
+      "text": "Reported whole-pound supervision fee income for FY2019-20–FY2023-24 is £16,375,975; £22,764,868; £24,925,893; £26,808,359; £23,464,308 respectively. Last amount has an express accounting recalculation note and is routed as revalidation pending earlier basis/revision check. Supervision costs are met through separate fee-based regulation rather than ordinary Supply expenditure; receipts occur during the year but the accounting recognition definition for this row is not specified, hence no invented cash/accrual assertion. No cost line, margin, penalty collection or all-department revenue inferred."
+    },
+    {
+      "id": "R124-HMRC-C003",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F10",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h3#resourcing; h4#hmrc-supervision-fee-income--and-staffing-levels-at-full-time-equivalent-fte, Year End Staffing Levels (FTE), FY2019-20–FY2023-24"
+        }
+      ],
+      "text": "Year-end supervision FTE 265, 298, 343, 397 and 419 at 31 March 2020 through 31 March 2024 respectively. Exact displayed integer FTE, not headcount or annual average. FY23/24 prior R98 HMT contextual comparator 412.6 dedicated staff FTE is retained with distinct unconfirmed measurement basis; 419 revalidation candidate rather than independent novelty assertion. No full-department aggregate, staffing cost, direct productivity ratio or causal improvement inferred. Current FTE and operating allocation unknown."
+    },
+    {
+      "id": "R124-HMRC-C004",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h4#hmrc-supervision-penalty-figures, Penalty Value and Revised Penalty Value (note), FY2021-22 and FY2022-23; h4#to-2022 and h4#to-2023, respective total rows"
+        }
+      ],
+      "text": "The 2021-22 and 2022-23 monetary penalties figures £2,502,415 and £5,539,214 agree with the revised-framework values and the sector total figures; associated counts 283 and 770 are context, not a supported count predicate. Penalties are enforcement decisions, not realised payment, fee income, profit or tax collected. Sector distribution is an output breakdown, not business demand or compliance prevalence. Do not sum the fee income and monetary penalties as departmental operating income."
+    },
+    {
+      "id": "R124-HMRC-C005",
+      "kind": "exception",
+      "group_ids": [
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h4#hmrc-supervision-penalty-figures, FY2019-20, FY2020-21 and FY2023-24; preceding h4#hmrc-supervision-enforcement-activity; h4#to-2020 and h4#to-2024"
+        }
+      ],
+      "text": "HOLD remaining penalty history: FY2019-20 original value £9,066,033 vs revised £1,911,227; FY2020-21 £32,810,612 vs revised £3,078,182. Source explains prior-year restatement on 2021 framework; FY2019-20 sector printed rows also contain aggregation caveat. FY2023-24 printed penalty value £5,318,077 (both original and revised, sector total matches) but enforcement count 978 versus penalty table/sector total 977 and published average £5,525 lack reconciled basis. No unqualified fifth-year count, amount or denominator, no arithmetic repair and no duplicate new appends. Independently obtain exact revised/raw framework definitions, relevant current results and conflict disposition."
+    },
+    {
+      "id": "R124-HMRC-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h3#gatekeeper-role and h4#hmrc-supervision-registration-applications; h3#registration-performance and h4#percentage-target-achieved-in-respect-of-45-day-rule"
+        },
+        {
+          "source_id": "R124-HMRC-S-MAN",
+          "location": "ECSH44875, Annual declaration and Annual declaration fee"
+        }
+      ],
+      "text": "New registration approvals FY2019-20–FY2023-24: 10,564; 7,495; 9,831; 9,592; 8,405. Refreshed registrations first recorded FY22/23 and FY23/24: 19,373; 23,656. Total refusals 2,047; 1,330; 1,530; 1,415; 1,549 combine manual and automated routes; pre-2022 refresh measure is no data, not zero. Annual renewal comprises declaration and fee payment to maintain registration. Reported percentages achieving the statutory 45-day registration measure are 58.73, 78.07, 70.71, 75.48 and 83.20; report associates this with new registrations, but exact decided/completed/approved denominator and basis are not reconciled. Hold closed structured service rate, no approval fraction or customer-count proxy."
+    },
+    {
+      "id": "R124-HMRC-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h4#hmrc-supervision-face-to-face-and-desk-based-interventions-note, rows and note; h4#hmrc-supervision-policing-the-perimeter-outcomes"
+        }
+      ],
+      "text": "Historical source face-to-face and desk-based intervention total 1,829; 996; 1,715; 1,741; 1,466 (FY2019-20–FY2023-24). Source distinguishes wider externally reported interventions of 3,279 and 3,629 for FY22/23 and FY23/24, which include additional activities. These are nonadditive workload measures; prior R98 HMT desk and onsite counts use a different unconfirmed comparator definition. No interventions_completed candidate without exact completion definition or unique assessed population. The report cites a risk-based approach to supervision and formal registration; no inference that intervention count equals prevention success."
+    },
+    {
+      "id": "R124-HMRC-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F13",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h2#information-and-intelligence-sharing; h3#joint-money-laundering-intelligence-taskforce; h3#international-engagement; h3#policies-and-procedures-for-information-and-intelligence-sharing; h3#suspicious-activity-reports; h3#training"
+        }
+      ],
+      "text": "Named public role evidence: HMRC works with FCA, NCA, police, other statutory/professional-body supervisors and industry participants on information and expertise. A dated 2023 information-sharing MoU with AUSTRAC is described, not a procured supplier relationship. UK Financial Intelligence Unit hosted by NCA owns the suspicious activity report system; it is a distinct partner and external dependency, not HMRC ownership or paid contract. HMRC described a nominated-officer/deputy arrangement in early 2024 and 169 staff receiving foundational training during the assessment window. No person-level data, sensitive processes, platform hosting architecture, named paid supplier, contract scope or current operating arrangement inferred."
+    },
+    {
+      "id": "R124-HMRC-C009",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h3#wider-systemic-factors; h3#data; h3#organisation-structure; h3#registration-performance; h2#record-keeping-and-quality-assurance; h3#quality-assurance-qa-testing"
+        }
+      ],
+      "text": "Assessors described legacy IT constraints affecting service experience, automated mitigations within existing systems, gaps in data collection/use and change management. Report describes a central case management system with evidence-log and managerial review, a dedicated assurance capability, but no named vendor/version, hosting, verified controls or realised automation benefits. The report describes a 2023 aged-case review, a new escalation approach and a reported overall year-on-year aged-case reduction of 6% (almost 65% in one unspecified team); neither absolute denominator nor causal attribution sufficient for an atomic rate. Hold exact technology estate and independent assurance/readback."
+    },
+    {
+      "id": "R124-HMRC-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Introduction; Summary of responses; Premises fee; Application fee; Fit and proper (F&P) test fee; Next Steps"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "Application fee; Premises registration fee; Fit and proper test fee; Approval process fee; Annual declaration fee; Updates to this page"
+        }
+      ],
+      "text": "HMRC fee response dated 12 Nov 2025 announced revised charges from 1 Dec 2025. Updated guidance reflects £300 one-off application fee, £400 per premises registration/annual declaration, £500 fit-and-proper test per tested person in specified sectors, £40 approval test in specified sectors. Earlier £300 premises and £150 fit-and-proper figures in response are historical rates; source guidance fee updates confirm tariff schedule but not aggregate actual fee income later. The response says premises registration then comprised almost 90% of supervision fee income, approximate and with no exact period denominator; do not annualise rates or infer revenue from approximate population."
+    },
+    {
+      "id": "R124-HMRC-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Summary of responses; Premises fee; Next Steps"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "h2#businesses-with-turnover-below-5000; Updates to this page"
+        }
+      ],
+      "text": "HMRC reported 478 responses to the 2025 fee discussion, some from trade bodies; approximate response shares are not representative evidence of user population. HMRC said further analysis suggested less than half of eligible businesses claimed the small-business refund and planned awareness outreach. Current guidance (updated 10 Nov 2026) describes turnover below £5,000 as a route to apply for relief; it describes upfront fees followed by refunds after acceptance, including £500 initial and £200 annual refunds. Guidance elsewhere says application fee waived for eligible businesses; exact waiver versus pay-then-refund interpretation and realised outcomes require review. No individual eligibility, entitlement, actual uptake or causal impact inferred."
+    },
+    {
+      "id": "R124-HMRC-C012",
+      "kind": "context",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "h3#resourcing; h4#hmrc-supervision-fee-income--and-staffing-levels-at-full-time-equivalent-fte; h4#hmrc-supervision-penalty-figures"
+        },
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Next Steps"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "Updates to this page"
+        }
+      ],
+      "text": "Comparative-history status: five complete fiscal-year supervision fee and year-end FTE historical rows through March 2024, two compatible penalty-value years. This strengthens scoped historical function economics, not current certification floor. Later fee regime effective December 2025 makes naive historical extrapolation invalid; latest applicable FY2024-25, FY2025-26 and FY2026-27 interim exact same-basis fee income/FTE and collected penalty/cost reconciliations remain unverified. R98 HMT sector-candidate reporting is not a substitute for the exact same basis. Latest source capture in 2026 guidance is mechanism/current tariff context only."
+    },
+    {
+      "id": "R124-HMRC-C013",
+      "kind": "analysis",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-M01",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "Resourcing; table h4#hmrc-supervision-fee-income--and-staffing-levels-at-full-time-equivalent-fte"
+        },
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Premises fee; Fee structure"
+        }
+      ],
+      "text": "Candidate interpretation, independent model review required: the separately funded regulator can face resource constraints as supervised population and risk mix shift; fee schedule change and staffing history motivate testing funding sufficiency. Fee receipts and staffing snapshots have distinct duration/basis; no direct ratio of period income to year-end FTE, operating surplus, staffing productivity, payer burden or effectiveness claim. Need cost allocation, average FTE, timing and risk-weighted workload/case cohorts first."
+    },
+    {
+      "id": "R124-HMRC-C014",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F07",
+        "R76-HMRC-F08",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F25",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "The supervision landscape; Resourcing; Enforcement; Information and intelligence sharing"
+        }
+      ],
+      "text": "P6.1 boundary: HMRC is an existing public-sector supervisor and contributor to banking/regulated-service ecosystem resilience, not a banking firm or whole UK financial-services population. Fees, monetary penalties, budget cost, tax receipts and public output measures are separate; none of these reported fee/penalty amounts shows UK GVA or departmental operating profit. No additive cross-sector allocation or official SIC substitution. Retain unweighted public-body partner/regulated-population edges and source-specific dates only after independent scope review."
+    },
+    {
+      "id": "R124-HMRC-C015",
+      "kind": "presentation",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "The supervision landscape; table h4#hmrc-supervision-fee-income--and-staffing-levels-at-full-time-equivalent-fte; table h4#hmrc-supervision-penalty-figures"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "Annual declaration fee"
+        },
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Next Steps"
+        }
+      ],
+      "text": "Proposed native Inside: two aligned small panels, one reported annual fee-income GBP million bars, one year-end FTE point-series with separate axis and March dates. Mark FY23/24 fee adjustment and FTE comparator unresolved, pending independent review; no historical series shown as accepted/live. Separate penalty-value historic bars only for the two compatible years, disputed years visible as explicit evidence holds, never imply cash or count trend. Landscape: unweighted role map for HMRC, supervised sectors, FCA, Gambling Commission, NCA and other role-only participants. Forces: fee-policy chronology and historical legacy-system challenges, not causal pressure scores. Drill-down to exact revision, period/scope/basis, displayed integer/unit and note, independent review status. Clear missing-data gap labels and no rendered view change."
+    },
+    {
+      "id": "R124-HMRC-C016",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F25",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M08",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD current statutory/perimeter reform evidence: clean HMT consultation original captured with a differing exact original SHA from retained R98, source manifest H01. Do not use recaptured content or silently replace earlier revision; independently reconcile exact new revision and policy stage. Carry R118 conflicting October HMRC performance source hold without recapture/use. No current independent certification assessment/readback; do not switch to change-led mode, assert new Source authority or accepted status. Preserve ONS query-bearing workbook and TPC-004 holds."
+    },
+    {
+      "id": "R124-HMRC-C017",
+      "kind": "exception",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F26",
+        "R76-HMRC-F28",
+        "R76-HMRC-F30",
+        "R76-HMRC-F31",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "Resourcing; data; organisation structure; record-keeping and quality assurance; enforcement"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "Fees; current update"
+        }
+      ],
+      "text": "HOLD unresolved economics, workforce and controls: no same-scope current-year actual fee income, spend, cash penalty collection, recognition reconciliation, average staff complement, skills census, contracts, named material paid suppliers, system inventory/hosting/version, tested privacy/cyber/resilience, actual SLA and customer outcome curves, relevant current audit/implementation proof. Retain conditional obligations, not non-applicability. No unsupported commercial intent, forecast, score, qualified opportunity or buyer authority."
+    },
+    {
+      "id": "R124-HMRC-C018",
+      "kind": "recommendation",
+      "group_ids": [
+        "R124-HMRC-ECS-FEE-2020",
+        "R124-HMRC-ECS-FEE-2021",
+        "R124-HMRC-ECS-FEE-2022",
+        "R124-HMRC-ECS-FEE-2023",
+        "R124-HMRC-ECS-FEE-2024",
+        "R124-HMRC-ECS-FTE-2020",
+        "R124-HMRC-ECS-FTE-2021",
+        "R124-HMRC-ECS-FTE-2022",
+        "R124-HMRC-ECS-FTE-2023",
+        "R124-HMRC-ECS-FTE-2024",
+        "R124-HMRC-ECS-PEN-2022",
+        "R124-HMRC-ECS-PEN-2023"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R124-HMRC-S-ECS",
+          "location": "Resourcing; Registration performance; Quality assurance; Penalty figures"
+        },
+        {
+          "source_id": "R124-HMRC-S-NEXT",
+          "location": "Next Steps"
+        },
+        {
+          "source_id": "R124-HMRC-S-REG",
+          "location": "Updates to this page"
+        }
+      ],
+      "text": "Next independent evidence/review: locate post-2024 HMRC self-assessment or exact same-basis official fee-funded accounts, workforce at fiscal year end and actual incurred cost/penalties collected, establish fee recognition and revision lineage, compare FTE definition against HMT R98 source, verify current regulatory perimeter and current fee implementation/relief outcomes, seek controls assessment, material supplier/contract and operating system ownership evidence with appropriate scope. Independently read current certification assessment; do not invent gap closure from this delivery."
+    }
+  ]
+}
