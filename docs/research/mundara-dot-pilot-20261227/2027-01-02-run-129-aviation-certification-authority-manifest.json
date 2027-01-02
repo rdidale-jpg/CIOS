@@ -1,0 +1,444 @@
+{
+  "run_index": 129,
+  "current_main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "research_expected_parent": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+  "calibration_proposed_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "calibration_tree": "96884ff1b3124bad08042b32f8295d3792ae891b",
+  "parent_tree": "bb7bd289e4bc44219caf5dd9be1b30f9b0d28cc8",
+  "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+  "preflight_branch_scope": {
+    "changed_files": 2696,
+    "deletions": 0,
+    "outside_research_dir": 0
+  },
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "verified_authority_files": [
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "length": 13601,
+      "blob": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "README.md",
+      "length": 3778,
+      "blob": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "length": 7819,
+      "blob": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "length": 6016,
+      "blob": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "length": 15154,
+      "blob": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "length": 18847,
+      "blob": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "ARCHITECTURE.md",
+      "length": 1586,
+      "blob": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "length": 13859,
+      "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "length": 19182,
+      "blob": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "length": 7944,
+      "blob": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "length": 32362,
+      "blob": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "length": 6286,
+      "blob": "779ba1b5752eddcf86ec971afd9f10b059c1b287",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "length": 34436,
+      "blob": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+      "length": 31246,
+      "blob": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Certification-Factory-execution-20270102.md",
+      "length": 8140,
+      "blob": "49a0993738aff0048c72da3a83338fb9ea8e8fd2",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "length": 74692,
+      "blob": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "length": 102108,
+      "blob": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "length": 65392,
+      "blob": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "verified": true
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "length": 153420,
+      "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+      "verified": true
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "length": 12373,
+      "blob": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-easyjet-source-manifest.json",
+      "length": 58425,
+      "blob": "fad47138f6826d9beb467f08e378ee073bf639f6",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+      "length": 97002,
+      "blob": "3853156159667e97e4922cdafacc443d4ff7ecb8",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-banking-certification-run-counts.json",
+      "length": 8879,
+      "blob": "f85518437ea529e69fee5f44bd8d2e9401fa2ac1",
+      "verified": true
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "length": 11896,
+      "blob": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-banking-certification-source-semantic-route-review.json",
+      "length": 61156,
+      "blob": "763a0ff61f2dc855827cb2bc1b6e82f5827127b1",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-industry-source-manifest.json",
+      "length": 257821,
+      "blob": "320461f84ff4fdf178ab919c87770dc2f088313c",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-critical-path-worklist.json",
+      "length": 174666,
+      "blob": "db8b18d36c30ce04349278a7f84b1542d887f5bf",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+      "length": 623103,
+      "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+      "length": 448049,
+      "blob": "49d42be426a075ead401c8119039562c6f864bbf",
+      "verified": true
+    },
+    {
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-banking-certification-authority-manifest.json",
+      "length": 262421,
+      "blob": "2a23dc9252547f5ca0c18d86edc2d53aca5e67ff",
+      "verified": true
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "length": 12818,
+      "blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "verified": true
+    }
+  ],
+  "actual_current_deployments": [
+    {
+      "id": "dep-dcsckjqjnfac73batqig",
+      "commit": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+      "status": "live",
+      "finishedAt": "2027-01-02T10:00:23.243114Z"
+    },
+    {
+      "id": "dep-dcs2fvss728c73ec87r0",
+      "commit": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "status": "deactivated",
+      "finishedAt": "2027-01-01T22:27:46.950292Z"
+    },
+    {
+      "id": "dep-dcs1haqjnfac73absgng",
+      "commit": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "status": "deactivated",
+      "finishedAt": "2027-01-01T21:22:46.772579Z"
+    }
+  ],
+  "actual_render_receipts": {
+    "hasMore": false,
+    "logs": [
+      {
+        "id": "81325bc2-1931-416d-91d6-683ba4524fba",
+        "timestamp": "2027-01-02T10:00:22.073775716Z",
+        "event": "groe_standing_source_transition",
+        "state": "transitioned",
+        "source_revision_writes": 0,
+        "registration_authority_pointers_carried": 6,
+        "commit": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+        "policy_sha256": "0810df31d5282f88120e8bc9962e3e5020daab24ad53f84d5ff95b501b52f80d",
+        "previous_policy_sha256": "7bf66615fb50e5a19df776e434878fe8aef7941c36003052eea00764756db307"
+      },
+      {
+        "id": "6485dd8d-644e-4ddb-8bad-05699eb49c58",
+        "timestamp": "2027-01-02T10:00:22.214774875Z",
+        "event": "groe_release_operator_commission",
+        "state": "held",
+        "reason": "exact_current_twin_inventory_unavailable",
+        "canonical_mutations": 0
+      }
+    ]
+  },
+  "controlled_workflow_readback": [
+    {
+      "id": 53289257812,
+      "name": "Groe LI-7 controlled independent review",
+      "conclusion": "failure",
+      "status": "completed",
+      "event": "push",
+      "created": "2027-01-02T11:12:07Z",
+      "updated": "2027-01-02T11:12:21Z"
+    },
+    {
+      "id": 53289257687,
+      "name": "FLORA validation",
+      "conclusion": "success",
+      "status": "completed",
+      "event": "push",
+      "created": "2027-01-02T11:12:07Z",
+      "updated": "2027-01-02T11:25:11Z"
+    }
+  ],
+  "promotion_task_status_readback": {
+    "enabled": false,
+    "status": "paused"
+  },
+  "scheduler_preflight": [
+    {
+      "id": "569cfda8-11b8-8332-948e-59567399788b",
+      "recorded_status": "in_progress",
+      "scheduled_for": "2027-01-02T13:00:00Z",
+      "started_at": "2027-01-02T12:55:25.431743Z",
+      "completed_at": null
+    },
+    {
+      "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+      "recorded_status": "completed",
+      "scheduled_for": "2027-01-02T12:00:00Z",
+      "started_at": "2027-01-02T12:00:39.628424Z",
+      "completed_at": "2027-01-02T12:28:05.016950Z"
+    },
+    {
+      "id": "e2cbdfc7-309c-8332-a70f-59997fc57e69",
+      "recorded_status": "completed",
+      "scheduled_for": "2027-01-02T11:00:00Z",
+      "started_at": "2027-01-02T11:02:42.989798Z",
+      "completed_at": "2027-01-02T11:29:16.102161Z"
+    },
+    {
+      "id": "efd5f9fd-0414-8332-a184-ebaa437b7d0c",
+      "recorded_status": "completed",
+      "scheduled_for": "2027-01-02T10:00:00Z",
+      "started_at": "2027-01-02T10:04:19.005791Z",
+      "completed_at": "2027-01-02T10:30:14.916321Z"
+    },
+    {
+      "id": "2e11f485-63ac-8322-a51f-a3bb89c6f792",
+      "recorded_status": "completed",
+      "scheduled_for": "2027-01-02T09:00:00Z",
+      "started_at": "2027-01-02T09:01:41.173845Z",
+      "completed_at": "2027-01-02T09:27:02.409367Z"
+    }
+  ],
+  "qualification": "No new independent receipt, Source, promotion, review or cert action by this research writer. #862 exact main merged but last verified live still #861; observed receipts aggregate only, not current exact subject canonical assessments.",
+  "prepublication_exact_ref_and_automation_readback": [
+    {
+      "sha": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "type": "commit",
+      "url": "https://api.github.com/repos/rdidale-jpg/CIOS/git/commits/5158034663d0ef9092a6ffdacb1ab373453022b3"
+    },
+    {
+      "sha": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "type": "commit",
+      "url": "https://api.github.com/repos/rdidale-jpg/CIOS/git/commits/0b29cb82e7cff5db80c6d91dbd607371de98d275"
+    },
+    {
+      "number": 809,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "codex/mundara-dot-pilot-20261227",
+      "head_sha": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "base": "main",
+      "base_sha": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "changed_files": 2696
+    },
+    {
+      "number": 829,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "codex/groe-p8-tc-calibration-inventories",
+      "head_sha": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "base": "main",
+      "base_sha": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+      "changed_files": 17
+    },
+    {
+      "id": "Automation_d0f1942f0dc08191aa672421da8a3d0e",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "environment_selection": "inherited",
+      "run_history": [
+        {
+          "id": "569cfda8-11b8-8332-948e-59567399788b",
+          "recorded_status": "in_progress",
+          "scheduled_for": "2027-01-02T13:00:00Z",
+          "started_at": "2027-01-02T12:55:25.431743Z",
+          "completed_at": null
+        },
+        {
+          "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+          "recorded_status": "completed",
+          "scheduled_for": "2027-01-02T12:00:00Z",
+          "started_at": "2027-01-02T12:00:39.628424Z",
+          "completed_at": "2027-01-02T12:28:05.016950Z"
+        },
+        {
+          "id": "e2cbdfc7-309c-8332-a70f-59997fc57e69",
+          "recorded_status": "completed",
+          "scheduled_for": "2027-01-02T11:00:00Z",
+          "started_at": "2027-01-02T11:02:42.989798Z",
+          "completed_at": "2027-01-02T11:29:16.102161Z"
+        },
+        {
+          "id": "efd5f9fd-0414-8332-a184-ebaa437b7d0c",
+          "recorded_status": "completed",
+          "scheduled_for": "2027-01-02T10:00:00Z",
+          "started_at": "2027-01-02T10:04:19.005791Z",
+          "completed_at": "2027-01-02T10:30:14.916321Z"
+        }
+      ]
+    }
+  ],
+  "latest_deployment_check": [
+    {
+      "id": "dep-dcsckjqjnfac73batqig",
+      "commit": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+      "status": "live",
+      "finishedAt": "2027-01-02T10:00:23.243114Z"
+    },
+    {
+      "id": "dep-dcs2fvss728c73ec87r0",
+      "commit": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "status": "deactivated",
+      "finishedAt": "2027-01-01T22:27:46.950292Z"
+    },
+    {
+      "id": "dep-dcs1haqjnfac73absgng",
+      "commit": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+      "status": "deactivated",
+      "finishedAt": "2027-01-01T21:22:46.772579Z"
+    }
+  ],
+  "latest_operator_event_readback_through": "2027-01-02T13:16:00Z",
+  "latest_operator_event_readback": {
+    "hasMore": false,
+    "logs": [
+      {
+        "id": "6485dd8d-644e-4ddb-8bad-05699eb49c58",
+        "timestamp": "2027-01-02T10:00:22.214774875Z",
+        "canonical_mutations": 0,
+        "event": "groe_release_operator_commission",
+        "reason": "exact_current_twin_inventory_unavailable",
+        "state": "held"
+      }
+    ]
+  }
+}
