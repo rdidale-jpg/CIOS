@@ -176,7 +176,20 @@ def _rows_for(db,owner_id,workspace_id,assert_scope,*,include_existing=False):
         if len(matches)!=1:
             continue
         scope,identity_sha=matches[0]
-        binding=_binding(entry,scope); t=(scope['enterprise_id'],entry['policy']['lane'])
+        binding=_binding(entry,scope)
+        # A successful exact successor may retain a prior private policy ID.
+        # Only a currently persisted exact policy+scope qualifies; the
+        # ordinary legacy routing change still gets a new derived ID.
+        from . import integration_portfolio_successor as successor
+        if include_existing and successor.armed():
+            prior=db.execute('SELECT value FROM meta WHERE key=?',(k,)).fetchone()
+            if prior:
+                saved=json.loads(prior[0])
+                prior_binding=saved.get('binding',{})
+                if saved.get('active') is True and prior_binding.get('policy')==entry['policy'] and prior_binding.get('scope')==scope:
+                    require(d._id(prior_binding['policy_id']))
+                    binding['policy_id']=prior_binding['policy_id']
+        t=(scope['enterprise_id'],entry['policy']['lane'])
         require(t not in target);target.add(t)
         eligible.append({'key':k,'pin':pin,'identity_sha256':identity_sha,
                          'public_identity_sha256':att.digest(entry['identity']),'binding':binding,'active':True})
@@ -262,6 +275,15 @@ def configured(marker):
         # but gets a new exact policy ID and needs its own standing authority.
         # A revoked or changed identity never inherits a mapping.
         binding=_binding(entry,scope)
+        from . import integration_portfolio_successor as successor
+        if successor.armed() and row['binding']['policy']==entry['policy']:
+            from . import integration_operator_commission as operator
+            state=operator._current()
+            receipt=operator._receipt(db,state)
+            pid=row['binding']['policy_id']
+            require(d._id(pid) and receipt.get('successor_sha256')
+                    and receipt['specs'][pid]['row_sha256']==att.digest(row))
+            binding['policy_id']=pid
         record=_record_for_scope(scope)
         public,identity_sha=_current_identity(record)
         require(_identity_matches(entry['identity'],public) and identity_sha==row['identity_sha256'])

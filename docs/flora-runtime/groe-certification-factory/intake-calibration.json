@@ -1,0 +1,171 @@
+{
+  "schema": "groe-certification-factory-calibration-v1",
+  "state": "reviewed_unsigned_proposal",
+  "prior_source_policy_sha256": "7bf66615fb50e5a19df776e434878fe8aef7941c36003052eea00764756db307",
+  "research_checkpoint": "77c0e99aa104b5785b58bab9fd279e54ab668bff",
+  "catalogue_sha256": "c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9",
+  "new_category_proposals": [
+    {
+      "document_category": "official_statistics",
+      "exceptions": [],
+      "max_revisions": 500,
+      "max_atoms_per_revision": 1000,
+      "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+      "category_id": "groe-transport-scotland-section70",
+      "publisher": "Transport Scotland",
+      "prefixes": [
+        "https://www.transport.gov.scot/media/"
+      ],
+      "lanes": [
+        "monetary"
+      ],
+      "url_templates": [
+        "https://www.transport.gov.scot/media/{asset}/transport-scotland-section-70-return-{fy}.pdf"
+      ],
+      "lawful_acquisition_reference": "r123-scottish-direct-originals-review",
+      "cumulative_review_reference": "r123-section70-minimal-facts-review",
+      "terms_review_reference": "r123-scottish-crown-ogl-final-page-review"
+    },
+    {
+      "document_category": "official_statistics",
+      "exceptions": [],
+      "max_revisions": 500,
+      "max_atoms_per_revision": 1000,
+      "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+      "category_id": "groe-dgac-market-share-statistics",
+      "publisher": "DGAC (French Ministry of Transport)",
+      "prefixes": [
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/"
+      ],
+      "lanes": [
+        "structured"
+      ],
+      "url_templates": [
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_{year}_V-11-25.pdf",
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_{year}_0.pdf",
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf"
+      ],
+      "lawful_acquisition_reference": "r123-dgac-direct-originals-review",
+      "cumulative_review_reference": "r123-dgac-minimal-facts-review",
+      "terms_review_reference": "r123-dgac-etalab-legal-notice-review"
+    }
+  ],
+  "previous_categories_unchanged": true,
+  "source_terms_evidence": {
+    "transport_scotland": "Exact FY24/25 and FY25/26 PDF final pages explicitly grant Open Government Licence except logos/images and identified third-party rights; selected statutory agency-payment totals only.",
+    "dgac": "French ministry Mentions légales, 5 October 2026, Licence Ouverte Etalab 2.0, source/update attribution and third-party exclusions; SHA256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2. Only selected ministry-produced aggregate facts."
+  },
+  "existing_identities": [
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-aviation",
+        "name": "UK Commercial Aviation",
+        "type": "industry",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "evidence_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Commercial Aviation"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-telecommunications",
+        "name": "UK Telecommunications",
+        "type": "industry",
+        "scope": "UK telecommunications connectivity market; network operators, service providers, infrastructure, regulatory and material enabling roles; adjacent media, sport or digital programmes only with explicit telecom relevance.",
+        "evidence_url": "https://www.orr.gov.uk/media/26170/download",
+        "evidence_sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Telecommunications",
+        "UK Telecommunications Industry Twin"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-energy",
+        "name": "UK Energy & Utilities",
+        "type": "industry",
+        "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "evidence_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Energy & Utilities"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-technology",
+        "name": "UK Technology",
+        "type": "industry",
+        "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "evidence_sha256": "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Technology"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-central-government",
+        "name": "UK Central Government",
+        "type": "industry",
+        "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "evidence_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Central Government"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-banking",
+        "name": "UK Banking",
+        "type": "industry",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "UK Banking and wider Financial Services",
+        "UK Banking Industry Twin"
+      ]
+    }
+  ],
+  "new_identity_proposal": {
+    "identity": {
+      "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+      "name": "easyJet plc",
+      "type": "enterprise",
+      "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+      "evidence_url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+      "evidence_sha256": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31"
+    },
+    "parent_public_subject_id": "groe-industry-gb-aviation",
+    "aliases": [
+      "easyJet",
+      "EasyJet plc",
+      "easyJet Group"
+    ]
+  },
+  "separate_public_use_approved": false,
+  "independent_standard_acceptance": false,
+  "certification_awarded": false,
+  "holds": [
+    "Unprefixed FY24/25 Scottish ADS total not accepted by exact GBP prefix rule",
+    "Two EIR HTML original hash drift holds",
+    "Approved private scoped identity reconciliation required for easyJet",
+    "Source decision and independent completeness acceptance not inferred from this file"
+  ]
+}

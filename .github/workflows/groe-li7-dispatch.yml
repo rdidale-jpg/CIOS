@@ -67,7 +67,7 @@ jobs:
     concurrency:
       group: groe-portfolio-independent-review
       cancel-in-progress: false
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@00e6231dabba3e5092c90dc44f67c1f645bd6a73
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@821fda68cc8a3a610802ad90f2a259593480d05c
     with:
       portfolio: true
     secrets:
@@ -81,7 +81,7 @@ jobs:
     concurrency:
       group: groe-portfolio-independent-review
       cancel-in-progress: false
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@00e6231dabba3e5092c90dc44f67c1f645bd6a73
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@821fda68cc8a3a610802ad90f2a259593480d05c
     with:
       portfolio: true
   identity-proof:

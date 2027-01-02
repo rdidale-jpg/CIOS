@@ -170,7 +170,7 @@ def directory_card(name,path,image,role,qualifier):
     variant='' if image else ' p56-compact-card'
     return (f'<article class="p54-enterprise-card p52-enterprise{variant}" data-enterprise="{esc(path)}">'
             f'<a class="p54-card-hit" href="{esc(path)}">{picture}<div class="p54-card-content"><h3>{esc(name)}</h3><p>{esc(role)}</p>'
-            f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div>{directory_status()}</div></a></article>')
+            f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div>{directory_status(path)}</div></a></article>')
 
 
 def directory_group(group, cards, *, description=''):

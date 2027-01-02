@@ -269,6 +269,8 @@ def _verified_bundle(raw):
                         elif existing['state']=='proof':
                             _require(existing['proposal']['group']==_group({'review':reviewed}))
                 bound=None if existing is None or existing['state']=='pending' else _approved_categories(existing)
+                if bound is None and public_binding is not None:
+                    bound=commission.category_bound(public_binding['marker'])
                 source_registration.register_verified_group(reviewed,verified,integration_source_authority.owned_records(True),category_bound=bound)
             categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps,durable=public_binding is not None)
             _privfile(directory,'archive-'+p['archive_sha256']+'.zip',archive)

@@ -54,10 +54,15 @@ def test_exact_industry_owner_and_current_cut():
             assert sha256(data).hexdigest()==joint.PINS[path]
     assert industry.present(ROOT) and joint.present(ROOT)
     from tools.research import groe_twin_commissioner_evolution as tc
-    assert li8.active_pins(ROOT)==tc.PINS
+    from tools.research import groe_certification_factory_evolution as certification
+    assert li8.active_pins(ROOT)==certification.PINS
     li8.assert_exact_successor(ROOT)
-    # A non-executable public catalogue draft is not a live catalogue.
-    assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
+    # Preserve the absence of a live catalogue in the historical reviewed cut;
+    # the consolidated successor introduces only the separately pinned catalogue.
+    catalogue="tools/research/groe_public_review_catalogue.json"
+    assert git("ls-tree",industry.APPROVED_HEAD,"--",catalogue)==b""
+    assert sha256((ROOT/catalogue).read_bytes()).hexdigest()==certification.PINS[catalogue]
+    assert (ROOT/catalogue).read_bytes()==git("show",certification.REVIEWER+":"+catalogue)
 
 
 @pytest.fixture

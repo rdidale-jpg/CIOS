@@ -38,7 +38,7 @@ MONEY_UNITS = {
     **{f"{c} {u}": (c, 9) for c in ("GBP", "USD", "EUR") for u in ("bn", "billion")},
     **{f"{c}m": (c, 6) for c in ("GBP", "USD", "EUR")},
     **{f"{c}bn": (c, 9) for c in ("GBP", "USD", "EUR")},
-    "£000": ("GBP", 3), "£ 000": ("GBP", 3), "£m": ("GBP", 6), "£ million": ("GBP", 6), "£million": ("GBP", 6), "£ millions": ("GBP", 6), "£bn": ("GBP", 9),
+    "£": ("GBP", 0), "£000": ("GBP", 3), "£ 000": ("GBP", 3), "£m": ("GBP", 6), "£ million": ("GBP", 6), "£million": ("GBP", 6), "£ millions": ("GBP", 6), "£bn": ("GBP", 9),
     "US$000": ("USD", 3), "US$m": ("USD", 6), "US$bn": ("USD", 9),
     "€000": ("EUR", 3), "€m": ("EUR", 6), "€bn": ("EUR", 9),
 }
@@ -56,6 +56,7 @@ class MoneyNormalization:
     candidate_axes: tuple
     source_axes: tuple
     source_sign: str
+    source_encoding: str = 'scalar'
 
 
 @dataclass(frozen=True)
@@ -233,7 +234,13 @@ def require_money(rule):
     source = MONEY_UNITS.get(m.source_axes[5])
     require(canonical is not None and canonical[1] == 6 and candidate is not None
             and source is not None and canonical[0] == candidate[0] == source[0])
-    require(set(m.source_axes) <= {value for _, value in rule.context})
+    context={value for _, value in rule.context}
+    if m.source_encoding=="gbp_prefix":
+        # The exact original amount must carry its own currency sign. No
+        # inference from candidate currency or a neighbouring unlabelled row.
+        require(m.source_axes[5]=="£" and set(m.source_axes[:5])<=context)
+    else:
+        require(m.source_encoding=="scalar" and set(m.source_axes)<=context)
     require(m.source_sign in ("signed", "credit_to_income_magnitude"))
     if m.source_sign == "credit_to_income_magnitude":
         # A negative ledger credit is not always positive income. Only an
@@ -267,6 +274,8 @@ def require_structured(rule):
             require(bool({"calls","calls,","blocked calls"} & {v for _,v in rule.context}))
         else:
             require(m.source_axes[5] in aliases)
+    elif m.source_encoding=="decimal_comma_percent":
+        require(rule.unit=="percent" and rule.kind=="decimal" and m.source_axes[5]=="%")
     elif m.source_encoding=="duration_minutes_seconds":
         require(rule.field=="average_call_answer_wait" and rule.unit=="seconds"
                 and m.source_axes[5]=="minutes" and "seconds" in {v for _,v in rule.context})
@@ -275,7 +284,8 @@ def require_structured(rule):
                 and m.source_axes[5]=="monthly")
     else:
         raise ReviewHold("Unsupported structured source encoding")
-    require(set(m.source_axes) <= {value for _, value in rule.context})
+    context={value for _,value in rule.context}
+    require((set(m.source_axes[:5]) if m.source_encoding=="decimal_comma_percent" else set(m.source_axes))<=context)
     # No target/forecast/approximation/lower-bound claim enters as an actual.
     # This is conservative lexical rejection in addition to the independent
     # whole-row semantic review, not a classifier proving factual status.
@@ -285,6 +295,12 @@ def require_structured(rule):
 
 def structured_amount(value, rule, *, original=False):
     require_structured(rule)
+    if original and rule.structured.source_encoding=="decimal_comma_percent":
+        match=re.fullmatch(r"(0|[1-9][0-9]{0,2})(?:,([0-9]+))?%",str(value))
+        require(match is not None)
+        out=Decimal(match[1]+("."+match[2] if match[2] else ""))
+        require(0<=out<=100)
+        return out
     if original and rule.structured.source_encoding=="duration_minutes_seconds":
         match=re.fullmatch(r"(0|[1-9][0-9]{0,4}) minutes? (0|[1-9][0-9]?) seconds?",str(value))
         require(match is not None and int(match[2])<60)
@@ -322,6 +338,9 @@ def original_amount(value, rule):
     if rule.money is None:
         return normal(value, rule.kind)
     _, exponent = require_money(rule)
+    if rule.money.source_encoding=="gbp_prefix":
+        require(isinstance(value,str) and value.startswith("£"))
+        value=value[1:]
     # Accounting parentheses are a minus sign, never an absolute-value rule.
     if isinstance(value, str) and value.startswith("(") and value.endswith(")"):
         require(not value[1:-1].startswith("-"))
@@ -340,7 +359,8 @@ def money_locator(locator, rule):
     # Preserve the original unit/sign alongside the immutable original and
     # exact locator without changing the protected Evidence schema.
     return (f"{locator}; source unit {rule.money.source_axes[5]}; "
-            f"candidate unit {rule.money.candidate_axes[4]}; sign {rule.money.source_sign}")
+            f"candidate unit {rule.money.candidate_axes[4]}; sign {rule.money.source_sign}"
+            + (f"; encoding {rule.money.source_encoding}" if rule.money.source_encoding!="scalar" else ""))
 
 
 def candidate_axes_match(row,selectors,rule,source_label,raw_axes=None):

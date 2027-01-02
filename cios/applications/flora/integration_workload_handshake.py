@@ -36,6 +36,12 @@ def _configuration(packet, *, deployed_sha, keys=None, now=None):
     from . import integration_twin_commissioner as commissioner
     if commissioner.armed():
         commissioner.execute(deployed_sha)
+    from . import integration_certification as certification
+    if certification.armed():
+        from .security_store import canonical
+        print(canonical({'event':'groe_certification_readback','run_id':ctx.run_id,
+                         'run_attempt':ctx.run_attempt,'deployment_sha':deployed_sha,
+                         'subjects':certification.aggregate(),'canonical_mutations':0}),flush=True)
     pin=att.catalogue_pin()
     mode=att.scheduled_mode()
     att.require(pin is not None and mode in ("proposal","deliver"))

@@ -45,6 +45,10 @@ PREDICATES = {
     "customer_count": ("commercial", "decimal", "customers"),
     "network_connections": ("technology", "decimal", "connections"),
     "market_share": ("commercial", "decimal", "percent"),
+    # Distinct aviation populations, independently pinned by exact scope,
+    # basis and denominator. Never reinterpret pre-existing generic shares.
+    "direct_passenger_market_share": ("commercial", "decimal", "percent"),
+    "low_cost_carrier_market_share": ("commercial", "decimal", "percent"),
     "ownership_stake": ("commercial", "decimal", "percent"),
     "operational_availability_rate": ("operations", "decimal", "percent"),
     "energy_availability": ("operations", "decimal", "GWh"),
@@ -201,7 +205,11 @@ def validate(row):
 def overlaps(left, right):
     """Immutable identifiers never get a conflicting alternate dated value."""
     if left[2]!=right[2]:
-        return False
+        # Legacy generic market share is ambiguous with either specialised
+        # aviation measure; do not use a new predicate to evade that hold.
+        specialised={'direct_passenger_market_share','low_cost_carrier_market_share'}
+        if not ('market_share' in {left[2],right[2]} and bool({left[2],right[2]} & specialised)):
+            return False
     if left[2]=='registered_company_number':
         return True
     a,b=left[4].split('/')[0],left[4].split('/')[-1]
@@ -231,6 +239,8 @@ def ambiguous_legacy(attribute, statement, predicates):
         'answered_calls': ('answered calls','calls answered','call volumes'),
         'blocked_calls': ('blocked calls','calls blocked','call volumes'),
         'market_share': ('market share','share of market'),
+        'direct_passenger_market_share': ('market share','share of market','direct passenger market share'),
+        'low_cost_carrier_market_share': ('market share','share of market','low cost carrier market share'),
         'ownership_stake': ('ownership stake','shareholding','share acquisition'),
         'operational_availability_rate': ('availability','uptime'),
         'system_incentive_adjustment': ('incentive adjustment','performance adjustment'),

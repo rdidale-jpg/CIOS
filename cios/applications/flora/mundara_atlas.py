@@ -255,7 +255,7 @@ def world(names, targets, *, selected=None, headers=None):
                   +''.join(reading_items)+'</ul></details>') if reading_items else '<p>No evidence-backed profile at present.</p>'
         cards.append(f'<article class="atlas-region" id="atlas-{e(key,quote=True)}" data-atlas-industry="{e(key,quote=True)}">'
                      + x.mundara_p51.image(art, 'Conceptual illustration of '+names[key])
-                     +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'+certification.directory_status()
+                     +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'+certification.directory_status(route)
                      +f'<p><strong>{available}</strong> evidence-backed profiles · {e(breakdown)}</p>'
                      +detail
                      +evidence+'<p>'+x._link(directory,'Explore enterprise directory →')+' · '+x._link(route,'Industry overview')+'</p></div></article>')
