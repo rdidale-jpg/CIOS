@@ -1,0 +1,783 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R120-MS",
+  "group_links": [
+    {
+      "group_id": "R120-MS-G-MO23",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ]
+    },
+    {
+      "group_id": "R120-MS-G-MO24",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ]
+    },
+    {
+      "group_id": "R120-MS-G-MO25",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ]
+    },
+    {
+      "group_id": "R120-MS-G-COAST",
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R120-MS-C-ACTUAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO23-PDF",
+          "location": "Physical p94 Note 10 named contract prepayments prose"
+        },
+        {
+          "source_id": "R120-MS-S-MO24-PDF",
+          "location": "Physical p94 Note 10 named contract prepayments prose"
+        },
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "Physical p61 Note 10 named contract prepayments prose"
+        }
+      ],
+      "text": "Buyer statutory annual accounts explicitly identify milestone prepayment balances attributable to Met Office’s Microsoft supercomputing contract: FY23 GBP11,629,000, FY24 GBP11,629,000, FY25 GBP57,625,000. The 2022 comparative was nil. Each actual buyer balance is a separately sourced annual carrying amount; not cumulative contract spend, payment this year, supplier accounting assets/liabilities or revenue, or inferred cash transfer change. Same amount FY23/FY24 is not duplicate: distinct year-end stocks. FY26 source held."
+    },
+    {
+      "id": "R120-MS-C-POLICY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "Physical p55 Note 1 significant accounting policies, supercomputer contract"
+        },
+        {
+          "source_id": "R120-MS-S-MO23-PDF",
+          "location": "Physical p100 Note 21 other financial commitments"
+        },
+        {
+          "source_id": "R120-MS-S-MO24-PDF",
+          "location": "Physical p100 Note 21 other financial commitments"
+        }
+      ],
+      "text": "Buyer accounts classify the arrangement as a service contract rather than lease or intangible asset. Milestone prepayments are released over the service term, periodic service charges expensed as incurred. This explains why buyer annual prepayment stock cannot be used as customer spend or supplier recognized revenue. The ten-year agreement was signed September 2021."
+    },
+    {
+      "id": "R120-MS-C-COMMITMENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25"
+      ],
+      "requirement_ids": [
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO23-PDF",
+          "location": "Physical p100 Note 21, Supercomputer contract row, GBP thousands"
+        },
+        {
+          "source_id": "R120-MS-S-MO24-PDF",
+          "location": "Physical p100 Note 21, Supercomputer contract row, GBP thousands"
+        },
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "Physical p64 Note 21, Supercomputer contract row, GBP thousands"
+        }
+      ],
+      "text": "Buyer contractual commitment maturity buckets (original displayed GBP thousands, less than 1 year / 2–5 years / more than 5 years), FY23: 121386 / 454379 / 331053; FY24: 127278 / 454379 / 259649; FY25: 122755 / 452257 / 180903. Conditional on contractual milestone timing. Context route only; not actual realized flow, prepayment, supplier backlog recognition, revenue, firm future-year profile or sums across years. Do not treat reporting maturity bands as dated actual monetary groups."
+    },
+    {
+      "id": "R120-MS-C-AOC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F16",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F28",
+        "R72-MS-F30",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M07",
+        "R72-MS-M13",
+        "R72-MS-M16",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-METAOA-HTML",
+          "location": "Background; Value for money; Feasibility; Conclusion (approval 2 September 2022)"
+        }
+      ],
+      "text": "Government approval in September 2022 describes a ten-year hosted managed supercomputing service contracted to Microsoft at GBP1.034bn with fixed price and outcome and economic-variance risk accepted by supplier. Separate wider programme support/investment costs GBP192m. Two commercial bidders Microsoft and Atos, the latter dropped for noncompliance during procurement. Award-stage programme decision and risk terms only; no inference of actual realised spend, margin or current price/scope; no synthetic award counts."
+    },
+    {
+      "id": "R120-MS-C-MILESTONE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F16",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F28",
+        "R72-MS-F30",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M13",
+        "R72-MS-M16",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-METBLOG-HTML",
+          "location": "3 November 2026 article; intro and Supporting weather and climate science"
+        },
+        {
+          "source_id": "R120-MS-S-METTERMS-HTML",
+          "location": "Website terms: policy on automated copying and copyright/OGL"
+        }
+      ],
+      "text": "Met Office reports completion of cloud supercomputing transformation in November 2026, including initial service continuity and enhanced next-phase compute and a new managed archive replacing its Exeter archive. Buyer retains weather/climate science role; Microsoft supports cloud infrastructure, engineering, security and continuous operation. Article mentions about 1.8m cores and roughly 60 quadrillion calculations/sec and >50bn observations/day; these are approximate or role/process capability figures, not exact independently audited output attributable to Microsoft. Public-source operational milestone is useful context but source-specific operation/rights HOLD; no atomic metric or use eligibility."
+    },
+    {
+      "id": "R120-MS-C-COASTPAY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-COAST-HTML",
+          "location": "Procurement, Payment, Supplier, Contracting authority; Companies House and PPON IDs"
+        },
+        {
+          "source_id": "R120-MS-S-PAYMENTS-GUIDANCE-HTML",
+          "location": "Section 70 paras18–20, 26, 29–30"
+        }
+      ],
+      "text": "A named housing provider’s original statutory payment register specifies the Microsoft licensing renewal and one July 2026 paid amount, exact buyer and supplier company IDs. Original contract gross VAT-included value GBP325,206, net listed No data: no conversion or deduction attempted. Guidance establishes quarterly publication (threshold >GBP30,000 including VAT for relevant contracts); the group is a single actual below-quarter payment, not total spend or revenue. Direct contract/award notice original blocked 403, consolidated page drifted. Terms, expiry, licences, number users, delivery and independently verified binding held."
+    },
+    {
+      "id": "R120-MS-C-SCW24",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-SCW24-RECORD-JSON",
+          "location": "$.records[0].compiledRelease.buyer, tender, awards[0].date, value, suppliers, contractPeriod; $.license"
+        }
+      ],
+      "text": "Published buyer award notice: NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT; Microsoft Unified Enterprise Agreement 2024-25; named Microsoft Limited (GB-COH-01624297); award date 2024-02-23T00:00:00Z; published award GBP 72031; stated term {'startDate': '2024-02-27T00:00:00Z', 'endDate': '2025-02-26T23:59:59Z'}. Procurement method Call-off from a framework agreement. Nominal notice award and stated service term only, not actual spend, revenue, signed agreement, utilization or certain service delivery. Distinct from historical attachment HOLD, which remains untouched."
+    },
+    {
+      "id": "R120-MS-C-SCW25",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-SCW25-RECORD-JSON",
+          "location": "$.records[0].compiledRelease.buyer, tender, awards[0].date, value, suppliers, contractPeriod; $.license"
+        }
+      ],
+      "text": "Published buyer award notice: NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT; Microsoft Unified Support; named Microsoft Limited (GB-COH-01624297); award date 2025-02-26T00:00:00Z; published award GBP 91736.87; stated term {'startDate': '2025-02-27T00:00:00Z', 'endDate': '2026-02-26T23:59:59Z'}. Procurement method Call-off from a framework agreement. Nominal notice award and stated service term only, not actual spend, revenue, signed agreement, utilization or certain service delivery. Distinct from historical attachment HOLD, which remains untouched."
+    },
+    {
+      "id": "R120-MS-C-SCW26",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-SCW26-RECORD-JSON",
+          "location": "$.records[0].compiledRelease.buyer, tender, awards[0].date, value, suppliers, contractPeriod; $.license"
+        }
+      ],
+      "text": "Published buyer award notice: NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT; Microsoft Unified Support; named Microsoft Limited (GB-COH-01624297); award date 2026-02-18T00:00:00Z; published award GBP 91746.72; stated term {'startDate': '2026-02-27T00:00:00Z', 'endDate': '2027-02-26T23:59:59Z'}. Procurement method Call-off from a framework agreement. Nominal notice award and stated service term only, not actual spend, revenue, signed agreement, utilization or certain service delivery. Distinct from historical attachment HOLD, which remains untouched."
+    },
+    {
+      "id": "R120-MS-C-SCW23",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-P01",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-SCW23-RECORD-JSON",
+          "location": "$.records[0].compiledRelease.awards[0].suppliers[0].id, .value, .contractPeriod"
+        }
+      ],
+      "text": "FY23 named Microsoft supplier appears in public SCW notice (award GBP99603; 2023-02-27 to 2024-02-26), but identifier GB-COH-NF004188 conflicts with later GB-COH-01624297. HOLD identity, no binding, trend or cross-year comparable spend. Prior exact signed SCW attachment D15-MS-27 HOLD unchanged."
+    },
+    {
+      "id": "R120-MS-C-AWARD-LIMIT",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-M01",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M09",
+        "R72-MS-M13",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-SCW24-RECORD-JSON",
+          "location": "Compiled award value and contractPeriod"
+        },
+        {
+          "source_id": "R120-MS-S-SCW25-RECORD-JSON",
+          "location": "Compiled award value and contractPeriod"
+        },
+        {
+          "source_id": "R120-MS-S-SCW26-RECORD-JSON",
+          "location": "Compiled award value and contractPeriod"
+        },
+        {
+          "source_id": "R120-MS-S-OPEN-CONTRACTING-HTML",
+          "location": "Details: Open Contracting Data Standard"
+        }
+      ],
+      "text": "Repeated annual SCW notices suggest support procurement recurrence, not proof of rollover obligations, same scope, fixed commercial price escalation, continuous service, usage, or buyer intentions. Check signed agreements and variations and support results independently. No awards made ordinary actual monetary groups: commitment and actual balance/flow remain different measurement bases."
+    },
+    {
+      "id": "R120-MS-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25",
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F19",
+        "R72-MS-F31",
+        "R72-MS-P01",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO23-PDF",
+          "location": "Physical p4 OGL v3"
+        },
+        {
+          "source_id": "R120-MS-S-MO24-PDF",
+          "location": "Physical p4 OGL v3"
+        },
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "Physical p3 OGL v3"
+        },
+        {
+          "source_id": "R120-MS-S-METAOA-HTML",
+          "location": "OGL footer"
+        },
+        {
+          "source_id": "R120-MS-S-COAST-HTML",
+          "location": "OGL footer"
+        },
+        {
+          "source_id": "R120-MS-S-PAYMENTS-GUIDANCE-HTML",
+          "location": "OGL footer"
+        },
+        {
+          "source_id": "R120-MS-S-SCW23-RECORD-JSON",
+          "location": "$.license"
+        },
+        {
+          "source_id": "R120-MS-S-SCW24-RECORD-JSON",
+          "location": "$.license"
+        },
+        {
+          "source_id": "R120-MS-S-SCW25-RECORD-JSON",
+          "location": "$.license"
+        },
+        {
+          "source_id": "R120-MS-S-SCW26-RECORD-JSON",
+          "location": "$.license"
+        }
+      ],
+      "text": "Official annual reports, assessment, payment register and OCDS record originals explicitly state OGL v3 (third-party carve-outs still apply). Exact revision/whole-fact selectors and SHA captured. This is rights evidence, not Source authority, original independent review or canonical novelty; source-owner standing policy applied only by independent governance. Met Office website operational terms separate HOLD."
+    },
+    {
+      "id": "R120-MS-C-SCOPE",
+      "kind": "exception",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25",
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F13",
+        "R72-MS-F19",
+        "R72-MS-F22",
+        "R72-MS-F31",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-COAST-HTML",
+          "location": "Supplier and buyer Companies House IDs"
+        },
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "Physical p61 Note 10"
+        },
+        {
+          "source_id": "R120-MS-S-SCW26-RECORD-JSON",
+          "location": "Compiled supplier registered company identifier"
+        }
+      ],
+      "text": "Existing research subject Microsoft is supported at role level by direct buyer legal-name/identifier publication. Met Office disclosures name Microsoft without exact corporate registration; do not conflate Microsoft Limited, Corporation, Microsoft UK operations, other reseller, contracting or data-centre entities. Independent current accepted assessment unavailable. UK statutory accounts, global FY27 Q1 interim/issuer rights, group-to-UK reconciliation, Met Office FY26 original prior HOLD, prior SCW signed PDF, Coastline contract attachment and drift source remain held. Preserve ONS workbook HOLD."
+    },
+    {
+      "id": "R120-MS-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25",
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F08",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P07"
+      ],
+      "source_refs": [],
+      "text": "Propose Inside customer evidence drill-through: grouped year-end buyer prepayment bars with explicit stock unit and period; separate event chip for single July Coastline actual payment and contextual SCW awarded terms and dated Met Office operational completion. No mixed series, no connecting prepayment/award/payment amounts, no chart of provider revenue or forecast realized benefits. Operational source hold shown as exception, no service-performance score. Drill down to exact original report revision, note, original GBP and year-end scope or payment fields. No rendered change."
+    },
+    {
+      "id": "R120-MS-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25",
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F26",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P07"
+      ],
+      "source_refs": [],
+      "text": "Cross-industry ecosystem: UK weather/climate forecasting depends on hosted public cloud managed compute and archive infrastructure, NHS commissioning support on enterprise support procurement, housing on named software licensing. Service-role evidence only, not UK GVA, output, industry market share, provider turnover, or duplicate additive customer expenditure. Retain taxonomy/census review separate from enterprise role binding."
+    },
+    {
+      "id": "R120-MS-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R120-MS-G-MO23",
+        "R120-MS-G-MO24",
+        "R120-MS-G-MO25",
+        "R120-MS-G-COAST"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F26",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-M13",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [],
+      "text": "Independent review: replay annual accounts prepayment prose and annual-stock basis, legal counterparty identity and payment detail selectors, statutory reporting quarter, original displayed GBP unit and source rights/operation/lifecycle. Check canonical overlap, source eligibility, signed contract and current assessment readback before model/serve review. Seek Met Office current FY26 original access through governed route and measured service levels, realized outcomes, dependencies, audited Microsoft UK accounts and comparable interim; preserve previous held revisions."
+    },
+    {
+      "id": "R120-MS-C-HOLDS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F13",
+        "R72-MS-F15",
+        "R72-MS-F17",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F31",
+        "R72-MS-M05",
+        "R72-MS-M13",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P04",
+        "R72-MS-P05",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "source_refs": [],
+      "text": "Prior R114 Cafcass/MoJ transaction candidate claims and EA permit conditional licence exception retained, no repeat. Current FY26 Met Office report comparator HOLD, 4 already screened payment originals held, no reopened prior exact source. Direct Coastline notices blocked, consolidated page drift, current Q1/UK accounts held. No independent assessment/readback or model/serve status."
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R120-UKT-IP-rights-enabling-role",
+  "group_links": [
+    {
+      "group_id": "R120-UKT-G-FY2024-INCOME",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2024-BALANCE",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2024-CASHFLOW",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2024-FEE-MIX",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2024-WORKFORCE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2025-INCOME",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2025-BALANCE",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2025-CASHFLOW",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2025-FEE-MIX",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2025-WORKFORCE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2026-INCOME",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2026-BALANCE",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2026-CASHFLOW",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2026-FEE-MIX",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ]
+    },
+    {
+      "group_id": "R120-UKT-G-FY2026-WORKFORCE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R120-UKT-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-15",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p3; statutory report and accounting duties"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p3; governing statutory report"
+        },
+        {
+          "source_id": "R120-UKT-S-growth26-html",
+          "location": "Introduction and The role of IPO"
+        }
+      ],
+      "text": "The Patent Office is the statutory legal reporting body; Intellectual Property Office is its operating name. Official FY24/25 accounts identify DSIT executive agency status; July 2026 growth report identifies its trading-fund status and its statutory reporting under section 21 Intellectual Property Act 2014. Examine/grant rights, maintain registers, resolve disputes, develop policy and cooperate internationally. These are IP registration and administration enablers across industries, not an IP-design/licensing supplier or a new enterprise Twin. Current sponsorship after machinery changes is separately unverified."
+    },
+    {
+      "id": "R120-UKT-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-UKT-G-FY2024-FEE-MIX",
+        "R120-UKT-G-FY2025-FEE-MIX",
+        "R120-UKT-G-FY2026-FEE-MIX",
+        "R120-UKT-G-FY2024-INCOME",
+        "R120-UKT-G-FY2025-INCOME",
+        "R120-UKT-G-FY2026-INCOME"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p111 / printed p109, Note 3(a) FY current column, signed £000"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p99 / printed p97, Note 3(a) FY current column, signed £000"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p114 / printed p112, Note 3(a) FY current column, signed £000"
+        }
+      ],
+      "text": "Audited customer contract revenue FY24/25/26 £154.597m/161.540m/180.612m; patent category £83.854m/86.286m/90.658m, trade marks £62.302m/66.726m/81.862m, designs £8.441m/8.528m/8.092m. Three categories reconcile exactly to customer-contract revenue. Patent totals comprise application/search/examination, renewals for UK patents, UK European patent renewals and other. Fee receipts/recognition are not invention revenue or licence payments to patent owners, not UK market output, not GVA."
+    },
+    {
+      "id": "R120-UKT-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-UKT-G-FY2024-INCOME",
+        "R120-UKT-G-FY2025-INCOME",
+        "R120-UKT-G-FY2026-INCOME",
+        "R120-UKT-G-FY2024-BALANCE",
+        "R120-UKT-G-FY2025-BALANCE",
+        "R120-UKT-G-FY2026-BALANCE",
+        "R120-UKT-G-FY2024-CASHFLOW",
+        "R120-UKT-G-FY2025-CASHFLOW",
+        "R120-UKT-G-FY2026-CASHFLOW"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical pp100,101,102 current annual financial statements"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical pp87,88,89 current annual financial statements"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp102,103,104 current annual financial statements"
+        }
+      ],
+      "text": "Operating surplus before financing/dividend FY24/25/26 £5.866m/4.346m/26.166m. Intangible asset carrying amount £67.022m/83.315m/92.277m; investing cash paid to acquire intangible assets £20.567m/16.770m/10.826m as signed outflow. Actual net cash inflow from operations £18.285m/8.559m/30.752m. Separate accounting balances, service income and cash flow: do not equate entire intangible value/purchases with One IPO programme expenditure or actual software investment benefits."
+    },
+    {
+      "id": "R120-UKT-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-UKT-G-FY2024-INCOME",
+        "R120-UKT-G-FY2025-INCOME",
+        "R120-UKT-G-FY2026-INCOME"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p17 Income; p34 Financial sustainability principal risks"
+        }
+      ],
+      "text": "Annual report FY26 attributes part of recognised income change to customer early renewals before 1 April 2026 fee changes: about £7m brought forward, not a permanent change to underlying base. FY26 report states average fee rise 25% (not each fee). Do not subtract approximate amount to invent adjusted income or extrapolate price elasticity; fee schedules, timing and actual later accounts not captured."
+    },
+    {
+      "id": "R120-UKT-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R120-UKT-G-FY2024-WORKFORCE",
+        "R120-UKT-G-FY2025-WORKFORCE",
+        "R120-UKT-G-FY2026-WORKFORCE"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p84 Average number of persons employed – Audited, total and separate agency/contract line"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p71 Average number of persons employed – Audited, total and separate agency/contract line"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p78 Average number of persons employed – Audited, total and separate agency/contract line"
+        }
+      ],
+      "text": "Audited average FTE totals FY24/25/26 1,622 / 1,673 / 1,662; separate agency/contract staff line 98 / 109 / 136. Report labels average persons employed including agency/contract staff and secondment. Do not add agency line to total or transfer to employment of the whole technology industry. The table population and separate line relation require review before using staffing mix."
+    },
+    {
+      "id": "R120-UKT-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p29 three rows and snapshot note"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p20 Figure 3 table current/comparative FY and snapshot note"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p21 Figure 3 table current/comparative FY and snapshot note"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-html",
+          "location": "Figure 3 HTML 2025/25 header typo; see C15"
+        }
+      ],
+      "text": "FY24/25/26 patent application input snapshots 19,671 / 19,185 / 25,144; searches 16,398 / 16,052 / 17,198; examination requests 12,976 / 12,623 / 12,472. Subsequent FY25 comparator revises FY24 to 19,680 / 16,365 / 12,948; preserve previous and subsequent values distinct. Figure captions and narrative describe input snapshots, not completed work or unique patents/customers; FY26 PDF column correct vs wrong FY HTML header (C15). No closed typed patent-count predicate."
+    },
+    {
+      "id": "R120-UKT-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p29 performance paragraphs"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p21 performance paragraphs"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p22 performance paragraphs"
+        }
+      ],
+      "text": "First-examination late backlog over 42-month standard year-end FY24/25/26: 1,536 / 2,332 / 4,323 cases. FY24 94% of accelerated search/publication/examination requests within two months, FY25 90% within two months, FY26 90% within two months and five days (missed standard). FY25 90% IPO-completed searches met six-month standard while EPO-contracted cases did not; FY26 90% of searches within six months six days. Reported outcomes and changing population/time bounds, not exact comparable SLA series, not generic open/closed cases or aggregate market service quality."
+    },
+    {
+      "id": "R120-UKT-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p29 EPO work, older searches and examiner search tool paragraphs"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical pp20–21 search outsourcing and service standards"
+        }
+      ],
+      "text": "European Patent Office (EPO) named by FY24/25 accounts as external search-work provider. FY24 reported one IPO search older than six months at year-end plus four contracted to EPO; training and recruitment of examiners alongside EPO external work; FY25 some work contracted while new examiners train, EPO cases did not meet six-month target. Actual service dependency role only; no full signed agreement, current volume/price/spend, exclusivity, award or procurement intent."
+    },
+    {
+      "id": "R120-UKT-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp28,34 One IPO performance and risk; 2026-04-01 public launch"
+        },
+        {
+          "source_id": "R120-UKT-S-oneipo-html",
+          "location": "Updated 1 April 2026, Our new patents services; next steps and programme investment wording"
+        },
+        {
+          "source_id": "R120-UKT-S-roadmap-html",
+          "location": "17 September 2026 introduction; what we have done; next/later roadmap"
+        }
+      ],
+      "text": "One IPO patents service: positive Government Digital Service assessment preceded 1 April 2026 public launch; reported pilot over two years, now apply/manage, tracking/renewal and ownership-transfer communication via authenticated account. FY26 report explicitly says broader trade marks/designs/tribunals next phase slowed to stabilise service; common technologies planned, not deployed beyond patents. Search tool FY26 around 39,500 users and over 153,000 searches are approximate threshold counts, not unique accounts or actual proven innovation outcomes. API bulk access, AI search and monitoring enhancements were groundwork/planned, not live. £100m-plus programme intention in guidance is not an actual cost."
+    },
+    {
+      "id": "R120-UKT-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-hub26-html",
+          "location": "9 June 2026 press release: launch, purpose, intended users"
+        },
+        {
+          "source_id": "R120-UKT-S-growth26-html",
+          "location": "The role of IPO; policy and innovation/growth reporting"
+        }
+      ],
+      "text": "IPO launched Knowledge Asset Management Hub 9 June 2026 for universities and research institutions to support identification, protection and commercialisation of knowledge assets. This is research ecosystem support service and reported launch, not named contractual recipients, technology transfer volume, investment or financial/innovation outcome."
+    },
+    {
+      "id": "R120-UKT-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "Table 1 Patents, CY2023–25 rows and Notes 1/2; Patents text re publication/grants and service change"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25-html",
+          "location": "Publication landing, caution: not a sole innovation or inventorship measure"
+        }
+      ],
+      "text": "Calendar year data (not fiscal snapshots): IPO CY2023/24/25 applications 19,964 / 18,956 / 22,701; publications 11,701 / 11,068 / 11,154; grants 8,377 / 8,228 / 5,522. Table 1 covers direct UK and Patent Cooperation Treaty filings; application and grant vintages differ, with typically 18-month application-to-publication delay. IPO reports implementation of its new patents service beginning Aug 2025 reduced publication capacity temporarily; reported causal attribution by operator not independent. Cannot divide grants by same-year applications as success rate or attribute to UK technology inventorship."
+    },
+    {
+      "id": "R120-UKT-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-16",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "Table 1 Trade marks/designs, Notes 1/3/4; Patents top applicant text; §6 name and address consistency"
+        }
+      ],
+      "text": "CY2023/24/25 trade mark applications 163,725 / 173,180 / 203,194 and registrations 143,513 / 156,596 / 177,093; designs applications 81,215 / 77,486 / 79,542 and registrations 77,254 / 74,619 / 73,774. CY25 reported top 50 nonprivate applicants 19.9% of patent applications; named Jaguar Land Rover Limited 2.0% (IPO administrative figures; company-name probabilistic grouping, not market share or customer contract, not a new profile). Distinguish domestic route from residence, use registered right populations not unique enterprises."
+    },
+    {
+      "id": "R120-UKT-C13",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-12",
+        "UKT-13",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp17,21–22,28 and 102"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "Table 1; Patents publication/grants narrative; §6"
+        }
+      ],
+      "text": "The two sets of annual tables answer different questions: administrative intake at time of fiscal report, later calendar cohort counts, and audited revenue recognition/cash. Rising filings alongside later grant/output bottleneck and timing of fees suggest research into operational capacity, renewal timing and process transformation; no causal productivity, sector GVA, financial projection or named commercial need, and no automatic technology force score."
+    },
+    {
+      "id": "R120-UKT-C14",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-13",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "Patents text: first domestic increase vs later majority paragraph; Table 1 and §6; Data links"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25-html",
+          "location": "XLSX attachment listing, not downloaded"
+        }
+      ],
+      "text": "The CY25 HTML patents prose gives conflicting domestic applications 15,460 and 15,443 against total 22,701, latter described as 68.0%; CY24 11,093 domestic and 7,860 international sum 18,953, not Table 1 total 18,956. Preserve selectors as a discrepancy not reconcile silently or derive a clean domicile partition. Top-applicant address may be headquarters or correspondence location, not invention site. Need original correction or publisher clarification; data download XLSX held/not accessed."
+    },
+    {
+      "id": "R120-UKT-C15",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-13",
+        "UKT-16",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical pp29–31 fiscal administration snapshots"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical pp20–22 comparator snapshots"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp21,23–24 snapshot tables and WIPO footnote"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-html",
+          "location": "Figure 3 current heading 2025/25; finance tables separate"
+        }
+      ],
+      "text": "FY24 patent snapshots differ from subsequent FY25 comparator (C06), as do trade mark/design snapshots. FY26 PDF Figure 3 first heading 2025/26 and its fiscal context are clear; HTML shows 2025/25 typo. FY26 FY trade marks national/international 183,512/29,035, total 212,547, note 661 delayed WIPO filings added 1 Apr 2026; preserve as published, do not reclassify or calculate a corrected count. FY24 designs total 81,115 vs FY25 comparator 81,102; FY24 national/international 66,057/15,062 sum 81,119, preserve original discrepancy. No corrected candidate row. Annual audited financial comparator checks separate."
+    },
+    {
+      "id": "R120-UKT-C16",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical pp101–102 financial position and cash flow"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical pp88–89 comparator, separate asset classifications"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p104 net decrease line and opening/closing balances"
+        }
+      ],
+      "text": "FY24 PPE £23.085m is subsequently shown as separate FY24 comparator £21.873m PPE and £1.212m right-of-use assets in FY25 accounts. FY24 investing cash PPE purchase (£0.539m) similarly presented as £0.520m PPE and £0.019m right-of-use in FY25 comparator. FY26 net change in cash line is labelled net decrease but value +£14.555m and opening/closing balances confirm increase, no silently fixed predicate. No typed balance/cash group uses these fields. All 58 selected preceding-year comparator positions in FY25/26 statements agree with prior-year current columns; need independently review accounting presentation and current-year cash sign."
+    },
+    {
+      "id": "R120-UKT-C17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-interim26-html",
+          "location": "Documents and Details, Excel attachment only"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25-html",
+          "location": "Documents, HTML and XLSX attachment"
+        },
+        {
+          "source_id": "R120-UKT-S-withdrawn-html",
+          "location": "Withdrawal notice 27 March 2026"
+        }
+      ],
+      "text": "November 2026 latest monthly official-statistics release dated 17 Dec 2026 offers XLSX only; no access/download or value asserted. CY25 detailed downloadable XLSX likewise held; actual published HTML Table 1 retained only. No latest FY27 statutory interim financial statement found, no invented FY27 metrics; partial evidence remains. Site about page changed bytes across captures; no use of unstable original. Withdrawn 10 Sep 2025 One IPO overview explicitly withdrawn 27 Mar 2026; historical lifecycle HOLD and no current guidance reliance. Current trusted accepted certification assessment unavailable, query-bearing ONS workbook untouched."
+    },
+    {
+      "id": "R120-UKT-C18",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-20",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-growth26-html",
+          "location": "The role of IPO, international system"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "§§1–3, 6, top applicant and scope"
+        },
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p29 EPO search role; p111 revenue note"
+        }
+      ],
+      "text": "P6.1 separate rights registry and patent examination, IP applicants/owners, legal agents and external examiner role; IP administrative fee flows cross sectors and must not be combined with inventor royalties or reported technology GVA. Direct applicant role (e.g. JLR) and EPO service dependency evidence only. Patent Office role is not new profile or claim of primary SIC; independent review against central-government overlap and distinct Technology role census required."
+    },
+    {
+      "id": "R120-UKT-C19",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp17,21–24,28,34,114"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "Table 1 and limitations"
+        },
+        {
+          "source_id": "R120-UKT-S-roadmap-html",
+          "location": "Published 17 Sep 2026 what done vs planned"
+        }
+      ],
+      "text": "Propose Landscape two separate panels annual £m acknowledged statutory fees by right category and fiscal backlog counts (not industry money); separate calendar patent application/publication/grant series labelled intake versus output not conversion. Show FY24 comparator variation and missing latest period; no line bridging calendar/fiscal dates. Inside applicant/representative → IPO registry/examiner → optional EPO search role → registry output, One IPO current launch versus planned future functionality; no flow weights, contracted spend or current contractual terms. Forces explain reported backlog/capacity and fee timing mechanisms with qualifiers; no scores/forecasts. Evidence drill-down to exact PDF pages/HTML rows/operation rights. No served change."
+    },
+    {
+      "id": "R120-UKT-C20",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical pp3,17,21–24,28,34,102–104,114"
+        },
+        {
+          "source_id": "R120-UKT-S-facts25data-html",
+          "location": "§§1–3 and 6"
+        },
+        {
+          "source_id": "R120-UKT-S-interim26-html",
+          "location": "Latest November statistics listing and unsupported XLSX"
+        }
+      ],
+      "text": "Independent reviewer replay current FY source pages, rights/purpose and exact scopes, check financial comparators and revised admin cohorts, confirm current legal sponsorship and actual material applicant/supplier universe, current EPO contract terms/volumes and FY27 actual interim, obtain publisher correction and permitted non-XLSX interim. Test statutory role against central-government overlap and existing technology identity, reconcile fiscal vs calendar data, native explanation and served proof; accepted certification assessment unavailable, continue gap-led. No source, canonical, model or certification closure asserted."
+    },
+    {
+      "id": "R120-UKT-C21",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-06",
+        "UKT-15",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-UKT-S-ara24-pdf",
+          "location": "Physical p3 ordered print date; p130 Crown copyright and OGL"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-pdf",
+          "location": "Physical p3 ordered print date; p116 Crown copyright and OGL"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-pdf",
+          "location": "Physical p3 ordered print date; p132 Crown copyright and OGL"
+        },
+        {
+          "source_id": "R120-UKT-S-ara24-html",
+          "location": "Publication date heading and publication-specific copyright/OGL v3.0 statement"
+        },
+        {
+          "source_id": "R120-UKT-S-ara25-html",
+          "location": "Publication date heading and publication-specific copyright/OGL v3.0 statement"
+        },
+        {
+          "source_id": "R120-UKT-S-ara26-html",
+          "location": "Publication date heading and publication-specific copyright/OGL v3.0 statement"
+        }
+      ],
+      "text": "All three annual PDF originals explicitly permit Open Government Licence reuse, and their corresponding official HTML editions carry v3.0 Crown copyright notices. Research candidate extraction only; third-party images excluded. Exact captures, immutable digests and selectors recorded; independent Source owner permitted operation, purpose/audience, effective lifecycle and original review mandatory. PDF printing dates and HTML publication dates separately preserved (FY24 21 November print vs 22 November HTML publication). No Source permission conferred."
+    }
+  ]
+}
