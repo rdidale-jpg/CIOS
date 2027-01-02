@@ -1,0 +1,807 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R118-UKG-UKSA-statistical-system",
+  "group_links": [
+    {
+      "group_id": "R118-UKG-G-FY2024-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2024-CASH",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2024-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2024-PROGRAMME",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2025-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2025-CASH",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2025-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2025-PROGRAMME",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2026-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2026-CASH",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2026-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R118-UKG-G-FY2026-PROGRAMME",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R118-UKG-C-REMIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "Printed/PDF pp16–18, Purposes and activity, Statutory Framework and Objective; Functions, GSS, ONS and OSR"
+        }
+      ],
+      "text": "UKSA is the independent statutory non-ministerial department established under Statistics and Registration Service Act 2007, formally assumed powers 1 April 2008, and reports to the four UK legislatures. ONS is statistics production executive arm; OSR is independent statutory regulatory arm, with statutory separation of production and assessment; Director General for Regulation reports direct to Authority Chair and issues its own performance report. UKSA provides professional oversight of GSS (network across departments and devolved governments), not consolidation of GSS. Prior Cabinet Office D17-CO-01 relationship mention is not reissued. Distinct from an official SIC classification or a new Enterprise Twin."
+    },
+    {
+      "id": "R118-UKG-C-ACCRUAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2026-ACCRUAL"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p124/PDF129 Statement of comprehensive net expenditure current-year 2023/24"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p127/PDF132 Statement of comprehensive net expenditure current-year 2024/25"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p153/PDF153 Statement of comprehensive net expenditure current-year 2025/26"
+        }
+      ],
+      "text": "FY24/25/26 gross statutory expense £408.897m/412.216m/434.719m; operating income credit £34.613m/28.946m/33.179m; net operating expense £374.284m/383.270m/401.540m; net expense after finance £374.584m/383.561m/401.875m. Separate comprehensive net expense after revaluation £374.320m/383.322m/401.200m. Preserve arithmetic, sign and funding distinctions; net expense not contribution to GDP, not government total. Current original years only."
+    },
+    {
+      "id": "R118-UKG-C-CASH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2026-CASH"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p126/PDF131 Statement of cash flows current column"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p129/PDF134 Statement of cash flows current column"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p155/PDF155 Statement of cash flows current column"
+        }
+      ],
+      "text": "Supply from Consolidated Fund current-year financing £362.110m/390.759m/401.866m FY24–26; not revenue; signed net operating cash £-360.506m/-376.892m/-386.987m and net investing cash £-11.583m/-13.680m/-12.298m. Cash PPE/Intangible acquisitions separate from accrual cost and depreciation. FY24 £28.5m advances/repayments to Contingency Fund offset; financing subtotal also includes lease principal and interest. Do not aggregate with budgets or tax receipts."
+    },
+    {
+      "id": "R118-UKG-C-WORKFORCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2026-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p140/PDF145 Note 3 staff numbers; p96/PDF101 audited staff report"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p143/PDF148 Note 3 staff numbers; p99/PDF104 audited staff report"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p170/PDF170 Note 3 staff numbers; p122/PDF122 audited staff report"
+        }
+      ],
+      "text": "FY24/25/26 departmental average monthly total payroll FTE 5,328/4,916/5,214 (permanent 5,067/4,765/5,012; others 261/151/202). Not headcount at 31 March; not staff of GSS generally, nor UK statistical sector employment or productivity. Staff costs and service capacity not evidence of measured outcomes."
+    },
+    {
+      "id": "R118-UKG-C-PROGRAMMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p141/PDF146 Note 4 Programme costs FY24"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p144/PDF149 Note 4 Programme costs FY25"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p172/PDF172 Note 4 Programme costs FY26; p173 external audit note"
+        }
+      ],
+      "text": "Programme cost components constrain enabling dependencies without alleging suppliers: GBP million FY24/25/26 IT 44.703/49.355/47.675, survey delivery payments 13.209/18.350/17.036, incentives 3.262/3.915/5.736, contractors 4.183/1.888/2.342, consultancy 10.280/6.064/3.440, external audit fees 0.137/0.142/0.147, telecom 1.306/1.559/1.374, external training 1.755/2.304/2.048. Reported actual expense, no contracts/volumes/beneficiaries from categories. Note FY26 audit note states no non-audit payments FY25/26, not procurement award."
+    },
+    {
+      "id": "R118-UKG-C-CUSTOMER-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p145/PDF150 Note 5 Income, FY25 service external/public-sector customer analysis; comparator FY24"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p173/PDF173 Note 5 Income, FY26 service external/public-sector customer analysis; grant note"
+        }
+      ],
+      "text": "FY25/FY26 Note 5 positive income analysis: customer contracts external £5.947m/10.102m and public-sector £15.243m/12.625m, total £21.190m/22.727m; all income external £9.035m/15.123m and public-sector £19.911m/18.056m; of FY26 reported external £15.123m, £6.570m ESRC grant for Administrative Data Research. Public body ESRC included in reported external categorisation; not private-sector revenue or separate addition. FY26 other income includes statistical data provision, shared site, ad hoc requests, secondee costs and other goods/services. Not buyer intentions, service-contract inventory or all stakeholder use; FY24 original lower table header held."
+    },
+    {
+      "id": "R118-UKG-C-SEGMENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p168/PDF168 Note 2 reportable segments by DG Command; p169 reconciliation to statutory net expense"
+        }
+      ],
+      "text": "FY26 actual DG management reporting gross £423.647m, net £390.468m, FY25 re-presented £397.955m and £369.009m. FY26 gross segments: corporate services £45.119m, Data Capability £115.244m, National Statistician £14.676m, OS Regulation £3.209m, Population/Census/Social statistics £49.330m, Surveys/Economic Statistics £196.069m; note2 FY25 re-presented comparisons differ from earlier reports. Statutory group retains additional reconciling items. Do not add management totals beside group costs, or equate segments with independent entities, official SIC or GVA. No forced segment series without independently reconciled population."
+    },
+    {
+      "id": "R118-UKG-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "pp16–19/PDF16–19 Purposes and Activity, GSS/ONS/OSR and strategy; pp9–13 chair and chief executive report"
+        }
+      ],
+      "text": "FY26 report records Ian Diamond resignation 9 May 2025, Emma Rourke acting from that date then vacating interim National Statistician 19 December 2025. Following Devereux review 26 June 2025, temporary split between National Statistician and Permanent Secretary with ONS responsibility; Darren Tierney appointed Permanent Secretary and Accounting Officer 11 August 2025, took Chief Executive functions following December vacancy. Report describes National Statistician post vacant then, not a January 2027 assertion. Board agreed new statistical-system priorities October 2025; future strategy/plan and outcomes are not assumed delivered."
+    },
+    {
+      "id": "R118-UKG-C-TECH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p171/PDF171 Note 3 capitalised staff costs and new asset Cloud Analytical Platform; p19 ONS strategy"
+        }
+      ],
+      "text": "FY26 Note 3 Cloud Analytical Platform capitalised staff costs £1.808m/30 FTE, re-presented FY25 £0.965m/40 FTE, reported consolidation of Platform Delivery (IDSP) and Core Service Design and Architecture (IDSP) assets; change of intended use from external data access towards key internal statistical priorities. Data Management and SBR separately £2.919m/24 FTE (FY26). Not a total system cost, new contract or named cloud supplier; do not add staff capitalization to statutory staff cost without basis; no measured benefit assumed."
+    },
+    {
+      "id": "R118-UKG-C-REGULATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "pp9–11/PDF9–11 chair’s foreword and OSR code; p18 OSR statutory separation; p19 strategy"
+        }
+      ],
+      "text": "FY26 report describes updated Code of Practice for Statistics in November 2025 expanding public use of statistics, data and analysis. OSR as independent assurance/regulatory arm separate from statistical production; public challenges and oversight, not direct commercial activity. Head of Internal Audit limited opinion reported for FY26, not a certification decision or evidence of no controls. ONS strategy and performance need measured outcomes and caveats before any Forces model."
+    },
+    {
+      "id": "R118-UKG-C-POSITION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p125/PDF130 Statement of financial position as at 31 March 2024"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p128/PDF133 Statement of financial position as at 31 March 2025"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p154/PDF154 Statement of financial position as at 31 March 2026"
+        }
+      ],
+      "text": "Balance sheet stocks as of FY24/25/26 end dates, not annual flows: total assets £86.922m/88.886m/93.169m; PPE £13.525m/15.984m/16.822m; right-of-use assets £27.578m/26.012m/24.481m; intangibles £18.575m/21.704m/24.784m; cash £5.123m/0.547m/0.615m; equity £15.831m/27.986m/28.737m. Context only: avoid forcing instantaneous monetary stock through annual-period monetary group contract, no annual investment or GVA inference."
+    },
+    {
+      "id": "R118-UKG-C-SOURCE-TYPO-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "p142/PDF147 Note 5 lower service-customer breakdown header 2021/22 and 2020/21"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "p145/PDF150 Note 5 lower table explicitly 2024/25 and 2023/24"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "p155/PDF155 Statement of cash flows comparative header 2025/25; p170 Note 3 gross/net text"
+        }
+      ],
+      "text": "FY24 lower Note 5 printed periods 2021/22, 2020/21 even though totals £34.613m and £224.528m align FY24/FY23 main table; FY25 comparative shows FY24 explicitly, but original header conflict remains, no silently repaired row. FY26 cash flow comparative header prints 2025/25; actual FY26 column and separate FY25 original are clear. FY26 Note 3 prose labels £322.655m as net cost while table gross £322.655m and post-recovery net £321.835m; retain this discrepancy; gross statutory staff costs only in atomic group. Independent exact source review/revalidation."
+    },
+    {
+      "id": "R118-UKG-C-SCOPE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "pp16–19 statutory perimeter; pp168–169 segment re-presentation; p171 cloud asset restructuring"
+        }
+      ],
+      "text": "Independent current certification assessment/readback unavailable. Full role-by-government/devolved population, separate ONS and OSR service scope, GSS staff and elimination, actual FY27 same-perimeter reporting, current appointments, complete client/supplier contract inventory, independent statistical quality/service outcomes, exact economic contribution and changed segment/capital series remain missing or held. Preserve query-bearing ONS workbook hold, no Source admission/rights grant or inference of source status from public OGL, no new scope."
+    },
+    {
+      "id": "R118-UKG-C-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "pp16–19 functions and strategy; pp153–155 statutory accounts; pp168–173 reconciliation and notes"
+        }
+      ],
+      "text": "Statistical evidence production/quality assurance is government-wide infrastructure rather than a commercial operator. Separate institutional/legal UKSA extent, reporting GSS professional network, ONS production, and OSR regulator. Intergovernmental service revenue and financing need elimination for whole-government accounts; gross budget, procurement spend, statistics outputs and economic GVA have distinct measures. Programme costs and strategic reform are only dependency/pressure clues, not commercial opportunities, contracts, measured outcomes, supply risk scores or product views."
+    },
+    {
+      "id": "R118-UKG-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-UKG-S-uksa24",
+          "location": "pp124–126/PDF129–131 accounts; p140/FTE; p141 programme costs"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa25",
+          "location": "pp127–129/PDF132–134 accounts; p143/FTE; p144 programme costs"
+        },
+        {
+          "source_id": "R118-UKG-S-uksa26",
+          "location": "pp16–19 remit; pp153–155 accounts; pp168–173 segmentation/data/other notes"
+        }
+      ],
+      "text": "Landscape: directed role map four legislatures, UKSA oversight, ONS production and separate OSR regulation, GSS professional network not owned/consolidated. Inside: three same-basis year expense-to-net bridge, separate cash Supply and FTE chart, selected cost notes nonadditive; evidence drill into exact page/row/date/unit original. Forces: dated governance and data-asset change, with held currentness and no performance inference. No P6.1 mosaic area or SIC allocation without accepted actual UK contribution; suppress held and conflicting rows."
+    },
+    {
+      "id": "R118-UKG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [],
+      "text": "Independently verify exact UK Central Government role binding, Source original rights/purpose/audience/operations/currentness, novelty, actual same-perimeter FY27 report if applicable, statutory / budget / UK GVA partitions and segment reconciliation. Obtain independent current assessment, complete Government/statistical service role census, client/supplier technology dependencies and operation, measured service quality outcomes, model/readback and certification. Preserve historic government evidence and ONS workbook hold."
+    }
+  ]
+}

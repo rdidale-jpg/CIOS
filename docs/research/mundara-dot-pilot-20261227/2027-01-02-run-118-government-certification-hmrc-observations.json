@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "id": "R118-HMRC-F001",
+      "enterprise": "HM Revenue & Customs",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_closed",
+          "scope": "HMRC civil tax dispute Alternative Dispute Resolution (ADR) service, annual closure flow",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Reported annual number of ADR cases closed; includes applications from a previous tax year, not the application-year cohort or only resolved cases",
+          "unit": "cases",
+          "value": "367"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "HTML XPath //*[@id='table-14-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2023-24 column: 367 (note 1), unit case count; below-table note: prior-tax-year applications."
+        }
+      ]
+    },
+    {
+      "id": "R118-HMRC-F002",
+      "enterprise": "HM Revenue & Customs",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_closed",
+          "scope": "HMRC civil tax dispute Alternative Dispute Resolution (ADR) service, annual closure flow",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Reported annual number of ADR cases closed; includes applications from a previous tax year, not the application-year cohort or only resolved cases",
+          "unit": "cases",
+          "value": "521"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "HTML XPath //*[@id='table-9-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2024-25 column: 521 (note), unit case count; below-table note: prior-tax-year applications."
+        }
+      ]
+    },
+    {
+      "id": "R118-HMRC-F003",
+      "enterprise": "HM Revenue & Customs",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_closed",
+          "scope": "HMRC civil tax dispute Alternative Dispute Resolution (ADR) service, annual closure flow",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Reported annual number of ADR cases closed; includes applications from a previous tax year, not the application-year cohort or only resolved cases",
+          "unit": "cases",
+          "value": "533"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "PDF physical p123 (printed p121), Table 10 Alternative dispute referrals, Cases closed row, 2025-26 column: 533 superscript 1, unit case count; footnote 1 includes applications from a previous tax year."
+        }
+      ]
+    }
+  ]
+}

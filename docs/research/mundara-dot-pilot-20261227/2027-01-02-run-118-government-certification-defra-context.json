@@ -1,0 +1,692 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R118-D",
+  "group_links": [
+    {
+      "group_id": "R118-D-CY23-ODA-TOTAL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R118-D-CY24-ODA-TOTAL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R118-D-CY25-ODA-TOTAL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R118-D-CY23-ODA-CHANNELS",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-M02",
+        "R76-DEF-M20"
+      ]
+    },
+    {
+      "group_id": "R118-D-CY24-ODA-CHANNELS",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-M02",
+        "R76-DEF-M20"
+      ]
+    },
+    {
+      "group_id": "R118-D-CY25-ODA-CHANNELS",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-M02",
+        "R76-DEF-M20"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R118-D-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-LAND25",
+          "location": "Accredited official statistics; Documents exact ADD25, STD25, N25 URLs; dates and OGL v3 footer"
+        },
+        {
+          "source_id": "R118-D-S-LAND24",
+          "location": "Accredited official statistics; Documents STD24 ODS; dates and OGL v3 footer"
+        },
+        {
+          "source_id": "R118-D-S-CORR25",
+          "location": "Title/date, correction notice and OGL footer"
+        }
+      ],
+      "text": "FCDO accredited official statistics release initially dated 17 September 2026 and updated 4 November 2026. Attached original ODS explicitly carries correction notes dated 28 October 2026. Prior 2024 release published 18 September 2025; publisher page updated 26 September 2025. Both captured exact publisher pages identify the specific attachments and public OGL v3.0 except separately stated terms. These are candidate source revision and rights observations, not a CIOS Source grant, canonical binding, purpose/audience permission or live eligibility proof."
+    },
+    {
+      "id": "R118-D-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F22",
+        "R76-DEF-M01",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "pp5–6 release, key concepts; pp12–14 provider and delivery mechanism; pp31–34 notes 9.1–9.7"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp5–6 introduction, p23–25 What is Defra ODA and portfolio"
+        }
+      ],
+      "text": "FCDO’s SID is a UK official statistical reporting route classifying ODA expenditure by provider and delivery mechanism. Defra is one provider, administering programmes for poverty reduction, climate and biodiversity outcomes, including gender equality obligations. The Defra ODA annual results report describes applicable international development legislation and its reporting framework; this is programme mandate evidence, not a legal determination. SID covers calendar years/current prices, cash-period data reporting and the OECD DAC grant-equivalent ODA measure since 2018; Defra programme results report on financial-year periods. This is neither the department’s consolidated accounts nor the UK recipient/geographic economic boundary."
+    },
+    {
+      "id": "R118-D-C-TOTAL-CORROBORATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A3 B14; AE14/AF14 CY2023, AG14/AH14 CY2024, AI14/AJ14 CY2025; row4 units; A42 rounding"
+        },
+        {
+          "source_id": "R118-D-S-STD24",
+          "location": "Table_3 B14, E4/E14 CY23 and G4/G14 CY24; A37 rounding"
+        },
+        {
+          "source_id": "R118-D-S-STD25",
+          "location": "Table_3 B14, E4/E14 CY24 and G4/G14 CY25; A38 rounding"
+        }
+      ],
+      "text": "Latest official reported Defra provider expenditure £165m (CY2023), £186m (CY2024) and £193m (CY2025); STD24 and STD25 independently display the overlapping totals unchanged. Table_A3 shows corresponding shares of total reported UK ODA as 1.08%, 1.32% and 1.47%, not commercial market share, profitability, cost of provider services or UK GVA. Percentages retained contextual because their semantic route and denominator need independent verification. No synthetic ratios, extra duplicate groups or unrounded precision promoted."
+    },
+    {
+      "id": "R118-D-C-CHANNEL-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS",
+        "R118-D-CY25-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-M05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A2 A1/B14, CI–CY row4 headers and row14; A42 Note 1, A52–A53 Notes 11–12"
+        },
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "pp13–14 delivery mechanism classification; pp25–26 core funding"
+        }
+      ],
+      "text": "Delivery channels distinguish earmarked bilateral spend delivered through multilateral bodies, other bilateral spend and core multilateral contributions. Multilateral institutional partners do not imply commercial suppliers, contract spend, procurement or named recipient-level transactions. Provider total and channel partition represent the same flow by different cuts; never add them as separate expenditures. Current reported calendar-year channel positions are captured on the relevant grouped candidates; actual private customer/supplier census and delivery contracts are not proven."
+    },
+    {
+      "id": "R118-D-C-CHANNEL-REVALIDATION",
+      "kind": "analysis",
+      "group_ids": [
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-M02",
+        "R76-DEF-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-STD24",
+          "location": "Table_10 B14, I4/I14,K4/K14,M4/M14 2023; O4/O14,Q4/Q14,S4/S14 2024; rounding A37"
+        },
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A2 B14, CI14/CK14/CM14 2023, CO14/CQ14/CS14 2024; Notes A14/B14; row4, A42, A52"
+        },
+        {
+          "source_id": "R118-D-S-STD25",
+          "location": "Table_10 B14; I14/K14/M14 CY24; A44 Note7; Notes A6/B6"
+        },
+        {
+          "source_id": "R118-D-S-CORR25",
+          "location": "Publisher corrections statement"
+        }
+      ],
+      "text": "Historical 2024-release standard table displayed 2023 channel values £58m/£89m/£18m; current corrected additional table displays £59m/£88m/£18m. 2024 historical values £45m/£127m/£14m vs current £45m/£126m/£14m. Underlying ODS value of CY24 bilateral through multilateral changes even though the displayed integer remains 45; retained only as revision evidence. Official notes document bilateral-channel reclassifications in relevant years; total bilateral ODA unaffected. Notes mention examples across the UK, not proven to be Defra projects; do not attribute the aggregate example to Defra. Exact affected provider project IDs and timing of individual changes are unestablished. The two whole channel groups go to revalidation, not new appends or silently overwritten history."
+    },
+    {
+      "id": "R118-D-C-ROUNDING-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL",
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS",
+        "R118-D-CY25-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A2 CI14/CK14/CM14, CO14/CQ14/CS14, CU14/CW14/CY14; A42 note1; Table_A3 AE14/AG14/AI14; A42 note1"
+        }
+      ],
+      "text": "Published whole £million amounts are rounded independently. CY2024 displayed channels add to 185 while separately published total is 186; CY2025 add to 192 while total is 193. Both tables expressly warn about rounding. Do not manufacture balancing values, adjust a channel, derive a new residual or assert more precise economic facts from ODS floating representations. Hold exact additive chart/reconciliation until independent method and source owner confirm rounding tolerances and original source basis."
+    },
+    {
+      "id": "R118-D-C-PROGRAMME-COVERAGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M09",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp5–6 Table1 and Current results context and quality; pp24–25 portfolio/framework"
+        },
+        {
+          "source_id": "R118-D-S-KPI25",
+          "location": "pp5–6 introduction, Table1, Context on current results"
+        }
+      ],
+      "text": "The 2026 Defra annual results release describes 32 live programmes during year ended March 2026; only 18 of 39 current/historic programmes report on at least one covered DI indicator. The prior 2025 report had 13 of 31 programmes active over its reporting period reporting at least one covered indicator. Population definitions and coverage changed; do not infer programme growth from these denominators. 2026 results period varies by KPI; reporting gaps arise from age of programme, timing, data limitations, capacity and relevance. This is evidence for operation and monitoring coverage, not complete customer, delivery or programme census."
+    },
+    {
+      "id": "R118-D-C-NAMED-PARTNERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F29",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M20",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "p24 Our ODA portfolio; p28 Annex1 Defra programmes and IATI identifiers"
+        }
+      ],
+      "text": "Defra identifies World Bank, UNEP and UNDP as multilateral delivery institutions. World Bank Global Program on Sustainability supports natural capital accounting and PROBLUE supports blue finance mobilisation; the Global Biodiversity Framework Fund hosted by Global Environment Facility supports the international biodiversity framework. Annex lists programme IDs including GB-GOV-7-BLF (Biodiverse Landscapes Fund), GB-GOV-7-BPFPROB (PROBLUE), GB-GOV-7-ICF-PO014-GPS (GPS), GB-GOV-7-DarwinInitiative and GB-GOV-7-IWTChallengeFund. These are programme/partner roles and monitoring identifiers, not established contracts, awards, contract values, supplier status, purchasing intent or proof of complete relationships. Capture counterpart legal identities and actual agreement/award lifecycle independently."
+    },
+    {
+      "id": "R118-D-C-KPI-METHOD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F16",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M03",
+        "R76-DEF-M09",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P04",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp21–23 Section3 Data quality; pp25–27 How we measure impact; Annex1 p28"
+        },
+        {
+          "source_id": "R118-D-S-KPI25",
+          "location": "pp7–8 Data quality, attribution/revision methods"
+        }
+      ],
+      "text": "Defra ODA analysts review programme returns, quality and uncertainty; adjustments may reduce reported totals. Attributed results may be proportional to Defra’s funding or based on Defra-funded workstreams. Indicators aggregate cumulative results, avoid double counting within an indicator where possible, and may revise earlier years as programme reporting evolves. Defra says its results estimates are not official/accredited statistics and voluntarily follows the Code of Practice. The 2023 ODA Results Framework spans biodiversity, poverty, climate, finance and technical assistance; individual programme logical frameworks are the primary accountability route. No independent causal impact, complete monitoring estate, system/security architecture, contract or named accountable staff inferred."
+    },
+    {
+      "id": "R118-D-C-KPI7-REVALIDATION-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-M09",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P04",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI25",
+          "location": "p6 Table1 DI KPI7; p7–8 revisions and attribution"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "p5 Table1 DI KPI7; p15 results, p16 Figure4; pp21–23 quality methods"
+        }
+      ],
+      "text": "2025 publication reported 355,778 people cumulative livelihoods estimate April 2016–March 2025. 2026 release retrospectively changes the same end-period to 267,808 following methodological/data improvements; March 2026 cumulative 282,679. These are source-reported estimates, not official statistics or actual unique annual attained incremental outcomes; changing coverage, retrospective corrections and attribution must be retained. Keep original/current estimate comparison on contextual revalidation path only; no arithmetic annual change, actual fact row or causal claim."
+    },
+    {
+      "id": "R118-D-C-KPI1-KPI8-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-M09",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI25",
+          "location": "p6 Table1 and context; pp7–8 data quality"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp5–8 Table1, KPI1; p19 KPI8 Results; pp21–23 methods; p26 Table2"
+        }
+      ],
+      "text": "Defra reports 2026 cumulative DI KPI1 estimate 3,262,653 hectares April 2019–March 2026, incorporating management/restoration/protection; 2025 presentation separated ICF KPI17 (1,079,429 ha) and DI KPI1a (19,924 ha). 2026 report describes prior comparison as 1,099,353 ha with changed programme reporting and indicator coverage; no synthetic annual or causal trend. DI KPI8 48,702 people estimated cumulative April 2022–March 2025 in 2026 report; no programme had reported the year ending March 2026. Prior 2025 period ends March 2024 with 48,396 people; mismatch cannot imply zero FY26 result or direct comparable annual attainment. No closed numeric outcome candidates; independently obtain indicator-method notes, comparable denominators and actual performance/source review."
+    },
+    {
+      "id": "R118-D-C-ACCOUNTABILITY-FLOW",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F04",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F16",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp21–25 Data quality, ODA portfolio/framework; pp27–28 logical frameworks and programme IDs"
+        },
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "pp31–33 notes 9.1–9.3 ODA sources, reporting and assurance"
+        }
+      ],
+      "text": "Candidate mechanism chain: government financing→FCDO statistical collation and OECD reporting; Defra programme sponsorship→delivery institution/programme→eligible beneficiary and environmental outcomes→annual programme returns, attribution/quality review and published indicators. Parallel finance and outcomes periods/definitions require reconciliation, not one KPI denominator. Institutional accountability is distinguishable from individual appointments, assurance controls or programme owner lists not captured. Current source only supports partial dependency/monitoring role; no technology stack or data-system owner inferred."
+    },
+    {
+      "id": "R118-D-C-POLICY-FORCES",
+      "kind": "analysis",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL",
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS",
+        "R118-D-CY25-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F09",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M06",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "p10 Figure1 and headline policy context; pp12–14 provider/delivery mechanisms"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "p24 Our ODA portfolio and ICF policy context; pp25–27 framework and ongoing review"
+        }
+      ],
+      "text": "FCDO describes UK-wide ODA policy change towards lower future ODA share of GNI, while Defra’s release describes ongoing next-period International Climate Finance and biodiversity commitments and current KPI review. Distinguish reported ODA spending from prospective commitments (not actual), and cross-government policy from Defra-specific resources or outcomes. Changes in nominal provider total and delivery composition are research inputs to funding dependency and reporting-pressure analysis, not evidence of strategy success, causal effect, opportunities, commercial intentions or scores."
+    },
+    {
+      "id": "R118-D-C-INDUSTRY-BOUNDARY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL",
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS",
+        "R118-D-CY25-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A3 provider grouping and B14; Table_A2 delivery channels; published rounding note"
+        },
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "pp5–6 reporting boundary; pp12–14 provider/delivery; pp31–34 technical definitions"
+        }
+      ],
+      "text": "P6.1: ODA financing is UK central-government provider spending classified by the official statistical route, not UK GVA, revenue, recipients’ turnover, domestic service output or geographic industry production. The FCDO reporting role does not mean all ODA spending belongs to FCDO; Defra provider amounts appear as their own row and must not be added to UK-wide totals or further partition sums. Separate sponsor, multilateral intermediary and beneficiary roles; overlapping organisation flows and Defra fiscal/resource accounting require an independent reconciliation. No new SIC assignment or additive national economic contribution."
+    },
+    {
+      "id": "R118-D-C-NATIVE-DESIGN",
+      "kind": "presentation",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL",
+        "R118-D-CY23-ODA-CHANNELS",
+        "R118-D-CY24-ODA-CHANNELS",
+        "R118-D-CY25-ODA-CHANNELS"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F13",
+        "R76-DEF-F14",
+        "R76-DEF-F16",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F29",
+        "R76-DEF-F30",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-ADD25",
+          "location": "Table_A2 and A3 Defra row and year/currency headings; correction/rounding notes"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "pp5–6 results/context; pp21–28 quality, portfolio, reporting framework and Annex"
+        }
+      ],
+      "text": "Landscape: show Defra as one ODA provider, sponsor, multilateral delivery institution and beneficiary roles, distinct from department accounting and domestic agricultural spending. Inside: three aligned annual provider totals and adjacent channel bars with 2023/24 revalidation marks, latest revision/date/rounding footnote; not an exact stacked chart or UK economic contribution. Show outcome report separately using indicator-specific periods, coverage and estimates/revision labels; no performance uplift graphic for incomparable estimates, procurement/individual leadership/network map without proof. Forces: dated cross-government funding mechanism and reporting changes, actual spend/commitment distinction, uncertainty and open questions. Drill-down every mark to exact URL/SHA, ODS sheet, row/header/cell, displayed unit/value, scope, period, correction and independent review."
+    },
+    {
+      "id": "R118-D-C-LATEST-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R118-D-CY23-ODA-TOTAL",
+        "R118-D-CY24-ODA-TOTAL",
+        "R118-D-CY25-ODA-TOTAL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F07",
+        "R76-DEF-F09",
+        "R76-DEF-F13",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-D-S-LAND25",
+          "location": "Latest captured final CY2025 release, publication and updates"
+        },
+        {
+          "source_id": "R118-D-S-N25",
+          "location": "pp5–6 latest annual CY2025 release; pp31–34 reporting and provisional/final scope"
+        },
+        {
+          "source_id": "R118-D-S-KPI26",
+          "location": "p5 Table1 distinct outcome periods; p19 KPI8 reporting gap"
+        }
+      ],
+      "text": "Latest comparable financial series available in captured final SID is CY2025 (three annual periods). No compatible Defra-specific CY2026 latest interim/provisional ODA spend captured; calendar-year interim must be distinctly labelled if later sourced. Defra’s March 2026 cumulative outcome report is not comparable ODA spend or latest interim finance. Actual entity consolidated/multi-period accounts, workforce, accountability, named supplier/contract census and native served coverage still open. Trusted accepted current independent assessment not exposed. Do not infer certification or maintenance mode."
+    },
+    {
+      "id": "R118-D-C-AUTHORITY-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [],
+      "text": "Exact R112 and historic retained research/requirement planning used; no verified eligible retained Source operation or accepted certification. Existing Defra ARA/AOSS and other previous source restrictions, FCP unresolved split/other holds, ONS query-bearing workbook hold unchanged. ADD24 independently re-fetched only as supporting duplicate comparator and not admitted/indexed; no artificial extra row. All independent Source, identity, novelty, model, served and certification stages remain separate and open. No production, policy, configuration, canonical, access, Source, integration, schedule, merge/deploy or publication action."
+    }
+  ]
+}

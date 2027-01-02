@@ -1,0 +1,747 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R118-HMRC-DISPUTES",
+  "group_links": [
+    {
+      "group_id": "R118-HMRC-F001",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R118-HMRC-F002",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R118-HMRC-F003",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R118-HMRC-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-CODE",
+          "location": "Sections 1–3, 10–11"
+        },
+        {
+          "source_id": "R118-HMRC-S-ADR",
+          "location": "How alternative dispute resolution works; What alternative dispute resolution can be used for"
+        },
+        {
+          "source_id": "R118-HMRC-S-LSS",
+          "location": "Details; Updates to this page"
+        }
+      ],
+      "text": "HMRC civil tax dispute resolution is a departmental public function within the civil-law settlement framework. Collaborative settlement, ADR, statutory review and external tribunal/court determination are distinct paths. ADR is non-statutory and does not change the customer’s statutory review or appeal rights; an HMRC mediator facilitates agreement without taking over case responsibility. Complaints, debt recovery and criminal investigations are separately excluded in the public ADR guidance. Scope does not equate to HMRC’s full tax-compliance or customer-service population, UK-court system, or independent certification."
+    },
+    {
+      "id": "R118-HMRC-C002",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "h4#table-14-alternative-dispute-referrals, all rows, FY 2023-24 column and Note 1"
+        }
+      ],
+      "text": "FY 2023-24 ADR service case/application counts as displayed: applications 1,309; accepted 512; governance panel rejected 334; out of scope 326; withdrawn 66; awaiting triage 71; live 225; closed 367; reported resolved subset 307, published share 83.7%. Closures/resolutions can originate from earlier tax years, so neither 307/1,309 nor 367/512 is a same-cohort success or conversion measure. Applications are not identical to opened cases or unique taxpayers; the resolved label and denominator must be reviewed separately. No computed rate appended."
+    },
+    {
+      "id": "R118-HMRC-C003",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F002"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "h4#table-9-alternative-dispute-referrals, all rows, FY 2024-25 column and Note"
+        }
+      ],
+      "text": "FY 2024-25 ADR counts: applications 1,653; accepted 663; governance panel rejected 434; out of scope 191; withdrawn 213; awaiting triage 246; live 253; closed 521; resolved subset 462 and published share 88.7%. Applications originate in either party; resolution/closure figures may carry earlier-year applications. Prior-year comparator in this source equals A24 figures for FY 2023-24; retained as cross-check only."
+    },
+    {
+      "id": "R118-HMRC-C004",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p123 (printed 121), Table 10 all rows and footnote 1; paragraph before Table 10"
+        }
+      ],
+      "text": "FY 2025-26 ADR counts: applications 1,563; accepted 559; governance panel rejected 434; out of scope 225; withdrawn 220; awaiting triage 125; live 291; closed 533; resolved subset 474 and published share 88.9%. The published discussion describes a positive impact as full or partial resolution or moving a case forward with clarified positions; do not imply every resolved case is full settlement. FY 2024-25 matching comparative column retained only as verification, not extra groups. Most mediation took place on video according to the report; no exact channel count or costs disclosed."
+    },
+    {
+      "id": "R118-HMRC-C005",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "h4#table-15-overview-of-outcomes-of-reviews, all rows FY 2023-24"
+        },
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "h4#table-10-overview-of-outcomes-of-reviews, all rows FY 2024-25"
+        }
+      ],
+      "text": "Statutory review outcome flows, not ADR closures. FY 2023-24: automated penalties/default surcharge 50,881 dealt with; 13,245 upheld; 1,760 varied; 35,876 cancelled; 26% upheld. Other matters 5,226; 3,729; 930; 567; 71%. All reviews 56,107; 16,974; 2,690; 36,443; 30%. Report says 85% of reviews dealt with where taxpayer unrepresented by agent. FY 2024-25: automated/default 69,341; 22,786; 289; 46,266; 33%; other 5,834; 4,246; 900; 688; 73%; all 75,175; 27,032; 1,189; 46,954; 36%. Rows retain original three disposition categories; first count is dealt-with workload not canonical cases_closed or customer_count. No aggregate derived or added."
+    },
+    {
+      "id": "R118-HMRC-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p124 (printed 122), Tables 11–12 and preceding Automated penalties/default surcharge text"
+        }
+      ],
+      "text": "FY 2025-26 statutory automated penalties/default surcharge reviews 74,738 dealt with; 26,371 upheld; 178 varied; 48,189 cancelled; reported 35% upheld. Other matters 5,755; 3,873 upheld; 956 varied; 926 cancelled; 67%. FY 2024-25 comparable figures in same tables match A25. Reviews can be sought through the Online Account for specified penalty appeals, according to the report, but no application estate or named system operator, channel volumes or data controls inferred."
+    },
+    {
+      "id": "R118-HMRC-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-Q2",
+          "location": "h3#dispute-resolution, following table; 1.3 Reviews and litigation"
+        }
+      ],
+      "text": "Latest safely captured interim FY 2026-27 Q2 publication 12 Nov 2026. Automated penalty reviews concluded Q1 30,309 (8,109 upheld, 26.8%), Q2 29,002 (9,179, 31.7%), Apr–Sep YTD 59,311 (17,288, 29.1%); other matters respectively 1,740 (1,216, 69.9%), 1,672 (1,091, 65.3%), 3,412 (2,307, 67.6%). Published performance data may be revised. Interim label automated penalties not automatically identical to annual combined default surcharge category. These are statutory reviews, not ADR cases_closed; no specific supported typed predicate assumed for reviews concluded. Separate October original held."
+    },
+    {
+      "id": "R118-HMRC-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "h4#table-17-data-relating-to-decided-appeals; FY 2023-24 columns"
+        },
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "h4#table-12-data-relating-to-decided-appeals; FY 2024-25 columns"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p126 (printed 124), Table 14; current and comparator columns"
+        }
+      ],
+      "text": "Independent adjudicated appeals FY 2023-24 by jurisdiction FTT 1,500, Upper Tribunal 57, High Court 12, Court of Appeal 16, Supreme Court 5. FY 2024-25: 1,997, 58, 4, 19, 4. FY 2025-26: 2,910, 51, 5, 19, 4. FTT FY 2023-24 HMRC decision 1,219, substantive-elements success 99, taxpayer decision 182; FY 2024-25 1,766, 99, 132. These are court decisions not total cases, ADR closures or judgments guaranteeing payment; appeals and decisions are nonadditive with both statutory review and mediation; jurisdiction names are role evidence only."
+    },
+    {
+      "id": "R118-HMRC-C009",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p125 (printed 123), Table 13, footnote 1 and following paragraphs; physical p126 (printed 124) discussion on Ministry of Justice data"
+        }
+      ],
+      "text": "FY 2025-26 appeals reported: FTT new 4,512, in progress 23,500, stood over subset 17,000, settled 29,475, decided 2,989, success rate 91.4%; comparator FY 2024-25 9,093, 48,500, 41,500, 7,276, 2,082, 92.6%. FY26 settled/held changes strongly affected by thousands of stayed appeals linked to lead appeals struck out; decided and success rates exclude these. Estimated tax protected as displayed GBP20.7 billion and GBP6.4 billion respectively is an uncertain tax-at-risk measure, may include broader affected cases, not departmental revenue, cash recovered, costs avoided, GVA or tax accounted. HMRC and MoJ counts differ by recording timing and party jurisdiction scope. No series splice, savings calculation or financial append."
+    },
+    {
+      "id": "R118-HMRC-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-Q2",
+          "location": "h3#litigation following table, notes 1–2"
+        }
+      ],
+      "text": "Provisional FY 2026-27 court/tribunal decisions Q1 533 (464 wins, 20 part wins, 49 losses, 90.8% success), Q2 303 (251, 8, 44, 85.5%), Apr–Sep YTD 836 (715, 28, 93, 88.9%). Excludes disputes settled by agreement which did not reach judgment, and continuing prior-year mass struck-out appeals; scope materially different from settled appeals. No supported predicate for generic decisions or litigation success rate; preserve as contextual outcome and definition, not ADR closures or success guarantee."
+    },
+    {
+      "id": "R118-HMRC-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-ADR",
+          "location": "How to apply; What happens next; Principles you’ll need to follow; Direct/Indirect disputes after HMRC made a decision"
+        },
+        {
+          "source_id": "R118-HMRC-S-MAN",
+          "location": "ADRG01100, main paragraphs"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p123 (printed 121), Alternative Dispute Resolution discussion"
+        }
+      ],
+      "text": "Individuals, organisations, agents, Crown bodies and caseworkers each have roles; Crown bodies may discuss with their Customer Compliance Manager as stated in ADRG01100. Digital application plus assisted telephone route for those without internet; guidance suitability decision within 30 days and mediation aim within 4 months (not service-level actuals). Professional HMRC mediator and parties decide outcome; agreed record, not guaranteed settlement. Proceedings and review/appeal routes depend on direct versus indirect tax and procedural stage. No taxpayer-level content; actual elapsed times, channel use and accessibility metrics unobserved."
+    },
+    {
+      "id": "R118-HMRC-C012",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-M04",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-EXT",
+          "location": "ADRG01200 main paragraphs"
+        },
+        {
+          "source_id": "R118-HMRC-S-MAN",
+          "location": "ADRG01100 main paragraphs"
+        },
+        {
+          "source_id": "R118-HMRC-S-CODE",
+          "location": "Sections 10–11"
+        }
+      ],
+      "text": "Public manual identifies optional, professionally accredited mediator from outside HMRC, paid by taxpayer at the taxpayer’s own choice, working with assigned HMRC mediator under HMRC mediation terms. Independent statutory review officers not involved in first decision; tribunal/court externally independent. These are dependency and counterparty roles, not evidence of a named supplier, central procurement, contracted spend, commercial opportunity or customer concentration."
+    },
+    {
+      "id": "R118-HMRC-C013",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-CODE",
+          "location": "Sections 4–7, 9–11"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical pp119–120 (printed 117–118) signed foreword; p126 (printed 124), Governance"
+        }
+      ],
+      "text": "Dated FY26 report names Justin Holliday, Tax Assurance Commissioner and CFO, chairing panel of three commissioners concerning significant tax cases; published code separates TAC from individual case management and direct caseworker line management. Most routine decisions at caseworker/manager level; CCG DRB for disputes above £5m non-Large-Business or £15m Large Business tax at stake outside TDRB remit; TDRB typically covers disputes where all ongoing disputes with customer exceed £100m, and other referral criteria. Board recommendation/commissioner decision, cross-HMRC issues panels and specialist legal input separate. Thresholds are governance rules with exceptions, not procurement figures or actual settlement counts. Actual control execution and current leadership beyond reporting date independently verify."
+    },
+    {
+      "id": "R118-HMRC-C014",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical pp119–120 (printed 117–118), TAC foreword"
+        }
+      ],
+      "text": "FY26 Tax Assurance Commissioner reports work on simplifying LSS, an intended autumn 2026 update and review of ADR access criteria for broader consistent use. Reports 38% reduction in cases older than three years since April 2025; no absolute base or ADR-specific denominator, not causal savings or attributable to mediation. Reports slight decline in overall casework compliance across three years under CAR and distribution/action processes. Keep positive and adverse indicators together; no live control proof. Planned 5,500 additional compliance caseworkers by end of 2029-30 spending review is department-wide intent, not current ADR staffing."
+    },
+    {
+      "id": "R118-HMRC-C015",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M15",
+        "R76-HMRC-M19",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-CONS",
+          "location": "Summary; Introduction; chapters 3–5; questions 1–2 and 13 onwards"
+        },
+        {
+          "source_id": "R118-HMRC-S-LSS",
+          "location": "Details; Updates to this page"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical p119 (printed 117), foreword"
+        }
+      ],
+      "text": "2025 consultation sought easier access, taxpayer understanding, aligned direct/indirect appeal journeys, possible digital application tracking, consideration of mediation earlier and reviewing exclusion criteria. HMRC reports awareness, trust and independence perceptions as barriers from stakeholder evidence. Those are consultation feedback and proposals, not final policy, deployed digital integration, proven impact or legislative advice. FY26 review language signals continuing work. Captured LSS landing is 2017 displayed revision—no later operative text conclusively established here; current review of actual statutory scope and final published guidance needed."
+    },
+    {
+      "id": "R118-HMRC-C016",
+      "kind": "analysis",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F07",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M07",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "HTML XPath //*[@id='table-14-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2023-24 column: 367 (note 1), unit case count; below-table note: prior-tax-year applications."
+        },
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "HTML XPath //*[@id='table-9-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2024-25 column: 521 (note), unit case count; below-table note: prior-tax-year applications."
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "PDF physical p123 (printed p121), Table 10 Alternative dispute referrals, Cases closed row, 2025-26 column: 533 superscript 1, unit case count; footnote 1 includes applications from a previous tax year."
+        },
+        {
+          "source_id": "R118-HMRC-S-Q2",
+          "location": "h3#litigation, definitions and footnotes"
+        }
+      ],
+      "text": "Three annual ADR closure observations narrow the service-workload depth gap and are comparable as annual closure flows only. Expanded closures alongside higher live case counts could reflect processing capacity, changed intake or cases arriving from prior years; data cannot isolate cause, cohort, backlog ageing or efficiency, nor prove customer harm or benefit. Application and court routes have different overlapping populations. No fabricated market rivalry, willingness to purchase, market share, ROI, score or force inferred; use public-body governance, need and access pressures rather than competitive models without material fit."
+    },
+    {
+      "id": "R118-HMRC-C017",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F25",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-CODE",
+          "location": "Sections 2–4, 10–11"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical pp123–125 (printed 121–123), Tables 10–13"
+        }
+      ],
+      "text": "Linked Central Government twin: map HMRC civil compliance/settlement and independent courts/tribunals as distinct roles, optionally external mediators and taxpayer/adviser demand-side actors. ADR throughput is a service count, not UK sector GVA, tax receipt, Trust Statement net revenue, household expenditure, or monetary contribution. Court decisions not government economic output measures; no additive cross-department total or population completeness. Keep public administration output and intermediate consumption identities separate from administered tax and casework measures."
+    },
+    {
+      "id": "R118-HMRC-C018",
+      "kind": "presentation",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-F29",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-A24",
+          "location": "HTML XPath //*[@id='table-14-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2023-24 column: 367 (note 1), unit case count; below-table note: prior-tax-year applications."
+        },
+        {
+          "source_id": "R118-HMRC-S-A25",
+          "location": "HTML XPath //*[@id='table-9-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2024-25 column: 521 (note), unit case count; below-table note: prior-tax-year applications."
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "PDF physical p123 (printed p121), Table 10 Alternative dispute referrals, Cases closed row, 2025-26 column: 533 superscript 1, unit case count; footnote 1 includes applications from a previous tax year."
+        },
+        {
+          "source_id": "R118-HMRC-S-Q2",
+          "location": "h3#dispute-resolution; h3#litigation"
+        }
+      ],
+      "text": "Propose a three-year native Inside ADR closure bar chart (three bars labeled FY end and exact integer cases, source note for previous-year applications); adjacent contextual outcome rates only if separately accepted with explicit denominator and broad positive-progress interpretation. Place statutory review and external appeal counts in separate small panels, not a single Sankey or funnel (overlap/cohort unknown). Landscape role map: unweighted edges from customer/adviser to caseworker, mediator and independent reviewer/tribunal. Forces: dated reform proposals and counterevidence with no realised outcome claim. Each drill-down opens exact source revision/table/row, scope/basis/period, rights status and reviewer decision. No view changed by researcher."
+    },
+    {
+      "id": "R118-HMRC-C019",
+      "kind": "exception",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-MAN",
+          "location": "ADRG01100; stated timings only"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical pp119–126 (printed 117–124); Tabs 10–14"
+        }
+      ],
+      "text": "HOLD unsupported measures and substantive gaps. Only exact ADR cases closed maps to known typed predicate; accepted applications not cases_opened; review completion and court outcomes not cases_closed; resolved share lacks a dedicated predicate; tax-protected estimate not money fact. No exact interim ADR closure, actual mediator staffing/costs, SLA or age cohorts, named specialist supplier/contract, current control readback, hosting/data lineage, customer journey success or complete population. Independently reconcile each definition/route, legal scope, actual economics and source permission; no invented values or closure status."
+    },
+    {
+      "id": "R118-HMRC-C020",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD currentness/authority: October FY 2026-27 performance source has prior conflicting digests 101f1c88… and c63cc8cd… plus excluded R94 digest e96f2f4b… (full pointers and SHAs source manifest H01); not fetched or used here. Final LSS/ADR change implementation and latest interim ADR closure unverified. Independent current certification assessment/readback unavailable, candidate count does not prove assessment, stage closure, served coverage or source admission. Preserve ONS query-bearing workbook hold and TPC-004 independent gate. Continue gap-led research until trusted acceptance; no Source/production mutation."
+    },
+    {
+      "id": "R118-HMRC-C021",
+      "kind": "recommendation",
+      "group_ids": [
+        "R118-HMRC-F001",
+        "R118-HMRC-F002",
+        "R118-HMRC-F003"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R118-HMRC-S-CODE",
+          "location": "Sections 5–11"
+        },
+        {
+          "source_id": "R118-HMRC-S-CONS",
+          "location": "Chapters 3–5"
+        },
+        {
+          "source_id": "R118-HMRC-S-P26",
+          "location": "Physical pp119–126 (printed 117–124)"
+        }
+      ],
+      "text": "Next independent original evidence: seek a current public ADR/appeals service reporting extract with cohort and elapsed-time denominators, actual budget/cost and staff allocation, updated final LSS/eligibility/remits, outcome-quality and complaint links, supplier materiality/current contracts if evidenced, and current independent assessment. Validate output measure and comparison definitions without forcing unsupported predicates or prior held revisions; no new scope, rights grant, deployment or schedule edits."
+    }
+  ]
+}
