@@ -1,0 +1,704 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R117-EZY",
+  "group_links": [
+    {
+      "group_id": "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R117-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "text": "UK ETS Authority historical analysis names easyJet UK Ltd, not easyJet plc or EACL, as an operator of UK domestic scheduled flights. Its 2024 reported whole-percent share is the group candidate. The comparator universe is UK-registered airlines’ domestic scheduled flight operations, not every domestic passenger journey or non-scheduled flight. The underlying CAA annual table is credited, not licensed by this handoff. No counts or derived greater precision; independent parent/operating entity and exact fact rights binding remains mandatory."
+    },
+    {
+      "id": "R117-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector, paragraph preceding footnote 8 and footnote 8"
+        }
+      ],
+      "text": "Authority’s consultation identifies a concentrated domestic flight operating role for easyJet, Loganair and British Airways and notes smaller regional airports can be particularly dependent on a limited set of airlines and interconnected aircraft rotations. This is policy evidence about airport/route reliance, not an individual easyJet airport contract, route closure, timetable, seat count or UK GVA. The original 2024 comparator context is a market-structure lead; no additional named enterprise rows authored in this easyJet mission."
+    },
+    {
+      "id": "R117-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Original consultation Summary, dates; Detail of outcome; Updates to this page"
+        },
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Executive Summary; Section 1 Aviation free allocation/End of aviation free allocation"
+        }
+      ],
+      "text": "The 28 October 2025 to 19 December 2025 UK ETS Authority consultation sought remedies to potential regional connectivity loss from ending aviation free allowance allocation in 2026. GOV.UK 30 November 2026 update marks it concluded and points to summary of responses. The consultation itself does not establish easyJet route losses, actual cost, award or policy adoption. Keep the independently retained outcome separate."
+    },
+    {
+      "id": "R117-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "Body paragraphs CAA Hydrogen Challenge and Backed by £1.9 million"
+        }
+      ],
+      "text": "On 23 July 2026 DfT identifies easyJet alongside Rolls-Royce and Exeter Airport among organisations the CAA Hydrogen Challenge brought together to examine technical and operational issues around hydrogen propulsion. Role is named challenge participant in a government programme, not proven legal subcontractor/supplier, customer or contract. Consortium work does not establish an operational hydrogen aircraft fleet or easyJet operator certification."
+    },
+    {
+      "id": "R117-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F31",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "23 July 2026 article headline/intro and CAA Hydrogen Challenge / government funding paragraphs"
+        }
+      ],
+      "text": "The DfT article reports government programme funding of GBP 1.9 million for the CAA Hydrogen Challenge. Its announced further GBP 2.5 million before March 2027 is forward-looking, not observed funding or payment; neither amount is attributable to easyJet. DfT’s separate headline GBP 7.3 million for eight projects is a different programme announcement. Preserve programme funding and participant roles without creating a corporate award, cost, revenue, procurement or funded-project count."
+    },
+    {
+      "id": "R117-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZGROUP",
+          "location": "Membership lists: Plenary group and Expert Group; 10 December 2026 revision"
+        }
+      ],
+      "text": "Official Jet Zero Taskforce roster as published in the 10 December 2026 revision identifies Kenton Jarvis, Chief Executive Officer, easyJet, on its Plenary group and Lahiru Ranasinghe, Sustainability Director, easyJet, in the Expert Group. This is public external governance/remit, not an internal board or procurement authority or proof of current legal-employment role."
+    },
+    {
+      "id": "R117-EZY-C-07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JUL",
+          "location": "Physical PDF p1 Members – in person"
+        },
+        {
+          "source_id": "R117-EZY-S-NOV",
+          "location": "Physical PDF p2 Apologies"
+        }
+      ],
+      "text": "The DfT Expert Group minutes for 21 July 2026 show Lahiru Ranasinghe, easyJet Sustainability Director, among in-person attendees. The November meeting lists him among apologies. The role appears consistently across dates but actual July attendance differs from November absence. Unattributed meeting discussions on hydrogen, SAF, infrastructure or greenhouse-gas removals cannot be attributed to easyJet or treated as a commitment or outcome."
+    },
+    {
+      "id": "R117-EZY-C-08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry fields Date signed, Published and Pledged; §2 Demonstrating our commitment (pledge status)"
+        }
+      ],
+      "text": "The RFCA register records a covenant signed by easyJet Plc on 21 August 2025, published 16 February 2026. Public pledge categories include recognition of Armed Forces community, veteran and service-family employment support, flexible leave for spouses/reservists and support for cadets and Armed Forces-related events/charities. These are stated commitments, not verified HR policy delivery, recruitment numbers, expenditure, outcomes or current workforce totals. Exact role owner, implementation and feedback evidence remain open."
+    },
+    {
+      "id": "R117-EZY-C-09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F13",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry Company size, Industry, Ownership, Date signed"
+        }
+      ],
+      "text": "RFCA’s broad size band 500+ is not an employee count; its ownership category Private and Aerospace & Defense industry label are not authoritative legal ownership/SIC or evidence of enterprise perimeter. No numeric workforce, ownership or legal status row. Signed employer-branded pledge is not an independently verified enacted employment programme."
+    },
+    {
+      "id": "R117-EZY-C-10",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZLAND",
+          "location": "Details: independent report not government policy, industry representative chaired and drafted by group"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "text": "Technology pathway lead held: archived exact 2025 Hydrogen Task and Finish report (published 17 March 2026) is described by the DfT page as an industry-chaired independent report, not government policy. PDF physical pp37–38 / printed pp36–37 contains a Project Acorn case; cross-date/report and source-rights questions prevent treating case chronology, coalition, safety case or training details as reusable asserted facts. Obtain exact original public-authority verification of the live demonstration date and lawful source operation before relationship or outcome binding. Do not confuse general ground-support equipment trials and aircraft hydrogen propulsion."
+    },
+    {
+      "id": "R117-EZY-C-11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-PROPLAND",
+          "location": "Report and findings, advisory report and partner link"
+        }
+      ],
+      "text": "Hydrogen propulsion manufacturing report lead held: official taskforce page describes advisory report release 26 November 2026 and delivery partner Hydrogen Innovation Initiative. The exact linked report is industry-delivered; neither separate PDF rights nor actual easyJet legal party, technical readiness equivalence and event timing were established for the report case study. Retain case-study locator (PDF physical p15) in blocked attempts; no derived TRL, fleet readiness, commercial service or warranty claims."
+    },
+    {
+      "id": "R117-EZY-C-12",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [],
+      "text": "CORDIS HEAVEN and HILAS project routes returned HTTP 200 twice but differing immutable hashes, with alternative XML route 404; no extracted or promoted facts. UKRI Gateway to Research API returned 410. No grant amounts, participant role or legal affiliation inferred; seek a stable official open record via clean original URI, verify licence and independently reconcile before any assertion. Prior gender-pay statutory employer records and April 2026 UK ETS allocations already retained, not recaptured to inflate counts."
+    },
+    {
+      "id": "R117-EZY-C-13",
+      "kind": "exception",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "text": "Source and ownership hold: the 33% comes from the Authority’s reported historical CAA-derived calculation under page-specific Crown copyright/OGL, not original CAA source bytes. Independent reviewer must confirm the fact’s licence coverage and exact legal/operator-to-plc binding without treating this as group market share; the raw underlying CAA publication was not used. Share is a displayed integer percent, not 33.00% precision or all operators’ UK market."
+    },
+    {
+      "id": "R117-EZY-C-14",
+      "kind": "analysis",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-F29",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Executive Summary; Section 1 Domestic aviation sector; footnote 8"
+        },
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Outcome and consultation period"
+        }
+      ],
+      "text": "A bounded market-structure linkage is now possible: the operator’s historical flight-operation share suggests exposure to domestic connectivity policy; cost or margin effect requires separately evidenced UK ETS scheme scope, route-level operating costs, actual emission obligations, observed fleet scheduling and post-2026 outcomes. Do not use dominance, profit, fare increase, route withdrawal or loss of competition as inferred facts. Keep 2024 share unrelated to later financial period unless reconciled."
+    },
+    {
+      "id": "R117-EZY-C-15",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-JZGROUP",
+          "location": "Membership and group aims"
+        }
+      ],
+      "text": "Hydrogen challenge participation plus dated taskforce role suggests a transformation evidence trail: separate experimental safety/infrastructure capability, fleet propulsion development, airport ground-handling interfaces, regulator/industry collaboration and future adoption decision. Require independent programme design, maturity validation, applicable supplier contracts, legal entities and measured outcomes before modelling schedule or economic effects. Neither named participation nor roster proves a buying decision."
+    },
+    {
+      "id": "R117-EZY-C-16",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "text": "Industry Twin handoff: historical domestic flight-operation share for the separately scoped UK-registered operator segment; do not aggregate with plc, EACL, international operator scopes, airport movements, seats, passengers or SIC allocation. Regulators, airport participants, engine developers and airline participation are distinct ecosystem value-chain roles without assumed commercial contracts or UK GVA. Cross-sector hydrogen infrastructure and safety-workforce links are contextual only. Independent census and economic partition remain open."
+    },
+    {
+      "id": "R117-EZY-C-17",
+      "kind": "presentation",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Dates and outcome"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-JUL",
+          "location": "p1 attendee list"
+        },
+        {
+          "source_id": "R117-EZY-S-NOV",
+          "location": "p2 apologies"
+        }
+      ],
+      "text": "Proposed native Landscape card: “2024 domestic scheduled flights by UK-registered airlines – easyJet UK Ltd share: 33%, as reported”; show denominator and separate legal operator label, original footnote drill-down, no pie remainder or implied counts; unserved until independent review. Inside relationship graph: challenge participant, regulator programme, engine developer and airport as non-contract role edges; leadership timeline distinct July presence and November apology. Forces timeline: consultation open/close/outcome and R&D programme state, no emissions forecast, cost/market score, or assumed hydrogen adoption milestone. Missing-data card for actual comparable UK economics and supplier evidence."
+    },
+    {
+      "id": "R117-EZY-C-18",
+      "kind": "recommendation",
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Public register pledge metadata"
+        }
+      ],
+      "text": "Independent next checks: exact operator legal identity and parent scope, licence/operation of Authority’s reported fact, independent novelty and 2024 market denominator. Seek comparable 2023/2025/2026 actual flight-operation market totals where available, rather than extrapolate, and latest interim plus three like-for-like actual annual economics with operating-entity/group splits. Verify programme funding recipient, measured outcomes, role/contract terms and actual employment implementation before modelling or serving. No current independent certification assessment/readback supplied."
+    }
+  ]
+}

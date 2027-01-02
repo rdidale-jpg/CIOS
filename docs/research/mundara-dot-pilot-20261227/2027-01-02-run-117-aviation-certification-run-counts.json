@@ -1,0 +1,185 @@
+{
+  "run_index": 117,
+  "wave": 7,
+  "slot_local": "2027-01-02T01:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "factual_groups": 1,
+  "new_candidate_groups": 1,
+  "revalidation_candidate_groups": 0,
+  "metric_positions": 1,
+  "context_items": 50,
+  "reported_fact_context_items": 26,
+  "held_exception_items": 11,
+  "held_capture_metadata_positions": 11,
+  "context_kinds": {
+    "fact_requiring_other_route": 26,
+    "exception": 11,
+    "analysis": 3,
+    "industry_aggregation": 3,
+    "presentation": 3,
+    "recommendation": 3,
+    "hypothesis": 1
+  },
+  "exact_source_revisions": 17,
+  "distinct_source_urls": 17,
+  "cross_capture_revision_stability_holds": 0,
+  "source_aliases": 19,
+  "source_no_exact_url_or_digest_match": 19,
+  "source_prior_url_or_digest_matches": 0,
+  "retained_source_pairs_screened": 919,
+  "retained_source_pointer_positions_overlapping": {
+    "pairs": 919,
+    "cross": 33452,
+    "holds": 37186
+  },
+  "retained_historical_artifacts": {
+    "observation_files": 53,
+    "observation_positions": 800,
+    "context_files": 15,
+    "context_positions": 282
+  },
+  "retained_historical_typed_axes": 3221,
+  "eligible_retained_claim_reuse": 0,
+  "existing_partial_profiles_strengthened": 2,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "role_only_new_profiles": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 18,
+  "enterprise_field_domains": 14,
+  "industry_field_domains": 7,
+  "counts_by_mission": {
+    "EZJ": {
+      "enterprise": "easyJet plc",
+      "factual_groups": 1,
+      "new_candidate_groups": 1,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 1,
+      "context_items": 18,
+      "reported_fact_context_items": 8,
+      "exception_items": 5,
+      "exact_sources": 9,
+      "files": [
+        "2027-01-02-run-117-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-handover.md",
+        "2027-01-02-run-117-aviation-certification-easyjet-lint.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-mission.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-observations.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-easyjet-summary.json"
+      ]
+    },
+    "BA": {
+      "enterprise": "British Airways Plc",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 17,
+      "reported_fact_context_items": 8,
+      "exception_items": 3,
+      "exact_sources": 7,
+      "files": [
+        "2027-01-02-run-117-aviation-certification-british-airways-atomic-index-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-handover.md",
+        "2027-01-02-run-117-aviation-certification-british-airways-lint.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-mission.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-observations.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-british-airways-summary.json"
+      ]
+    },
+    "UKA": {
+      "enterprise": "UK Commercial Aviation",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 15,
+      "reported_fact_context_items": 10,
+      "exception_items": 3,
+      "exact_sources": 3,
+      "files": [
+        "2027-01-02-run-117-aviation-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "2027-01-02-run-117-aviation-certification-industry-handover.md",
+        "2027-01-02-run-117-aviation-certification-industry-lint.json",
+        "2027-01-02-run-117-aviation-certification-industry-mission.json",
+        "2027-01-02-run-117-aviation-certification-industry-observations.json",
+        "2027-01-02-run-117-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-117-aviation-certification-industry-source-manifest.json",
+        "2027-01-02-run-117-aviation-certification-industry-summary.json"
+      ]
+    }
+  },
+  "registered_atomic_delivery_activity_R87_through_R117": {
+    "basis": "Actual run-register candidate handoff counts of prospective atomic authoring from R87 inclusive, no extrapolation to older legacy records or unmatched status. Counts are delivery positions, not distinct or accepted claims; revalidation remains separate. R113 supplemental identity-calibration files separately retained, no double count added.",
+    "by_sector": {
+      "Banking/wider Financial Services": {
+        "runs_counted": 5,
+        "new_candidate_groups": 74,
+        "revalidation_candidate_groups": 8,
+        "factual_groups": 82,
+        "metric_positions": 348,
+        "context_items": 221,
+        "context_only_runs": 1
+      },
+      "Commercial Aviation": {
+        "runs_counted": 6,
+        "new_candidate_groups": 84,
+        "revalidation_candidate_groups": 7,
+        "factual_groups": 91,
+        "metric_positions": 357,
+        "context_items": 332,
+        "context_only_runs": 1
+      },
+      "Central Government": {
+        "runs_counted": 5,
+        "new_candidate_groups": 194,
+        "revalidation_candidate_groups": 89,
+        "factual_groups": 283,
+        "metric_positions": 1550,
+        "context_items": 287,
+        "context_only_runs": 0
+      },
+      "Energy & Utilities": {
+        "runs_counted": 5,
+        "new_candidate_groups": 171,
+        "revalidation_candidate_groups": 16,
+        "factual_groups": 187,
+        "metric_positions": 519,
+        "context_items": 276,
+        "context_only_runs": 0
+      },
+      "Technology": {
+        "runs_counted": 5,
+        "new_candidate_groups": 60,
+        "revalidation_candidate_groups": 10,
+        "factual_groups": 70,
+        "metric_positions": 81,
+        "context_items": 307,
+        "context_only_runs": 0
+      },
+      "Telecommunications": {
+        "runs_counted": 5,
+        "new_candidate_groups": 27,
+        "revalidation_candidate_groups": 0,
+        "factual_groups": 27,
+        "metric_positions": 27,
+        "context_items": 304,
+        "context_only_runs": 2
+      }
+    }
+  }
+}

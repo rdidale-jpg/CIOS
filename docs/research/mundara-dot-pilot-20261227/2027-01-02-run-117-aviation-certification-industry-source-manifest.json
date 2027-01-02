@@ -1,0 +1,214 @@
+{
+  "run_index": 117,
+  "wave": 7,
+  "slot_local": "2027-01-02T01:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate, no Source admission, permission, canonical, model, served, deployment, portfolio promotion or certification action. 1 January ongoing direction supersedes old stop.",
+  "sources": [
+    {
+      "source_id": "R117-UKA-S-ets2023",
+      "url": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf",
+      "sha256": "62f193b6e83b4aa6ba0a58719043357c6e04d9ccf395b1509fbed6f0c0529dfa",
+      "bytes": 351979,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2023",
+      "document_date": "2024-11-19",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2023",
+      "reporting_period": "2023-01-01/2023-12-31; surrender deadline 2024-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (registry, scope, roles, allocation and markets); pp. 13–14 (regulators and compliance); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "Registry reported cumulative compliance snapshot and scheme-year emissions including operators regardless of nationality; 2023 count of obligated open AOHAs differs from counts of all AOHAs or UK firms. 2023 report also gives 2022 comparative emissions, which may be revised."
+    },
+    {
+      "source_id": "R117-UKA-S-ets2024",
+      "url": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf",
+      "sha256": "850ddc726c5ee9ad231a9eff062bd9f138058bc909760f58504e94f580a33f42",
+      "bytes": 383976,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2024",
+      "document_date": "2025-10-14",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2024",
+      "reporting_period": "2024-01-01/2024-12-31; surrender deadline 2025-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (§2.2, 3, 3.1, 4.2); pp. 14–17 (§7.1–7.4); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "2024 and historical registry populations differ. 2024 report cumulative 2021–24 compliance and active 2024 subsets; 2023 comparative revised. Source p. 17 incomplete sentence about 17 accounts; no guessed missing year."
+    },
+    {
+      "source_id": "R117-UKA-S-ets2025",
+      "url": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf",
+      "sha256": "87b0985a3442f40e540c57a3e21238ea465c9040ac5310c9050df14aac3ce94d",
+      "bytes": 603954,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2025",
+      "document_date": "2026-11-04",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+      "reporting_period": "2025-01-01/2025-12-31; surrender deadline 2026-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (§2.2, 3, 3.1, 4.2–4.3 and fn 6); pp. 16–19 (§7.1–7.4); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "2025 annual emissions discrepant at pp. 17,19; 2024 comparative also revised and source unit changes between editions. Separate cumulative 2021–25 and scheme-year obligations. No corrected single figure or comparable continuous series asserted. Report describes domestic maritime entry in 2026, excluded from this aviation scope."
+    }
+  ],
+  "capture_attempts": [
+    {
+      "disposition": "skip retained exact prior revision; not refetched or repeated",
+      "prior_pointers": [
+        {
+          "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2024/transport-statistics-great-britain-2023-freight",
+          "sha256": "4549758d17a7de6aaa613cf78d066bdfff41589a0684899673586d13246454d8",
+          "source_id": null,
+          "pair_ref": "AV-RP-6013f1c51f4616b102cb",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+          "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+          "pointer": "$.records[229]",
+          "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[229]"
+        },
+        {
+          "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2025/transport-statistics-great-britain-2024-freight",
+          "sha256": "73aa2135581541bf727afb92e15777aa59e37aeff1b149a2b12a376dff945502",
+          "source_id": null,
+          "pair_ref": "AV-RP-4cfb1ac531b105b0506d",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+          "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+          "pointer": "$.records[230]",
+          "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[230]"
+        },
+        {
+          "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+          "sha256": "42e8f5aae404ca6b933ad72dae567a9a2aaef675277e3f5f2821342c9ea40b1c",
+          "source_id": null,
+          "pair_ref": "AV-RP-7f53cda06048f96816eb",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+          "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+          "pointer": "$.records[231]",
+          "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[231]"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/transport-statistics-great-britain-guidance/freight-notes-and-definitions",
+          "sha256": "b8adc870e8d91d47550bf72caddafd1802a3e3aadd72ffd2945d6ff725483fe3",
+          "source_id": null,
+          "pair_ref": "AV-RP-97a5dbb3a9c68111f00b",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+          "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+          "pointer": "$.records[232]",
+          "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[232]"
+        }
+      ],
+      "reason": "R93 retained freight statistical pages overlap prior coverage; no redundant candidates or Source status assertion."
+    },
+    {
+      "disposition": "prior hold unchanged; distinct official PDF originals newly captured",
+      "prior_pointers": [
+        {
+          "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+          "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+          "pointer": "$.held_source_locators[189]",
+          "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+          "source_id": null,
+          "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html",
+          "sha256": null,
+          "status": null,
+          "pair_ref": null,
+          "lifecycle": null,
+          "query_or_fragment_suppressed": false
+        },
+        {
+          "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+          "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+          "pointer": "$.held_source_locators[190]",
+          "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[190]",
+          "source_id": null,
+          "url": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+          "sha256": null,
+          "status": null,
+          "pair_ref": null,
+          "lifecycle": null,
+          "query_or_fragment_suppressed": false
+        },
+        {
+          "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+          "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+          "pointer": "$.held_source_locators[189]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "source_id": null,
+          "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html",
+          "sha256": null,
+          "status": null,
+          "query_or_fragment_suppressed": false
+        },
+        {
+          "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+          "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+          "pointer": "$.held_source_locators[190]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "source_id": null,
+          "url": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+          "sha256": null,
+          "status": null,
+          "query_or_fragment_suppressed": false
+        }
+      ],
+      "reason": "Prior R51 landing and registry source locator holds do not admit registry, operator-level data or new source revision; exact annual PDF originals used for reported high-level scheme facts only."
+    }
+  ],
+  "retained_claim_baseline": {
+    "R111_exact_industry_matrix": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+      "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+      "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+      "json_pointer": "$.native_industry_schedule"
+    },
+    "qualification": "Prior exact pointers only, not newly eligible reuse; prior source statuses unchanged. Current subject historical metrics screen has no emissions or surrender predicate; exact URL-or-hash check against pairs/cross/holds none for these PDFs; no claim of independent novelty."
+  },
+  "governance": "All three PDF originals double-fetched, clean URLs, original Crown OGL v3.0 notices; no ONS held workbook access. No raw original delivered. No CIOS Source admission or current assessment."
+}

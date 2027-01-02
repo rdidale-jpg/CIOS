@@ -1,0 +1,1643 @@
+{
+  "run_index": 117,
+  "wave": 7,
+  "slot_local": "2027-01-02T01:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R117-EZY-S-ETSREG",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity/uk-emissions-trading-scheme-impact-of-end-of-aviation-free-allocation-on-regional-connectivity-consultation-accessible-webpage",
+      "sha256": "08c5d7788f65a90b9b8f4d023b49ed40460b5bfab8116f4cf2f1f01b3b2fde6d",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "Page-specific © Crown copyright 2026 and express OGL v3.0 except where otherwise stated, with identified-third-party copyright clause. The whole fact is the UK ETS Authority’s own published summary/analysis with explicit CAA Table 1.7.4 attribution. No retrieval, copying or licensing assumption for underlying CAA data or document; independent Source review must confirm this specific reported fact falls within reusable Crown-owned material, and exact represented-operator-to-parent binding. GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 317905,
+      "double_fetch_sha256": "08c5d7788f65a90b9b8f4d023b49ed40460b5bfab8116f4cf2f1f01b3b2fde6d",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "UK ETS Authority; GOV.UK; primary publishing organisation and HTML author Department for Energy Security and Net Zero (DESNZ); joint landing published by DESNZ and Department for Transport (DfT)",
+      "original_title": "UK Emissions Trading Scheme: Impact of end of aviation free allocation on regional connectivity consultation (accessible webpage)",
+      "document_date": "2025-10-28",
+      "document_date_basis": "JSON-LD datePublished 2025-10-28T17:15:07Z; received HTML revision updated 30 November 2026 (dateModified 2026-11-30T17:00:01Z); Crown copyright 2026. Consultation concluded, not live consultation.",
+      "reporting_period": "Calendar 2024, 2024-01-01 to 2024-12-31; source footnote says 2024 and CAA annual table",
+      "scope": "Only easyJet UK Ltd share of domestic scheduled flights operated by UK-registered airlines, not plc consolidated, EACL, other operator certificates, non-scheduled/all airlines, seats, passengers, revenues, emissions or GVA. Consultation concerns passenger connectivity; actual reported share separate from policy scenarios.",
+      "locator": "Section 1 Introduction > Domestic aviation sector (id domestic-aviation-sector-4); paragraph UK relies on a small number of aircraft operators; footnote li[id=\"fn:8\"] first/only p; period 2024; literal displayed easyJet UK Ltd operated 33%; original displayed unit %, integer 33, denominator total domestic scheduled flights operated by UK-registered airlines. CAA Domestic Scheduled Services 2024 Table 1.7.4 credited by Authority.",
+      "limitations": "The displayed rounded-to-integer market-share figure is preserved without deriving numerator or denominator counts or extra precision. No original CAA data independently approved or ingested. Percent refers to movements/flight operations not passengers, market value or all UK domestic flights. Actual reported historical share, not later share, cost, policy forecast or compliance.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-ETSLAND",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+      "sha256": "b317ea5de51abefd538a31567e6b62da01ea2dfb8154114f2f01f57a2a38b8f5",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 85290,
+      "double_fetch_sha256": "b317ea5de51abefd538a31567e6b62da01ea2dfb8154114f2f01f57a2a38b8f5",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "DESNZ and DfT, GOV.UK; UK ETS Authority",
+      "original_title": "UK Emissions Trading Scheme: Regional aviation connectivity",
+      "document_date": "2025-10-28",
+      "document_date_basis": "Published 28 October 2025, last updated 30 November 2026 in visible page header and updates list",
+      "reporting_period": "Consultation 2025-10-28 to 2025-12-19; concluded outcome status 2026-11-30",
+      "scope": "Administrative lifecycle of UK ETS Authority consultation; contextual only, outcome separate exact prior source.",
+      "locator": "Header From, dates; Detail of outcome; Original consultation; Updates to this page; linked accessible webpage",
+      "limitations": "No new corporate financial, flight, contract or programme outcome value. Do not treat consultation options as adopted intervention or reopen prior outcome.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-DFC",
+      "url": "https://www.gov.uk/government/news/over-7-million-to-fuel-zero-emission-flight-across-the-uk",
+      "sha256": "ad8f522c5e8068c481290863a9059d6509552c6e20e9d8a0c1955671cf5c34d8",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 77692,
+      "double_fetch_sha256": "ad8f522c5e8068c481290863a9059d6509552c6e20e9d8a0c1955671cf5c34d8",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Transport and The Rt Hon Heidi Alexander MP, GOV.UK",
+      "original_title": "Over £7 million to fuel zero-emission flight across the UK",
+      "document_date": "2026-07-23",
+      "document_date_basis": "Published 23 July 2026 in visible header",
+      "reporting_period": "Dated 23 July 2026 progress report and future stated funding before March 2027; no exact scheme expenditure interval provided",
+      "scope": "DfT-funded CAA Hydrogen Challenge programme, named easyJet participant; consortium and programme-level funding, not an easyJet plc or easyJet UK Ltd grant, spend or outcome.",
+      "locator": "Body paragraph beginning Earlier this month, the Civil Aviation Authority (CAA) published; next paragraph Backed by £1.9 million; subsequent future £2.5 million before March 2027.",
+      "limitations": "£1.9 million government programme funding, not paid to easyJet; £2.5 million future programme investment not actual; £7.3m headline for eight projects is separate programme funding; no project-level award, contracting entity, contribution, cost, tested outcome or fleet change attributable.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-JZGROUP",
+      "url": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 89878,
+      "double_fetch_sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Transport, GOV.UK Jet Zero Taskforce group page",
+      "original_title": "Jet Zero Taskforce",
+      "document_date": "2026-12-10",
+      "document_date_basis": "JSON-LD datePublished 2024-11-25T15:33:49Z; dateModified and public updated-at 2026-12-10T10:58:43Z",
+      "reporting_period": "Membership as published latest received revision 2026-12-10; dated meeting records linked separately",
+      "scope": "Public government-industry governance group Board and Expert Group roles; easyJet representation stated, not internal PLC board composition or delegated commercial decision rights.",
+      "locator": "Membership > Plenary group members: Kenton Jarvis, Chief Executive Officer, easyJet; Expert Group members: Lahiru Ranasinghe, Sustainability Director, easyJet; links for July and November official minutes.",
+      "limitations": "Roster publication not independently verified present attendance, current employment, mandate, contract, member agreement, voting or internal remit. Meeting minutes confirm a particular date only.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-JUL",
+      "url": "https://assets.publishing.service.gov.uk/media/6a886d99dba67049905daa01/jet-zero-taskforce-expert-meeting-21-jul-26.pdf",
+      "sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "Official DfT government meeting minutes published on JZGROUP GOV.UK OGL v3 footer, direct exact PDF attachment under official DfT branding; no separate identified copyright notice in reviewed document; candidate-level paraphrase of attendance/government record only; independent verification mandatory.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 239894,
+      "double_fetch_sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Transport (official Jet Zero Taskforce Expert Group record)",
+      "original_title": "Jet Zero Taskforce (JZT) – Expert Group Meeting, 21 July 2026",
+      "document_date": "2026-07-21",
+      "document_date_basis": "Meeting header; official PDF linked from GOV.UK Jet Zero Taskforce group page",
+      "reporting_period": "Meeting 2026-07-21 only",
+      "scope": "Dated easyJet representative attendance and official multi-stakeholder meeting record",
+      "locator": "Physical PDF p1 Attendees > Members – in person, easyJet sustainability director; p3 Summary of Meeting Readout > item 2 Hydrogen (sector discussion, no attributed individual statements).",
+      "limitations": "Attendance and title only; unattributed discussion cannot be attributed to easyJet, no commitment, investment, procurement, approval or delivery proof.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-NOV",
+      "url": "https://assets.publishing.service.gov.uk/media/6b16c088682df405dfebddfd/jet-zero-taskforce-expert-group-meeting-minutes-10-november-2026.pdf",
+      "sha256": "21f6fb2ff02f750513b787fd7a56948b2da8b9d1b59b3af0ab3a0434d9022974",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "Official DfT government minutes, explicitly OFFICIAL, linked from JZGROUP GOV.UK OGL v3 footer; no separate identified copyright notice in reviewed document. Paraphrased attendance/apology metadata only; independent Source rights/operation review mandatory.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 196576,
+      "double_fetch_sha256": "21f6fb2ff02f750513b787fd7a56948b2da8b9d1b59b3af0ab3a0434d9022974",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Transport (official Jet Zero Taskforce Expert Group record)",
+      "original_title": "Jet Zero Taskforce (JZT) – Expert Group Meeting, 10 November 2026",
+      "document_date": "2026-11-10",
+      "document_date_basis": "Meeting header; official PDF linked from GOV.UK Jet Zero Taskforce group page",
+      "reporting_period": "Meeting 2026-11-10 only",
+      "scope": "Dated easyJet membership accountability and apology, not attendance.",
+      "locator": "Physical PDF p2 Apologies: Lahiru Ranasinghe, Sustainability Director, easyJet; p1 title; p3 Chairs Welcome contextual government statement only.",
+      "limitations": "Apology explicitly recorded; no attendance or specific easyJet participation, proxy, statement or decision proved; title retained as of that event, not current employment guarantee.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-COV",
+      "url": "https://www.gov.uk/armed-forces-covenant-businesses/easyjet-plc",
+      "sha256": "a8f4829a9ffdf56271f07cc5cc6556a3b9c57801292f7b38dadafa9ed352e129",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer OGL v3 except third-party; use RFCA public register metadata, not reproduction of employer covenant narrative. Employer-provided pledge terms not separately licensed; only public categories/status summarized. Independent Source review required.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 73420,
+      "double_fetch_sha256": "a8f4829a9ffdf56271f07cc5cc6556a3b9c57801292f7b38dadafa9ed352e129",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Reserve Forces’ and Cadets’ Associations (RFCA), GOV.UK",
+      "original_title": "easyJet Plc (Armed Forces Covenant register)",
+      "document_date": "2026-02-16",
+      "document_date_basis": "Visible publication 16 February 2026; registry field Date signed 21 August 2025; internal updated-at 2026-08-10T17:46:33+01:00",
+      "reporting_period": "Reported covenant signature 2025-08-21; published 2026-02-16",
+      "scope": "Employer pledge record naming easyJet Plc; no company registration number or workforce legal populations; official register category only.",
+      "locator": "Pledged, Region, Company size, Industry, Ownership, Date signed; §1.1 and §2.1–2.2 for pledge status only.",
+      "limitations": "Registry size category 500+ (not an employee count) and ownership “Private”/industry “Aerospace & Defense” do not establish legal status/ownership/SIC or payroll perimeter. Promises and feedback plans are not delivery, staffing or measured outcomes.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-JZLAND",
+      "url": "https://www.gov.uk/government/publications/jet-zero-taskforce-hydrogen-task-and-finish-group-2025-report",
+      "sha256": "2ace3380577629395557002e791ba773c4631e691664a3a5a30dcb7ea5c7f12b",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 69149,
+      "double_fetch_sha256": "2ace3380577629395557002e791ba773c4631e691664a3a5a30dcb7ea5c7f12b",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Transport, GOV.UK",
+      "original_title": "Jet Zero Taskforce: Hydrogen Task and Finish Group 2025 report",
+      "document_date": "2026-03-17",
+      "document_date_basis": "Visible publication date 17 March 2026",
+      "reporting_period": "Report covers work in 2025",
+      "scope": "Official government publication metadata for industry-chaired independent report; original PDF source rights unresolved and held separately.",
+      "locator": "Details paragraph noting independent report not government policy, authored by group chaired by industry representative; link to exact report PDF.",
+      "limitations": "Publication metadata only; this HTML rights notice is not assumed to grant reuse of industry-authored report itself. Technology trial timing and specific claims held outside factual index.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-EZY-S-PROPLAND",
+      "url": "https://www.gov.uk/government/groups/hydrogen-propulsion-manufacturing-taskforce-h2pmt",
+      "sha256": "f04cbfd857401b5ce213984202f3d7d55a03c23a5849ebb016fdfe05aa88421f",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "rights": "GOV.UK page footer: OGL v3.0 except identified third-party copyright; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Only attributed public-body metadata/factual observations paraphrased, no protected text or originals republished; independently verify third-party exclusions, purpose, audience and operation. Not Source admission.",
+      "operation": "Research read/digest/locator validation and attributed paraphrase only; no production store, serving, publication, eligibility, access grant or Source admission.",
+      "lifecycle": "Exact clean URL returned HTTP 200 twice with same SHA-256 on retrieval date; no trusted independent Source lifecycle readback; re-fetch and revalidate before use.",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "source_bytes": 82599,
+      "double_fetch_sha256": "f04cbfd857401b5ce213984202f3d7d55a03c23a5849ebb016fdfe05aa88421f",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "Department for Business and Trade / government-industry Hydrogen Propulsion Manufacturing Taskforce (GOV.UK)",
+      "original_title": "Hydrogen Propulsion Manufacturing Taskforce",
+      "document_date": "2026-11-26",
+      "document_date_basis": "Report and findings section states report published 26 November 2026; metadata updated 30 November 2026",
+      "reporting_period": "Advisory report launch 2026-11-26",
+      "scope": "Official government publication metadata for taskforce advisory report, not underlying industry partner report licence or technology milestone proof.",
+      "locator": "Report and findings > report date, link to Propelling Britain PDF and delivery partner site; About the taskforce > partnership",
+      "limitations": "Government-industry collaboration report, prepared with delivery partner Hydrogen Innovation Initiative and Innovate UK; no unverified aircraft readiness/commissioning claims or third-party artwork extracted into atomic index.",
+      "strand": "EZJ",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a1e966bc7335e2ca6daadec/jet-zero-taskforce-annual-report-25.pdf",
+      "sha256": "f4ce8b01b7b0611590bf262ea913412486eb0560cf4e2947df8c9f7978421195",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce 2025 Annual Report",
+      "document_date": "March 2026 (cover; no day supplied)",
+      "reporting_period": "2025 activity and forward outlook",
+      "scope": "DfT official report on UK Jet Zero; British Airways airline brand / named project partners; not BA Plc audited company scope",
+      "locator": "PDF p.2 Crown copyright and OGL notice; p.7 Project Speedbird case study, p.14 CUR8 and British Airways Partnership case study, pp.16–17 §1.16 QRITOS, pp.25–28 GGR group objectives/outputs",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 1271000,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. OGL explicit on PDF p.2.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Announced project capacity, avoided emissions and jobs are forward-looking; grant finance belongs to project award recipient, not BA. CUR8 deal is reported agreement value lower bound over six years, not actual spend. Exclude third-party quotes and unsupported ranking.",
+      "original_portal": "https://www.gov.uk/government/publications/jet-zero-taskforce-2025-annual-report",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S02",
+      "url": "https://assets.publishing.service.gov.uk/media/69a987981f59a04b996e77d9/jet-zero-taskforce-annual-plenary-meeting-20-january-2026.pdf",
+      "sha256": "36b047c6ef4712a7ab6a09278a0440268328d4f7da820b266def52f87e64b429",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce – 2026 Annual Plenary",
+      "document_date": "2026-01-20 meeting",
+      "reporting_period": "2026-01-20",
+      "scope": "UK taskforce membership and meeting status; role-only British Airways airline brand",
+      "locator": "PDF pp.1–2 attendee and apologies lists; p.2 Sean Doyle named CEO of British Airways, apologies; pp.3–4 carbon markets/removals",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 277490,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. Official GOV.UK portal/footer OGL notice; PDF minutes have no independent blanket third-party permission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Apology is not participation, policy endorsement or current board appointment proof.",
+      "original_portal": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S03",
+      "url": "https://assets.publishing.service.gov.uk/media/69d5fef4e99da92a6369df2d/jet-zero-taskforce-expert-group-meeting-24-february-2026.pdf",
+      "sha256": "1af3240342fa1506d00dc97683ef177e433d2791ccb8ed6326caf64ed595c15d",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce – Expert Group Meeting, 24 February 2026",
+      "document_date": "2026-02-24 meeting",
+      "reporting_period": "2026-02-24",
+      "scope": "UK taskforce named BA sustainability representative and GGR policy work; no legal operator attribution",
+      "locator": "PDF p.1 attendee list, Carrie Harris, GGR chair; p.2 agenda item 2 and GGR update; p.4 policy discussion",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 207817,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. Official GOV.UK portal/footer OGL notice; PDF minutes have no independent blanket third-party permission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Minutes report group-level potential and proposals, not BA own demand, revenue or committed policy; monetary demand potential discrepancy held.",
+      "original_portal": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S04",
+      "url": "https://assets.publishing.service.gov.uk/media/69f0dde2b73b862445e3abc2/jet-zero-taskforce-expert-group-meeting-14-april-2026.pdf",
+      "sha256": "3ba83fa6f17a8bc36d3c2b774e588502441a20e28348f745e88a85a752ab73f3",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce – Expert Group Meeting, 14 April 2026",
+      "document_date": "2026-04-14 meeting",
+      "reporting_period": "2026-04-14",
+      "scope": "UK taskforce BA representative and policy work; no individual contract or enterprise-specific revenue",
+      "locator": "PDF p.1 Task and Finish Group Chairs, p.3 §3 GGR T&FG",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 209108,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. Official GOV.UK portal/footer OGL notice; PDF minutes have no independent blanket third-party permission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Objectives and priority work, not accepted policy; ICAO engagement stated by chair, no claim of new ICAO rule.",
+      "original_portal": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S05",
+      "url": "https://assets.publishing.service.gov.uk/media/6a886d99dba67049905daa01/jet-zero-taskforce-expert-meeting-21-jul-26.pdf",
+      "sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce – Expert Group Meeting, 21 July 2026",
+      "document_date": "2026-07-21 meeting",
+      "reporting_period": "2026-07-21",
+      "scope": "UK taskforce sustainability governance; distinct British Airways airline brand and IAG group role",
+      "locator": "PDF p.1 2026 Task and Finish Group Chairs, Carrie Harris; p.1 separate IAG representative; p.4 §2 GGR progress and survey",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 239894,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. Official GOV.UK portal/footer OGL notice; PDF minutes have no independent blanket third-party permission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Group survey and policy exploration, not purchase, firm-level outcome, internal governance proof or current status.",
+      "original_portal": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S06",
+      "url": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "publisher": "Department for Transport, Jet Zero Taskforce",
+      "title": "Jet Zero Taskforce",
+      "document_date": "Current official group portal retrieved 2027-01-02, no claim of historical page version publication date",
+      "reporting_period": "Portal at retrieval",
+      "scope": "DfT official index of taskforce meeting originals",
+      "locator": "HTML linked meeting document titles 20 January, 24 February, 14 April, 21 July 2026; footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:06Z",
+      "original_bytes": 89878,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. Official GOV.UK portal/footer OGL notice; PDF minutes have no independent blanket third-party permission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Landing page establishes exact official document links and licence except otherwise stated; no count or factual enterprise outcome derived.",
+      "original_portal": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-BA-S07",
+      "url": "https://www.gov.uk/government/publications/advanced-fuels-fund-competition-winners/advanced-fuels-fund-aff-competition-winners",
+      "sha256": "950b3fe6d970958c001e31bdb5689598784402641727d391b2abccc2336ea5fa",
+      "publisher": "Department for Transport",
+      "title": "Advanced Fuels Fund (AFF) competition winners",
+      "document_date": "Updated 2025-07-22; third-window announcement same day",
+      "reporting_period": "2025-07-22 award-announcement snapshot",
+      "scope": "DfT UK project development grant competition, LanzaJet UK Ltd, not British Airways",
+      "locator": "HTML h2 Window 3: winning organisations; h3 id=lanzajet-uk-ltd-project-speedbird and following description + award; footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": "2027-01-02T01:08Z",
+      "original_bytes": 103738,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": "Two direct GETs, no redirect following, both HTTP 200 and byte-identical SHA-256; observed minute. Raw originals local inspection only.",
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only factual paraphrase from exact official original; no source grant, canonical write, raw republication or automated integration.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Use only Crown-authored factual statements in original paraphrase, acknowledge Department for Transport and source title/date; do not reproduce third-party quotations, images, logos, licensed material, or imply endorsement. Independent exact source operation, audience, rights, lifecycle and currentness decision still required. OGL footer on original.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; candidate only; current source retrieval is not owner admission. Independently verify purpose, operation, rights, audience, original currentness and lifecycle.",
+      "limitations": "Provisional announced grant £10 million for project development, not BA revenue/cash or receipt confirmation; cross-source consistency does not establish actual disbursement.",
+      "original_portal": "https://www.gov.uk/government/publications/advanced-fuels-fund-competition-winners",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-UKA-S-ets2023",
+      "url": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf",
+      "sha256": "62f193b6e83b4aa6ba0a58719043357c6e04d9ccf395b1509fbed6f0c0529dfa",
+      "bytes": 351979,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2023",
+      "document_date": "2024-11-19",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2023",
+      "reporting_period": "2023-01-01/2023-12-31; surrender deadline 2024-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (registry, scope, roles, allocation and markets); pp. 13–14 (regulators and compliance); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "Registry reported cumulative compliance snapshot and scheme-year emissions including operators regardless of nationality; 2023 count of obligated open AOHAs differs from counts of all AOHAs or UK firms. 2023 report also gives 2022 comparative emissions, which may be revised.",
+      "strand": "UKA",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-UKA-S-ets2024",
+      "url": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf",
+      "sha256": "850ddc726c5ee9ad231a9eff062bd9f138058bc909760f58504e94f580a33f42",
+      "bytes": 383976,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2024",
+      "document_date": "2025-10-14",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2024",
+      "reporting_period": "2024-01-01/2024-12-31; surrender deadline 2025-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (§2.2, 3, 3.1, 4.2); pp. 14–17 (§7.1–7.4); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "2024 and historical registry populations differ. 2024 report cumulative 2021–24 compliance and active 2024 subsets; 2023 comparative revised. Source p. 17 incomplete sentence about 17 accounts; no guessed missing year.",
+      "strand": "UKA",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R117-UKA-S-ets2025",
+      "url": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf",
+      "sha256": "87b0985a3442f40e540c57a3e21238ea465c9040ac5310c9050df14aac3ce94d",
+      "bytes": 603954,
+      "publisher": "Department for Energy Security and Net Zero; joint UK ETS Authority",
+      "underlying_data_origin": "UK ETS Authority and UK Emissions Trading Registry compliance reporting; report synthesis, not per-account records",
+      "title": "Report on the Functioning of the UK Carbon Market for 2025",
+      "document_date": "2026-11-04",
+      "publication_landing_date_reference": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+      "reporting_period": "2025-01-01/2025-12-31; surrender deadline 2026-04-30 and cumulative registry reporting as explained in locators",
+      "scope": "UK ETS-covered aircraft operations and aircraft operator holding accounts irrespective of operator nationality; aviation scheme scope, not UK aviation economic production, UK-only businesses, all UK aviation emissions or total flight activity. Other ETS sectors excluded from observations.",
+      "locator": "pp. 5–9 (§2.2, 3, 3.1, 4.2–4.3 and fn 6); pp. 16–19 (§7.1–7.4); p. 2 (rights)",
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two separate direct GET captures, both HTTP 200 application/pdf, identical bytes and SHA-256 reverified; raw originals local only.",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported regulatory/statistical facts paraphrased as contextual evidence only; no closed factual groups, raw redistribution, Source admission or new use grant.",
+      "rights": "Original PDF p. 2 Crown copyright and OGL v3.0 except identified third-party material; selected text/tallies official Authority reporting, no third-party content identified in captured passages; preserve attribution and independent review.",
+      "rights_reference": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf (PDF p. 2; licence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "lifecycle": "Independent CIOS Source eligibility, operation, audience, purpose, revision currentness, lifecycle, withdrawal not yet verified. No reclassification of earlier held source.",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "limitations": "2025 annual emissions discrepant at pp. 17,19; 2024 comparative also revised and source unit changes between editions. Separate cumulative 2021–25 and scheme-year obligations. No corrected single figure or comparable continuous series asserted. Report describes domestic maritime entry in 2026, excluded from this aviation scope.",
+      "strand": "UKA",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity/uk-emissions-trading-scheme-impact-of-end-of-aviation-free-allocation-on-regional-connectivity-consultation-accessible-webpage",
+      "sha256": "08c5d7788f65a90b9b8f4d023b49ed40460b5bfab8116f4cf2f1f01b3b2fde6d",
+      "source_ids": [
+        "R117-EZY-S-ETSREG"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+      "sha256": "b317ea5de51abefd538a31567e6b62da01ea2dfb8154114f2f01f57a2a38b8f5",
+      "source_ids": [
+        "R117-EZY-S-ETSLAND"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/over-7-million-to-fuel-zero-emission-flight-across-the-uk",
+      "sha256": "ad8f522c5e8068c481290863a9059d6509552c6e20e9d8a0c1955671cf5c34d8",
+      "source_ids": [
+        "R117-EZY-S-DFC"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "source_ids": [
+        "R117-EZY-S-JZGROUP",
+        "R117-BA-S06"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a886d99dba67049905daa01/jet-zero-taskforce-expert-meeting-21-jul-26.pdf",
+      "sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "source_ids": [
+        "R117-EZY-S-JUL",
+        "R117-BA-S05"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b16c088682df405dfebddfd/jet-zero-taskforce-expert-group-meeting-minutes-10-november-2026.pdf",
+      "sha256": "21f6fb2ff02f750513b787fd7a56948b2da8b9d1b59b3af0ab3a0434d9022974",
+      "source_ids": [
+        "R117-EZY-S-NOV"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/armed-forces-covenant-businesses/easyjet-plc",
+      "sha256": "a8f4829a9ffdf56271f07cc5cc6556a3b9c57801292f7b38dadafa9ed352e129",
+      "source_ids": [
+        "R117-EZY-S-COV"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/jet-zero-taskforce-hydrogen-task-and-finish-group-2025-report",
+      "sha256": "2ace3380577629395557002e791ba773c4631e691664a3a5a30dcb7ea5c7f12b",
+      "source_ids": [
+        "R117-EZY-S-JZLAND"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/groups/hydrogen-propulsion-manufacturing-taskforce-h2pmt",
+      "sha256": "f04cbfd857401b5ce213984202f3d7d55a03c23a5849ebb016fdfe05aa88421f",
+      "source_ids": [
+        "R117-EZY-S-PROPLAND"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a1e966bc7335e2ca6daadec/jet-zero-taskforce-annual-report-25.pdf",
+      "sha256": "f4ce8b01b7b0611590bf262ea913412486eb0560cf4e2947df8c9f7978421195",
+      "source_ids": [
+        "R117-BA-S01"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69a987981f59a04b996e77d9/jet-zero-taskforce-annual-plenary-meeting-20-january-2026.pdf",
+      "sha256": "36b047c6ef4712a7ab6a09278a0440268328d4f7da820b266def52f87e64b429",
+      "source_ids": [
+        "R117-BA-S02"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69d5fef4e99da92a6369df2d/jet-zero-taskforce-expert-group-meeting-24-february-2026.pdf",
+      "sha256": "1af3240342fa1506d00dc97683ef177e433d2791ccb8ed6326caf64ed595c15d",
+      "source_ids": [
+        "R117-BA-S03"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69f0dde2b73b862445e3abc2/jet-zero-taskforce-expert-group-meeting-14-april-2026.pdf",
+      "sha256": "3ba83fa6f17a8bc36d3c2b774e588502441a20e28348f745e88a85a752ab73f3",
+      "source_ids": [
+        "R117-BA-S04"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/advanced-fuels-fund-competition-winners/advanced-fuels-fund-aff-competition-winners",
+      "sha256": "950b3fe6d970958c001e31bdb5689598784402641727d391b2abccc2336ea5fa",
+      "source_ids": [
+        "R117-BA-S07"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf",
+      "sha256": "62f193b6e83b4aa6ba0a58719043357c6e04d9ccf395b1509fbed6f0c0529dfa",
+      "source_ids": [
+        "R117-UKA-S-ets2023"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf",
+      "sha256": "850ddc726c5ee9ad231a9eff062bd9f138058bc909760f58504e94f580a33f42",
+      "source_ids": [
+        "R117-UKA-S-ets2024"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf",
+      "sha256": "87b0985a3442f40e540c57a3e21238ea465c9040ac5310c9050df14aac3ce94d",
+      "source_ids": [
+        "R117-UKA-S-ets2025"
+      ],
+      "status": "candidate_not_admitted"
+    }
+  ],
+  "source_screen": [
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-ETSREG",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity/uk-emissions-trading-scheme-impact-of-end-of-aviation-free-allocation-on-regional-connectivity-consultation-accessible-webpage",
+      "sha256": "08c5d7788f65a90b9b8f4d023b49ed40460b5bfab8116f4cf2f1f01b3b2fde6d",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-ETSLAND",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+      "sha256": "b317ea5de51abefd538a31567e6b62da01ea2dfb8154114f2f01f57a2a38b8f5",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-DFC",
+      "url": "https://www.gov.uk/government/news/over-7-million-to-fuel-zero-emission-flight-across-the-uk",
+      "sha256": "ad8f522c5e8068c481290863a9059d6509552c6e20e9d8a0c1955671cf5c34d8",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-JZGROUP",
+      "url": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-JUL",
+      "url": "https://assets.publishing.service.gov.uk/media/6a886d99dba67049905daa01/jet-zero-taskforce-expert-meeting-21-jul-26.pdf",
+      "sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-NOV",
+      "url": "https://assets.publishing.service.gov.uk/media/6b16c088682df405dfebddfd/jet-zero-taskforce-expert-group-meeting-minutes-10-november-2026.pdf",
+      "sha256": "21f6fb2ff02f750513b787fd7a56948b2da8b9d1b59b3af0ab3a0434d9022974",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-COV",
+      "url": "https://www.gov.uk/armed-forces-covenant-businesses/easyjet-plc",
+      "sha256": "a8f4829a9ffdf56271f07cc5cc6556a3b9c57801292f7b38dadafa9ed352e129",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-JZLAND",
+      "url": "https://www.gov.uk/government/publications/jet-zero-taskforce-hydrogen-task-and-finish-group-2025-report",
+      "sha256": "2ace3380577629395557002e791ba773c4631e691664a3a5a30dcb7ea5c7f12b",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R117-EZY-S-PROPLAND",
+      "url": "https://www.gov.uk/government/groups/hydrogen-propulsion-manufacturing-taskforce-h2pmt",
+      "sha256": "f04cbfd857401b5ce213984202f3d7d55a03c23a5849ebb016fdfe05aa88421f",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a1e966bc7335e2ca6daadec/jet-zero-taskforce-annual-report-25.pdf",
+      "sha256": "f4ce8b01b7b0611590bf262ea913412486eb0560cf4e2947df8c9f7978421195",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S02",
+      "url": "https://assets.publishing.service.gov.uk/media/69a987981f59a04b996e77d9/jet-zero-taskforce-annual-plenary-meeting-20-january-2026.pdf",
+      "sha256": "36b047c6ef4712a7ab6a09278a0440268328d4f7da820b266def52f87e64b429",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S03",
+      "url": "https://assets.publishing.service.gov.uk/media/69d5fef4e99da92a6369df2d/jet-zero-taskforce-expert-group-meeting-24-february-2026.pdf",
+      "sha256": "1af3240342fa1506d00dc97683ef177e433d2791ccb8ed6326caf64ed595c15d",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S04",
+      "url": "https://assets.publishing.service.gov.uk/media/69f0dde2b73b862445e3abc2/jet-zero-taskforce-expert-group-meeting-14-april-2026.pdf",
+      "sha256": "3ba83fa6f17a8bc36d3c2b774e588502441a20e28348f745e88a85a752ab73f3",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S05",
+      "url": "https://assets.publishing.service.gov.uk/media/6a886d99dba67049905daa01/jet-zero-taskforce-expert-meeting-21-jul-26.pdf",
+      "sha256": "5ee0824d8c117b9277abb10343df4725c5e1bc8549fc2585e8da904b24eb723c",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S06",
+      "url": "https://www.gov.uk/government/groups/jet-zero-taskforce",
+      "sha256": "cb6f3bdcb1880a9d02544d539714844781e35b96277983bb9a854c5332e9b773",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R117-BA-S07",
+      "url": "https://www.gov.uk/government/publications/advanced-fuels-fund-competition-winners/advanced-fuels-fund-aff-competition-winners",
+      "sha256": "950b3fe6d970958c001e31bdb5689598784402641727d391b2abccc2336ea5fa",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R117-UKA-S-ets2023",
+      "url": "https://assets.publishing.service.gov.uk/media/673b8ccffc572967fe66a9ca/functioning-of-uk-carbon-market-report-2023.pdf",
+      "sha256": "62f193b6e83b4aa6ba0a58719043357c6e04d9ccf395b1509fbed6f0c0529dfa",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R117-UKA-S-ets2024",
+      "url": "https://assets.publishing.service.gov.uk/media/68ee0df182670806f9d5e00f/report-on-the-functioning-of-the-UK-carbon-market-for-2024.pdf",
+      "sha256": "850ddc726c5ee9ad231a9eff062bd9f138058bc909760f58504e94f580a33f42",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R117-UKA-S-ets2025",
+      "url": "https://assets.publishing.service.gov.uk/media/6aeafe3419b57f95dc2b80d1/report-on-the-functioning-of-the-UK-carbon-market-for-2025.pdf",
+      "sha256": "87b0985a3442f40e540c57a3e21238ea465c9040ac5310c9050df14aac3ce94d",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-JZ",
+        "url": "https://assets.publishing.service.gov.uk/media/69ef7c0608ecdb5c6f34affe/dft-jet-zero-taskforce-hydrogen-task-finish-group-report.pdf",
+        "sha256": "73699b23cbf8e00d7386d49d8d3fd78d8823f21383522e7b7cc9dd8fc812da34",
+        "double_fetch_sha256": "73699b23cbf8e00d7386d49d8d3fd78d8823f21383522e7b7cc9dd8fc812da34",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "application/pdf",
+        "bytes": [
+          4774700,
+          4774700
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "PDF physical pp37–38 / printed pp36–37 Project Acorn, skills development",
+        "status": "hold_not_indexed",
+        "reason": "Industry-chaired group-authored PDF notwithstanding official landing; exact separate reuse rights and trial chronology unresolved. Preserve only research hold, no factual extraction or index."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-PROP",
+        "url": "https://assets.publishing.service.gov.uk/media/6b0856ef091d49d03c56c125/propelling-britain-scenarios-for-hydrogen-propulsion-manufacturing-growth-and-leadership.pdf",
+        "sha256": "f421a5dc3ee1f82750dfaa062e092b2484bc498aa937a41250ec090144cc716a",
+        "double_fetch_sha256": "f421a5dc3ee1f82750dfaa062e092b2484bc498aa937a41250ec090144cc716a",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "application/pdf",
+        "bytes": [
+          10914099,
+          10914099
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "PDF physical p15, case study",
+        "status": "hold_not_indexed",
+        "reason": "Industry delivery partner-authored advisory report; separate exact rights and milestone timing/party/semantic checks unresolved. No factual extraction or index."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-HEAVEN",
+        "url": "https://cordis.europa.eu/project/id/101102004",
+        "sha256": "915ed62b4e10ff75924883d2b2a0a3a3ed620e71c875915eab65cf10de34240a",
+        "double_fetch_sha256": "7c1ea6f12a1230c840c8f73b432d495ee74c39c3c35d1d71be177572ff8cdd4d",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          318688,
+          318671
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "CORDIS project 101102004",
+        "status": "hold_not_indexed",
+        "reason": "Hash drift; cannot use immutable revision. No factual extraction or index."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-HILAS",
+        "url": "https://cordis.europa.eu/project/id/516181",
+        "sha256": "9fd101ea23d5f804c00963d45ccda78c423e12bd46fe66fbb88a0014407c3efa",
+        "double_fetch_sha256": "6ce52689a5332d222f83cbc07844efd9faf122353c5bb69eff61e8cc9fc62c44",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          375405,
+          375409
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "CORDIS project 516181",
+        "status": "hold_not_indexed",
+        "reason": "Hash drift; cannot use immutable revision. No factual extraction or index."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-HEAVENXML",
+        "url": "https://cordis.europa.eu/project/id/101102004/xml",
+        "sha256": "363ba5a228a1250d47855e832c8451f801caf73867954072aa46411e6a41365e",
+        "double_fetch_sha256": "363ba5a228a1250d47855e832c8451f801caf73867954072aa46411e6a41365e",
+        "http_status": [
+          404,
+          404
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          36565,
+          36565
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "CORDIS attempted adjacent XML route",
+        "status": "hold_not_indexed",
+        "reason": "Non-success 404; no primary bytes."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R117-EZY-H-GTRAPI",
+        "url": "https://gtr.ukri.org/gtr/api/projects/CD80AC6A-E5F9-4FCC-A452-3D1FE526736F",
+        "sha256": "9d7f37552446df593c456bc9cf1d7f784404c12896813962a8967c5900c054a1",
+        "double_fetch_sha256": "9d7f37552446df593c456bc9cf1d7f784404c12896813962a8967c5900c054a1",
+        "http_status": [
+          410,
+          410
+        ],
+        "content_type": "application/xml; charset=utf-8",
+        "bytes": [
+          311,
+          311
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "UKRI API attempted project route",
+        "status": "hold_not_indexed",
+        "reason": "Non-success 410; no usable primary bytes."
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R117-BA-H01",
+        "route": "Closed monetary and volume facts withheld",
+        "context_ids": [
+          "R117-BA-C11"
+        ],
+        "reason": "Project funding not BA, lower bound multi-year agreement, forward combined output/roles/emission estimates, no paid cash or actual period."
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R117-BA-H02",
+        "route": "Conflicting unit/basis held",
+        "context_ids": [
+          "R117-BA-C12"
+        ],
+        "reason": "Publisher minutes display £1–3 million versus annual report MtCO2 projections; no correction inferred."
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R117-BA-H03",
+        "route": "Evidence gap and missing independent assessment",
+        "context_ids": [
+          "R117-BA-C13"
+        ],
+        "reason": "Current perimeter, material suppliers, leadership authority, annual/interim comparison, technical estate and trusted assessment not established."
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "skip retained exact prior revision; not refetched or repeated",
+        "prior_pointers": [
+          {
+            "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2024/transport-statistics-great-britain-2023-freight",
+            "sha256": "4549758d17a7de6aaa613cf78d066bdfff41589a0684899673586d13246454d8",
+            "source_id": null,
+            "pair_ref": "AV-RP-6013f1c51f4616b102cb",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+            "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+            "pointer": "$.records[229]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[229]"
+          },
+          {
+            "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2025/transport-statistics-great-britain-2024-freight",
+            "sha256": "73aa2135581541bf727afb92e15777aa59e37aeff1b149a2b12a376dff945502",
+            "source_id": null,
+            "pair_ref": "AV-RP-4cfb1ac531b105b0506d",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+            "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+            "pointer": "$.records[230]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[230]"
+          },
+          {
+            "url": "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+            "sha256": "42e8f5aae404ca6b933ad72dae567a9a2aaef675277e3f5f2821342c9ea40b1c",
+            "source_id": null,
+            "pair_ref": "AV-RP-7f53cda06048f96816eb",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+            "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+            "pointer": "$.records[231]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[231]"
+          },
+          {
+            "url": "https://www.gov.uk/government/publications/transport-statistics-great-britain-guidance/freight-notes-and-definitions",
+            "sha256": "b8adc870e8d91d47550bf72caddafd1802a3e3aadd72ffd2945d6ff725483fe3",
+            "source_id": null,
+            "pair_ref": "AV-RP-97a5dbb3a9c68111f00b",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+            "blob": "6661aaaa37c4df318e66fb0f8d912558d3337970",
+            "pointer": "$.records[232]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[232]"
+          }
+        ],
+        "reason": "R93 retained freight statistical pages overlap prior coverage; no redundant candidates or Source status assertion."
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "prior hold unchanged; distinct official PDF originals newly captured",
+        "prior_pointers": [
+          {
+            "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+            "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+            "pointer": "$.held_source_locators[189]",
+            "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+            "source_id": null,
+            "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html",
+            "sha256": null,
+            "status": null,
+            "pair_ref": null,
+            "lifecycle": null,
+            "query_or_fragment_suppressed": false
+          },
+          {
+            "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+            "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+            "pointer": "$.held_source_locators[190]",
+            "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[190]",
+            "source_id": null,
+            "url": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+            "sha256": null,
+            "status": null,
+            "pair_ref": null,
+            "lifecycle": null,
+            "query_or_fragment_suppressed": false
+          },
+          {
+            "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+            "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+            "pointer": "$.held_source_locators[189]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": null,
+            "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html",
+            "sha256": null,
+            "status": null,
+            "query_or_fragment_suppressed": false
+          },
+          {
+            "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+            "blob": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+            "pointer": "$.held_source_locators[190]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": null,
+            "url": "https://www.gov.uk/government/publications/functioning-of-the-uk-carbon-market-2025",
+            "sha256": null,
+            "status": null,
+            "query_or_fragment_suppressed": false
+          }
+        ],
+        "reason": "Prior R51 landing and registry source locator holds do not admit registry, operator-level data or new source revision; exact annual PDF originals used for reported high-level scheme facts only."
+      }
+    }
+  ],
+  "held_and_missing_worklist": [
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-09",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "RFCA’s broad size band 500+ is not an employee count; its ownership category Private and Aerospace & Defense industry label are not authoritative legal ownership/SIC or evidence of enterprise perimeter. No numeric workforce, ownership or legal status row. Signed employer-branded pledge is not an independently verified enacted employment programme.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry Company size, Industry, Ownership, Date signed"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F13",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Technology pathway lead held: archived exact 2025 Hydrogen Task and Finish report (published 17 March 2026) is described by the DfT page as an industry-chaired independent report, not government policy. PDF physical pp37–38 / printed pp36–37 contains a Project Acorn case; cross-date/report and source-rights questions prevent treating case chronology, coalition, safety case or training details as reusable asserted facts. Obtain exact original public-authority verification of the live demonstration date and lawful source operation before relationship or outcome binding. Do not confuse general ground-support equipment trials and aircraft hydrogen propulsion.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZLAND",
+          "location": "Details: independent report not government policy, industry representative chaired and drafted by group"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hydrogen propulsion manufacturing report lead held: official taskforce page describes advisory report release 26 November 2026 and delivery partner Hydrogen Innovation Initiative. The exact linked report is industry-delivered; neither separate PDF rights nor actual easyJet legal party, technical readiness equivalence and event timing were established for the report case study. Retain case-study locator (PDF physical p15) in blocked attempts; no derived TRL, fleet readiness, commercial service or warranty claims.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-PROPLAND",
+          "location": "Report and findings, advisory report and partner link"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "CORDIS HEAVEN and HILAS project routes returned HTTP 200 twice but differing immutable hashes, with alternative XML route 404; no extracted or promoted facts. UKRI Gateway to Research API returned 410. No grant amounts, participant role or legal affiliation inferred; seek a stable official open record via clean original URI, verify licence and independently reconcile before any assertion. Prior gender-pay statutory employer records and April 2026 UK ETS allocations already retained, not recaptured to inflate counts.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Source and ownership hold: the 33% comes from the Authority’s reported historical CAA-derived calculation under page-specific Crown copyright/OGL, not original CAA source bytes. Independent reviewer must confirm the fact’s licence coverage and exact legal/operator-to-plc binding without treating this as group market share; the raw underlying CAA publication was not used. Share is a displayed integer percent, not 33.00% precision or all operators’ UK market.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD all putative monetary/volume atomic groups. GBP 10 million is project/recipient funding (not BA), reported provisionally at result announcement; more than GBP 9 million is an inexact six-year agreement lower bound, not actual period spend; combined output, job and carbon reductions are forecast; no exact BA legal perimeter, full period, actual delivery/cash or canonical measurement. Retain original displayed amounts and terms as context, not synthetic annual estimates.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7 and 14 project grant, forward output estimates and lower-bound credit agreement"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML third-window provisional award LanzaJet UK Ltd"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F31",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD potentially incompatible unit and basis: February minutes display a monetary-range demand potential £1–3 million before 2035, whereas annual report projections use MtCO2 (1 million tonnes by 2030 and 3 million by 2035), sourced sector projections. Do not silently repair units or reinterpret wording from numerical resemblance. Verify intended measure with publisher; neither is measured BA demand nor a current annual accounting figure.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.2 item 2, chair update displayed £1–3 million demand potential before 2035"
+        },
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.26 Table 3, projections for flights departing UK: 1 MtCO2 by 2030 and 3 MtCO2 by 2035"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F09",
+        "R75-BA-F21",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-M05",
+        "R75-BA-M06",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD current BA legal operator/perimeter, leadership authority and exact partner contract IDs/effective dates, credit/project lifecycle, actual paid spend and measured fuel/credit/non-CO2 outcomes; no assessment readback. No comparable latest interim and three annual financial periods, application estate, current hosting, cyber controls or actual supplier service coverage obtained. Preserve R111 regulator context and R105 subsidiaries, operators, parent/captive service routes as separate research layers.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 named partners, projects and proposed terms"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.1 dated role listings"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F22",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-RECONCILIATION-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD a definitive harmonized emissions series: 2023 report 8,800,828 tCO2 vs 2024 report comparative 8,802,350 tCO2; 2024 report 8,989,648 tCO2 vs 2025 report comparative 8,976,959 tCO2e; 2025 report §7.3 8,591,412 tCO2e vs §7.4 8,591,642 tCO2e. These are revision and internal same-year contradiction holds, with exact source references; no summation, imputation, silently revised or latest value adopted. Seek Authority/registry versions and independently validate reporting definition and corrections. Closed predicates for emissions, UKA surrender, regulatory population and compliance amount do not exist in pinned grammar; retain contextual facts rather than coerce into generic metrics.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, annual aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 15,17, aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 17,19, aviation emissions and p. 17 §7.2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-COMPLIANCE-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "2024 report p. 17 omits the year after mentioning 17 AOHAs that missed an obligation. Do not repair text by subtracting annual reported counts or assign a year. Separate three denominators: scheme-year obligated aircraft operator accounts, multi-year cumulative account status, and emission amount surrendered; counts of all open accounts, missing registry accounts and nationality/exemption scope differ. Do not plot as a single compliance-rate series or infer sanction, counterparty or firm-level non-compliance.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 17, surrender paragraph (incomplete ending after \"in\")"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Surrender obligations"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 19, Aircraft operators and Overall compliance"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ASSESSMENT-OPEN",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current accepted independent assessment/readback unavailable; no independent certification/gap closure/served coverage assertion. Carry all R111 workforce and dependency obligations plus earlier industry matrices forward. UK-resident employment and output/GVA, airport/service provider legal and role census, customer/supplier/contract relationships, named accountability, measured tech and resilience outcomes, economics under actual reporting cycle, material competitive measures and accepted models remain open. Preserve all prior source holds including query-bearing ONS workbook, R51 ETS public landing/registry holds; original PDFs newly captured as distinct revisions do not replace them or certify Source.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "strand_artifacts": {
+    "EZJ": "2027-01-02-run-117-aviation-certification-easyjet-source-manifest.json",
+    "BA": "2027-01-02-run-117-aviation-certification-british-airways-source-manifest.json",
+    "UKA": "2027-01-02-run-117-aviation-certification-industry-source-manifest.json"
+  },
+  "cross_capture_revision_holds": {},
+  "governance": {
+    "all": "candidate/not admitted; public originals and source-specific licence evidence not actual CIOS Source decision; independent operation, rights, lifecycle, existing scope and novelty review",
+    "ONS": "existing query-bearing workbook remains held, not accessed/replayed",
+    "TPC-004": "independent live inventory/two-cycle integration gate remains open",
+    "issue_841": "Owner standing commissioning approval is separate; not research Dot direct operational authority or live readback."
+  }
+}

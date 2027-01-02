@@ -1,0 +1,469 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R117-UKA-emissions-trading-regulatory-dependency",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R117-UKA-C-ROUTE-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 6, §3 aviation overview"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 5–6, §2.2 and fn 3"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 5–6, §2.2 and fn 2"
+        }
+      ],
+      "text": "The 2023 and 2024 UK ETS aviation perimeter includes UK domestic services, flights between UK and Gibraltar, UK departures to EEA states, and Great Britain departures to Switzerland, irrespective of operator nationality; exemptions include humanitarian flights and thresholds. The 2025 report describes UK domestic, UK–Gibraltar, UK departures to EEA states and Switzerland in its less precise wording. Do not infer expanded geographic scope from wording alone; validate legal route perimeter separately. Operators with scope activities and threshold obligations are distinct from UK-domiciled carriers, UK airport traffic, external MRO and domestic industry employment."
+    },
+    {
+      "id": "R117-UKA-C-REGISTRY-POP-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 7, Registry account holders—Aviation; p. 14, Surrender obligations—Aviation and paragraph after bullet"
+        }
+      ],
+      "text": "2023 scheme year (2023-01-01/2023-12-31), 387 obligated aircraft operator holding accounts (AOHAs): open accounts with nonzero reported emissions, in-scope operators. By 2024-04-30 367 had surrendered at least the obligation; report identifies 20 obligated accounts not meeting that deadline. Reported 95% Aircraft Operator compliance as of 2024-05-01 is based on cumulative emissions/account population, excludes 20 operators lacking an AOHA, and is not the same thing as cumulative coverage by amount. Not a count of UK legal entities; no account-level attribution."
+    },
+    {
+      "id": "R117-UKA-C-REGISTRY-POP-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 7, §3.1 Aviation; p. 16, §7.4 Aircraft operators; p. 17, Overall compliance and preceding paragraph"
+        }
+      ],
+      "text": "2024 scheme year, 574 aircraft operators held an open AOHA; 370 operated covered flights and 370 had a 2024 surrender obligation as reported. Across first four scheme years (2021–24), 535 operators with open accounts had had surrender obligations; 493 surrendered at least cumulative recorded emissions by 2025-04-30, 352 of those active in 2024. 42 accounts had failed to surrender by deadline on the cumulative obligation measure; the next clause mentions 17 accounts but does not complete the time reference. The separate reported 92% operator compliance as of 2025-05-01 concerns cumulative recorded emissions; operators without an AOHA excluded. Do not infer national legal-entity counts, annual compliance percentage or compliance for any operator."
+    },
+    {
+      "id": "R117-UKA-C-REGISTRY-POP-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 7, §3.1 Aviation; p. 19, §7.4 Aircraft operators and Overall compliance"
+        }
+      ],
+      "text": "2025 scheme year, 625 aircraft operators with open AOHAs; 585 of those had had obligations across 2021–25; 376 had a 2025 surrender obligation. 363 of the 376 had surrendered at least recorded emissions by 2026-04-30. Source separately reports 3 obligated operators with AOHAs failed reporting deadline, 10 AOHAs failed surrender deadline. 88.5% reported cumulative aircraft-operator compliance as of 2026-05-01 relates to 2021–25 period and excludes those without an AOHA; do not equate it to annual deadline rate or severity/causal trends. No operator-level inference."
+    },
+    {
+      "id": "R117-UKA-C-EMISSIONS-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Emissions, Aviation sentence and Surrender obligations—Aviation"
+        }
+      ],
+      "text": "Reported annual scheme-covered aviation emissions 2023: 8,800,828 tCO2, comparator 2022: 7,766,687 tCO2 (as printed). Cumulative first three years (2021–23): 20,003,928 UKAs surrendered against 20,053,453 tCO2 aviation emissions; published amount-based compliance ratio 99.75%, not a proportion of operators or a UK industry emission inventory. Retain this revision separately from later reports."
+    },
+    {
+      "id": "R117-UKA-C-EMISSIONS-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 15, §7.3 Total sector emissions (aviation sentence); p. 17, §7.4 Aircraft operators"
+        }
+      ],
+      "text": "Printed annual covered aviation emissions 2024: 8,989,648 tCO2; 2023 comparator 8,802,350 tCO2. Cumulative scheme launch through 2024 aircraft operators: 29,045,912 cumulative reportable emissions (the source does not restate unit alongside first number), against surrendered UKAs equivalent to 28,989,966 tCO2e; reported amount-based compliance ratio 99.81%. Neither represents UK-domiciled airlines alone or all UK aviation emissions; do not switch tCO2 to tCO2e or resolve later revised comparators by calculation."
+    },
+    {
+      "id": "R117-UKA-C-EMISSIONS-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 17, §7.3 aviation bullet; p. 19, §7.4 Aircraft operators emissions paragraphs"
+        }
+      ],
+      "text": "Printed 2025 report §7.3 actual 8,591,412 tCO2e, 2024 comparator 8,976,959 tCO2e; §7.4 prints 2025 total aviation emissions 8,591,642 tCO2e. Preserve both exact integers, not an adopted value. Cumulative aircraft operator emissions across 2021–25: 37,627,614 tCO2e, equivalent of 37,579,408 tCO2e surrendered in UKAs; reported amount-based compliance ratio 99.9%. Different unit labels from 2023–24 report and revised basis require source-owner clarification before any harmonized chart."
+    },
+    {
+      "id": "R117-UKA-C-REGULATORS-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 6–7, §3 Registry/§3.1; p. 16, §7.1 regulators table; p. 17, §7.1–7.2"
+        }
+      ],
+      "text": "UK ETS Authority maintains Registry; Environment Agency operates as Registry Administrator for regulators. Separate oversight: Environment Agency (England and aircraft operators registered/resident outside UK), SEPA (Scotland), Natural Resources Wales, NIEA (Northern Ireland); OPRED covers offshore sector and is not asserted as an airline regulator. Regulators enforce and manage emissions monitoring plans; separate trading accounts are used for allowance trading. Operators must surrender one UKA for each tCO2e of covered reported emissions by 30 April the following year; excess surrender shortfall attracts the statutory £100 base penalty indexed for inflation, not observed payment or current nominal charge. Liability persists if allowance shortfall carries over. Coverage and named agency roles not enterprise leadership or individual contracts."
+    },
+    {
+      "id": "R117-UKA-C-ALLOCATION-CHANGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 8, Free allocation, aircraft operators paragraph"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 9, Aircraft operators"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 9, Aircraft operators and footnote 6; §4.3"
+        }
+      ],
+      "text": "2021–25 aircraft operator allocation differed from installation ALC mechanisms: eligibility within UK ETS and in-year allocations adjusted to expected/actual emissions and retrospectively for reporting error; excess allocation must be returned. Aircraft operator free allocation fully ended from 2026 per 2025 report footnote 6. Distinct allowance acquisition obligation and possible cost exposure; no asserted measured carrier cost, contract, actual 2026 obligations or individual procurement activity."
+    },
+    {
+      "id": "R117-UKA-C-ALLOWANCE-FLOW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 9, §4.3 Participating in UKA auctions and secondary markets"
+        }
+      ],
+      "text": "UK ETS Authority identifies ICE Futures Europe as contracted auction platform provider. Primary market bidders register with ICE; successful allowance awards transferred through Registry. Secondary market participants may trade through futures products, other traders/intermediaries or directly with operators. These are named platform role and reported market mechanisms, not evidence of a particular airline’s counterparty, auction participation, volume paid, contract award or actual hedging outcome."
+    },
+    {
+      "id": "R117-UKA-C-RECONCILIATION-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, annual aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 15,17, aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 17,19, aviation emissions and p. 17 §7.2"
+        }
+      ],
+      "text": "HOLD a definitive harmonized emissions series: 2023 report 8,800,828 tCO2 vs 2024 report comparative 8,802,350 tCO2; 2024 report 8,989,648 tCO2 vs 2025 report comparative 8,976,959 tCO2e; 2025 report §7.3 8,591,412 tCO2e vs §7.4 8,591,642 tCO2e. These are revision and internal same-year contradiction holds, with exact source references; no summation, imputation, silently revised or latest value adopted. Seek Authority/registry versions and independently validate reporting definition and corrections. Closed predicates for emissions, UKA surrender, regulatory population and compliance amount do not exist in pinned grammar; retain contextual facts rather than coerce into generic metrics."
+    },
+    {
+      "id": "R117-UKA-C-COMPLIANCE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 17, surrender paragraph (incomplete ending after \"in\")"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Surrender obligations"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 19, Aircraft operators and Overall compliance"
+        }
+      ],
+      "text": "2024 report p. 17 omits the year after mentioning 17 AOHAs that missed an obligation. Do not repair text by subtracting annual reported counts or assign a year. Separate three denominators: scheme-year obligated aircraft operator accounts, multi-year cumulative account status, and emission amount surrendered; counts of all open accounts, missing registry accounts and nationality/exemption scope differ. Do not plot as a single compliance-rate series or infer sanction, counterparty or firm-level non-compliance."
+    },
+    {
+      "id": "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 5–9, §2.2, §3, §4.3; pp. 16–19, §7"
+        }
+      ],
+      "text": "Air carrier regulated operator, regulator/registry administration, auction platform, secondary intermediary and verification/reporting roles belong to distinct service/economic populations. Non-UK-domiciled operators can fall in scheme, and UK companies may also participate in non-UK regimes. Surrender units are not production, revenue, expenditure, intermediate inputs or UK GDP/GVA. Scope and account denominator may guide a separate regulatory-role census, but not total UK SIC enterprise population. Seek disaggregated actual carrier exposure and UK economic contribution; keep role overlap and geography explicit."
+    },
+    {
+      "id": "R117-UKA-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 6–9, registry and market; pp. 16–19, compliance"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Aviation"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 16–17, Aircraft operators"
+        }
+      ],
+      "text": "Conditional Forces: dated change marker (2026 aviation free allocation ending) alongside regulated scope and explicit allowance flow diagram. Inside: separated emissions reporting/verification, primary or secondary allowance sourcing, Registry surrender, regulator review and carry-over. Landscape: distinct annual vs cumulative AOHA populations and dates, show full denominators and exclusions; do not represent accounts as airlines or UK firms. Withhold harmonized emissions trend and Sankey until contradictory revisions and unit/route scope are adjudicated. Use evidence links and precise page locations."
+    },
+    {
+      "id": "R117-UKA-C-ASSESSMENT-OPEN",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Current accepted independent assessment/readback unavailable; no independent certification/gap closure/served coverage assertion. Carry all R111 workforce and dependency obligations plus earlier industry matrices forward. UK-resident employment and output/GVA, airport/service provider legal and role census, customer/supplier/contract relationships, named accountability, measured tech and resilience outcomes, economics under actual reporting cycle, material competitive measures and accepted models remain open. Preserve all prior source holds including query-bearing ONS workbook, R51 ETS public landing/registry holds; original PDFs newly captured as distinct revisions do not replace them or certify Source."
+    }
+  ]
+}
