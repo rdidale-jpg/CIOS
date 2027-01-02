@@ -224,11 +224,15 @@ def _current():
     return _runtime
 
 
-def effective_mode(base):
+def effective_mode(base, marker=None):
     if not armed():
         return base
     try:
-        return _current()['mode']
+        state=_current()
+        if marker is not None and state['phase']=='successor':
+            pid,_=_spec(state,marker)
+            return state['lane_modes'][pid]
+        return state['mode']
     except (PermissionError,ValueError,KeyError,TypeError,AttributeError):
         return 'disabled'
 
@@ -266,14 +270,14 @@ def _phase(db,state):
         require(len(anchor)==1 and status(*anchor[0])[1])
         modes={pid:status(pid,spec)[0] for pid,spec in specs.items()}
         require(all(modes[pid]=='deliver' for pid in receipt['continued']))
-        return 'successor','proposal' if 'proposal' in modes.values() else 'deliver'
+        return 'successor',('proposal' if 'proposal' in modes.values() else 'deliver'),modes
     aviation=[(pid,spec) for pid,spec in specs.items() if spec['marker']['sector']=='aviation']
     require(len(aviation)==1)
     phase,proved=status(*aviation[0])
     if not proved or state['plan']['rollout']=='aviation':
-        return 'aviation',phase
+        return 'aviation',phase,None
     others=[status(pid,spec)[0] for pid,spec in specs.items() if spec['marker']['sector']!='aviation']
-    return 'portfolio','proposal' if 'proposal' in others else 'deliver'
+    return 'portfolio',('proposal' if 'proposal' in others else 'deliver'),None
 
 
 def refresh(store):
@@ -282,8 +286,8 @@ def refresh(store):
     try:
         state=_current()
         with store.transaction() as db:
-            phase,mode=_phase(db,state)
-        state.update(phase=phase,mode=mode)
+            phase,mode,lanes=_phase(db,state)
+        state.update(phase=phase,mode=mode,lane_modes=lanes)
     except (PermissionError,OSError,ValueError,KeyError,TypeError,AttributeError,sqlite3.Error):
         _runtime['mode']='disabled'
 
@@ -294,8 +298,7 @@ def _spec(state,marker):
     pid,spec=found[0]
     sector=marker['sector']
     if state['phase']=='successor':
-        if state['mode']=='proposal':
-            require(pid not in state['receipt']['continued'])
+        require(state['mode']!='disabled' and pid in state['lane_modes'])
     elif state['phase']=='aviation':
         require(sector=='aviation')
     elif state['mode']=='proposal':
@@ -303,21 +306,46 @@ def _spec(state,marker):
     return pid,spec
 
 
+def dispatch_modes():
+    """Public pseudo-policy IDs only; mixed advice conveys no authority."""
+    if not armed():
+        return None
+    state=_current()
+    if state['phase']!='successor' or state['mode']=='disabled':
+        return None
+    modes=state['lane_modes']
+    if len(set(modes.values()))<2:
+        return None
+    out={binding.public_scope(spec['marker'])[1]:modes[pid]
+         for pid,spec in state['receipt']['specs'].items()}
+    require(len(out)==len(modes) and set(out.values())=={'proposal','deliver'})
+    return out
+
+
+def _current_lane(db,state,pid):
+    # Re-read the persisted state before any capability use. The handshake
+    # snapshot is advisory, not permission to continue a stale operation.
+    phase,mode,lanes=_phase(db,state)
+    require(phase==state['phase'])
+    return lanes[pid] if lanes is not None else mode
+
+
 def check_request(verified,review,offer):
     """After existing cryptographic verification; before any routing/Source."""
     if not armed() or (binding.MARKER not in review and verified.event=='workflow_dispatch'):
         return
     state=_current()
-    require(state['mode'] in ('proposal','deliver') and att.managed_event(verified.event)
-            and verified.main_sha==state['plan']['commit']
-            and verified.scheduled_authority==state['mode']
-            and verified.catalogue==att.catalogue_pin())
     marker=review.get(binding.MARKER)
+    mode=effective_mode('disabled',marker)
+    require(mode in ('proposal','deliver') and att.managed_event(verified.event)
+            and verified.main_sha==state['plan']['commit']
+            and verified.scheduled_authority==mode
+            and verified.catalogue==att.catalogue_pin())
     pid,spec=_spec(state,marker)
     # An expired/revoked owner link or changed mapping must hold BEFORE
     # source registration or even staging, not only at policy provisioning.
     with SecurityStore().transaction() as db:
-        _receipt(db,state)
+        require(_current_lane(db,state,pid)==mode)
         row=_stored(db,spec['key'])
         require(row is not None and att.digest(row)==spec['row_sha256'])
         _validate_scope(db,row,subjects.settings()[0][spec['key']])
@@ -334,14 +362,15 @@ def activate_offer(store,b):
     from . import integration_control as control
     state=_current()
     verified=b['verified']
+    marker=b['public_binding']['marker']
     require(verified is not None and att.managed_event(verified.event)
             and verified.main_sha==state['plan']['commit']
-            and verified.scheduled_authority=='proposal' and state['mode']=='proposal'
+            and verified.scheduled_authority=='proposal' and effective_mode('disabled',marker)=='proposal'
             and b['offer'] is not None and b['catalogue']==state['plan']['catalogue'])
-    marker=b['public_binding']['marker']; pid,spec=_spec(state,marker)
+    pid,spec=_spec(state,marker)
     require(pid==b['review']['policy_id'] and b['public_binding']['entry_sha256']==spec['binding_sha256'])
     with store.transaction() as db:
-        _receipt(db,state)
+        require(_current_lane(db,state,pid)=='proposal')
         row=_stored(db,spec['key'])
         require(row is not None and att.digest(row)==spec['row_sha256'])
         entry=subjects.settings()[0][spec['key']]
@@ -376,15 +405,16 @@ def check_delivery(store,rec,b):
         # checks; the release bridge never supplies authority for them.
         return
     state=_current()
-    require(state['mode']=='deliver' and rec['operator_commission']==state['pin']
+    marker=b['public_binding']['marker']
+    require(effective_mode('disabled',marker)=='deliver' and rec['operator_commission']==state['pin']
             and b['verified'] is not None and att.managed_event(b['verified'].event)
             and b['verified'].scheduled_authority=='deliver'
             and b['verified'].main_sha==state['plan']['commit']
             and b['catalogue']==state['plan']['catalogue'])
-    pid,spec=_spec(state,b['public_binding']['marker'])
+    pid,spec=_spec(state,marker)
     require(pid==rec['policy_id'] and b['public_binding']['entry_sha256']==spec['binding_sha256'])
     with store.transaction() as db:
-        _receipt(db,state)
+        require(_current_lane(db,state,pid)=='deliver')
         row=_stored(db,spec['key'])
         require(row is not None and att.digest(row)==spec['row_sha256'])
         _validate_scope(db,row,subjects.settings()[0][spec['key']])

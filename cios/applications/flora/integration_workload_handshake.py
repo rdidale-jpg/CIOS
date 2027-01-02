@@ -45,11 +45,16 @@ def _configuration(packet, *, deployed_sha, keys=None, now=None):
     pin=att.catalogue_pin()
     mode=att.scheduled_mode()
     att.require(pin is not None and mode in ("proposal","deliver"))
-    return {"status":"workload_identity_verified","purpose":"portfolio_configuration",
+    from . import integration_operator_commission as commission
+    lane_modes=commission.dispatch_modes()
+    result={"status":"workload_identity_verified","purpose":"portfolio_configuration",
             "reviewer_sha":ctx.reviewer_sha,"deployment_sha":deployed_sha,
             "run_id":ctx.run_id,"run_attempt":ctx.run_attempt,"mode":mode,
             "catalogue":att.catalogue_binding(pin),
             "production_authority":False,"canonical_mutations":0}
+    if lane_modes is not None:
+        result.update(mode="mixed",lane_modes=lane_modes)
+    return result
 
 
 def handshake(raw, *, deployed_sha, keys=None, now=None):

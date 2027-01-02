@@ -406,14 +406,21 @@ def public_catalogue(config):
 
 
 def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None,stable_origins=None,rotation=None):
-    check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
+    mixed=type(mode) is dict
+    check((mixed or mode in ("dry","proposal","deliver")) and type(budget) is int and 1<=budget<=10
           and type(window) is int and 0<=window<=1000000
           and (rotation is None or type(rotation) is int and 0<=rotation<=10**9))
     import sys
     module=sys.modules[__name__]
+    raw_config=config
+    original_submit=submit_reviewed
+    check(not mixed or config.get("schema")==PUBLIC_SCHEMA)
     series_rules=config.get("series_rules",[]) if config.get("schema")==PUBLIC_SCHEMA else []
     if config.get("schema")==PUBLIC_SCHEMA:
         config,markers=public_catalogue(config)
+        if mixed:
+            check(set(mode)==set(markers) and set(mode.values())=={"proposal","deliver"}
+                  and submit_reviewed is not None)
         if submit_reviewed is not None:
             original_submit=submit_reviewed
             def submit_reviewed(packet):
@@ -455,6 +462,39 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
                 except (ver.ReviewHold,KeyError,ValueError,TypeError,AttributeError):
                     pass
     eligible=set(plans)|set(potential)
+    if mixed:
+        # One total budget. Existing recurring lanes are not dependent on an
+        # unopened lane's source/acquisition or proposal outcome. No additional
+        # signed operation or fallback is minted for an unsuccessful group.
+        proposed=[g for g in groups if g.digest in eligible and mode[policy_id(g)]=="proposal"]
+        delivery=[g for g in groups if g.digest not in eligible or mode[policy_id(g)]=="deliver"]
+        designated={p["policy_id"]:p["proposal_group"] for p in policies.values()}
+        proofs=sum(designated[policy_id(g)]==g.digest for g in proposed)
+        deliveries=sum(g.digest in eligible for g in delivery)
+        if not deliveries:
+            proposal_budget=budget
+        elif budget==1:
+            proposal_budget=int(bool(proofs) and rotation is not None and rotation%2==1)
+        else:
+            proposal_budget=min(proofs,max(1,budget//3))
+        budgets=(budget-proposal_budget,proposal_budget)
+        results={"outcomes":Counter(),"sectors":{sec:Counter() for sec in inv.SECTORS},
+                 "attempted":0,"authority":"independent review only; existing server decides"}
+        for batch,operation,limit in zip((delivery,proposed),("deliver","proposal"),budgets):
+            if not limit:
+                for g in batch:
+                    results["outcomes"]["deferred_cycle_capacity"]+=1
+                    results["sectors"][g.sector]["deferred_cycle_capacity"]+=1
+                continue
+            part=run(batch,rows,raw_config,checkpoint=checkpoint,mode=operation,budget=limit,
+                     window=window,read_original=read_original,submit_reviewed=original_submit,
+                     stable_origins=stable_origins,rotation=rotation)
+            results["outcomes"].update(part["outcomes"])
+            for sec,counters in part["sectors"].items():results["sectors"][sec].update(counters)
+            results["attempted"]+=part["attempted"]
+        results["outcomes"]=dict(results["outcomes"])
+        results["sectors"]={sec:dict(v) for sec,v in results["sectors"].items()}
+        return results
     if mode=="deliver":
         check(submit_reviewed is not None)
         # Bound expensive original reads even when every group fails review.
@@ -586,12 +626,13 @@ def managed_schedule_configuration(*, request_token=None, opener=None, reviewer_
         raise
     check(0<len(raw)<=4096)
     receipt=att._json(raw)
-    keys(receipt,("status","purpose","reviewer_sha","deployment_sha","run_id","run_attempt","mode","catalogue","production_authority","canonical_mutations"))
+    mixed=receipt.get("mode")=="mixed"
+    keys(receipt,("status","purpose","reviewer_sha","deployment_sha","run_id","run_attempt","mode","catalogue","production_authority","canonical_mutations")+(("lane_modes",) if mixed else ()))
     check(receipt["status"]=="workload_identity_verified" and receipt["purpose"]=="portfolio_configuration"
           and receipt["reviewer_sha"]==ctx.reviewer_sha and receipt["deployment_sha"]==ctx.main_sha
           and receipt["run_id"]==ctx.run_id and receipt["run_attempt"]==ctx.run_attempt
           and receipt["production_authority"] is False and type(receipt["canonical_mutations"]) is int
-          and receipt["canonical_mutations"]==0 and receipt["mode"] in ("proposal","deliver"))
+          and receipt["canonical_mutations"]==0 and receipt["mode"] in ("proposal","deliver","mixed"))
     pin=receipt["catalogue"];keys(pin,("commit","sha256"))
     check(att.hex_value(pin["commit"],40) and att.hex_value(pin["sha256"],64))
     url="https://raw.githubusercontent.com/"+att.REPO+"/"+pin["commit"]+"/tools/research/groe_public_review_catalogue.json"
@@ -600,7 +641,11 @@ def managed_schedule_configuration(*, request_token=None, opener=None, reviewer_
         raw=response.read(2000001)
     check(0<len(raw)<=2000000 and sha256(raw).hexdigest()==pin["sha256"])
     config=json.loads(raw,object_pairs_hook=ver.unique_keys)
-    public_catalogue(config)
+    _,markers=public_catalogue(config)
+    if mixed:
+        modes=receipt["lane_modes"]
+        check(type(modes) is dict and set(modes)==set(markers) and set(modes.values())=={"proposal","deliver"})
+        return modes,config,pin
     return receipt["mode"],config,pin
 
 
@@ -703,9 +748,10 @@ def main():
         print(json.dumps(result,sort_keys=True))
         # Exact zero-write replay is a legitimate recurring result. A
         # scheduled run with no eligible group is NOT confirmed admission.
-        if mode!="dry" and (result["outcomes"].get("uncertain_delivery") or
-            not (result["outcomes"].get("promoted") or (rotation is not None and result["outcomes"].get("replayed"))
-                 if mode=="deliver" else result["outcomes"].get("awaiting_owner_activation"))):
+        confirmed_delivery=result["outcomes"].get("promoted") or (rotation is not None and result["outcomes"].get("replayed"))
+        confirmed_proposal=result["outcomes"].get("awaiting_owner_activation")
+        confirmed=(confirmed_delivery or confirmed_proposal) if type(mode) is dict else (confirmed_delivery if mode=="deliver" else confirmed_proposal)
+        if mode!="dry" and (result["outcomes"].get("uncertain_delivery") or not confirmed):
             raise ValueError("No confirmed intended outcome")
     except Exception:
         raise SystemExit("Portfolio review/delivery held; no automatic retry") from None
